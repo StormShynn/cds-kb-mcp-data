@@ -38,10 +38,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `ddlanguage` |  |  |
-| `EmrkdFndsDecisionReasonType` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 1 ) as abap.char( 1 ) ) as reasontyp preserving type )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
-| `EmrkdFndsDecisionReasonTypeTxt` |  | |  | `cast ( ddtext as fmis_efd_decisionreasontypetxt preserving type )` |  |  |
+| `Language` | ✓ | |  | `ddlanguage` | `LANG(1)` | Language Key |
+| `EmrkdFndsDecisionReasonType` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 1 ) as abap.char( 1 ) ) as reasontyp preserving type )` | `CHAR(1)` | Type of Decision for Workflow |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
+| `EmrkdFndsDecisionReasonTypeTxt` |  | |  | `cast ( ddtext as fmis_efd_decisionreasontypetxt preserving type )` | `CHAR(60)` | Text of the Type of a Decision Reason |
 | `_Language` | | ✓ | | | | |
 | `_EarmarkedFundsDcsnRsnType` | | ✓ | | | | |
 

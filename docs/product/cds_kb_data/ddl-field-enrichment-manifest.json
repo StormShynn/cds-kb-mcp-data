@@ -13158,5 +13158,240 @@
     "attemptedAt": "2026-11-27T17:53:29.642Z",
     "found": true,
     "matched": 33
+  },
+  "I_HIERRUNTIMERPRSTNNODE": {
+    "attemptedAt": "2026-11-28T16:39:50.836Z",
+    "found": true,
+    "matched": 78
+  },
+  "I_HIERRUNTIMERPRSTNNODETEXT": {
+    "attemptedAt": "2026-11-28T16:39:51.400Z",
+    "found": true,
+    "matched": 19
+  },
+  "I_HIERRUNTIMERPRSTNTEXT": {
+    "attemptedAt": "2026-11-28T16:39:51.921Z",
+    "found": true,
+    "matched": 15
+  },
+  "I_PLANLINEITEMSEMTAG": {
+    "attemptedAt": "2026-11-28T16:39:52.456Z",
+    "found": true,
+    "matched": 181
+  },
+  "I_SEMANTICTAG": {
+    "attemptedAt": "2026-11-28T16:39:53.030Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_SEMANTICTAGLEAFNODE": {
+    "attemptedAt": "2026-11-28T16:39:53.590Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_SEMANTICTAGTEXT": {
+    "attemptedAt": "2026-11-28T16:39:54.095Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_SEMTAGFUNCAREA": {
+    "attemptedAt": "2026-11-28T16:39:54.585Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_SEMTAGGLACCOUNT": {
+    "attemptedAt": "2026-11-28T16:39:55.074Z",
+    "found": true,
+    "matched": 9
+  },
+  "C_GLJRNLENTRTOBEVERIFIEDWRKFLW": {
+    "attemptedAt": "2026-11-28T16:39:55.615Z",
+    "found": true,
+    "matched": 7
+  },
+  "C_GLJRNLENTRYITEMTOBEVERIFIED": {
+    "attemptedAt": "2026-11-28T16:39:56.132Z",
+    "found": true,
+    "matched": 27
+  },
+  "C_GLJRNLENTRYTOBEVERIFIED": {
+    "attemptedAt": "2026-11-28T16:39:56.687Z",
+    "found": true,
+    "matched": 27
+  },
+  "I_EARMARKEDFUNDSDCSNRSNTYPE": {
+    "attemptedAt": "2026-11-28T16:39:57.190Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_EARMARKEDFUNDSDCSNRSNTYPETXT": {
+    "attemptedAt": "2026-11-28T16:39:57.745Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_EARMARKEDFUNDSDOCENTRYSTATUS": {
+    "attemptedAt": "2026-11-28T16:39:58.257Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_EARMARKEDFUNDSDOCENTRYSTSTXT": {
+    "attemptedAt": "2026-11-28T16:39:58.845Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_EARMARKEDFUNDSDOCTYPESTDVH": {
+    "attemptedAt": "2026-11-28T16:39:59.396Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_EARMARKEDFUNDS_DCSNREASON": {
+    "attemptedAt": "2026-11-28T16:39:59.994Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_EARMARKEDFUNDS_DCSNREASONTXT": {
+    "attemptedAt": "2026-11-28T16:40:00.511Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_EARMARKEDFUNDS_DOCCATEGORY": {
+    "attemptedAt": "2026-11-28T16:40:01.044Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_EARMARKEDFUNDS_DOCCATTEXT": {
+    "attemptedAt": "2026-11-28T16:40:01.577Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_EARMARKEDFUNDS_DOCTYPE": {
+    "attemptedAt": "2026-11-28T16:40:02.098Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_EARMARKEDFUNDS_DOCTYPETEXT": {
+    "attemptedAt": "2026-11-28T16:40:02.592Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_EARMARKEDFUNDS_MNLEDITBLK": {
+    "attemptedAt": "2026-11-28T16:40:03.192Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_EARMARKEDFUNDS_MNLEDITBLKTXT": {
+    "attemptedAt": "2026-11-28T16:40:03.714Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CORRESPONDENCETYPE": {
+    "attemptedAt": "2026-11-28T16:40:04.233Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CORRESPONDENCETYPETEXT": {
+    "attemptedAt": "2026-11-28T16:40:04.836Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_FINANCENOTIFMESSAGEANCHOR": {
+    "attemptedAt": "2026-11-28T16:40:05.424Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_FINANCENOTIFPROCSTEPMESSAGE": {
+    "attemptedAt": "2026-11-28T16:40:05.951Z",
+    "found": true,
+    "matched": 26
+  },
+  "F_FISCALCALENDARDAYSHIFT": {
+    "attemptedAt": "2026-11-28T16:40:06.169Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"F_FISCALCALENDARDAYSHIFT\" (404)"
+  },
+  "I_CURRENTYEARFISCALPERIODTEXT": {
+    "attemptedAt": "2026-11-28T16:40:06.941Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_FISCALCALDATENXTFSCLPERIOD": {
+    "attemptedAt": "2026-11-28T16:40:07.527Z",
+    "found": true,
+    "matched": 26
+  },
+  "I_FISCALCALDATEPREVFSCLPERIOD": {
+    "attemptedAt": "2026-11-28T16:40:08.033Z",
+    "found": true,
+    "matched": 26
+  },
+  "I_FISCALCALENDARDATEFORLEDGER": {
+    "attemptedAt": "2026-11-28T16:40:08.659Z",
+    "found": true,
+    "matched": 24
+  },
+  "I_FISCALCALENDARDATENXTPERIODS": {
+    "attemptedAt": "2026-11-28T16:40:09.160Z",
+    "found": true,
+    "matched": 43
+  },
+  "I_FISCALCALENDARDTEPREVPERIODS": {
+    "attemptedAt": "2026-11-28T16:40:09.771Z",
+    "found": true,
+    "matched": 43
+  },
+  "I_FISCALCALENDARYEARTODATERNGE": {
+    "attemptedAt": "2026-11-28T16:40:10.353Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_FISCALCALYEARPERIODFORCOCODE": {
+    "attemptedAt": "2026-11-28T16:40:11.006Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_FISCALCALYEARPERIODFORLEDGER": {
+    "attemptedAt": "2026-11-28T16:40:11.508Z",
+    "found": true,
+    "matched": 13
+  },
+  "I_FISCALDATEFUNCSINGLEVH": {
+    "attemptedAt": "2026-11-28T16:40:12.047Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCALDATEFUNCTIONRANGEVH": {
+    "attemptedAt": "2026-11-28T16:40:12.584Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCALPERIODDATEFUNCRANGEVH": {
+    "attemptedAt": "2026-11-28T16:40:13.134Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCALPERIODDATEFUNCSINGLEVH": {
+    "attemptedAt": "2026-11-28T16:40:13.654Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCALPERIODFORCOCODETEXT": {
+    "attemptedAt": "2026-11-28T16:40:14.256Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_FISCALPERIODVALUELIST": {
+    "attemptedAt": "2026-11-28T16:40:14.963Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCALQUARTERDATEFUNCRANGEVH": {
+    "attemptedAt": "2026-11-28T16:40:15.670Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCALQUARTERDATEFUNCSGLVH": {
+    "attemptedAt": "2026-11-28T16:40:16.346Z",
+    "found": true,
+    "matched": 1
   }
 }

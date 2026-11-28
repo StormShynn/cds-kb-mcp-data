@@ -38,8 +38,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `EarmarkedFundsDocumentCategory` | ✓ | |  | `bltyp` |  |  |
-| `EarmarkedFundsDocumentType` | ✓ | |  | `cast ( blart as fmre_blart preserving type )` |  |  |
+| `EarmarkedFundsDocumentCategory` | ✓ | |  | `bltyp` | `NUMC(3)` | Earmarked Funds Document Category |
+| `EarmarkedFundsDocumentType` | ✓ | |  | `cast ( blart as fmre_blart preserving type )` | `CHAR(2)` | Earmarked Fund Document Type |
 | `_EarmarkedFundsDocCategory` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 
