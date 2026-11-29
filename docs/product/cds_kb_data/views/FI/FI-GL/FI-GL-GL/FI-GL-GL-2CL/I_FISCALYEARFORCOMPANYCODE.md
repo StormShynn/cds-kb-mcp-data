@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `cast( I_CompanyCode.CompanyCode as fis_bukrs preserving type )` |  |  |
-| `FiscalYear` | ✓ | |  |  |  |  |
-| `FiscalYearStartDate` |  | |  |  |  |  |
-| `FiscalYearEndDate` |  | |  |  |  |  |
+| `CompanyCode` | ✓ | |  | `cast( I_CompanyCode.CompanyCode as fis_bukrs preserving type )` | `CHAR(4)` | Company Code |
+| `FiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `FiscalYearStartDate` |  | |  |  | `DATS(8)` | Start Date of Fiscal Year |
+| `FiscalYearEndDate` |  | |  |  | `DATS(8)` | End Date of Fiscal Year |
 | `_CompanyCode` | | ✓ | | | | |
 
 ## Associations

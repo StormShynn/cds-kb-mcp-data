@@ -13393,5 +13393,240 @@
     "attemptedAt": "2026-11-28T16:40:16.346Z",
     "found": true,
     "matched": 1
+  },
+  "I_FISCALTIMEUNITVALUEHELP": {
+    "attemptedAt": "2026-11-29T16:45:40.142Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_FISCALWEEKDATEFUNCRANGEVH": {
+    "attemptedAt": "2026-11-29T16:45:40.618Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCALWEEKDATEFUNCSINGLEVH": {
+    "attemptedAt": "2026-11-29T16:45:41.060Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCALYEARDATEFUNCRANGEVH": {
+    "attemptedAt": "2026-11-29T16:45:41.537Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCALYEARDATEFUNCSINGLEVH": {
+    "attemptedAt": "2026-11-29T16:45:42.027Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCALYEARFORCOMPANYCODE": {
+    "attemptedAt": "2026-11-29T16:45:42.476Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_FISCALYEARFORLEDGER": {
+    "attemptedAt": "2026-11-29T16:45:42.912Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_FISCALYEARPERIODFORCMPNYCODE": {
+    "attemptedAt": "2026-11-29T16:45:43.341Z",
+    "found": true,
+    "matched": 12
+  },
+  "I_FISCALYEARPERIODFORLEDGER": {
+    "attemptedAt": "2026-11-29T16:45:43.802Z",
+    "found": true,
+    "matched": 13
+  },
+  "I_FISCALYEARRAWDATA": {
+    "attemptedAt": "2026-11-29T16:45:44.252Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_FISCALYEARVARIANTSTDVH": {
+    "attemptedAt": "2026-11-29T16:45:44.713Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FISCCALENDARDATEFORCOMPCODE": {
+    "attemptedAt": "2026-11-29T16:45:45.197Z",
+    "found": true,
+    "matched": 22
+  },
+  "I_FSCLCALDATEFSCLYRLASTPERIOD": {
+    "attemptedAt": "2026-11-29T16:45:45.629Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_FSCLPERDWTHOUTFSCLYRFORVAR": {
+    "attemptedAt": "2026-11-29T16:45:46.096Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_FSCLQTRWTHOUTFSCLYRFORVAR": {
+    "attemptedAt": "2026-11-29T16:45:46.595Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_FSCLYRINTVLDRVTNFORCOMPRNDTE": {
+    "attemptedAt": "2026-11-29T16:45:47.058Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_FSCLYRINTVLDRVTNFORPOSTGDATE": {
+    "attemptedAt": "2026-11-29T16:45:47.507Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_ACCDOCITEMCATEGORY": {
+    "attemptedAt": "2026-11-29T16:45:47.937Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_ACCDOCITEMCATEGORYTEXT": {
+    "attemptedAt": "2026-11-29T16:45:48.397Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_ACCOUNTINGCLERK": {
+    "attemptedAt": "2026-11-29T16:45:48.834Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_ACCOUNTINGPRINCIPLE": {
+    "attemptedAt": "2026-11-29T16:45:49.305Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_ACCOUNTINGPRINCIPLETEXT": {
+    "attemptedAt": "2026-11-29T16:45:49.767Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BUSINESSAREA": {
+    "attemptedAt": "2026-11-29T16:45:50.274Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BUSINESSAREASTDVH": {
+    "attemptedAt": "2026-11-29T16:45:50.750Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BUSINESSAREATEXT": {
+    "attemptedAt": "2026-11-29T16:45:51.233Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CURRENCYROLE": {
+    "attemptedAt": "2026-11-29T16:45:51.671Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CURRENCYROLEINLEDGERCOCODEVH": {
+    "attemptedAt": "2026-11-29T16:45:52.123Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CURRENCYROLETEXT": {
+    "attemptedAt": "2026-11-29T16:45:52.574Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_DEBITCREDITCODE": {
+    "attemptedAt": "2026-11-29T16:45:53.041Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_DEBITCREDITCODETEXT": {
+    "attemptedAt": "2026-11-29T16:45:53.469Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_FINANCIALACCOUNTTYPE": {
+    "attemptedAt": "2026-11-29T16:45:53.911Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_FINANCIALACCOUNTTYPESTDVH": {
+    "attemptedAt": "2026-11-29T16:45:54.365Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_FINANCIALACCOUNTTYPETEXT": {
+    "attemptedAt": "2026-11-29T16:45:54.790Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_FINANCIALTRANSACTIONTYPE": {
+    "attemptedAt": "2026-11-29T16:45:55.252Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_FINANCIALTRANSACTIONTYPET": {
+    "attemptedAt": "2026-11-29T16:45:55.736Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_FUNCTIONALAREA": {
+    "attemptedAt": "2026-11-29T16:45:56.209Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_FUNCTIONALAREAHIERARCHY": {
+    "attemptedAt": "2026-11-29T16:45:56.674Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_FUNCTIONALAREAHIERARCHYT": {
+    "attemptedAt": "2026-11-29T16:45:57.141Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_FUNCTIONALAREAHIERNODE": {
+    "attemptedAt": "2026-11-29T16:45:57.624Z",
+    "found": true,
+    "matched": 12
+  },
+  "I_FUNCTIONALAREAHIERNODET": {
+    "attemptedAt": "2026-11-29T16:45:58.060Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_FUNCTIONALAREATEXT": {
+    "attemptedAt": "2026-11-29T16:45:58.489Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_GLACCOUNTFLOWTYPE": {
+    "attemptedAt": "2026-11-29T16:45:58.913Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_GLACCOUNTFLOWTYPETEXT": {
+    "attemptedAt": "2026-11-29T16:45:59.391Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_GLACCOUNTGROUP": {
+    "attemptedAt": "2026-11-29T16:45:59.857Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_GLACCOUNTGROUPSTDVH": {
+    "attemptedAt": "2026-11-29T16:46:00.316Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_GLACCOUNTGROUPTEXT": {
+    "attemptedAt": "2026-11-29T16:46:00.824Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_GLACCOUNTTYPE": {
+    "attemptedAt": "2026-11-29T16:46:01.308Z",
+    "found": true,
+    "matched": 2
   }
 }
