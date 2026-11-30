@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PostingKey` | ✓ | |  |  |  |  |
-| `SpecialGLCode` | ✓ | |  |  |  |  |
+| `PostingKey` | ✓ | |  |  | `CHAR(2)` | Posting Key |
+| `SpecialGLCode` | ✓ | |  |  | `CHAR(1)` | Special G/L Indicator |
 | `_Text` | | ✓ | | | | |
 | `_PostingKey` | | ✓ | | | | |
 

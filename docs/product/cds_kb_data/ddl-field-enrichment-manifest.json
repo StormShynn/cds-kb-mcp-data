@@ -13628,5 +13628,240 @@
     "attemptedAt": "2026-11-29T16:46:01.308Z",
     "found": true,
     "matched": 2
+  },
+  "I_GLACCOUNTTYPETEXT": {
+    "attemptedAt": "2026-11-30T20:52:56.131Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_GLRECORDTYPE": {
+    "attemptedAt": "2026-11-30T20:52:56.685Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_GLRECORDTYPETEXT": {
+    "attemptedAt": "2026-11-30T20:52:57.198Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_LDGRCOCODECRCYROLESSTDVH": {
+    "attemptedAt": "2026-11-30T20:52:57.703Z",
+    "found": true,
+    "matched": 12
+  },
+  "I_LDGRCOCODESELECTEDCRCYBRANCH": {
+    "attemptedAt": "2026-11-30T20:52:58.231Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_LEDGER": {
+    "attemptedAt": "2026-11-30T20:52:58.723Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_LEDGERCOCODE": {
+    "attemptedAt": "2026-11-30T20:52:59.248Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_LEDGERCOMPANYCODECRCYROLES": {
+    "attemptedAt": "2026-11-30T20:52:59.757Z",
+    "found": true,
+    "matched": 17
+  },
+  "I_LEDGERCOMPANYCODECRCYROLEVH": {
+    "attemptedAt": "2026-11-30T20:53:00.301Z",
+    "found": true,
+    "matched": 35
+  },
+  "I_LEDGERCOMPANYCODEVH": {
+    "attemptedAt": "2026-11-30T20:53:00.819Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_LEDGERGROUP": {
+    "attemptedAt": "2026-11-30T20:53:01.357Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_LEDGERGROUPTEXT": {
+    "attemptedAt": "2026-11-30T20:53:01.924Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_LEDGERSTDVH": {
+    "attemptedAt": "2026-11-30T20:53:02.448Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_LEDGERTEXT": {
+    "attemptedAt": "2026-11-30T20:53:03.005Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_POSTINGKEY": {
+    "attemptedAt": "2026-11-30T20:53:03.513Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_POSTINGKEYT": {
+    "attemptedAt": "2026-11-30T20:53:03.998Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_POSTINGKEYTEXT": {
+    "attemptedAt": "2026-11-30T20:53:04.505Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_POSTINGKEYTEXTDEX": {
+    "attemptedAt": "2026-11-30T20:53:05.019Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_POSTINGKEYWITHSPECIALGLCODE": {
+    "attemptedAt": "2026-11-30T20:53:05.503Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_POSTINGKEYWTHSPCLGLCODETXT": {
+    "attemptedAt": "2026-11-30T20:53:06.241Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_REVERSALREASON": {
+    "attemptedAt": "2026-11-30T20:53:06.765Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_REVERSALREASONTEXT": {
+    "attemptedAt": "2026-11-30T20:53:07.294Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_REVERSALREASONVALUEHELP": {
+    "attemptedAt": "2026-11-30T20:53:07.824Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_SUBLEDGERACCLINEITEMTYPE": {
+    "attemptedAt": "2026-11-30T20:53:08.345Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_SUBLEDGERACCLINEITEMTYPET": {
+    "attemptedAt": "2026-11-30T20:53:08.840Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_MNLACCRSACCRUALSUBOBJECT": {
+    "attemptedAt": "2026-11-30T20:53:09.344Z",
+    "found": true,
+    "matched": 24
+  },
+  "I_ACCRENGINEACCRUALSUBOBJECTVH": {
+    "attemptedAt": "2026-11-30T20:53:09.857Z",
+    "found": true,
+    "matched": 5
+  },
+  "C_FINSGLAVGDAILYBALTRLBALQRY": {
+    "attemptedAt": "2026-11-30T20:53:10.367Z",
+    "found": true,
+    "matched": 90
+  },
+  "I_FINSGLAVGDAILYBALKEYFIGC": {
+    "attemptedAt": "2026-11-30T20:53:10.878Z",
+    "found": true,
+    "matched": 123
+  },
+  "I_COCODECOUNTRYVATREGISTRATION": {
+    "attemptedAt": "2026-11-30T20:53:11.385Z",
+    "found": true,
+    "matched": 5
+  },
+  "C_CREDITLOSSALLOWANCE": {
+    "attemptedAt": "2026-11-30T20:53:11.913Z",
+    "found": true,
+    "matched": 20
+  },
+  "I_FINVALUATIONOBJECTTYPE": {
+    "attemptedAt": "2026-11-30T20:53:12.404Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_FINVALUATIONOBJECTTYPETEXT": {
+    "attemptedAt": "2026-11-30T20:53:12.910Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_GENERALLEDGERIMPAIRMENT": {
+    "attemptedAt": "2026-11-30T20:53:13.416Z",
+    "found": true,
+    "matched": 27
+  },
+  "I_LOSSALLOWANCEKEYFIGURE": {
+    "attemptedAt": "2026-11-30T20:53:13.965Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_LOSSALLOWANCEKEYFIGURETEXT": {
+    "attemptedAt": "2026-11-30T20:53:14.497Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_LOSSALLOWANCELAYOUT": {
+    "attemptedAt": "2026-11-30T20:53:15.033Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_LOSSALLOWANCELAYOUTTEXT": {
+    "attemptedAt": "2026-11-30T20:53:15.557Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CHARTOFACCOUNTS": {
+    "attemptedAt": "2026-11-30T20:53:16.071Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CHARTOFACCOUNTSSTDVH": {
+    "attemptedAt": "2026-11-30T20:53:16.620Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CHARTOFACCOUNTSTEXT": {
+    "attemptedAt": "2026-11-30T20:53:17.123Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_COMPANYCODE": {
+    "attemptedAt": "2026-11-30T20:53:17.696Z",
+    "found": true,
+    "matched": 22
+  },
+  "I_COMPANYCODEHIERARCHY": {
+    "attemptedAt": "2026-11-30T20:53:18.222Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_COMPANYCODEHIERARCHYT": {
+    "attemptedAt": "2026-11-30T20:53:18.727Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_COMPANYCODEHIERNODE": {
+    "attemptedAt": "2026-11-30T20:53:19.250Z",
+    "found": true,
+    "matched": 12
+  },
+  "I_COMPANYCODEHIERNODET": {
+    "attemptedAt": "2026-11-30T20:53:19.744Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_COMPANYCODESTDVH": {
+    "attemptedAt": "2026-11-30T20:53:20.232Z",
+    "found": true,
+    "matched": 2
   }
 }

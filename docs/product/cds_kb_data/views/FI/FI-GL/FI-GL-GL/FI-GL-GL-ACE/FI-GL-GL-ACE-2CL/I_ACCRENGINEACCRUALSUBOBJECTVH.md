@@ -50,11 +50,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccrualEngineAccrualObjectType` | ✓ | |  | `comp` |  |  |
-| `AccrualObjectLogicalSystem` | ✓ | |  | `logsys` |  |  |
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `AccrualObject` | ✓ | |  | `ref_key` |  |  |
-| `AccrualSubobject` | ✓ | |  | `ref_subkey` |  |  |
+| `AccrualEngineAccrualObjectType` | ✓ | |  | `comp` | `CHAR(4)` | Accrual Engine Application Component |
+| `AccrualObjectLogicalSystem` | ✓ | |  | `logsys` | `CHAR(10)` | Logical System of Accrual Object |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `AccrualObject` | ✓ | |  | `ref_key` | `CHAR(32)` | Identifier of the Accrual Object |
+| `AccrualSubobject` | ✓ | |  | `ref_subkey` | `CHAR(32)` | Identifier of the Accrual Subobject |
 
 ## Source Code
 

@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `LedgerGroup` | ✓ | |  | `ldgrp` |  |  |
+| `LedgerGroup` | ✓ | |  | `ldgrp` | `CHAR(4)` | Ledger Group |
 | `_Text` | | ✓ | | | | |
 
 ## Associations
