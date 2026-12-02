@@ -13863,5 +13863,240 @@
     "attemptedAt": "2026-11-30T20:53:20.232Z",
     "found": true,
     "matched": 2
+  },
+  "I_COMPANYCODEVH": {
+    "attemptedAt": "2026-12-02T05:27:14.555Z",
+    "found": true,
+    "matched": 13
+  },
+  "I_COUNTRYHIERARCHY": {
+    "attemptedAt": "2026-12-02T05:27:15.083Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_COUNTRYHIERARCHYNODE": {
+    "attemptedAt": "2026-12-02T05:27:15.578Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_COUNTRYHIERARCHYNODETEXT": {
+    "attemptedAt": "2026-12-02T05:27:16.059Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_COUNTRYHIERARCHYTEXT": {
+    "attemptedAt": "2026-12-02T05:27:16.552Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_GLACCOUNT": {
+    "attemptedAt": "2026-12-02T05:27:17.055Z",
+    "found": true,
+    "matched": 29
+  },
+  "I_GLACCOUNTAUTHZNINCOMPANY": {
+    "attemptedAt": "2026-12-02T05:27:17.567Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_GLACCOUNTHIERARCHY": {
+    "attemptedAt": "2026-12-02T05:27:18.065Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_GLACCOUNTHIERARCHYNODE": {
+    "attemptedAt": "2026-12-02T05:27:18.525Z",
+    "found": true,
+    "matched": 14
+  },
+  "I_GLACCOUNTHIERARCHYNODET": {
+    "attemptedAt": "2026-12-02T05:27:19.028Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_GLACCOUNTHIERARCHYSTDVH": {
+    "attemptedAt": "2026-12-02T05:27:19.502Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_GLACCOUNTHIERARCHYTEXT": {
+    "attemptedAt": "2026-12-02T05:27:19.965Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_GLACCOUNTINCHARTOFACCOUNTS": {
+    "attemptedAt": "2026-12-02T05:27:20.457Z",
+    "found": true,
+    "matched": 22
+  },
+  "I_GLACCOUNTINCOMPANYCODE": {
+    "attemptedAt": "2026-12-02T05:27:20.940Z",
+    "found": true,
+    "matched": 42
+  },
+  "I_GLACCOUNTINCOMPANYCODESTDVH": {
+    "attemptedAt": "2026-12-02T05:27:21.439Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_GLACCOUNTSTDVH": {
+    "attemptedAt": "2026-12-02T05:27:21.937Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_GLACCOUNTTEXT": {
+    "attemptedAt": "2026-12-02T05:27:22.427Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_GLACCOUNTTEXTINCOMPANYCODE": {
+    "attemptedAt": "2026-12-02T05:27:22.949Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_GLACCOUNTTEXTRAWDATA": {
+    "attemptedAt": "2026-12-02T05:27:23.411Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_GLOBALCOMPANY": {
+    "attemptedAt": "2026-12-02T05:27:23.866Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_JOURNALENTRYCOMPANYCODEVH": {
+    "attemptedAt": "2026-12-02T05:27:24.328Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_OFFSETTINGACCOUNTSTDVH": {
+    "attemptedAt": "2026-12-02T05:27:24.823Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_PARTNERCOMPANY": {
+    "attemptedAt": "2026-12-02T05:27:25.284Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_REFERENCEDOCUMENTTYPE": {
+    "attemptedAt": "2026-12-02T05:27:25.749Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_REFERENCEDOCUMENTTYPETEXT": {
+    "attemptedAt": "2026-12-02T05:27:26.287Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_SEGMENT": {
+    "attemptedAt": "2026-12-02T05:27:26.751Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_SEGMENTHIERARCHY": {
+    "attemptedAt": "2026-12-02T05:27:27.247Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_SEGMENTHIERARCHYTEXT": {
+    "attemptedAt": "2026-12-02T05:27:27.725Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_SEGMENTHIERNODE": {
+    "attemptedAt": "2026-12-02T05:27:28.235Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_SEGMENTHIERNODET": {
+    "attemptedAt": "2026-12-02T05:27:28.738Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_SEGMENTSTDVH": {
+    "attemptedAt": "2026-12-02T05:27:29.200Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_SEGMENTTEXT": {
+    "attemptedAt": "2026-12-02T05:27:29.681Z",
+    "found": true,
+    "matched": 3
+  },
+  "C_FINSTMNTCOMPARISON": {
+    "attemptedAt": "2026-12-02T05:27:30.236Z",
+    "found": true,
+    "matched": 26
+  },
+  "C_TRIALBALANCE": {
+    "attemptedAt": "2026-12-02T05:27:30.728Z",
+    "found": true,
+    "matched": 289
+  },
+  "F_LDGRCOCODEFSCLYRVARIANT": {
+    "attemptedAt": "2026-12-02T05:27:30.917Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"F_LDGRCOCODEFSCLYRVARIANT\" (404)"
+  },
+  "I_ACCOUNTASSIGNMENTTYPE": {
+    "attemptedAt": "2026-12-02T05:27:31.667Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_ACCOUNTASSIGNMENTTYPET": {
+    "attemptedAt": "2026-12-02T05:27:32.159Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_ACCOUNTINGDOCUMENT": {
+    "attemptedAt": "2026-12-02T05:27:32.677Z",
+    "found": true,
+    "matched": 48
+  },
+  "I_ACCOUNTINGDOCUMENTCATEGORY": {
+    "attemptedAt": "2026-12-02T05:27:33.214Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_ACCOUNTINGDOCUMENTCATEGORYT": {
+    "attemptedAt": "2026-12-02T05:27:33.665Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_ACCOUNTINGDOCUMENTCATGROUP": {
+    "attemptedAt": "2026-12-02T05:27:34.188Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_ACCOUNTINGDOCUMENTCATGROUPT": {
+    "attemptedAt": "2026-12-02T05:27:34.673Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_ACCOUNTINGDOCUMENTJOURNAL": {
+    "attemptedAt": "2026-12-02T05:27:35.139Z",
+    "found": true,
+    "matched": 190
+  },
+  "I_ACCOUNTINGDOCUMENTSTDVH": {
+    "attemptedAt": "2026-12-02T05:27:35.619Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_ACCOUNTINGDOCUMENTTYPE": {
+    "attemptedAt": "2026-12-02T05:27:36.168Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_ACCOUNTINGDOCUMENTTYPESTDVH": {
+    "attemptedAt": "2026-12-02T05:27:36.674Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_ACCOUNTINGDOCUMENTTYPETEXT": {
+    "attemptedAt": "2026-12-02T05:27:37.155Z",
+    "found": true,
+    "matched": 3
   }
 }
