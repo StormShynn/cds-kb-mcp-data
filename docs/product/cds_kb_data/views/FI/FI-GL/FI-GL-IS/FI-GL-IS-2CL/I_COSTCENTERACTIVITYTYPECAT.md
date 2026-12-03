@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CostCtrActivityTypeCategory` | ✓ | |  | `cast( domvalue_l as latyp )` |  |  |
+| `CostCtrActivityTypeCategory` | ✓ | |  | `cast( domvalue_l as latyp )` | `CHAR(1)` | Activity Type Category |
 | `_Text` | | ✓ | | | | |
 
 ## Associations
