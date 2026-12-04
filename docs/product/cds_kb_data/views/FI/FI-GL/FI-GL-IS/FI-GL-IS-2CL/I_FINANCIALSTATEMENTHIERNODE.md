@@ -39,8 +39,35 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `}` |  | |  | `recurse: { parent: 'ParentNode', child: 'HierarchyNode' }` |  |  |
-| `'_Hierarchy'` |  | |  | `directory: '_Hierarchy'` |  |  |
+| `FinancialStatementHierarchy` | ✓ | |  |  | `CHAR(42)` | Hierarchy ID |
+| `HierarchyNode` | ✓ | |  |  | `CHAR(50)` | Hierarchy node |
+| `ValidityEndDate` | ✓ | |  |  | `DATS(8)` | Valid To Date |
+| `ValidityStartDate` |  | |  |  | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | |  |  | `CHAR(50)` | Hierarchy parent node |
+| `HierarchyVersion` |  | |  |  | `NUMC(15)` | Hierarchy version |
+| `FinancialStatementLeafItem` |  | |  |  | `CHAR(50)` | Hierarchy node |
+| `SequenceNumber` |  | |  |  | `CHAR(56)` |  |
+| `SignIsInverted` |  | |  |  | `CHAR(80)` | Hierarchy Attribute Value |
+| `ChartOfAccounts` |  | |  |  | `CHAR(12)` | Node class |
+| `FinancialStatementNodeType` |  | |  |  | `CHAR(1)` | Financial Statement Node Type |
+| `FinStmntNodeFormattedID` |  | |  |  | `CHAR(32)` | Hierarchy Node for Extraction |
+| `HierarchyNodeVal` |  | |  |  | `CHAR(40)` | Node value |
+| `HierarchyNodeSequence` |  | |  |  | `NUMC(6)` | Hierarchy Sequence Number |
+| `HierarchyLevel` |  | |  |  | `NUMC(6)` | Hierarchy Level |
+| `DebitCreditCode` |  | |  |  | `CHAR(1)` | Balance indicator |
+| `_Text` | | ✓ | | | | |
+| `_FinancialStatementLeafItem` | | ✓ | | | | |
+| `_Hierarchy` | | ✓ | | | | |
+| `_ParentNode` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_Text` | `I_FinancialStatementHierNodeT` | [0..*] |
+| `_FinancialStatementLeafItem` | `I_FinancialStatementLeafItem` | [0..1] |
+| `_Hierarchy` | `I_FinancialStatementHier` | [0..1] |
+| `_ParentNode` | `I_FinancialStatementHierNode` | [0..1] |
 
 ## Source Code
 

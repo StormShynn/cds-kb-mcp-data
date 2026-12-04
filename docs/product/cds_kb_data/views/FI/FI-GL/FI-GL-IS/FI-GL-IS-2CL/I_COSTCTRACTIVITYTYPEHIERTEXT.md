@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  | `hrycls` |  |  |
-| `CostCtrActivityTypeHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid as fis_hryid_cctracttytpe)` |  |  |
-| `ValidityEndDate` | ✓ | |  | `hryvalto` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ValidityStartDate` |  | |  | `hryvalfrom` |  |  |
-| `CostCtrActivityTypeHierName` |  | |  | `hrytxt` |  |  |
+| `ControllingArea` | ✓ | |  | `hrycls` | `CHAR(12)` | Hierarchy Class |
+| `CostCtrActivityTypeHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid as fis_hryid_cctracttytpe)` | `CHAR(40)` | Cost Center Activity Type Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `hryvalto` | `DATS(8)` | Valid To Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ValidityStartDate` |  | |  | `hryvalfrom` | `DATS(8)` | Valid-From Date |
+| `CostCtrActivityTypeHierName` |  | |  | `hrytxt` | `CHAR(50)` | Hierarchy description |
 | `_ControllingAreaText` | | ✓ | | | | |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |

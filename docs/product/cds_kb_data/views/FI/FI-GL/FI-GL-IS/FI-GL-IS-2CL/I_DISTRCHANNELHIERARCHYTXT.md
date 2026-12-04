@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `DistributionChannelHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid as fis_hryid_distrchnl preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dirt_n.hryvalto as fis_datbi preserving type )` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ValidityStartDate` |  | |  | `cast(hrrp_dirt_n.hryvalfrom as fis_datab preserving type )` |  |  |
-| `DistrChnlHierName` |  | |  | `hrytxt` |  |  |
+| `DistributionChannelHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid as fis_hryid_distrchnl preserving type )` | `CHAR(40)` | Distribution Channel Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dirt_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ValidityStartDate` |  | |  | `cast(hrrp_dirt_n.hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `DistrChnlHierName` |  | |  | `hrytxt` | `CHAR(50)` | Hierarchy description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations
