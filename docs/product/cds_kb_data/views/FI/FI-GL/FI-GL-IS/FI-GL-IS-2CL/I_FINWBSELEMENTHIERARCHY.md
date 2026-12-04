@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `WBSElementHierarchy` | ✓ | |  |  |  |  |
-| `ValidityEndDate` | ✓ | |  |  |  |  |
-| `ValidityStartDate` |  | |  |  |  |  |
-| `HierarchyType` |  | |  |  |  |  |
-| `LastChangedByUser` |  | |  |  |  |  |
-| `LastChangeDateTime` |  | |  |  |  |  |
+| `WBSElementHierarchy` | ✓ | |  |  | `CHAR(42)` | Fin WBS Hierarchy |
+| `ValidityEndDate` | ✓ | |  |  | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  |  | `DATS(8)` | Validity Start Date |
+| `HierarchyType` |  | |  |  | `CHAR(4)` | Hierarchy Type |
+| `LastChangedByUser` |  | |  |  | `CHAR(12)` | Last Changed By |
+| `LastChangeDateTime` |  | |  |  | `DEC(15)` | Last Updated At (Timestamp) |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -39,14 +39,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialStatementHierarchy` | ✓ | |  | `hryid_42` |  |  |
-| `HierarchyNode` | ✓ | |  | `hrynode` |  |  |
-| `ValidityEndDate` | ✓ | |  | `hryvalto` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `HierarchyNodeText` |  | |  | `nodetxt` |  |  |
-| `HierarchyNodeShortText` |  | |  | `substring(hrrp_nodet_n.nodetxt, 1, 20)` |  |  |
-| `ValidityStartDate` |  | |  | `hryvalfrom` |  |  |
-| `FinStmntNodeFormattedID` |  | | `_node` | `FinStmntNodeFormattedID` |  |  |
+| `FinancialStatementHierarchy` | ✓ | |  | `hryid_42` | `CHAR(42)` | Hierarchy ID |
+| `HierarchyNode` | ✓ | |  | `hrynode` | `CHAR(50)` | Hierarchy node |
+| `ValidityEndDate` | ✓ | |  | `hryvalto` | `DATS(8)` | Valid To Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `HierarchyNodeText` |  | |  | `nodetxt` | `CHAR(50)` | Hierarchy node description |
+| `HierarchyNodeShortText` |  | |  | `substring(hrrp_nodet_n.nodetxt, 1, 20)` | `CHAR(20)` |  |
+| `ValidityStartDate` |  | |  | `hryvalfrom` | `DATS(8)` | Valid-From Date |
+| `FinStmntNodeFormattedID` |  | | `_node` | `FinStmntNodeFormattedID` | `CHAR(32)` | Hierarchy Node for Extraction |
 | `_Language` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 

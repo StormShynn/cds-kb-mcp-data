@@ -55,9 +55,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccountingDocumentCatGroup` | ✓ | |  | `cast( dd07t.domvalue_l as fis_bstat_grp )` |  |  |
-| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras )` |  |  |
-| `AccountingDocumentCatGroupName` |  | |  | `cast(dd07t.ddtext as fis_bstat_grp_name)` |  |  |
+| `AccountingDocumentCatGroup` | ✓ | |  | `cast( dd07t.domvalue_l as fis_bstat_grp )` | `CHAR(1)` | Journal Entry Category Group |
+| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras )` | `LANG(1)` | Language Key |
+| `AccountingDocumentCatGroupName` |  | |  | `cast(dd07t.ddtext as fis_bstat_grp_name)` | `CHAR(30)` | Journal Entry Category Group Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

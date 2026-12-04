@@ -42,14 +42,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccount` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `GLAccountExternal` |  | |  | `cast( GLAccountExternal as fac_sakan )` |  |  |
-| `AlternativeGLAccount` |  | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `GLAccountGroup` |  | |  |  |  |  |
-| `GLAccountType` |  | |  |  |  |  |
-| `ReconciliationAccountType` |  | |  |  |  |  |
+| `GLAccount` | ✓ | |  |  | `CHAR(10)` | G/L Account Number |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `GLAccountExternal` |  | |  | `cast( GLAccountExternal as fac_sakan )` | `CHAR(10)` | G/L Account Number |
+| `AlternativeGLAccount` |  | |  |  | `CHAR(10)` | Alternative G/L Account Number In Company Code |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `GLAccountGroup` |  | |  |  | `CHAR(4)` | G/L Account Group |
+| `GLAccountType` |  | |  |  | `CHAR(1)` | Type of a General Ledger Account |
+| `ReconciliationAccountType` |  | |  |  | `CHAR(1)` | Account Is Reconciliation Account |
 | `_CompanyCode` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

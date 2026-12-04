@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccountFlowType` | ✓ | |  | `cast( dd07l.domvalue_l as fis_glaccount_flow_type )` |  |  |
+| `GLAccountFlowType` | ✓ | |  | `cast( dd07l.domvalue_l as fis_glaccount_flow_type )` | `CHAR(10)` | G/L Account Flow Type |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -41,23 +41,23 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Ledger` | ✓ | |  | `rldnr` |  |  |
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `FiscalYearVariant` |  | |  | `periv` |  |  |
-| `CompanyCodeCurrencyRole` |  | |  | `cast(finsc_ld_cmp.curtph as fis_cc_currole preserving type )` |  |  |
-| `GlobalCurrencyRole` |  | |  | `cast(finsc_ld_cmp.curtpk as fis_gc_currole preserving type )` |  |  |
-| `FreeDefinedCurrency1Role` |  | |  | `cast(finsc_ld_cmp.curtpo as fis_fdc1_currole preserving type )` |  |  |
-| `FreeDefinedCurrency2Role` |  | |  | `cast(finsc_ld_cmp.curtpv as fis_fdc2_currole preserving type )` |  |  |
-| `FreeDefinedCurrency3Role` |  | |  | `cast(finsc_ld_cmp.curtpb as fis_fdc3_currole preserving type )` |  |  |
-| `FreeDefinedCurrency4Role` |  | |  | `cast(finsc_ld_cmp.curtpc as fis_fdc4_currole preserving type )` |  |  |
-| `FreeDefinedCurrency5Role` |  | |  | `cast(finsc_ld_cmp.curtpd as fis_fdc5_currole preserving type )` |  |  |
-| `FreeDefinedCurrency6Role` |  | |  | `cast(finsc_ld_cmp.curtpe as fis_fdc6_currole preserving type )` |  |  |
-| `FreeDefinedCurrency7Role` |  | |  | `cast(finsc_ld_cmp.curtpf as fis_fdc7_currole preserving type )` |  |  |
-| `FreeDefinedCurrency8Role` |  | |  | `cast(finsc_ld_cmp.curtpg as fis_fdc8_currole preserving type )` |  |  |
-| `AccountingPrinciple` |  | |  | `cast(finsc_ld_cmp.acc_principle as accounting_principle preserving type)` |  |  |
-| `FunctionalCurrencyRole` |  | |  | `cast( case when finsc_ld_cmp.functional_currency <> ' ' then finsc_ld_cmp.functional_currency else finsc_ld_cmp.curtph end as fis_functional_currole )` |  |  |
-| `AdditionalCurrency1Field` |  | |  | `cast ( case when finsc_ld_cmp.curposk = '2' then 'GC' when finsc_ld_cmp.curposo = '2' then 'FDC1' when finsc_ld_cmp.curposv = '2' then 'FDC2' when finsc_ld_cmp.curposb = '2' then 'FDC3' when finsc_ld_cmp.curposc = '2' then 'FDC4' when finsc_ld_cmp.curposd = '2' then 'FDC5' when finsc_ld_cmp.curpose = '2' then 'FDC6' when finsc_ld_cmp.curposf = '2' then 'FDC7' when finsc_ld_cmp.curposg = '2' then 'FDC8' else '' end as fis_addl1_crcy_field )` |  |  |
-| `AdditionalCurrency2Field` |  | |  | `cast ( case when finsc_ld_cmp.curposk = '3' then 'GC' when finsc_ld_cmp.curposo = '3' then 'FDC1' when finsc_ld_cmp.curposv = '3' then 'FDC2' when finsc_ld_cmp.curposb = '3' then 'FDC3' when finsc_ld_cmp.curposc = '3' then 'FDC4' when finsc_ld_cmp.curposd = '3' then 'FDC5' when finsc_ld_cmp.curpose = '3' then 'FDC6' when finsc_ld_cmp.curposf = '3' then 'FDC7' when finsc_ld_cmp.curposg = '3' then 'FDC8' else '' end as fis_addl2_crcy_field )` |  |  |
+| `Ledger` | ✓ | |  | `rldnr` | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `FiscalYearVariant` |  | |  | `periv` | `CHAR(2)` | Fiscal Year Variant |
+| `CompanyCodeCurrencyRole` |  | |  | `cast(finsc_ld_cmp.curtph as fis_cc_currole preserving type )` | `CHAR(2)` | Company Code Currency Role |
+| `GlobalCurrencyRole` |  | |  | `cast(finsc_ld_cmp.curtpk as fis_gc_currole preserving type )` | `CHAR(2)` | Global Currency Role |
+| `FreeDefinedCurrency1Role` |  | |  | `cast(finsc_ld_cmp.curtpo as fis_fdc1_currole preserving type )` | `CHAR(2)` | Freely Defined Currency 1 Role  (Currency Type) |
+| `FreeDefinedCurrency2Role` |  | |  | `cast(finsc_ld_cmp.curtpv as fis_fdc2_currole preserving type )` | `CHAR(2)` | Freely Defined Currency 2 Role  (Currency Type) |
+| `FreeDefinedCurrency3Role` |  | |  | `cast(finsc_ld_cmp.curtpb as fis_fdc3_currole preserving type )` | `CHAR(2)` | Freely Defined Currency 3 Role  (Currency Type) |
+| `FreeDefinedCurrency4Role` |  | |  | `cast(finsc_ld_cmp.curtpc as fis_fdc4_currole preserving type )` | `CHAR(2)` | Freely Defined Currency 4 Role  (Currency Type) |
+| `FreeDefinedCurrency5Role` |  | |  | `cast(finsc_ld_cmp.curtpd as fis_fdc5_currole preserving type )` | `CHAR(2)` | Freely Defined Currency 5 Role  (Currency Type) |
+| `FreeDefinedCurrency6Role` |  | |  | `cast(finsc_ld_cmp.curtpe as fis_fdc6_currole preserving type )` | `CHAR(2)` | Freely Defined Currency 6 Role  (Currency Type) |
+| `FreeDefinedCurrency7Role` |  | |  | `cast(finsc_ld_cmp.curtpf as fis_fdc7_currole preserving type )` | `CHAR(2)` | Freely Defined Currency 7 Role  (Currency Type) |
+| `FreeDefinedCurrency8Role` |  | |  | `cast(finsc_ld_cmp.curtpg as fis_fdc8_currole preserving type )` | `CHAR(2)` | Freely Defined Currency 8 Role  (Currency Type) |
+| `AccountingPrinciple` |  | |  | `cast(finsc_ld_cmp.acc_principle as accounting_principle preserving type)` | `CHAR(4)` | Accounting Principle |
+| `FunctionalCurrencyRole` |  | |  | `cast( case when finsc_ld_cmp.functional_currency <> ' ' then finsc_ld_cmp.functional_currency else finsc_ld_cmp.curtph end as fis_functional_currole )` | `CHAR(2)` | Functional Currency Role (Currency Type) |
+| `AdditionalCurrency1Field` |  | |  | `cast ( case when finsc_ld_cmp.curposk = '2' then 'GC' when finsc_ld_cmp.curposo = '2' then 'FDC1' when finsc_ld_cmp.curposv = '2' then 'FDC2' when finsc_ld_cmp.curposb = '2' then 'FDC3' when finsc_ld_cmp.curposc = '2' then 'FDC4' when finsc_ld_cmp.curposd = '2' then 'FDC5' when finsc_ld_cmp.curpose = '2' then 'FDC6' when finsc_ld_cmp.curposf = '2' then 'FDC7' when finsc_ld_cmp.curposg = '2' then 'FDC8' else '' end as fis_addl1_crcy_field )` | `CHAR(4)` | Additional Currency 1 Field |
+| `AdditionalCurrency2Field` |  | |  | `cast ( case when finsc_ld_cmp.curposk = '3' then 'GC' when finsc_ld_cmp.curposo = '3' then 'FDC1' when finsc_ld_cmp.curposv = '3' then 'FDC2' when finsc_ld_cmp.curposb = '3' then 'FDC3' when finsc_ld_cmp.curposc = '3' then 'FDC4' when finsc_ld_cmp.curposd = '3' then 'FDC5' when finsc_ld_cmp.curpose = '3' then 'FDC6' when finsc_ld_cmp.curposf = '3' then 'FDC7' when finsc_ld_cmp.curposg = '3' then 'FDC8' else '' end as fis_addl2_crcy_field )` | `CHAR(4)` | Additional Currency 2 Field |
 | `_CompanyCode` | | ✓ | | | | |
 | `_Ledger` | | ✓ | | | | |
 | `_CompanyCodeCurrencyRole` | | ✓ | | | | |

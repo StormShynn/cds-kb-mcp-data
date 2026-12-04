@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `langu` |  |  |
-| `FinancialTransactionType` | ✓ | |  | `cast( trtyp as fis_rmvct preserving type )` |  |  |
-| `FinancialTransactionTypeName` |  | |  | `txt` |  |  |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `FinancialTransactionType` | ✓ | |  | `cast( trtyp as fis_rmvct preserving type )` | `CHAR(3)` | Financial Transaction Type |
+| `FinancialTransactionTypeName` |  | |  | `txt` | `CHAR(20)` | Transaction type description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `EarmarkedFundsDocumentCategory` | ✓ | |  | `bltyp` |  |  |
-| `EarmarkedFundsDocumentType` | ✓ | |  | `cast ( blart as fmre_blart preserving type )` |  |  |
-| `EarmarkedFundsDocTypeText` |  | |  | `cast ( batxt as fmis_efd_doctypetext preserving type )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `EarmarkedFundsDocumentCategory` | ✓ | |  | `bltyp` | `NUMC(3)` | Earmarked Funds Document Category |
+| `EarmarkedFundsDocumentType` | ✓ | |  | `cast ( blart as fmre_blart preserving type )` | `CHAR(2)` | Earmarked Fund Document Type |
+| `EarmarkedFundsDocTypeText` |  | |  | `cast ( batxt as fmis_efd_doctypetext preserving type )` | `CHAR(30)` | Text of the Document Type of an Earmarked Funds Document |
 | `_EarmarkedFundsDocCategory` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 | `_EarmarkedFundsDocType` | | ✓ | | | | |

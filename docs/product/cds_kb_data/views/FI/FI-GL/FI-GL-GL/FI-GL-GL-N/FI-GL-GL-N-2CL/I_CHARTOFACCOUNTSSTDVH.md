@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  |  |  |  |
+| `ChartOfAccounts` | ✓ | |  |  | `CHAR(4)` | Chart of Accounts |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

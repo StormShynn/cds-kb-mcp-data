@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SubLedgerAcctLineItemType` | ✓ | |  | `slalittype` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `SubLedgerAcctLineItemTypeName` |  | |  | `cast( finsts_slalittyt.description as fis_slalittype_desc)` |  |  |
+| `SubLedgerAcctLineItemType` | ✓ | |  | `slalittype` | `NUMC(5)` | Subledger-Specific Line Item Type |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `SubLedgerAcctLineItemTypeName` |  | |  | `cast( finsts_slalittyt.description as fis_slalittype_desc)` | `CHAR(70)` | Subledger-Specific Line Item Type Text |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

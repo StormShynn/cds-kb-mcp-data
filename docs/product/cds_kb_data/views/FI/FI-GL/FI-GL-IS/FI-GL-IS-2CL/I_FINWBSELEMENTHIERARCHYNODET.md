@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `WBSElementHierarchy` | ✓ | |  |  |  |  |
-| `HierarchyNode` | ✓ | |  |  |  |  |
-| `ValidityEndDate` | ✓ | |  |  |  |  |
-| `Language` | ✓ | |  |  |  |  |
-| `HierarchyNodeText` |  | |  |  |  |  |
-| `ValidityStartDate` |  | |  |  |  |  |
+| `WBSElementHierarchy` | ✓ | |  |  | `CHAR(42)` | Fin WBS Hierarchy |
+| `HierarchyNode` | ✓ | |  |  | `CHAR(50)` | Hierarchy node |
+| `ValidityEndDate` | ✓ | |  |  | `DATS(8)` | Validity End Date |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `HierarchyNodeText` |  | |  |  | `CHAR(50)` | Hierarchy node description |
+| `ValidityStartDate` |  | |  |  | `DATS(8)` | Validity Start Date |
 | `_Hierarchy` | | ✓ | | | | |
 
 ## Associations

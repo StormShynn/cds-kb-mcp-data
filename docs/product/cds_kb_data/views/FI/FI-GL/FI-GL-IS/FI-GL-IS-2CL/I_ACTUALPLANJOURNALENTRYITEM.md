@@ -57,306 +57,306 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SourceLedger` | ✓ | |  |  |  |  |
-| `Ledger` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `FiscalYear` | ✓ | |  |  |  |  |
-| `AccountingDocument` | ✓ | |  |  |  |  |
-| `FinancialPlanningReqTransSqnc` | ✓ | |  |  |  |  |
-| `FinancialPlanningDataPacket` | ✓ | |  |  |  |  |
-| `ActualPlanJournalEntryItem` | ✓ | |  |  |  |  |
-| `LedgerGLLineItem` |  | |  |  |  |  |
-| `FinancialPlanningEntryItem` |  | |  |  |  |  |
-| `LedgerFiscalYear` |  | |  |  |  |  |
-| `ControllingArea` |  | |  |  |  |  |
-| `GLAccount` |  | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `ActualPlanCode` |  | |  |  |  |  |
-| `BusinessArea` |  | |  |  |  |  |
-| `ProfitCenter` |  | |  |  |  |  |
-| `CostCenter` |  | |  |  |  |  |
-| `Project` |  | |  |  |  |  |
-| `ProjectInternalID` |  | |  |  |  |  |
-| `ProjectExternalID` |  | |  | `cast( ActualPlanJournalEntryItem._ProjectBasicData.ProjectExternalID as fis_projectext_no_conv )` |  |  |
-| `PartnerProjectInternalID` |  | |  |  |  |  |
-| `PartnerProjectExternalID` |  | |  | `cast( ActualPlanJournalEntryItem._PartnerProjectBasicData.ProjectExternalID as fis_part_projectext_no_conv )` |  |  |
-| `WBSElement` |  | |  |  |  |  |
-| `WBSElementInternalID` |  | |  |  |  |  |
-| `WBSElementExternalID` |  | |  | `cast( ActualPlanJournalEntryItem._WBSElementBasicData.WBSElementExternalID as fis_wbsext_no_conv )` |  |  |
-| `PartnerWBSElementInternalID` |  | |  |  |  |  |
-| `PartnerWBSElementExternalID` |  | |  | `cast( ActualPlanJournalEntryItem._PartnerWBSElementBasicData.WBSElementExternalID as fis_partner_wbsext_no_conv )` |  |  |
-| `FunctionalArea` |  | |  |  |  |  |
-| `Segment` |  | |  |  |  |  |
-| `CostCtrActivityType` |  | |  |  |  |  |
-| `CostAnalysisResource` |  | |  |  |  |  |
-| `OrderID` |  | |  |  |  |  |
-| `OrderCategory` |  | |  |  |  |  |
-| `WorkPackage` |  | |  |  |  |  |
-| `WorkItem` |  | |  |  |  |  |
-| `PartnerAccountAssignmentType` |  | |  |  |  |  |
-| `TimeSheetOvertimeCategory` |  | |  |  |  |  |
-| `PartnerCompanyCode` |  | |  |  |  |  |
-| `PartnerBusinessArea` |  | |  |  |  |  |
-| `PartnerProfitCenter` |  | |  |  |  |  |
-| `PartnerCostCenter` |  | |  |  |  |  |
-| `PartnerProject` |  | |  |  |  |  |
-| `PartnerWBSElement` |  | |  |  |  |  |
-| `PartnerFunctionalArea` |  | |  |  |  |  |
-| `PartnerSegment` |  | |  |  |  |  |
-| `PartnerCostCtrActivityType` |  | |  |  |  |  |
-| `PartnerOrder` |  | |  |  |  |  |
-| `PartnerOrder_2` |  | |  |  |  |  |
-| `PartnerOrderCategory` |  | |  |  |  |  |
-| `PartnerSalesDocument` |  | |  |  |  |  |
-| `PartnerProjectNetwork` |  | |  |  |  |  |
-| `PartnerProjectNetworkActivity` |  | |  |  |  |  |
-| `PartnerBusinessProcess` |  | |  |  |  |  |
-| `PartnerCostObject` |  | |  |  |  |  |
-| `PartnerCompany` |  | |  |  |  |  |
-| `OriginProfitCenter` |  | |  |  |  |  |
-| `OriginCostCenter` |  | |  |  |  |  |
-| `OriginCostCtrActivityType` |  | |  |  |  |  |
-| `ReferenceDocumentType` |  | |  |  |  |  |
-| `ReferenceDocumentContext` |  | |  |  |  |  |
-| `ReferenceDocument` |  | |  |  |  |  |
-| `ReferenceDocumentItem` |  | |  |  |  |  |
-| `BusinessTransactionCategory` |  | |  |  |  |  |
-| `BusinessTransactionType` |  | |  |  |  |  |
-| `FinancialTransactionType` |  | |  |  |  |  |
-| `AccountingDocumentType` |  | |  |  |  |  |
-| `FinancialAccountType` |  | |  |  |  |  |
-| `DebitCreditCode` |  | |  |  |  |  |
-| `AssignmentReference` |  | |  |  |  |  |
-| `PostingDate` |  | |  |  |  |  |
-| `DocumentDate` |  | |  |  |  |  |
-| `FiscalPeriod` |  | |  |  |  |  |
-| `FiscalYearPeriod` |  | |  |  |  |  |
-| `FiscalYearVariant` |  | |  |  |  |  |
-| `AccountingDocCreatedByUser` |  | |  |  |  |  |
-| `CreationDate` |  | |  |  |  |  |
-| `PlanningCategory` |  | |  |  |  |  |
-| `ServicesRenderedDate` |  | |  |  |  |  |
-| `ControllingDebitCreditCode` |  | |  |  |  |  |
-| `AccountAssignmentType` |  | |  |  |  |  |
-| `PersonnelNumber` |  | |  |  |  |  |
-| `BillableControl` |  | |  |  |  |  |
-| `ValuationArea` |  | |  |  |  |  |
-| `ControllingObject` |  | |  |  |  |  |
-| `CostOriginGroup` |  | |  |  |  |  |
-| `ControllingObjectClass` |  | |  |  |  |  |
-| `BusinessSolutionOrder` |  | |  |  |  |  |
-| `BusinessSolutionOrderItem` |  | |  |  |  |  |
-| `ProviderContract` |  | |  |  |  |  |
-| `ProviderContractItem` |  | |  |  |  |  |
-| `DocumentItemText` |  | |  |  |  |  |
-| `Plant` |  | |  |  |  |  |
-| `Material` |  | |  |  |  |  |
-| `Product` |  | |  |  |  |  |
-| `Customer` |  | |  |  |  |  |
-| `Supplier` |  | |  |  |  |  |
-| `PurchasingDocument` |  | |  |  |  |  |
-| `PurchasingDocumentItem` |  | |  |  |  |  |
-| `AccountAssignmentNumber` |  | |  |  |  |  |
-| `OffsettingAccount` |  | |  |  |  |  |
-| `OffsettingAccountType` |  | |  |  |  |  |
-| `OffsettingChartOfAccounts` |  | |  |  |  |  |
-| `SalesOrder` |  | |  |  |  |  |
-| `SalesOrderItem` |  | |  |  |  |  |
-| `SalesDocument` |  | |  |  |  |  |
-| `SalesDocumentItem` |  | |  |  |  |  |
-| `ServiceDocumentType` |  | |  |  |  |  |
-| `ServiceDocument` |  | |  |  |  |  |
-| `ServiceDocumentItem` |  | |  |  |  |  |
-| `ServiceContractType` |  | |  |  |  |  |
-| `ServiceContract` |  | |  |  |  |  |
-| `ServiceContractItem` |  | |  |  |  |  |
-| `ProjectNetwork` |  | |  |  |  |  |
-| `BillingDocumentType` |  | |  |  |  |  |
-| `SalesOrganization` |  | |  |  |  |  |
-| `DistributionChannel` |  | |  |  |  |  |
-| `Division` |  | |  |  |  |  |
-| `OrganizationDivision` |  | |  |  |  |  |
-| `SoldMaterial` |  | |  |  |  |  |
-| `SoldProduct` |  | |  |  |  |  |
-| `MaterialGroup` |  | |  |  |  |  |
-| `ProductGroup` |  | |  |  |  |  |
-| `SoldProductGroup` |  | |  |  |  |  |
-| `CustomerGroup` |  | |  |  |  |  |
-| `CustomerSupplierCountry` |  | |  |  |  |  |
-| `CustomerSupplierIndustry` |  | |  |  |  |  |
-| `SalesDistrict` |  | |  |  |  |  |
-| `BillToParty` |  | |  |  |  |  |
-| `ShipToParty` |  | |  |  |  |  |
-| `CustomerSupplierCorporateGroup` |  | |  |  |  |  |
-| `IsStatisticalOrder` |  | |  |  |  |  |
-| `IsStatisticalCostCenter` |  | |  |  |  |  |
-| `IsStatisticalSalesDocument` |  | |  |  |  |  |
-| `WBSIsStatisticalWBSElement` |  | |  |  |  |  |
-| `WorkCenterInternalID` |  | |  |  |  |  |
-| `OrderOperation` |  | |  |  |  |  |
-| `OrderItem` |  | |  |  |  |  |
-| `PartnerOrderItem` |  | |  |  |  |  |
-| `OrderSuboperation` |  | |  |  |  |  |
-| `Equipment` |  | |  |  |  |  |
-| `FunctionalLocation` |  | |  |  |  |  |
-| `Assembly` |  | |  |  |  |  |
-| `MaintenanceActivityType` |  | |  |  |  |  |
-| `MaintenanceOrderPlanningCode` |  | |  |  |  |  |
-| `MaintPriorityType` |  | |  |  |  |  |
-| `MaintPriority` |  | |  |  |  |  |
-| `SuperiorOrder` |  | |  |  |  |  |
-| `SourceReferenceDocumentType` |  | |  |  |  |  |
-| `SourceLogicalSystem` |  | |  |  |  |  |
-| `SourceReferenceDocumentCntxt` |  | |  |  |  |  |
-| `SourceReferenceDocument` |  | |  |  |  |  |
-| `SourceReferenceDocumentItem` |  | |  |  |  |  |
-| `SourceReferenceDocSubitem` |  | |  |  |  |  |
-| `IsCommitment` |  | |  |  |  |  |
-| `CashLedgerCompanyCode` |  | |  |  |  |  |
-| `CashLedgerAccount` |  | |  |  |  |  |
-| `FinancialManagementArea` |  | |  |  |  |  |
-| `FundsCenter` |  | |  |  |  |  |
-| `FundedProgram` |  | |  |  |  |  |
-| `Fund` |  | |  |  |  |  |
-| `GrantID` |  | |  |  |  |  |
-| `BudgetPeriod` |  | |  |  |  |  |
-| `PartnerFund` |  | |  |  |  |  |
-| `PartnerGrant` |  | |  |  |  |  |
-| `PartnerBudgetPeriod` |  | |  |  |  |  |
-| `PubSecBudgetAccount` |  | |  |  |  |  |
-| `PubSecBudgetAccountCoCode` |  | |  |  |  |  |
-| `PubSecBudgetCnsmpnDate` |  | |  |  |  |  |
-| `PubSecBudgetCnsmpnFsclPeriod` |  | |  |  |  |  |
-| `PubSecBudgetCnsmpnFsclYear` |  | |  |  |  |  |
-| `PubSecBudgetIsRelevant` |  | |  |  |  |  |
-| `PubSecBudgetCnsmpnType` |  | |  |  |  |  |
-| `PubSecBudgetCnsmpnAmtType` |  | |  |  |  |  |
-| `SponsoredProgram` |  | |  |  |  |  |
-| `SponsoredClass` |  | |  |  |  |  |
-| `GteeMBudgetValidityNumber` |  | |  |  |  |  |
-| `BudgetProcess` |  | |  |  |  |  |
-| `BudgetingType` |  | |  |  |  |  |
-| `BudgetDocWorkFlowStatus` |  | |  |  |  |  |
-| `SubLedgerAcctLineItemType` |  | |  |  |  |  |
-| `AssetDepreciationArea` |  | |  |  |  |  |
-| `MasterFixedAsset` |  | |  |  |  |  |
-| `FixedAsset` |  | |  |  |  |  |
-| `AssetAcctTransClassfctn` |  | |  |  |  |  |
-| `AssetClass` |  | |  |  |  |  |
-| `JointVenture` |  | |  |  |  |  |
-| `JointVentureEquityGroup` |  | |  |  |  |  |
-| `JointVentureCostRecoveryCode` |  | |  |  |  |  |
-| `JointVentureProductionDate` |  | |  |  |  |  |
-| `JointVentureAccountingActivity` |  | |  |  |  |  |
-| `AccrualObjectType` |  | |  |  |  |  |
-| `AccrualObjectLogicalSystem` |  | |  |  |  |  |
-| `AccrualObject` |  | |  |  |  |  |
-| `AccrualSubobject` |  | |  |  |  |  |
-| `AccrualItemType` |  | |  |  |  |  |
-| `AccrualReferenceObject` |  | |  |  |  |  |
-| `AccrualValueDate` |  | |  |  |  |  |
-| `Reservation` |  | |  |  |  |  |
-| `ReservationItem` |  | |  |  |  |  |
-| `ReservationType` |  | |  |  |  |  |
-| `MMServicePackage` |  | |  |  |  |  |
-| `MMServicePackageLine` |  | |  |  |  |  |
-| `REBusinessEntity` |  | |  |  |  |  |
-| `RealEstateBuilding` |  | |  |  |  |  |
-| `RealEstateProperty` |  | |  |  |  |  |
-| `RERentalObject` |  | |  |  |  |  |
-| `RealEstateContract` |  | |  |  |  |  |
-| `REServiceChargeKey` |  | |  |  |  |  |
-| `RESettlementUnitID` |  | |  |  |  |  |
-| `SettlementReferenceDate` |  | |  |  |  |  |
-| `TransactionCurrency` |  | |  |  |  |  |
-| `CompanyCodeCurrency` |  | |  |  |  |  |
-| `GlobalCurrency` |  | |  |  |  |  |
-| `FunctionalCurrency` |  | |  |  |  |  |
-| `FreeDefinedCurrency1` |  | |  |  |  |  |
-| `FreeDefinedCurrency2` |  | |  |  |  |  |
-| `FreeDefinedCurrency3` |  | |  |  |  |  |
-| `FreeDefinedCurrency4` |  | |  |  |  |  |
-| `FreeDefinedCurrency5` |  | |  |  |  |  |
-| `FreeDefinedCurrency6` |  | |  |  |  |  |
-| `FreeDefinedCurrency7` |  | |  |  |  |  |
-| `FreeDefinedCurrency8` |  | |  |  |  |  |
-| `ControllingObjectCurrency` |  | |  |  |  |  |
-| `CostSourceUnit` |  | |  |  |  |  |
-| `AmountInTransactionCurrency` |  | |  |  |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  |  |  |  |
-| `AmountInGlobalCurrency` |  | |  |  |  |  |
-| `AmountInFunctionalCurrency` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency1` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency2` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency3` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency4` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency5` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency6` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency7` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency8` |  | |  |  |  |  |
-| `AmountInObjectCurrency` |  | |  |  |  |  |
-| `FixedAmountInGlobalCrcy` |  | |  |  |  |  |
-| `FixedAmountInCoCodeCrcy` |  | |  |  |  |  |
-| `FixedAmountInTransCrcy` |  | |  |  |  |  |
-| `ValuationQuantity` |  | |  |  |  |  |
-| `ValuationFixedQuantity` |  | |  |  |  |  |
-| `FixedQuantity` |  | |  |  |  |  |
-| `BaseUnit` |  | |  |  |  |  |
-| `Quantity` |  | |  |  |  |  |
-| `ReferenceQuantityUnit` |  | |  |  |  |  |
-| `ReferenceQuantity` |  | |  |  |  |  |
-| `ActualAmountInTransactionCrcy` |  | |  |  |  |  |
-| `ActualAmountInCompanyCodeCrcy` |  | |  |  |  |  |
-| `ActualAmountInGlobalCurrency` |  | |  |  |  |  |
-| `ActualAmountInFreeDfndCrcy1` |  | |  |  |  |  |
-| `ActualAmountInFreeDfndCrcy2` |  | |  |  |  |  |
-| `ActualAmountInFreeDfndCrcy3` |  | |  |  |  |  |
-| `ActualAmountInFreeDfndCrcy4` |  | |  |  |  |  |
-| `ActualAmountInFreeDfndCrcy5` |  | |  |  |  |  |
-| `ActualAmountInFreeDfndCrcy6` |  | |  |  |  |  |
-| `ActualAmountInFreeDfndCrcy7` |  | |  |  |  |  |
-| `ActualAmountInFreeDfndCrcy8` |  | |  |  |  |  |
-| `ActualAmountInObjectCurrency` |  | |  |  |  |  |
-| `ActualValuationQuantity` |  | |  |  |  |  |
-| `ActualReferenceQuantity` |  | |  |  |  |  |
-| `ActualQuantityInBaseUnit` |  | |  |  |  |  |
-| `PlanAmountInTransactionCrcy` |  | |  |  |  |  |
-| `PlanAmountInCompanyCodeCrcy` |  | |  |  |  |  |
-| `PlanAmountInGlobalCurrency` |  | |  |  |  |  |
-| `PlanAmountInFreeDefinedCrcy1` |  | |  |  |  |  |
-| `PlanAmountInFreeDefinedCrcy2` |  | |  |  |  |  |
-| `PlanAmountInFreeDefinedCrcy3` |  | |  |  |  |  |
-| `PlanAmountInFreeDefinedCrcy4` |  | |  |  |  |  |
-| `PlanAmountInFreeDefinedCrcy5` |  | |  |  |  |  |
-| `PlanAmountInFreeDefinedCrcy6` |  | |  |  |  |  |
-| `PlanAmountInFreeDefinedCrcy7` |  | |  |  |  |  |
-| `PlanAmountInFreeDefinedCrcy8` |  | |  |  |  |  |
-| `PlanAmountInObjectCurrency` |  | |  |  |  |  |
-| `PlanValuationQuantity` |  | |  |  |  |  |
-| `PlanReferenceQuantity` |  | |  |  |  |  |
-| `PlanPriceInGlobalCurrency` |  | |  |  |  |  |
-| `PlanPriceInCompanyCodeCurrency` |  | |  |  |  |  |
-| `PlanPriceInTransactionCurrency` |  | |  |  |  |  |
-| `ActlPlnDiffAmtInTransCrcy` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInTransactionCrcy - ActualPlanJournalEntryItem.PlanAmountInTransactionCrcy as fis_actl_pln_diff_wsl)` |  |  |
-| `ActlPlnDiffAmtInCoCodeCrcy` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInCompanyCodeCrcy - ActualPlanJournalEntryItem.PlanAmountInCompanyCodeCrcy as fis_actl_pln_diff_hsl)` |  |  |
-| `ActlPlnDiffAmtInGlobalCrcy` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInGlobalCurrency - ActualPlanJournalEntryItem.PlanAmountInGlobalCurrency as fis_actl_pln_diff_ksl)` |  |  |
-| `ActlPlnDiffAmtInFreeDfndCrcy1` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy1 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy1 as fis_actl_pln_diff_osl)` |  |  |
-| `ActlPlnDiffAmtInFreeDfndCrcy2` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy2 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy2 as fis_actl_pln_diff_vsl)` |  |  |
-| `ActlPlnDiffAmtInFreeDfndCrcy3` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy3 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy3 as fis_actl_pln_diff_bsl)` |  |  |
-| `ActlPlnDiffAmtInFreeDfndCrcy4` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy4 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy4 as fis_actl_pln_diff_csl)` |  |  |
-| `ActlPlnDiffAmtInFreeDfndCrcy5` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy5 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy5 as fis_actl_pln_diff_dsl)` |  |  |
-| `ActlPlnDiffAmtInFreeDfndCrcy6` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy6 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy6 as fis_actl_pln_diff_esl)` |  |  |
-| `ActlPlnDiffAmtInFreeDfndCrcy7` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy7 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy7 as fis_actl_pln_diff_fsl)` |  |  |
-| `ActlPlnDiffAmtInFreeDfndCrcy8` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy8 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy8 as fis_actl_pln_diff_gsl)` |  |  |
-| `ActlPlnDiffAmtInObjectCrcy` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInObjectCurrency - ActualPlanJournalEntryItem.PlanAmountInObjectCurrency as fis_actl_pln_diff_co_osl)` |  |  |
-| `ActlPanDiffValuationQuantity` |  | |  | `cast(ActualPlanJournalEntryItem.ActualValuationQuantity - ActualPlanJournalEntryItem.PlanValuationQuantity as fis_val_quan_actl_plan_diff)` |  |  |
-| `ActlPlanDiffReferenceQuantity` |  | |  | `cast(ActualPlanJournalEntryItem.ActualValuationQuantity - ActualPlanJournalEntryItem.PlanValuationQuantity as fis_ref_quan_actl_plan_diff)` |  |  |
-| `GLAccountAuthorizationGroup` |  | |  |  |  |  |
-| `SupplierBasicAuthorizationGrp` |  | |  |  |  |  |
-| `CustomerBasicAuthorizationGrp` |  | |  |  |  |  |
-| `AcctgDocTypeAuthorizationGroup` |  | |  |  |  |  |
-| `OrderType` |  | |  |  |  |  |
-| `SalesOrderType` |  | |  |  |  |  |
+| `SourceLedger` | ✓ | |  |  | `CHAR(2)` | Source Ledger |
+| `Ledger` | ✓ | |  |  | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `FiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `AccountingDocument` | ✓ | |  |  | `CHAR(10)` | Journal Entry |
+| `FinancialPlanningReqTransSqnc` | ✓ | |  |  | `NUMC(23)` | Financial Planning Request Transaction Sequence Number |
+| `FinancialPlanningDataPacket` | ✓ | |  |  | `NUMC(6)` | Financial Planning Data Packet Number |
+| `ActualPlanJournalEntryItem` | ✓ | |  |  | `CHAR(12)` | Actual Plan Journal Entry Item |
+| `LedgerGLLineItem` |  | |  |  | `CHAR(6)` | General Ledger Journal Entry Line Item |
+| `FinancialPlanningEntryItem` |  | |  |  | `INT4(10)` | Financial Planning Entry Item |
+| `LedgerFiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year of Ledger |
+| `ControllingArea` |  | |  |  | `CHAR(4)` | Controlling Area |
+| `GLAccount` |  | |  |  | `CHAR(10)` | G/L Account |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `ActualPlanCode` |  | |  |  | `CHAR(1)` | Actual Plan Code |
+| `BusinessArea` |  | |  |  | `CHAR(4)` | Business Area |
+| `ProfitCenter` |  | |  |  | `CHAR(10)` | Profit Center |
+| `CostCenter` |  | |  |  | `CHAR(10)` | Cost Center |
+| `Project` |  | |  |  | `CHAR(24)` | Project |
+| `ProjectInternalID` |  | |  |  | `NUMC(8)` | Project Internal ID |
+| `ProjectExternalID` |  | |  | `cast( ActualPlanJournalEntryItem._ProjectBasicData.ProjectExternalID as fis_projectext_no_conv )` | `CHAR(24)` | Project External ID |
+| `PartnerProjectInternalID` |  | |  |  | `NUMC(8)` | Partner Project Internal ID |
+| `PartnerProjectExternalID` |  | |  | `cast( ActualPlanJournalEntryItem._PartnerProjectBasicData.ProjectExternalID as fis_part_projectext_no_conv )` | `CHAR(24)` | Partner Project External ID |
+| `WBSElement` |  | |  |  | `CHAR(24)` | WBS Element |
+| `WBSElementInternalID` |  | |  |  | `NUMC(8)` | WBS Element Internal ID |
+| `WBSElementExternalID` |  | |  | `cast( ActualPlanJournalEntryItem._WBSElementBasicData.WBSElementExternalID as fis_wbsext_no_conv )` | `CHAR(24)` | WBS Element External ID |
+| `PartnerWBSElementInternalID` |  | |  |  | `NUMC(8)` | Partner WBS Element Internal ID |
+| `PartnerWBSElementExternalID` |  | |  | `cast( ActualPlanJournalEntryItem._PartnerWBSElementBasicData.WBSElementExternalID as fis_partner_wbsext_no_conv )` | `CHAR(24)` | Partner WBS Element External ID |
+| `FunctionalArea` |  | |  |  | `CHAR(16)` | Functional Area |
+| `Segment` |  | |  |  | `CHAR(10)` | Segment for Segmental Reporting |
+| `CostCtrActivityType` |  | |  |  | `CHAR(6)` | Activity Type |
+| `CostAnalysisResource` |  | |  |  | `CHAR(10)` | Cost Analysis Resource |
+| `OrderID` |  | |  |  | `CHAR(12)` | Order ID |
+| `OrderCategory` |  | |  |  | `NUMC(2)` | Order Category |
+| `WorkPackage` |  | |  |  | `CHAR(50)` | Plan Item |
+| `WorkItem` |  | |  |  | `CHAR(10)` | Work Item ID |
+| `PartnerAccountAssignmentType` |  | |  |  | `CHAR(2)` | Partner Account Assignment Type |
+| `TimeSheetOvertimeCategory` |  | |  |  | `CHAR(4)` | Overtime Category |
+| `PartnerCompanyCode` |  | |  |  | `CHAR(4)` | Partner Company Code |
+| `PartnerBusinessArea` |  | |  |  | `CHAR(4)` | Partner Business Area |
+| `PartnerProfitCenter` |  | |  |  | `CHAR(10)` | Partner Profit Center |
+| `PartnerCostCenter` |  | |  |  | `CHAR(10)` | Partner Cost Center |
+| `PartnerProject` |  | |  |  | `CHAR(24)` | Partner Project |
+| `PartnerWBSElement` |  | |  |  | `CHAR(24)` | Partner WBS Element |
+| `PartnerFunctionalArea` |  | |  |  | `CHAR(16)` | Partner Functional Area |
+| `PartnerSegment` |  | |  |  | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `PartnerCostCtrActivityType` |  | |  |  | `CHAR(6)` | Partner Cost Center Activity Type |
+| `PartnerOrder` |  | |  |  | `CHAR(12)` | Partner Order (Deprecated) |
+| `PartnerOrder_2` |  | |  |  | `CHAR(12)` | Partner Order |
+| `PartnerOrderCategory` |  | |  |  | `NUMC(2)` | Partner Order Category |
+| `PartnerSalesDocument` |  | |  |  | `CHAR(10)` | Partner Sales Document |
+| `PartnerProjectNetwork` |  | |  |  | `CHAR(12)` | Partner Project Network |
+| `PartnerProjectNetworkActivity` |  | |  |  | `CHAR(4)` | Partner Project Network Activity |
+| `PartnerBusinessProcess` |  | |  |  | `CHAR(12)` | Partner Business Process |
+| `PartnerCostObject` |  | |  |  | `CHAR(12)` | Partner Cost Object |
+| `PartnerCompany` |  | |  |  | `CHAR(6)` | Company ID of Trading Partner |
+| `OriginProfitCenter` |  | |  |  | `CHAR(10)` | Origin Profit Center |
+| `OriginCostCenter` |  | |  |  | `CHAR(10)` | Origin Cost Center |
+| `OriginCostCtrActivityType` |  | |  |  | `CHAR(6)` | Origin Cost Center Activity Type |
+| `ReferenceDocumentType` |  | |  |  | `CHAR(5)` | Reference Document Type |
+| `ReferenceDocumentContext` |  | |  |  | `CHAR(10)` | Reference Document Context |
+| `ReferenceDocument` |  | |  |  | `CHAR(10)` | Reference Doc. Number |
+| `ReferenceDocumentItem` |  | |  |  | `NUMC(6)` | Reference Document Item |
+| `BusinessTransactionCategory` |  | |  |  | `CHAR(4)` | Business Transaction Category |
+| `BusinessTransactionType` |  | |  |  | `CHAR(4)` | Business Transaction Type |
+| `FinancialTransactionType` |  | |  |  | `CHAR(3)` | Financial Transaction Type |
+| `AccountingDocumentType` |  | |  |  | `CHAR(2)` | Journal Entry Type |
+| `FinancialAccountType` |  | |  |  | `CHAR(1)` | Account Type |
+| `DebitCreditCode` |  | |  |  | `CHAR(1)` | Debit/Credit Code |
+| `AssignmentReference` |  | |  |  | `CHAR(18)` | Assignment Reference |
+| `PostingDate` |  | |  |  | `DATS(8)` | Posting Date |
+| `DocumentDate` |  | |  |  | `DATS(8)` | Journal Entry Date |
+| `FiscalPeriod` |  | |  |  | `NUMC(3)` | Fiscal Period |
+| `FiscalYearPeriod` |  | |  |  | `NUMC(7)` | Fiscal Year Period |
+| `FiscalYearVariant` |  | |  |  | `CHAR(2)` | Fiscal Year Variant |
+| `AccountingDocCreatedByUser` |  | |  |  | `CHAR(12)` | User that created the journal entry |
+| `CreationDate` |  | |  |  | `DATS(8)` | Creation Date |
+| `PlanningCategory` |  | |  |  | `CHAR(10)` | Plan Category |
+| `ServicesRenderedDate` |  | |  |  | `DATS(8)` | Date on which services are rendered |
+| `ControllingDebitCreditCode` |  | |  |  | `CHAR(1)` | Controlling Debit Credit Code |
+| `AccountAssignmentType` |  | |  |  | `CHAR(2)` | Account Assignment Type |
+| `PersonnelNumber` |  | |  |  | `NUMC(8)` | Personnel Number |
+| `BillableControl` |  | |  |  | `CHAR(2)` | Billable Control |
+| `ValuationArea` |  | |  |  | `CHAR(4)` | Valuation Area |
+| `ControllingObject` |  | |  |  | `CHAR(22)` | Controlling Object |
+| `CostOriginGroup` |  | |  |  | `CHAR(4)` | Origin Group as Subdivision of Cost Element |
+| `ControllingObjectClass` |  | |  |  | `CHAR(2)` | Controlling Object Class |
+| `BusinessSolutionOrder` |  | |  |  | `CHAR(10)` | Solution Order |
+| `BusinessSolutionOrderItem` |  | |  |  | `NUMC(6)` | Solution Order Item |
+| `ProviderContract` |  | |  |  | `CHAR(20)` | Provider Contract |
+| `ProviderContractItem` |  | |  |  | `NUMC(6)` | Provider Contract Item |
+| `DocumentItemText` |  | |  |  | `CHAR(50)` | Item Text |
+| `Plant` |  | |  |  | `CHAR(4)` | Plant |
+| `Material` |  | |  |  | `CHAR(40)` | Material Number |
+| `Product` |  | |  |  | `CHAR(40)` | Product |
+| `Customer` |  | |  |  | `CHAR(10)` | Customer Number |
+| `Supplier` |  | |  |  | `CHAR(10)` | Supplier |
+| `PurchasingDocument` |  | |  |  | `CHAR(10)` | Purchasing Document |
+| `PurchasingDocumentItem` |  | |  |  | `NUMC(5)` | Purchasing Document Item |
+| `AccountAssignmentNumber` |  | |  |  | `NUMC(2)` | Account Assignment Number |
+| `OffsettingAccount` |  | |  |  | `CHAR(10)` | Offsetting Account |
+| `OffsettingAccountType` |  | |  |  | `CHAR(1)` | Offsetting Account Type |
+| `OffsettingChartOfAccounts` |  | |  |  | `CHAR(4)` | Offsetting Chart of Accounts |
+| `SalesOrder` |  | |  |  | `CHAR(10)` | Sales Order |
+| `SalesOrderItem` |  | |  |  | `NUMC(6)` | Sales Order Item |
+| `SalesDocument` |  | |  |  | `CHAR(10)` | Sales Document |
+| `SalesDocumentItem` |  | |  |  | `NUMC(6)` | Sales Document Item |
+| `ServiceDocumentType` |  | |  |  | `CHAR(4)` | Service Document Type |
+| `ServiceDocument` |  | |  |  | `CHAR(10)` | Service Document ID |
+| `ServiceDocumentItem` |  | |  |  | `NUMC(6)` | Service Document Item ID |
+| `ServiceContractType` |  | |  |  | `CHAR(4)` | Service Contract Type |
+| `ServiceContract` |  | |  |  | `CHAR(10)` | Service Contract ID |
+| `ServiceContractItem` |  | |  |  | `NUMC(6)` | Service Contract Item ID |
+| `ProjectNetwork` |  | |  |  | `CHAR(12)` | Network Number for Account Assignment |
+| `BillingDocumentType` |  | |  |  | `CHAR(4)` | Billing Type |
+| `SalesOrganization` |  | |  |  | `CHAR(4)` | Sales Organization |
+| `DistributionChannel` |  | |  |  | `CHAR(2)` | Distribution Channel |
+| `Division` |  | |  |  | `CHAR(2)` | Division |
+| `OrganizationDivision` |  | |  |  | `CHAR(2)` | Organization Division |
+| `SoldMaterial` |  | |  |  | `CHAR(40)` | Sold Material |
+| `SoldProduct` |  | |  |  | `CHAR(40)` | Product Sold |
+| `MaterialGroup` |  | |  |  | `CHAR(9)` | Product Sold Group (Deprecated) |
+| `ProductGroup` |  | |  |  | `CHAR(9)` | Product Group for Maintenance Orders |
+| `SoldProductGroup` |  | |  |  | `CHAR(9)` | Product Sold Group |
+| `CustomerGroup` |  | |  |  | `CHAR(2)` | Customer Group |
+| `CustomerSupplierCountry` |  | |  |  | `CHAR(3)` | Customer or Supplier Country/Region |
+| `CustomerSupplierIndustry` |  | |  |  | `CHAR(4)` | Customer Supplier Industry |
+| `SalesDistrict` |  | |  |  | `CHAR(6)` | Sales District |
+| `BillToParty` |  | |  |  | `CHAR(10)` | Bill-to Party |
+| `ShipToParty` |  | |  |  | `CHAR(10)` | Ship-to Party |
+| `CustomerSupplierCorporateGroup` |  | |  |  | `CHAR(10)` | Customer Supplier Corporate Group |
+| `IsStatisticalOrder` |  | |  |  | `CHAR(1)` | Indicator: Internal Order is Statistical Account Assignment |
+| `IsStatisticalCostCenter` |  | |  |  | `CHAR(1)` | Indicator: Cost Center is Statistical Account Assignment |
+| `IsStatisticalSalesDocument` |  | |  |  | `CHAR(1)` | Sales Document is statistical |
+| `WBSIsStatisticalWBSElement` |  | |  |  | `CHAR(1)` | Indicator: WBS Element is Statistical Account Assignment |
+| `WorkCenterInternalID` |  | |  |  | `NUMC(8)` | Object ID of the resource |
+| `OrderOperation` |  | |  |  | `CHAR(4)` | Order Operation |
+| `OrderItem` |  | |  |  | `NUMC(4)` | Number of Order Item |
+| `PartnerOrderItem` |  | |  |  | `NUMC(4)` | Partner Order Item Number |
+| `OrderSuboperation` |  | |  |  | `CHAR(4)` | Order Suboperation |
+| `Equipment` |  | |  |  | `CHAR(18)` | Equipment Number |
+| `FunctionalLocation` |  | |  |  | `CHAR(30)` | Functional Location |
+| `Assembly` |  | |  |  | `CHAR(40)` | Assembly |
+| `MaintenanceActivityType` |  | |  |  | `CHAR(3)` | Maintenance activity type |
+| `MaintenanceOrderPlanningCode` |  | |  |  | `CHAR(1)` | Maintenance order planning indicator |
+| `MaintPriorityType` |  | |  |  | `CHAR(2)` | Priority Type |
+| `MaintPriority` |  | |  |  | `CHAR(1)` | Priority |
+| `SuperiorOrder` |  | |  |  | `CHAR(12)` | Number of Superior Order |
+| `SourceReferenceDocumentType` |  | |  |  | `CHAR(5)` | Source Reference Document Type |
+| `SourceLogicalSystem` |  | |  |  | `CHAR(10)` | Source Logical System |
+| `SourceReferenceDocumentCntxt` |  | |  |  | `CHAR(10)` | Source Reference Document Context |
+| `SourceReferenceDocument` |  | |  |  | `CHAR(10)` | Source Reference Document |
+| `SourceReferenceDocumentItem` |  | |  |  | `NUMC(6)` | Source Reference Document Item |
+| `SourceReferenceDocSubitem` |  | |  |  | `NUMC(6)` | Source Reference Document Subitem |
+| `IsCommitment` |  | |  |  | `CHAR(1)` | Indicator: Is Commitment |
+| `CashLedgerCompanyCode` |  | |  |  | `CHAR(4)` | Cash Origin Company Code |
+| `CashLedgerAccount` |  | |  |  | `CHAR(10)` | Cash Origin Account |
+| `FinancialManagementArea` |  | |  |  | `CHAR(4)` | Financial Management Area |
+| `FundsCenter` |  | |  |  | `CHAR(16)` | Funds Management Center |
+| `FundedProgram` |  | |  |  | `CHAR(24)` | Funded Program |
+| `Fund` |  | |  |  | `CHAR(10)` | Fund |
+| `GrantID` |  | |  |  | `CHAR(20)` | Grant |
+| `BudgetPeriod` |  | |  |  | `CHAR(10)` | Budget Period |
+| `PartnerFund` |  | |  |  | `CHAR(10)` | Partner Fund |
+| `PartnerGrant` |  | |  |  | `CHAR(20)` | Partner Grant |
+| `PartnerBudgetPeriod` |  | |  |  | `CHAR(10)` | FM: Partner Budget Period |
+| `PubSecBudgetAccount` |  | |  |  | `CHAR(10)` | Budget Account |
+| `PubSecBudgetAccountCoCode` |  | |  |  | `CHAR(4)` | Budget Account Company Code |
+| `PubSecBudgetCnsmpnDate` |  | |  |  | `DATS(8)` | Budget Consumption Date |
+| `PubSecBudgetCnsmpnFsclPeriod` |  | |  |  | `NUMC(3)` | CC Fiscal Period for Budget Consumption Date |
+| `PubSecBudgetCnsmpnFsclYear` |  | |  |  | `NUMC(4)` | CC Fiscal Year for Budget Consumption Date |
+| `PubSecBudgetIsRelevant` |  | |  |  | `CHAR(1)` | Budget-Relevant Indicator |
+| `PubSecBudgetCnsmpnType` |  | |  |  | `CHAR(2)` | Budget Consumption Type |
+| `PubSecBudgetCnsmpnAmtType` |  | |  |  | `CHAR(4)` | Budget Consumption Amount Type |
+| `SponsoredProgram` |  | |  |  | `CHAR(20)` | Sponsored Program |
+| `SponsoredClass` |  | |  |  | `CHAR(20)` | Sponsored Class |
+| `GteeMBudgetValidityNumber` |  | |  |  | `CHAR(3)` | Budget Validity Number |
+| `BudgetProcess` |  | |  |  | `CHAR(4)` | Budget Process Type |
+| `BudgetingType` |  | |  |  | `CHAR(8)` | Budget Type (Subcategory) |
+| `BudgetDocWorkFlowStatus` |  | |  |  | `CHAR(1)` | Workflow Status for a Budget Document |
+| `SubLedgerAcctLineItemType` |  | |  |  | `NUMC(5)` | Subledger-Specific Line Item Type |
+| `AssetDepreciationArea` |  | |  |  | `NUMC(2)` | Asset Depreciation Area (Real or Derived) |
+| `MasterFixedAsset` |  | |  |  | `CHAR(12)` | Fixed Asset (Main Asset Number) |
+| `FixedAsset` |  | |  |  | `CHAR(4)` | Asset Subnumber |
+| `AssetAcctTransClassfctn` |  | |  |  | `CHAR(2)` | Transaction Type Category |
+| `AssetClass` |  | |  |  | `CHAR(8)` | Asset Class |
+| `JointVenture` |  | |  |  | `CHAR(6)` | Joint Venture |
+| `JointVentureEquityGroup` |  | |  |  | `CHAR(3)` | Joint Venture Equity Group |
+| `JointVentureCostRecoveryCode` |  | |  |  | `CHAR(2)` | Joint Venture Cost Recovery Code |
+| `JointVentureProductionDate` |  | |  |  | `DATS(8)` | Joint Venture Production Date |
+| `JointVentureAccountingActivity` |  | |  |  | `CHAR(2)` | Joint Venture Accounting Activity |
+| `AccrualObjectType` |  | |  |  | `CHAR(4)` | Type of the Accrual Object |
+| `AccrualObjectLogicalSystem` |  | |  |  | `CHAR(10)` | Logical System of the Accrual Object |
+| `AccrualObject` |  | |  |  | `CHAR(32)` | Identifier of the Accrual Object |
+| `AccrualSubobject` |  | |  |  | `CHAR(32)` | Identifier of the Accrual Subobject |
+| `AccrualItemType` |  | |  |  | `CHAR(11)` | Type of the Item of the Accrual Subobject |
+| `AccrualReferenceObject` |  | |  |  | `CHAR(32)` | Accrual Reference Object |
+| `AccrualValueDate` |  | |  |  | `DATS(8)` | Accrual Value Date |
+| `Reservation` |  | |  |  | `NUMC(10)` | Number of reservation/dependent requirements |
+| `ReservationItem` |  | |  |  | `NUMC(4)` | Item Number of Reservation |
+| `ReservationType` |  | |  |  | `CHAR(1)` | Type of Reservation |
+| `MMServicePackage` |  | |  |  | `NUMC(10)` | Service Package |
+| `MMServicePackageLine` |  | |  |  | `NUMC(10)` | Service Package Item |
+| `REBusinessEntity` |  | |  |  | `CHAR(8)` | RE Business Entity |
+| `RealEstateBuilding` |  | |  |  | `CHAR(8)` | Real Estate Building |
+| `RealEstateProperty` |  | |  |  | `CHAR(8)` | Real Estate Property |
+| `RERentalObject` |  | |  |  | `CHAR(8)` | RE Rental Object |
+| `RealEstateContract` |  | |  |  | `CHAR(13)` | Real Estate Contract Number |
+| `REServiceChargeKey` |  | |  |  | `CHAR(4)` | RE Service Charge Key |
+| `RESettlementUnitID` |  | |  |  | `CHAR(5)` | RE Settlement Unit |
+| `SettlementReferenceDate` |  | |  |  | `DATS(8)` | Settlement Reference Date |
+| `TransactionCurrency` |  | |  |  | `CUKY(5)` | Transaction Currency |
+| `CompanyCodeCurrency` |  | |  |  | `CUKY(5)` | Company Code Currency |
+| `GlobalCurrency` |  | |  |  | `CUKY(5)` | Global Currency |
+| `FunctionalCurrency` |  | |  |  | `CUKY(5)` | Functional Currency |
+| `FreeDefinedCurrency1` |  | |  |  | `CUKY(5)` | Freely Defined Currency 1 |
+| `FreeDefinedCurrency2` |  | |  |  | `CUKY(5)` | Freely Defined Currency 2 |
+| `FreeDefinedCurrency3` |  | |  |  | `CUKY(5)` | Freely Defined Currency 3 |
+| `FreeDefinedCurrency4` |  | |  |  | `CUKY(5)` | Freely Defined Currency 4 |
+| `FreeDefinedCurrency5` |  | |  |  | `CUKY(5)` | Freely Defined Currency 5 |
+| `FreeDefinedCurrency6` |  | |  |  | `CUKY(5)` | Freely Defined Currency 6 |
+| `FreeDefinedCurrency7` |  | |  |  | `CUKY(5)` | Freely Defined Currency 7 |
+| `FreeDefinedCurrency8` |  | |  |  | `CUKY(5)` | Freely Defined Currency 8 |
+| `ControllingObjectCurrency` |  | |  |  | `CUKY(5)` | CO Object Currency |
+| `CostSourceUnit` |  | |  |  | `UNIT(3)` | Cost Source Unit |
+| `AmountInTransactionCurrency` |  | |  |  | `CURR(23)` | Amount in Transaction Currency |
+| `AmountInCompanyCodeCurrency` |  | |  |  | `CURR(23)` | Amount in Company Code Currency |
+| `AmountInGlobalCurrency` |  | |  |  | `CURR(23)` | Amount in Global Currency |
+| `AmountInFunctionalCurrency` |  | |  |  | `CURR(23)` | Amount in Functional Currency |
+| `AmountInFreeDefinedCurrency1` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 1 |
+| `AmountInFreeDefinedCurrency2` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 2 |
+| `AmountInFreeDefinedCurrency3` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 3 |
+| `AmountInFreeDefinedCurrency4` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 4 |
+| `AmountInFreeDefinedCurrency5` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 5 |
+| `AmountInFreeDefinedCurrency6` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 6 |
+| `AmountInFreeDefinedCurrency7` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 7 |
+| `AmountInFreeDefinedCurrency8` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 8 |
+| `AmountInObjectCurrency` |  | |  |  | `CURR(23)` | Amount in Object Currency |
+| `FixedAmountInGlobalCrcy` |  | |  |  | `CURR(23)` | Fixed Amount in Global Currency |
+| `FixedAmountInCoCodeCrcy` |  | |  |  | `CURR(23)` | Fixed Amount in Company Currency |
+| `FixedAmountInTransCrcy` |  | |  |  | `CURR(23)` | Fixed Amount in Transaction Currency |
+| `ValuationQuantity` |  | |  |  | `QUAN(23)` | Valuation Quantity |
+| `ValuationFixedQuantity` |  | |  |  | `QUAN(23)` | Valuation Fixed Quantity |
+| `FixedQuantity` |  | |  |  | `QUAN(23)` | Fixed Quantity |
+| `BaseUnit` |  | |  |  | `UNIT(3)` | Base Unit of Measure |
+| `Quantity` |  | |  |  | `QUAN(23)` | Quantity |
+| `ReferenceQuantityUnit` |  | |  |  | `UNIT(3)` | Unit of Measure for Reference Quantity |
+| `ReferenceQuantity` |  | |  |  | `QUAN(23)` | Reference quantity |
+| `ActualAmountInTransactionCrcy` |  | |  |  | `CURR(23)` | Actual Amount in Transaction Currency |
+| `ActualAmountInCompanyCodeCrcy` |  | |  |  | `CURR(23)` | Actual Amount in Company Code Currency |
+| `ActualAmountInGlobalCurrency` |  | |  |  | `CURR(23)` | Actual Amount in Global Currency |
+| `ActualAmountInFreeDfndCrcy1` |  | |  |  | `CURR(23)` | Actual Amount in Freely Defined Currency 1 |
+| `ActualAmountInFreeDfndCrcy2` |  | |  |  | `CURR(23)` | Actual Amount in Freely Defined Currency 2 |
+| `ActualAmountInFreeDfndCrcy3` |  | |  |  | `CURR(23)` | Actual Amount in Freely Defined Currency 3 |
+| `ActualAmountInFreeDfndCrcy4` |  | |  |  | `CURR(23)` | Actual Amount in Freely Defined Currency 4 |
+| `ActualAmountInFreeDfndCrcy5` |  | |  |  | `CURR(23)` | Actual Amount in Freely Defined Currency 5 |
+| `ActualAmountInFreeDfndCrcy6` |  | |  |  | `CURR(23)` | Actual Amount in Freely Defined Currency 6 |
+| `ActualAmountInFreeDfndCrcy7` |  | |  |  | `CURR(23)` | Actual Amount in Freely Defined Currency 7 |
+| `ActualAmountInFreeDfndCrcy8` |  | |  |  | `CURR(23)` | Actual Amount in Freely Defined Currency 8 |
+| `ActualAmountInObjectCurrency` |  | |  |  | `CURR(23)` | Actual Amount in Object Currency |
+| `ActualValuationQuantity` |  | |  |  | `QUAN(23)` | Actual Valuation Quantity |
+| `ActualReferenceQuantity` |  | |  |  | `QUAN(23)` | Actual Reference Quantity |
+| `ActualQuantityInBaseUnit` |  | |  |  | `QUAN(23)` | Actual Quantity in Base Unit |
+| `PlanAmountInTransactionCrcy` |  | |  |  | `CURR(23)` | Plan Amount in Transaction Currency |
+| `PlanAmountInCompanyCodeCrcy` |  | |  |  | `CURR(23)` | Plan Amount in Company Code Currency |
+| `PlanAmountInGlobalCurrency` |  | |  |  | `CURR(23)` | Plan Amount in Global Currency |
+| `PlanAmountInFreeDefinedCrcy1` |  | |  |  | `CURR(23)` | Plan Amount in Freely Defined Currency 1 |
+| `PlanAmountInFreeDefinedCrcy2` |  | |  |  | `CURR(23)` | Plan Amount in Freely Defined Currency 2 |
+| `PlanAmountInFreeDefinedCrcy3` |  | |  |  | `CURR(23)` | Plan Amount in Freely Defined Currency 3 |
+| `PlanAmountInFreeDefinedCrcy4` |  | |  |  | `CURR(23)` | Plan Amount in Freely Defined Currency 4 |
+| `PlanAmountInFreeDefinedCrcy5` |  | |  |  | `CURR(23)` | Plan Amount in Freely Defined Currency 5 |
+| `PlanAmountInFreeDefinedCrcy6` |  | |  |  | `CURR(23)` | Plan Amount in Freely Defined Currency 6 |
+| `PlanAmountInFreeDefinedCrcy7` |  | |  |  | `CURR(23)` | Plan Amount in Freely Defined Currency 7 |
+| `PlanAmountInFreeDefinedCrcy8` |  | |  |  | `CURR(23)` | Plan Amount in Freely Defined Currency 8 |
+| `PlanAmountInObjectCurrency` |  | |  |  | `CURR(23)` | Plan Amount in Object Currency |
+| `PlanValuationQuantity` |  | |  |  | `QUAN(23)` | Plan Valuation Quantity |
+| `PlanReferenceQuantity` |  | |  |  | `QUAN(23)` | Plan Reference Quantity |
+| `PlanPriceInGlobalCurrency` |  | |  |  | `CURR(23)` | Price in Global Currency |
+| `PlanPriceInCompanyCodeCurrency` |  | |  |  | `CURR(23)` | Price in Company Code Currency |
+| `PlanPriceInTransactionCurrency` |  | |  |  | `CURR(23)` | Price in Transaction Currency |
+| `ActlPlnDiffAmtInTransCrcy` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInTransactionCrcy - ActualPlanJournalEntryItem.PlanAmountInTransactionCrcy as fis_actl_pln_diff_wsl)` | `CURR(23)` | Actual plan difference in transaction currency |
+| `ActlPlnDiffAmtInCoCodeCrcy` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInCompanyCodeCrcy - ActualPlanJournalEntryItem.PlanAmountInCompanyCodeCrcy as fis_actl_pln_diff_hsl)` | `CURR(23)` | Actual plan difference in company code currency |
+| `ActlPlnDiffAmtInGlobalCrcy` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInGlobalCurrency - ActualPlanJournalEntryItem.PlanAmountInGlobalCurrency as fis_actl_pln_diff_ksl)` | `CURR(23)` | Actual plan difference in global currency |
+| `ActlPlnDiffAmtInFreeDfndCrcy1` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy1 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy1 as fis_actl_pln_diff_osl)` | `CURR(23)` | Actual plan difference in freely defined currency 1 |
+| `ActlPlnDiffAmtInFreeDfndCrcy2` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy2 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy2 as fis_actl_pln_diff_vsl)` | `CURR(23)` | Actual plan difference in freely defined currency 2 |
+| `ActlPlnDiffAmtInFreeDfndCrcy3` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy3 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy3 as fis_actl_pln_diff_bsl)` | `CURR(23)` | Actual plan difference in freely defined currency 3 |
+| `ActlPlnDiffAmtInFreeDfndCrcy4` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy4 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy4 as fis_actl_pln_diff_csl)` | `CURR(23)` | Actual plan difference in freely defined currency 4 |
+| `ActlPlnDiffAmtInFreeDfndCrcy5` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy5 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy5 as fis_actl_pln_diff_dsl)` | `CURR(23)` | Actual plan difference in freely defined currency 5 |
+| `ActlPlnDiffAmtInFreeDfndCrcy6` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy6 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy6 as fis_actl_pln_diff_esl)` | `CURR(23)` | Actual plan difference in freely defined currency 6 |
+| `ActlPlnDiffAmtInFreeDfndCrcy7` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy7 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy7 as fis_actl_pln_diff_fsl)` | `CURR(23)` | Actual plan difference in freely defined currency 7 |
+| `ActlPlnDiffAmtInFreeDfndCrcy8` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInFreeDfndCrcy8 - ActualPlanJournalEntryItem.PlanAmountInFreeDefinedCrcy8 as fis_actl_pln_diff_gsl)` | `CURR(23)` | Actual plan difference in freely defined currency 8 |
+| `ActlPlnDiffAmtInObjectCrcy` |  | |  | `cast(ActualPlanJournalEntryItem.ActualAmountInObjectCurrency - ActualPlanJournalEntryItem.PlanAmountInObjectCurrency as fis_actl_pln_diff_co_osl)` | `CURR(23)` | Actual plan difference in object currency |
+| `ActlPanDiffValuationQuantity` |  | |  | `cast(ActualPlanJournalEntryItem.ActualValuationQuantity - ActualPlanJournalEntryItem.PlanValuationQuantity as fis_val_quan_actl_plan_diff)` | `QUAN(23)` | Actual Plan Difference Valuation Quantity |
+| `ActlPlanDiffReferenceQuantity` |  | |  | `cast(ActualPlanJournalEntryItem.ActualValuationQuantity - ActualPlanJournalEntryItem.PlanValuationQuantity as fis_ref_quan_actl_plan_diff)` | `QUAN(23)` | Actual Plan Difference Reference Quantity |
+| `GLAccountAuthorizationGroup` |  | |  |  | `CHAR(4)` | Authorization Group |
+| `SupplierBasicAuthorizationGrp` |  | |  |  | `CHAR(4)` | Authorization Group |
+| `CustomerBasicAuthorizationGrp` |  | |  |  | `CHAR(4)` | Authorization Group |
+| `AcctgDocTypeAuthorizationGroup` |  | |  |  | `CHAR(4)` | Authorization Group |
+| `OrderType` |  | |  |  | `CHAR(4)` | Order Type |
+| `SalesOrderType` |  | |  |  | `CHAR(4)` | Sales Document Type |
 | `_SourceLedger` | | ✓ | | | | |
 | `_JournalEntry` | | ✓ | | | | |
 | `_ControllingArea` | | ✓ | | | | |

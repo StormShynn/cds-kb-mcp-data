@@ -37,84 +37,84 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RuntimeHierarchy` | ✓ | |  | `hryid` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(hryvalto as fis_datbi preserving type )` |  |  |
-| `HierarchyNode` | ✓ | |  | `hrynode` |  |  |
-| `HierarchyNodeClass` | ✓ | |  | `nodecls` |  |  |
-| `ParentNode` | ✓ | |  | `parnode` |  |  |
-| `HierarchyType` |  | |  | `hrytyp` |  |  |
-| `ValidityStartDate` |  | |  | `cast(hryvalfrom as fis_datab preserving type )` |  |  |
-| `DebitCreditCode` |  | |  | `balind` |  |  |
-| `NodeType` |  | |  | `nodetype` |  |  |
-| `HierarchyNodeVal` |  | |  | `nodevalue` |  |  |
-| `HierarchyNodeSequence` |  | |  | `hryseqnbr` |  |  |
-| `HierarchyNodeLevel` |  | |  | `hrylevel` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `ChartOfAccounts` |  | |  | `ktopl` |  |  |
-| `ConsolidationChartOfAccounts` |  | |  | `itclg` |  |  |
-| `SubItemCategory` |  | |  | `sityp` |  |  |
-| `ValidationScenarioID` |  | |  | `scen_id` |  |  |
-| `FinancialManagementArea` |  | |  | `fikrs` |  |  |
-| `FinMgmtAreaFiscalYear` |  | |  | `fma_fisyear` |  |  |
-| `GLAccount` |  | |  | `saknr` |  |  |
-| `CostCenter` |  | |  | `kostl` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `StatisticalKeyFigure` |  | |  | `stagr` |  |  |
-| `ActivityType` |  | |  | `lstar` |  |  |
-| `WBSElement` |  | |  | `cast( posid as fis_wbs_no_conv preserving type )` |  |  |
-| `FunctionalArea` |  | |  | `fkber` |  |  |
-| `CompanyCode` |  | |  | `bukrs` |  |  |
-| `Segment` |  | |  | `segment` |  |  |
-| `BusinessTransactionType` |  | |  | `cbttype` |  |  |
-| `OrderID` |  | |  | `aufnr` |  |  |
-| `Fund` |  | |  | `fincode` |  |  |
-| `GrantID` |  | |  | `grant_nbr` |  |  |
-| `BudgetPeriod` |  | |  | `budget_pd` |  |  |
-| `SponsoredClass` |  | |  | `sponsored_class` |  |  |
-| `FundCenterText` |  | |  | `fictr` |  |  |
-| `SponsoredProgram` |  | |  | `sponsored_prog` |  |  |
-| `FundedProgram` |  | |  | `measure` |  |  |
-| `BusinessPartnerNumber` |  | |  | `partner` |  |  |
-| `BankAccountInternalID` |  | |  | `acc_id` |  |  |
-| `LiquidityItem` |  | |  | `lqpos` |  |  |
-| `AssetBusinessArea` |  | |  | `gsber` |  |  |
-| `FinancialTransactionType` |  | |  | `trtyp` |  |  |
-| `CustomerNum` |  | |  | `kunnr` |  |  |
-| `AssetSupplier` |  | |  | `lifnr` |  |  |
-| `Project` |  | |  | `cast( pspid as fis_project_no_conv preserving type )` |  |  |
-| `Material` |  | |  | `matnr` |  |  |
-| `CustomerGroup` |  | |  | `kdgrp` |  |  |
-| `CountryOrRegion` |  | |  | `land1` |  |  |
-| `FinancialStatementItemTemplate` |  | |  | `item` |  |  |
-| `ConsolidationUnit` |  | |  | `cast ( bunit as fincs_consolidationunit preserving type )` |  |  |
-| `SubItem` |  | |  | `sitem` |  |  |
-| `ConsolidationDocumentType` |  | |  | `docty` |  |  |
-| `Company` |  | |  | `rcomp` |  |  |
-| `MaterialGroup` |  | |  | `matkl` |  |  |
-| `ValidationRuleID` |  | |  | `rule_num` |  |  |
-| `SalesDistrict` |  | |  | `bzirk` |  |  |
-| `BillingDocumentType` |  | |  | `fkart` |  |  |
-| `Division` |  | |  | `spart` |  |  |
-| `SalesOrganization` |  | |  | `vkorg` |  |  |
-| `DistributionChannel` |  | |  | `vtweg` |  |  |
-| `Plant` |  | |  | `werks` |  |  |
-| `Industry` |  | |  | `brsch` |  |  |
-| `CommitmentItem` |  | |  | `fipex` |  |  |
-| `PostingLevel` |  | |  | `plevl` |  |  |
-| `FinancialServicesProductGroup` |  | |  | `fs_product_group` |  |  |
-| `PricingIsRelevant` |  | |  | `pricingrelevant` |  |  |
-| `SignIsInverted` |  | |  | `cast( sign as rr_rsign preserving type )` |  |  |
-| `GeneralLedgerAgingIncrement` |  | |  | `regrouping` |  |  |
-| `FinancialStatementLeafItem` |  | |  | `fs_leafitem` |  |  |
-| `FinancialStatementNodeType` |  | |  | `fs_nodetype` |  |  |
-| `FinStmntNodeFormattedID` |  | |  | `hrynodeext` |  |  |
-| `BankAccountGroupingIsSet` |  | |  | `banksplit` |  |  |
-| `HierarchyNodeIsTimeDependent` |  | |  | `node_timedep` |  |  |
-| `HierarchyNodeType` |  | |  | `node_typelem` |  |  |
-| `CnsldtnEliminationCharcValue` |  | |  | `eliminationmember` |  |  |
-| `UniversalHierNodeID` |  | |  | `uhnodeid` |  |  |
-| `UniversalHierNodeParentID` |  | |  | `par_uhnodeid` |  |  |
-| `ConsolidationGroup` |  | |  | `congr` |  |  |
+| `RuntimeHierarchy` | ✓ | |  | `hryid` | `CHAR(40)` | Hierarchy ID |
+| `ValidityEndDate` | ✓ | |  | `cast(hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `HierarchyNode` | ✓ | |  | `hrynode` | `CHAR(50)` | Hierarchy node |
+| `HierarchyNodeClass` | ✓ | |  | `nodecls` | `CHAR(12)` | Node class |
+| `ParentNode` | ✓ | |  | `parnode` | `CHAR(50)` | Hierarchy parent node |
+| `HierarchyType` |  | |  | `hrytyp` | `CHAR(4)` | Hierarchy Type |
+| `ValidityStartDate` |  | |  | `cast(hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `DebitCreditCode` |  | |  | `balind` | `CHAR(1)` | Balance indicator |
+| `NodeType` |  | |  | `nodetype` | `CHAR(1)` | Hierarchy node type |
+| `HierarchyNodeVal` |  | |  | `nodevalue` | `CHAR(40)` | Node value |
+| `HierarchyNodeSequence` |  | |  | `hryseqnbr` | `NUMC(6)` | Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | |  | `hrylevel` | `NUMC(6)` | Hierarchy Level |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `ConsolidationChartOfAccounts` |  | |  | `itclg` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `SubItemCategory` |  | |  | `sityp` | `CHAR(3)` | Subitem Category |
+| `ValidationScenarioID` |  | |  | `scen_id` | `CHAR(5)` | Validation Scenario |
+| `FinancialManagementArea` |  | |  | `fikrs` | `CHAR(4)` | Financial Management Area |
+| `FinMgmtAreaFiscalYear` |  | |  | `fma_fisyear` | `NUMC(4)` | Fiscal Year for Financial Management Area |
+| `GLAccount` |  | |  | `saknr` | `CHAR(10)` | G/L Account Number |
+| `CostCenter` |  | |  | `kostl` | `CHAR(10)` | Cost Center |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | Profit Center |
+| `StatisticalKeyFigure` |  | |  | `stagr` | `CHAR(6)` | Statistical key figure |
+| `ActivityType` |  | |  | `lstar` | `CHAR(6)` | Activity Type |
+| `WBSElement` |  | |  | `cast( posid as fis_wbs_no_conv preserving type )` | `CHAR(24)` | WBS Element |
+| `FunctionalArea` |  | |  | `fkber` | `CHAR(16)` | Functional Area |
+| `CompanyCode` |  | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `Segment` |  | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `BusinessTransactionType` |  | |  | `cbttype` | `CHAR(4)` | Business Transaction Type |
+| `OrderID` |  | |  | `aufnr` | `CHAR(12)` | Order Number |
+| `Fund` |  | |  | `fincode` | `CHAR(10)` | Fund |
+| `GrantID` |  | |  | `grant_nbr` | `CHAR(20)` | Grant |
+| `BudgetPeriod` |  | |  | `budget_pd` | `CHAR(10)` | Budget Period |
+| `SponsoredClass` |  | |  | `sponsored_class` | `CHAR(20)` | Sponsored Class |
+| `FundCenterText` |  | |  | `fictr` | `CHAR(16)` | Funds Center |
+| `SponsoredProgram` |  | |  | `sponsored_prog` | `CHAR(20)` | Sponsored Program |
+| `FundedProgram` |  | |  | `measure` | `CHAR(24)` | Funded Program |
+| `BusinessPartnerNumber` |  | |  | `partner` | `CHAR(10)` | Business Partner Number |
+| `BankAccountInternalID` |  | |  | `acc_id` | `NUMC(10)` | Bank Account Technical ID |
+| `LiquidityItem` |  | |  | `lqpos` | `CHAR(16)` | Liquidity Item |
+| `AssetBusinessArea` |  | |  | `gsber` | `CHAR(4)` | Business Area |
+| `FinancialTransactionType` |  | |  | `trtyp` | `CHAR(3)` | Transaction Type |
+| `CustomerNum` |  | |  | `kunnr` | `CHAR(10)` | Customer Number |
+| `AssetSupplier` |  | |  | `lifnr` | `CHAR(10)` | Account Number of Supplier |
+| `Project` |  | |  | `cast( pspid as fis_project_no_conv preserving type )` | `CHAR(24)` | Project |
+| `Material` |  | |  | `matnr` | `CHAR(40)` | Material Number |
+| `CustomerGroup` |  | |  | `kdgrp` | `CHAR(2)` | Customer Group |
+| `CountryOrRegion` |  | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `FinancialStatementItemTemplate` |  | |  | `item` | `CHAR(10)` | Financial Statement Item |
+| `ConsolidationUnit` |  | |  | `cast ( bunit as fincs_consolidationunit preserving type )` | `CHAR(18)` | Consolidation Unit |
+| `SubItem` |  | |  | `sitem` | `CHAR(10)` | Subitem |
+| `ConsolidationDocumentType` |  | |  | `docty` | `CHAR(2)` | Document Type |
+| `Company` |  | |  | `rcomp` | `CHAR(6)` | Company |
+| `MaterialGroup` |  | |  | `matkl` | `CHAR(9)` | Material Group |
+| `ValidationRuleID` |  | |  | `rule_num` | `CHAR(10)` | Rule Identifier |
+| `SalesDistrict` |  | |  | `bzirk` | `CHAR(6)` | Sales District |
+| `BillingDocumentType` |  | |  | `fkart` | `CHAR(4)` | Billing Type |
+| `Division` |  | |  | `spart` | `CHAR(2)` | Division |
+| `SalesOrganization` |  | |  | `vkorg` | `CHAR(4)` | Sales Organization |
+| `DistributionChannel` |  | |  | `vtweg` | `CHAR(2)` | Distribution Channel |
+| `Plant` |  | |  | `werks` | `CHAR(4)` | Plant |
+| `Industry` |  | |  | `brsch` | `CHAR(4)` | Industry Key |
+| `CommitmentItem` |  | |  | `fipex` | `CHAR(24)` | Commitment Item |
+| `PostingLevel` |  | |  | `plevl` | `CHAR(2)` | Posting Level |
+| `FinancialServicesProductGroup` |  | |  | `fs_product_group` | `CHAR(10)` | Product Group (Financial Services) |
+| `PricingIsRelevant` |  | |  | `pricingrelevant` | `CHAR(1)` | Relevant for price determination ID |
+| `SignIsInverted` |  | |  | `cast( sign as rr_rsign preserving type )` | `CHAR(1)` | Change of Sign (+/-) |
+| `GeneralLedgerAgingIncrement` |  | |  | `regrouping` | `CHAR(15)` | Aging Increment |
+| `FinancialStatementLeafItem` |  | |  | `fs_leafitem` | `CHAR(50)` | FS Leaf Item |
+| `FinancialStatementNodeType` |  | |  | `fs_nodetype` | `CHAR(1)` | Financial Statement Node Type |
+| `FinStmntNodeFormattedID` |  | |  | `hrynodeext` | `CHAR(32)` | Hierarchy Node for Extraction |
+| `BankAccountGroupingIsSet` |  | |  | `banksplit` | `CHAR(1)` | Bank Account Grouping |
+| `HierarchyNodeIsTimeDependent` |  | |  | `node_timedep` | `CHAR(1)` | Indicator: Node is time-dependent |
+| `HierarchyNodeType` |  | |  | `node_typelem` | `CHAR(30)` | Node Type Element |
+| `CnsldtnEliminationCharcValue` |  | |  | `eliminationmember` | `CHAR(25)` | Consolidation Elimination Member |
+| `UniversalHierNodeID` |  | |  | `uhnodeid` | `CHAR(40)` | Node ID |
+| `UniversalHierNodeParentID` |  | |  | `par_uhnodeid` | `CHAR(40)` | Node Parent ID |
+| `ConsolidationGroup` |  | |  | `congr` | `CHAR(18)` | Consolidation Group |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

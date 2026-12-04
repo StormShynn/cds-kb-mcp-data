@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  | `ktopl` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ChartOfAccountsName` |  | |  | `ktplt` |  |  |
+| `ChartOfAccounts` | ✓ | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ChartOfAccountsName` |  | |  | `ktplt` | `CHAR(50)` | Chart of Accounts Description |
 | `_ChartOfAccountsText` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |

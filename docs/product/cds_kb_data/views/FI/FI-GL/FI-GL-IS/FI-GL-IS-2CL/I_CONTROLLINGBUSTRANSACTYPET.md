@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessTransactionType` | ✓ | |  | `vrgng` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `BusinessTransactionTypeName` |  | |  | `txt` |  |  |
+| `BusinessTransactionType` | ✓ | |  | `vrgng` | `CHAR(4)` | Business Transaction |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `BusinessTransactionTypeName` |  | |  | `txt` | `CHAR(30)` | Text (30 Characters) |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

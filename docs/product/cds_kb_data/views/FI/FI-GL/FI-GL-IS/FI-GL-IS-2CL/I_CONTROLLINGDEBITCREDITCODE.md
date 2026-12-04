@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingDebitCreditCode` | ✓ | |  | `cast( substring(dd07l.domvalue_l, 1, 1) as fins_co_belkz preserving type)` |  |  |
-| `DomainValue` |  | |  | `substring(dd07l.domvalue_l, 1, 1)` |  |  |
-| `DomainValue_2` |  | |  | `domvalue_l` |  |  |
+| `ControllingDebitCreditCode` | ✓ | |  | `cast( substring(dd07l.domvalue_l, 1, 1) as fins_co_belkz preserving type)` | `CHAR(1)` | CO Debit/Credit Indicator |
+| `DomainValue` |  | |  | `substring(dd07l.domvalue_l, 1, 1)` | `CHAR(1)` |  |
+| `DomainValue_2` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

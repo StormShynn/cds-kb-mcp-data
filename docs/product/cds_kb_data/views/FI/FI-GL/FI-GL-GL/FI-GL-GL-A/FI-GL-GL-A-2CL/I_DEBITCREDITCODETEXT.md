@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(ddlanguage as spras preserving type )` |  |  |
-| `DebitCreditCode` | ✓ | |  | `cast( domvalue_l as fis_shkzg )` |  |  |
-| `DebitCreditCodeName` |  | |  | `cast(ddtext as fis_shkzg_name preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast(ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `DebitCreditCode` | ✓ | |  | `cast( domvalue_l as fis_shkzg )` | `CHAR(1)` | Debit/Credit Code |
+| `DebitCreditCodeName` |  | |  | `cast(ddtext as fis_shkzg_name preserving type )` | `CHAR(60)` | Debit/Credit Code Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

@@ -41,9 +41,30 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `}` |  | |  | `recurse: { parent: ['ParentNode'], child: ['HierarchyNode'] }` |  |  |
-| `}]` |  | |  | `siblingsOrder: [{ by: 'HierarchyNodeSequence', direction: #ASC }]` |  |  |
-| `'_Hierarchy'` |  | |  | `directory: '_Hierarchy'` |  |  |
+| `WBSElementHierarchy` | ✓ | |  |  | `CHAR(42)` | Fin WBS Hierarchy |
+| `HierarchyNode` | ✓ | |  |  | `CHAR(50)` | Hierarchy node |
+| `ValidityEndDate` | ✓ | |  |  | `DATS(8)` | Validity End Date |
+| `ParentNode` |  | |  |  | `CHAR(50)` | Hierarchy parent node |
+| `HierarchyVersion` |  | |  |  | `NUMC(15)` | Hierarchy version |
+| `ValidityStartDate` |  | |  |  | `DATS(8)` | Validity Start Date |
+| `WBSElementExternalID` |  | |  |  | `CHAR(24)` | WBS Element External ID |
+| `WBSElement` |  | |  |  | `CHAR(24)` | WBS Element |
+| `ParentWBSElementExternalID` |  | |  |  | `CHAR(24)` | Parent WBS Element External ID |
+| `NodeType` |  | |  |  | `CHAR(1)` | Hierarchy node type |
+| `HierarchyNodeSequence` |  | |  |  | `NUMC(6)` | Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | |  |  | `NUMC(6)` | Hierarchy Level |
+| `_Hierarchy` | | ✓ | | | | |
+| `_Text` | | ✓ | | | | |
+| `_WBSElementByExternalID` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_WBSElementBasicData` | `I_WBSElementBasicData` | [0..1] |
+| `_Hierarchy` | `I_FinWBSElementHierarchy` | [1..1] |
+| `_Text` | `I_FinWBSElementHierarchyNodeT` | [0..*] |
+| `_WBSElementByExternalID` | `I_WBSElementByExternalID` | [0..1] |
 
 ## Source Code
 
