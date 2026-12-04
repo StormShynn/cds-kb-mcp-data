@@ -1,11 +1,11 @@
 {
   "_DCO_I_CUSTOMER": {
-    "modifiedAt": 1793865952866,
-    "fetchedAt": "2026-11-05T15:13:07.842Z"
+    "modifiedAt": 1796313775356,
+    "fetchedAt": "2026-12-04T15:42:39.368Z"
   },
   "_DCO_I_CUSTOMERCOMPANY": {
-    "modifiedAt": 1793865963641,
-    "fetchedAt": "2026-11-05T15:13:08.446Z"
+    "modifiedAt": 1796313788040,
+    "fetchedAt": "2026-12-04T15:42:39.473Z"
   },
   "C_AVGDAILYTRIALBALANCE": {
     "modifiedAt": 1781168879451,
@@ -32,16 +32,16 @@
     "fetchedAt": "2026-07-06T10:00:43.916Z"
   },
   "I_COLLECTIONSRESUBMISSION": {
-    "modifiedAt": 1793866230588,
-    "fetchedAt": "2026-11-05T15:13:08.460Z"
+    "modifiedAt": 1796311477349,
+    "fetchedAt": "2026-12-04T15:42:39.863Z"
   },
   "I_CRDTMPAYTBEHAVIORKEYFIGS": {
-    "modifiedAt": 1793865947223,
-    "fetchedAt": "2026-11-05T15:13:08.443Z"
+    "modifiedAt": 1796313768473,
+    "fetchedAt": "2026-12-04T15:42:39.953Z"
   },
   "I_MDQANLYTSSCRPRODCLFNCUBE": {
-    "modifiedAt": 1793865747931,
-    "fetchedAt": "2026-11-05T15:13:09.060Z"
+    "modifiedAt": 1796310869794,
+    "fetchedAt": "2026-12-04T15:42:40.030Z"
   },
   "I_RAOPENREVENUEPERPERIODCUBE_3": {
     "modifiedAt": 1781168882453,
@@ -64,272 +64,272 @@
     "fetchedAt": "2026-07-06T10:06:55.880Z"
   },
   "_DCO_I_ACCOUNTCLASSIFICATION": {
-    "modifiedAt": 1793865966108,
-    "fetchedAt": "2026-11-05T15:13:09.029Z"
+    "modifiedAt": 1796313790817,
+    "fetchedAt": "2026-12-04T15:42:40.362Z"
   },
   "_DCO_I_ACCOUNTACTIVITY": {
-    "modifiedAt": 1793865970417,
-    "fetchedAt": "2026-11-05T15:13:09.031Z"
+    "modifiedAt": 1796313796066,
+    "fetchedAt": "2026-12-04T15:42:40.477Z"
   },
   "_DCO_I_ACCOUNT": {
-    "modifiedAt": 1793865967781,
-    "fetchedAt": "2026-11-05T15:13:09.576Z"
+    "modifiedAt": 1796313793158,
+    "fetchedAt": "2026-12-04T15:42:40.559Z"
   },
   "_DCO_I_ACCOUNTDISPUTE": {
-    "modifiedAt": 1793865970513,
-    "fetchedAt": "2026-11-05T15:13:09.613Z"
+    "modifiedAt": 1796313796175,
+    "fetchedAt": "2026-12-04T15:42:40.866Z"
   },
   "_DCO_I_ACCOUNTDISPUTEVH": {
-    "modifiedAt": 1793865972432,
-    "fetchedAt": "2026-11-05T15:13:09.594Z"
+    "modifiedAt": 1796313798334,
+    "fetchedAt": "2026-12-04T15:42:40.985Z"
   },
   "_DCO_I_ACCOUNTINGDOCUMENT": {
-    "modifiedAt": 1793865972074,
-    "fetchedAt": "2026-11-05T15:13:10.135Z"
+    "modifiedAt": 1796313797943,
+    "fetchedAt": "2026-12-04T15:42:41.097Z"
   },
   "_DCO_I_ACCOUNTPROMISETOPAY": {
-    "modifiedAt": 1793865971126,
-    "fetchedAt": "2026-11-05T15:13:10.150Z"
+    "modifiedAt": 1796313796878,
+    "fetchedAt": "2026-12-04T15:42:41.426Z"
   },
   "_DCO_I_ACCOUNTPROMISETOPAYVH": {
-    "modifiedAt": 1793865966934,
-    "fetchedAt": "2026-11-05T15:13:10.177Z"
+    "modifiedAt": 1796313792200,
+    "fetchedAt": "2026-12-04T15:42:41.510Z"
   },
   "_DCO_I_ACCOUNTTASK": {
-    "modifiedAt": 1793865967879,
-    "fetchedAt": "2026-11-05T15:13:10.738Z"
+    "modifiedAt": 1796313793290,
+    "fetchedAt": "2026-12-04T15:42:41.662Z"
   },
   "_DCO_I_ACCTACCOUNTINGDOCUMENT": {
-    "modifiedAt": 1793865971732,
-    "fetchedAt": "2026-11-05T15:13:10.755Z"
+    "modifiedAt": 1796313797547,
+    "fetchedAt": "2026-12-04T15:42:41.977Z"
   },
   "_DCO_I_ACCTCLASSIFICATIONTEXT": {
-    "modifiedAt": 1793865970075,
-    "fetchedAt": "2026-11-05T15:13:10.721Z"
+    "modifiedAt": 1796313795679,
+    "fetchedAt": "2026-12-04T15:42:42.099Z"
   },
   "_DCO_I_ACCTGDOCUMENTORIGIN": {
-    "modifiedAt": 1793865970221,
-    "fetchedAt": "2026-11-05T15:13:11.300Z"
+    "modifiedAt": 1796313795860,
+    "fetchedAt": "2026-12-04T15:42:42.182Z"
   },
   "_DCO_I_ACTIVITY": {
-    "modifiedAt": 1793865972233,
-    "fetchedAt": "2026-11-05T15:13:11.284Z"
+    "modifiedAt": 1796313798119,
+    "fetchedAt": "2026-12-04T15:42:42.530Z"
   },
   "_DCO_I_ACTIVITYDIRECTION": {
-    "modifiedAt": 1793865970172,
-    "fetchedAt": "2026-11-05T15:13:11.319Z"
+    "modifiedAt": 1796313795801,
+    "fetchedAt": "2026-12-04T15:42:42.646Z"
   },
   "_DCO_I_ACTIVITYDIRECTIONTEXT": {
-    "modifiedAt": 1793865968730,
-    "fetchedAt": "2026-11-05T15:13:11.827Z"
+    "modifiedAt": 1796313794205,
+    "fetchedAt": "2026-12-04T15:42:42.733Z"
   },
   "_DCO_I_ACTIVITYRELATEDDISPUTE": {
-    "modifiedAt": 1793865969627,
-    "fetchedAt": "2026-11-05T15:13:11.877Z"
+    "modifiedAt": 1796313795231,
+    "fetchedAt": "2026-12-04T15:42:43.047Z"
   },
   "_DCO_I_ACTIVITYRESULT": {
-    "modifiedAt": 1793865972988,
-    "fetchedAt": "2026-11-05T15:13:11.861Z"
+    "modifiedAt": 1796313798960,
+    "fetchedAt": "2026-12-04T15:42:43.153Z"
   },
   "_DCO_I_ACTIVITYRESULTTEXT": {
-    "modifiedAt": 1793865971682,
-    "fetchedAt": "2026-11-05T15:13:12.401Z"
+    "modifiedAt": 1796313797493,
+    "fetchedAt": "2026-12-04T15:42:43.273Z"
   },
   "_DCO_I_ACTIVITYTYPETEXT": {
-    "modifiedAt": 1793865968426,
-    "fetchedAt": "2026-11-05T15:13:12.452Z"
+    "modifiedAt": 1796313793922,
+    "fetchedAt": "2026-12-04T15:42:43.608Z"
   },
   "_DCO_I_ACTIVITYTYPE": {
-    "modifiedAt": 1793865967669,
-    "fetchedAt": "2026-11-05T15:13:12.438Z"
+    "modifiedAt": 1796313793045,
+    "fetchedAt": "2026-12-04T15:42:43.651Z"
   },
   "_DCO_I_ACTYRELATEDPROMISETOPAY": {
-    "modifiedAt": 1793865969756,
-    "fetchedAt": "2026-11-05T15:13:12.940Z"
+    "modifiedAt": 1796313795349,
+    "fetchedAt": "2026-12-04T15:42:43.797Z"
   },
   "_DCO_I_ARACCOUNTANTGROUP": {
-    "modifiedAt": 1793865967925,
-    "fetchedAt": "2026-11-05T15:13:12.978Z"
+    "modifiedAt": 1796313793347,
+    "fetchedAt": "2026-12-04T15:42:44.139Z"
   },
   "_DCO_I_BASICRULE": {
-    "modifiedAt": 1793865967083,
-    "fetchedAt": "2026-11-05T15:13:12.976Z"
+    "modifiedAt": 1796313792363,
+    "fetchedAt": "2026-12-04T15:42:44.167Z"
   },
   "_DCO_I_BASICRULENODEASSIGNMENT": {
-    "modifiedAt": 1793865967039,
-    "fetchedAt": "2026-11-05T15:13:13.536Z"
+    "modifiedAt": 1796313792309,
+    "fetchedAt": "2026-12-04T15:42:44.381Z"
   },
   "_DCO_I_BASICRULEVH": {
-    "modifiedAt": 1793865968218,
-    "fetchedAt": "2026-11-05T15:13:13.536Z"
+    "modifiedAt": 1796313793687,
+    "fetchedAt": "2026-12-04T15:42:44.739Z"
   },
   "_DCO_I_BASICRULETEXT": {
-    "modifiedAt": 1793865967463,
-    "fetchedAt": "2026-11-05T15:13:13.514Z"
+    "modifiedAt": 1796313792805,
+    "fetchedAt": "2026-12-04T15:42:44.706Z"
   },
   "_DCO_I_BIZPRTNCATEGORYTEXT": {
-    "modifiedAt": 1793865973204,
-    "fetchedAt": "2026-11-05T15:13:14.073Z"
+    "modifiedAt": 1796313799196,
+    "fetchedAt": "2026-12-04T15:42:44.973Z"
   },
   "_DCO_I_BIZPRTNDUPLICATE": {
-    "modifiedAt": 1793865966161,
-    "fetchedAt": "2026-11-05T15:13:14.101Z"
+    "modifiedAt": 1796313790876,
+    "fetchedAt": "2026-12-04T15:42:45.286Z"
   },
   "_DCO_I_BIZPRTNCOMPANYCODE": {
-    "modifiedAt": 1793865970664,
-    "fetchedAt": "2026-11-05T15:13:14.115Z"
+    "modifiedAt": 1796313796355,
+    "fetchedAt": "2026-12-04T15:42:45.309Z"
   },
   "_DCO_I_BIZPRTNHEADOFFICEVH": {
-    "modifiedAt": 1793865966879,
-    "fetchedAt": "2026-11-05T15:13:14.617Z"
+    "modifiedAt": 1796313792145,
+    "fetchedAt": "2026-12-04T15:42:45.549Z"
   },
   "_DCO_I_BIZPRTNSEGMENTVH": {
-    "modifiedAt": 1793865971471,
-    "fetchedAt": "2026-11-05T15:13:14.672Z"
+    "modifiedAt": 1796313797242,
+    "fetchedAt": "2026-12-04T15:42:45.886Z"
   },
   "_DCO_I_BUSINESSPARTNERBRANCH": {
-    "modifiedAt": 1793865972485,
-    "fetchedAt": "2026-11-05T15:13:14.643Z"
+    "modifiedAt": 1796313798386,
+    "fetchedAt": "2026-12-04T15:42:45.878Z"
   },
   "_DCO_I_BUSINESSPARTNERCATEGORY": {
-    "modifiedAt": 1793865970818,
-    "fetchedAt": "2026-11-05T15:13:15.159Z"
+    "modifiedAt": 1796313796532,
+    "fetchedAt": "2026-12-04T15:42:46.100Z"
   },
   "_DCO_I_BUSINESSPARTNERTYPE": {
-    "modifiedAt": 1793865966506,
-    "fetchedAt": "2026-11-05T15:13:15.174Z"
+    "modifiedAt": 1796313791360,
+    "fetchedAt": "2026-12-04T15:42:46.419Z"
   },
   "_DCO_I_BUSINESSPARTNERSEGMENT": {
-    "modifiedAt": 1793865972122,
-    "fetchedAt": "2026-11-05T15:13:15.203Z"
+    "modifiedAt": 1796313798003,
+    "fetchedAt": "2026-12-04T15:42:46.465Z"
   },
   "_DCO_I_BUSINESSPARTNERTYPETEXT": {
-    "modifiedAt": 1793865966991,
-    "fetchedAt": "2026-11-05T15:13:15.711Z"
+    "modifiedAt": 1796313792256,
+    "fetchedAt": "2026-12-04T15:42:46.670Z"
   },
   "_DCO_I_COLLECTORTEAM": {
-    "modifiedAt": 1793865966548,
-    "fetchedAt": "2026-11-05T15:13:15.748Z"
+    "modifiedAt": 1796313791418,
+    "fetchedAt": "2026-12-04T15:42:46.965Z"
   },
   "_DCO_I_BUSINESSUSERVH": {
-    "modifiedAt": 1793865970612,
-    "fetchedAt": "2026-11-05T15:13:15.762Z"
+    "modifiedAt": 1796313796288,
+    "fetchedAt": "2026-12-04T15:42:46.981Z"
   },
   "_DCO_I_COLLECTORTEAMVH": {
-    "modifiedAt": 1793865971312,
-    "fetchedAt": "2026-11-05T15:13:16.300Z"
+    "modifiedAt": 1796313797058,
+    "fetchedAt": "2026-12-04T15:42:47.228Z"
   },
   "_DCO_I_COMPANYCODE": {
-    "modifiedAt": 1793865969007,
-    "fetchedAt": "2026-11-05T15:13:16.300Z"
+    "modifiedAt": 1796313794498,
+    "fetchedAt": "2026-12-04T15:42:47.538Z"
   },
   "_DCO_I_COMPANYCODETEXT": {
-    "modifiedAt": 1793865970712,
-    "fetchedAt": "2026-11-05T15:13:16.284Z"
+    "modifiedAt": 1796313796411,
+    "fetchedAt": "2026-12-04T15:42:47.492Z"
   },
   "_DCO_I_COMPANYCODEMAPPING": {
-    "modifiedAt": 1793865966687,
-    "fetchedAt": "2026-11-05T15:13:16.878Z"
+    "modifiedAt": 1796313791896,
+    "fetchedAt": "2026-12-04T15:42:47.824Z"
   },
   "_DCO_I_COMPANYCODEVH": {
-    "modifiedAt": 1793865968329,
-    "fetchedAt": "2026-11-05T15:13:16.863Z"
+    "modifiedAt": 1796313793785,
+    "fetchedAt": "2026-12-04T15:42:48.018Z"
   },
   "_DCO_I_DBTCOLLSSEGMENTTEXT": {
-    "modifiedAt": 1793865966379,
-    "fetchedAt": "2026-11-05T15:13:16.893Z"
+    "modifiedAt": 1796313791173,
+    "fetchedAt": "2026-12-04T15:42:48.098Z"
   },
   "_DCO_I_DBTCOLLSBUSINESSPARTNER": {
-    "modifiedAt": 1793865969525,
-    "fetchedAt": "2026-11-05T15:13:17.421Z"
+    "modifiedAt": 1796313795110,
+    "fetchedAt": "2026-12-04T15:42:48.379Z"
   },
   "_DCO_I_DBTCOLLSSEGMENTVH": {
-    "modifiedAt": 1793865971876,
-    "fetchedAt": "2026-11-05T15:13:17.406Z"
+    "modifiedAt": 1796313797729,
+    "fetchedAt": "2026-12-04T15:42:48.596Z"
   },
   "_DCO_I_DCOBPCOCODEASSGMTVH": {
-    "modifiedAt": 1793865968279,
-    "fetchedAt": "2026-11-05T15:13:17.452Z"
+    "modifiedAt": 1796313793734,
+    "fetchedAt": "2026-12-04T15:42:48.646Z"
   },
   "_DCO_I_DEBTCOLLECTIONSSEGMENT": {
-    "modifiedAt": 1793865968177,
-    "fetchedAt": "2026-11-05T15:13:18.001Z"
+    "modifiedAt": 1796313793633,
+    "fetchedAt": "2026-12-04T15:42:48.893Z"
   },
   "_DCO_I_DISPUTE": {
-    "modifiedAt": 1793865970915,
-    "fetchedAt": "2026-11-05T15:13:18.101Z"
+    "modifiedAt": 1796313796645,
+    "fetchedAt": "2026-12-04T15:42:49.152Z"
   },
   "_DCO_I_DISPUTEALLPROCESSSTEP": {
-    "modifiedAt": 1793865966734,
-    "fetchedAt": "2026-11-05T15:13:17.975Z"
+    "modifiedAt": 1796313791960,
+    "fetchedAt": "2026-12-04T15:42:49.205Z"
   },
   "_DCO_I_DISPUTEESCALATIONREASON": {
-    "modifiedAt": 1793865971778,
-    "fetchedAt": "2026-11-05T15:13:18.521Z"
+    "modifiedAt": 1796313797616,
+    "fetchedAt": "2026-12-04T15:42:49.438Z"
   },
   "_DCO_I_DISPUTEPRIORITY": {
-    "modifiedAt": 1793865967730,
-    "fetchedAt": "2026-11-05T15:13:18.589Z"
+    "modifiedAt": 1796313793100,
+    "fetchedAt": "2026-12-04T15:42:49.715Z"
   },
   "_DCO_I_DISPUTEPRIORITYTEXT": {
-    "modifiedAt": 1793865972182,
-    "fetchedAt": "2026-11-05T15:13:18.610Z"
+    "modifiedAt": 1796313798056,
+    "fetchedAt": "2026-12-04T15:42:49.779Z"
   },
   "_DCO_I_DISPUTEPROCESSORTEAM": {
-    "modifiedAt": 1793865968131,
-    "fetchedAt": "2026-11-05T15:13:19.056Z"
+    "modifiedAt": 1796313793574,
+    "fetchedAt": "2026-12-04T15:42:50.077Z"
   },
   "_DCO_I_DISPUTEPROCESSORTEAMVH": {
-    "modifiedAt": 1793865969979,
-    "fetchedAt": "2026-11-05T15:13:19.143Z"
+    "modifiedAt": 1796313795575,
+    "fetchedAt": "2026-12-04T15:42:50.257Z"
   },
   "_DCO_I_DISPUTEPRIORITYVH": {
-    "modifiedAt": 1793865968838,
-    "fetchedAt": "2026-11-05T15:13:19.157Z"
+    "modifiedAt": 1796313794317,
+    "fetchedAt": "2026-12-04T15:42:50.324Z"
   },
   "_DCO_I_DISPUTEPROCESSSTEP": {
-    "modifiedAt": 1793865973045,
-    "fetchedAt": "2026-11-05T15:13:19.570Z"
+    "modifiedAt": 1796313799017,
+    "fetchedAt": "2026-12-04T15:42:50.660Z"
   },
   "_DCO_I_DISPUTEPROCESSSTEPTEXT": {
-    "modifiedAt": 1793865966055,
-    "fetchedAt": "2026-11-05T15:13:19.707Z"
+    "modifiedAt": 1796313790760,
+    "fetchedAt": "2026-12-04T15:42:50.785Z"
   },
   "_DCO_I_DISPUTEPROCESSSTEPVH": {
-    "modifiedAt": 1793865966464,
-    "fetchedAt": "2026-11-05T15:13:19.689Z"
+    "modifiedAt": 1796313791280,
+    "fetchedAt": "2026-12-04T15:42:50.874Z"
   },
   "_DCO_I_DISPUTERESUBMISSION": {
-    "modifiedAt": 1793865968894,
-    "fetchedAt": "2026-11-05T15:13:20.074Z"
+    "modifiedAt": 1796313794370,
+    "fetchedAt": "2026-12-04T15:42:51.170Z"
   },
   "_DCO_I_DSPUTACCOUNTINGDOCUMENT": {
-    "modifiedAt": 1793865969365,
-    "fetchedAt": "2026-11-05T15:13:20.258Z"
+    "modifiedAt": 1796313794925,
+    "fetchedAt": "2026-12-04T15:42:51.358Z"
   },
   "_DCO_I_DSPUTACCTGDOCCATEGORY": {
-    "modifiedAt": 1793865969471,
-    "fetchedAt": "2026-11-05T15:13:20.244Z"
+    "modifiedAt": 1796313795053,
+    "fetchedAt": "2026-12-04T15:42:51.415Z"
   },
   "_DCO_I_DSPUTACCTGDOCCATTEXT": {
-    "modifiedAt": 1793865966829,
-    "fetchedAt": "2026-11-05T15:13:20.588Z"
+    "modifiedAt": 1796313792088,
+    "fetchedAt": "2026-12-04T15:42:51.695Z"
   },
   "_DCO_I_DSPUTACCTGDOCDCSNTEXT": {
-    "modifiedAt": 1793865969569,
-    "fetchedAt": "2026-11-05T15:13:20.774Z"
+    "modifiedAt": 1796313795172,
+    "fetchedAt": "2026-12-04T15:42:51.858Z"
   },
   "_DCO_I_DSPUTACCTGDOCDCSNVH": {
-    "modifiedAt": 1793865972685,
-    "fetchedAt": "2026-11-05T15:13:20.794Z"
+    "modifiedAt": 1796313798608,
+    "fetchedAt": "2026-12-04T15:42:51.955Z"
   },
   "_DCO_I_DSPUTACCTGDOCDECISION": {
-    "modifiedAt": 1793865965945,
-    "fetchedAt": "2026-11-05T15:13:21.132Z"
+    "modifiedAt": 1796313790637,
+    "fetchedAt": "2026-12-04T15:42:52.216Z"
   },
   "_DCO_I_DSPUTACCTGDOCREASON": {
-    "modifiedAt": 1793865968670,
-    "fetchedAt": "2026-11-05T15:13:21.293Z"
+    "modifiedAt": 1796313794152,
+    "fetchedAt": "2026-12-04T15:42:52.375Z"
   },
   "_DCO_I_DSPUTACCTGDOCREASONTEXT": {
     "modifiedAt": 1793865971204,
@@ -722,5 +722,117 @@
   "C_ELECTRONICDOCUMENTREFERENCE": {
     "modifiedAt": 1793866493238,
     "fetchedAt": "2026-11-08T14:07:06.546Z"
+  },
+  "C_CRDTLINEDRWGOBJUTILZNQRY": {
+    "modifiedAt": 1796313767467,
+    "fetchedAt": "2026-12-04T15:42:34.312Z"
+  },
+  "C_MAINTENANCEREVISIONDEX": {
+    "modifiedAt": 1796310795005,
+    "fetchedAt": "2026-12-04T15:42:34.344Z"
+  },
+  "C_SLSDOCITMBILLGPLANITEMDEX": {
+    "modifiedAt": 1796311643306,
+    "fetchedAt": "2026-12-04T15:42:34.345Z"
+  },
+  "I_CNSLDTNCRCYCNVRSNDIFFTYPE_2": {
+    "modifiedAt": 1796313581260,
+    "fetchedAt": "2026-12-04T15:42:34.893Z"
+  },
+  "I_CNSLDTNCRCYCNVRSNDIFFTYPET_3": {
+    "modifiedAt": 1796313581250,
+    "fetchedAt": "2026-12-04T15:42:34.935Z"
+  },
+  "I_CNSLDTNCRCYCNVRSNDIFFTYPEVH": {
+    "modifiedAt": 1796313581240,
+    "fetchedAt": "2026-12-04T15:42:34.944Z"
+  },
+  "I_CRDTLINEDRWGOBJUTILZNCUBE": {
+    "modifiedAt": 1796313767535,
+    "fetchedAt": "2026-12-04T15:42:35.456Z"
+  },
+  "I_CREDITLINEDRAWINGOBJDIMN": {
+    "modifiedAt": 1796313767519,
+    "fetchedAt": "2026-12-04T15:42:35.482Z"
+  },
+  "I_CREDITLINE": {
+    "modifiedAt": 1796313767498,
+    "fetchedAt": "2026-12-04T15:42:35.519Z"
+  },
+  "I_ENTERPRISEPROJECTCATEGORY": {
+    "modifiedAt": 1796310834272,
+    "fetchedAt": "2026-12-04T15:42:36.044Z"
+  },
+  "I_CREDITLINETEXT": {
+    "modifiedAt": 1796313767432,
+    "fetchedAt": "2026-12-04T15:42:36.052Z"
+  },
+  "I_ENTPROJECTCATEGORYTEXT": {
+    "modifiedAt": 1796310834233,
+    "fetchedAt": "2026-12-04T15:42:36.097Z"
+  },
+  "I_ENTPROJPROCGSTATUSTXT_2": {
+    "modifiedAt": 1796310834253,
+    "fetchedAt": "2026-12-04T15:42:36.588Z"
+  },
+  "I_ENTPROJPROCESSINGSTATUS_2": {
+    "modifiedAt": 1796310834244,
+    "fetchedAt": "2026-12-04T15:42:36.601Z"
+  },
+  "I_GR_EDOCGLACCTCATEGORY": {
+    "modifiedAt": 1796311755170,
+    "fetchedAt": "2026-12-04T15:42:36.631Z"
+  },
+  "I_GR_EDOCGLACCTINVOICETYPE": {
+    "modifiedAt": 1796311755184,
+    "fetchedAt": "2026-12-04T15:42:37.158Z"
+  },
+  "I_GR_EDOCGLACCTCLASSIFICATION": {
+    "modifiedAt": 1796311755134,
+    "fetchedAt": "2026-12-04T15:42:37.177Z"
+  },
+  "I_GR_EDOCPRINTTASKINVOICETYPE": {
+    "modifiedAt": 1796311755242,
+    "fetchedAt": "2026-12-04T15:42:37.260Z"
+  },
+  "I_GR_EDOCTAXCODECATEGORY": {
+    "modifiedAt": 1796311755219,
+    "fetchedAt": "2026-12-04T15:42:37.699Z"
+  },
+  "I_GR_EDOCWITHTAXCATEGORY": {
+    "modifiedAt": 1796311755086,
+    "fetchedAt": "2026-12-04T15:42:37.709Z"
+  },
+  "I_PROJBILLGTIMEEXPNDUEOVERDUE": {
+    "modifiedAt": 1796310834263,
+    "fetchedAt": "2026-12-04T15:42:37.827Z"
+  },
+  "I_RO_ELECTRONICDOCTRANSPTREGN": {
+    "modifiedAt": 1796311755153,
+    "fetchedAt": "2026-12-04T15:42:38.251Z"
+  },
+  "I_RO_EDOCTRANSPREGNCONFCODEVH": {
+    "modifiedAt": 1796311755200,
+    "fetchedAt": "2026-12-04T15:42:38.261Z"
+  },
+  "I_SI_EDOCBUSINESSPREMISE": {
+    "modifiedAt": 1796311755102,
+    "fetchedAt": "2026-12-04T15:42:38.364Z"
+  },
+  "I_SI_EDOCPAYTMETH": {
+    "modifiedAt": 1796311755274,
+    "fetchedAt": "2026-12-04T15:42:38.806Z"
+  },
+  "I_SI_EDOCINVCADDLDETAIL": {
+    "modifiedAt": 1796311755120,
+    "fetchedAt": "2026-12-04T15:42:38.841Z"
+  },
+  "I_SI_EDOCTXCODECAT": {
+    "modifiedAt": 1796311755258,
+    "fetchedAt": "2026-12-04T15:42:38.933Z"
+  },
+  "I_TAXPRICINGPROCEDUREITEM": {
+    "modifiedAt": 1796311465409,
+    "fetchedAt": "2026-12-04T15:42:39.419Z"
   }
 }
