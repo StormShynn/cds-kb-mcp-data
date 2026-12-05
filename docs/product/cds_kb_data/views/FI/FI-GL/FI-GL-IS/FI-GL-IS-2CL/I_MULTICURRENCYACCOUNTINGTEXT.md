@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `MultiCurrencyAccountingCode` | ✓ | |  | `mcakey` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `MultiCurrencyAcctgCodeName` |  | |  | `text` |  |  |
+| `MultiCurrencyAccountingCode` | ✓ | |  | `mcakey` | `CHAR(5)` | MCA Key |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `MultiCurrencyAcctgCodeName` |  | |  | `text` | `CHAR(70)` | MCA Key Description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

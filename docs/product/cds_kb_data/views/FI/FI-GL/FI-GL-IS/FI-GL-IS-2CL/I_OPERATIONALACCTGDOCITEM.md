@@ -40,349 +40,349 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `AccountingDocument` | ✓ | |  | `belnr` |  |  |
-| `FiscalYear` | ✓ | |  | `gjahr` |  |  |
-| `AccountingDocumentItem` | ✓ | |  | `buzei` |  |  |
-| `ChartOfAccounts` |  | |  | `ktopl` |  |  |
-| `AccountingDocumentItemType` |  | |  | `buzid` |  |  |
-| `ClearingDate` |  | |  | `augdt` |  |  |
-| `ClearingCreationDate` |  | |  | `augcp` |  |  |
-| `ClearingJournalEntryFiscalYear` |  | |  | `auggj` |  |  |
-| `ClearingDocFiscalYear` |  | |  | `cast( P_BSEG_COM.auggj as fis_auggj_no_conv_depre preserving type )` |  |  |
-| `ClearingJournalEntry` |  | |  | `augbl` |  |  |
-| `ClearingAccountingDocument` |  | |  | `cast( P_BSEG_COM.augbl as fis_augbl_depre preserving type )` |  |  |
-| `PostingKey` |  | |  | `bschl` |  |  |
-| `FinancialAccountType` |  | |  | `koart` |  |  |
-| `SpecialGLCode` |  | |  | `umskz` |  |  |
-| `SpecialGLTransactionType` |  | |  | `umsks` |  |  |
-| `TargetSpecialGLCode` |  | |  | `zumsk` |  |  |
-| `DebitCreditCode` |  | |  | `shkzg` |  |  |
-| `BusinessArea` |  | |  | `gsber` |  |  |
-| `PartnerBusinessArea` |  | |  | `pargb` |  |  |
-| `TaxCode` |  | |  | `mwskz` |  |  |
-| `TaxCountry` |  | |  | `tax_country` |  |  |
-| `TaxRateValidityStartDate` |  | |  | `txdat_from` |  |  |
-| `WithholdingTaxCode` |  | |  | `qsskz` |  |  |
-| `TaxType` |  | |  | `mwart` |  |  |
-| `TaxItemGroup` |  | |  | `txgrp` |  |  |
-| `TransactionTypeDetermination` |  | |  | `ktosl` |  |  |
-| `ValueDate` |  | |  | `valut` |  |  |
-| `AssignmentReference` |  | |  | `zuonr` |  |  |
-| `DocumentItemText` |  | |  | `sgtxt` |  |  |
-| `InterestCalculationBlockReason` |  | |  | `cast( P_BSEG_COM.zinkz as fis_dzinkz preserving type )` |  |  |
-| `PartnerCompany` |  | |  | `vbund` |  |  |
-| `FinancialTransactionType` |  | |  | `bewar` |  |  |
-| `CorporateGroupAccount` |  | |  | `altkt` |  |  |
-| `PlanningLevel` |  | |  | `fdlev` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `CostCenter` |  | |  | `kostl` |  |  |
-| `Project` |  | |  | `projn` |  |  |
-| `OrderID` |  | |  | `aufnr` |  |  |
-| `BillingDocument` |  | |  | `vbeln` |  |  |
-| `SalesDocument` |  | |  | `vbel2` |  |  |
-| `SalesDocumentItem` |  | |  | `posn2` |  |  |
-| `ScheduleLine` |  | |  | `eten2` |  |  |
-| `ServiceDocumentType` |  | |  | `service_doc_type` |  |  |
-| `ServiceDocument` |  | |  | `service_doc_id` |  |  |
-| `ServiceDocumentItem` |  | |  | `service_doc_item_id` |  |  |
-| `MasterFixedAsset` |  | |  | `anln1` |  |  |
-| `FixedAsset` |  | |  | `anln2` |  |  |
-| `AssetTransactionType` |  | |  | `anbwa` |  |  |
-| `AssetValueDate` |  | |  | `bzdat` |  |  |
-| `PersonnelNumber` |  | |  | `pernr` |  |  |
-| `IsSalesRelated` |  | |  | `xumsw` |  |  |
-| `LineItemDisplayIsEnabled` |  | |  | `xkres` |  |  |
-| `IsOpenItemManaged` |  | |  | `xopvw` |  |  |
-| `AddressAndBankIsSetManually` |  | |  | `cast( P_BSEG_COM.xcpdd as farp_xcpdd )` |  |  |
-| `DownPaymentIsNetProcedure` |  | |  | `xanet` |  |  |
-| `IsNotCashDiscountLiable` |  | |  | `xskrl` |  |  |
-| `SuplrInvcIsCapitalGoodsRelated` |  | |  | `xinve` |  |  |
-| `IsAutomaticallyCreated` |  | |  | `xauto` |  |  |
-| `IsUsedInPaymentTransaction` |  | |  | `xzahl` |  |  |
-| `OperationalGLAccount` |  | |  | `saknr` |  |  |
-| `GLAccount` |  | |  | `hkont` |  |  |
-| `Customer` |  | |  | `kunnr` |  |  |
-| `Supplier` |  | |  | `lifnr` |  |  |
-| `BranchAccount` |  | |  | `filkd` |  |  |
-| `IsBalanceSheetAccount` |  | |  | `xbilk` |  |  |
-| `ProfitLossAccountType` |  | |  | `gvtyp` |  |  |
-| `SpecialGLAccountAssignment` |  | |  | `hzuon` |  |  |
-| `DueCalculationBaseDate` |  | |  | `zfbdt` |  |  |
-| `PaymentTerms` |  | |  | `zterm` |  |  |
-| `CashDiscount1Days` |  | |  | `zbd1t` |  |  |
-| `CashDiscount2Days` |  | |  | `zbd2t` |  |  |
-| `NetPaymentDays` |  | |  | `zbd3t` |  |  |
-| `CashDiscount1Percent` |  | |  | `zbd1p` |  |  |
-| `CashDiscount2Percent` |  | |  | `zbd2p` |  |  |
-| `PaymentMethod` |  | |  | `zlsch` |  |  |
-| `PaymentBlockingReason` |  | |  | `zlspr` |  |  |
-| `FixedCashDiscount` |  | |  | `zbfix` |  |  |
-| `HouseBank` |  | |  | `hbkid` |  |  |
-| `BPBankAccountInternalID` |  | |  | `bvtyp` |  |  |
-| `TaxDistributionCode1` |  | |  | `mwsk1` |  |  |
-| `TaxDistributionCode2` |  | |  | `mwsk2` |  |  |
-| `TaxDistributionCode3` |  | |  | `mwsk3` |  |  |
-| `InvoiceReference` |  | |  | `rebzg` |  |  |
-| `InvoiceReferenceFiscalYear` |  | |  | `rebzj` |  |  |
-| `InvoiceItemReference` |  | |  | `rebzz` |  |  |
-| `FollowOnDocumentType` |  | |  | `rebzt` |  |  |
-| `AcctgDocItmCustomsTariffNumber` |  | |  | `zollt` |  |  |
-| `AcctgDocItmCstmsClearanceDate` |  | |  | `zolld` |  |  |
-| `StateCentralBankPaymentReason` |  | |  | `lzbkz` |  |  |
-| `SupplyingCountry` |  | |  | `landl` |  |  |
-| `RecrrgSuplrInvcIsSrvcInvoice` |  | |  | `diekz` |  |  |
-| `InvoiceList` |  | |  | `samnr` |  |  |
-| `BillOfExchangeUsageDocument` |  | |  | `disbn` |  |  |
-| `BillOfExchangeUsage` |  | |  | `wverw` |  |  |
-| `BillOfExchangePaymentRequest` |  | |  | `anfbn` |  |  |
-| `BOEPaymentRequestFiscalYear` |  | |  | `anfbj` |  |  |
-| `BOEPaymentRequestCompanyCode` |  | |  | `anfbu` |  |  |
-| `DunningKey` |  | |  | `mschl` |  |  |
-| `DunningBlockingReason` |  | |  | `mansp` |  |  |
-| `LastDunningDate` |  | |  | `madat` |  |  |
-| `DunningLevel` |  | |  | `manst` |  |  |
-| `DunningArea` |  | |  | `maber` |  |  |
-| `PaytSlipWthRefSubscriber` |  | |  | `esrnr` |  |  |
-| `PaytSlipWthRefReference` |  | |  | `esrre` |  |  |
-| `PaytSlipWthRefCheckDigit` |  | |  | `esrpz` |  |  |
-| `WithholdingTaxCertificate` |  | |  | `qsznr` |  |  |
-| `Material` |  | |  | `matnr` |  |  |
-| `Product` |  | |  | `cast( P_BSEG_COM.matnr as productnumber )` |  |  |
-| `Plant` |  | |  | `werks` |  |  |
-| `PurchasingDocument` |  | |  | `ebeln` |  |  |
-| `PurchasingDocumentItem` |  | |  | `ebelp` |  |  |
-| `AccountAssignmentNumber` |  | |  | `zekkn` |  |  |
-| `IsCompletelyDelivered` |  | |  | `elikz` |  |  |
-| `MaterialPriceControl` |  | |  | `vprsv` |  |  |
-| `ValuationArea` |  | |  | `bwkey` |  |  |
-| `InventoryValuationType` |  | |  | `bwtar` |  |  |
-| `VATRegistration` |  | |  | `stceg` |  |  |
-| `DelivOfGoodsDestCountry` |  | |  | `egbld` |  |  |
-| `DelivOfGoodsOriginCountry` |  | |  | `eglld` |  |  |
-| `PaymentDifferenceReason` |  | |  | `rstgr` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `JointVenture` |  | |  | `vname` |  |  |
-| `JointVentureCostRecoveryCode` |  | |  | `recid` |  |  |
-| `JointVentureEquityGroup` |  | |  | `egrup` |  |  |
-| `JointVenturePartner` |  | |  | `cast( P_BSEG_COM.vptnr as jv_part_cds preserving type )` |  |  |
-| `TreasuryContractType` |  | |  | `vertt` |  |  |
-| `AssetContract` |  | |  | `vertn` |  |  |
-| `CashFlowType` |  | |  | `vbewa` |  |  |
-| `TaxJurisdiction` |  | |  | `txjcd` |  |  |
-| `REInternalFinNumber` |  | |  | `cast( P_BSEG_COM.imkey as recaimkeyfi preserving type )` |  |  |
-| `RealEstateObject` |  | |  | `imkey` |  |  |
-| `SettlementReferenceDate` |  | |  | `dabrz` |  |  |
-| `CommitmentItem` |  | |  | `fipos` |  |  |
-| `CommitmentItemShortID` |  | |  | `cast( P_BSEG_COM.fipos as fis_fipos_shortid preserving type )` |  |  |
-| `CostObject` |  | |  | `kstrg` |  |  |
-| `ProjectNetwork` |  | |  | `nplnr` |  |  |
-| `OrderInternalBillOfOperations` |  | |  | `aufpl` |  |  |
-| `OrderIntBillOfOperationsItem` |  | |  | `aplzl` |  |  |
-| `WBSElementInternalID` |  | |  | `cast( P_BSEG_COM.projk as fis_wbsint_no_conv preserving type )` |  |  |
-| `ProfitabilitySegment` |  | |  | `cast( case when P_BSEG_COM.paobjnr > '9999999999' then '9999999999' else lpad( P_BSEG_COM.paobjnr, 10, '0' ) end as rkeobjnr_numc )` |  |  |
-| `ProfitabilitySegment_2` |  | |  | `cast( P_BSEG_COM.paobjnr as rkeobjnr_char )` |  |  |
-| `JointVentureBillingType` |  | |  | `cast( P_BSEG_COM.btype as jv_bilind_cds preserving type )` |  |  |
-| `JointVentureEquityType` |  | |  | `etype` |  |  |
-| `IsEUTriangularDeal` |  | |  | `xegdr` |  |  |
-| `CostOriginGroup` |  | |  | `hrkft` |  |  |
-| `CompanyCodeCurrencyDetnMethod` |  | |  | `hwmet` |  |  |
-| `ClearingIsReversed` |  | |  | `xragl` |  |  |
-| `PaymentMethodSupplement` |  | |  | `uzawe` |  |  |
-| `AlternativeGLAccount` |  | |  | `lokkt` |  |  |
-| `FundsCenter` |  | |  | `fistl` |  |  |
-| `Fund` |  | |  | `geber` |  |  |
-| `TaxCompanyCode` |  | |  | `stbuk` |  |  |
-| `PartnerProfitCenter` |  | |  | `pprct` |  |  |
-| `Reference1IDByBusinessPartner` |  | |  | `xref1` |  |  |
-| `Reference2IDByBusinessPartner` |  | |  | `xref2` |  |  |
-| `EarmarkedFundsDocument` |  | |  | `kblnr` |  |  |
-| `EarmarkedFundsDocumentItem` |  | |  | `kblpos` |  |  |
-| `IsNegativePosting` |  | |  | `xnegp` |  |  |
-| `PaymentCardItem` |  | |  | `rfzei` |  |  |
-| `PaymentCardPaymentSettlement` |  | |  | `ccbtc` |  |  |
-| `CreditControlArea` |  | |  | `kkber` |  |  |
-| `AlternativePayeePayer` |  | |  | `empfb` |  |  |
-| `Reference3IDByBusinessPartner` |  | |  | `xref3` |  |  |
-| `DataExchangeInstruction1` |  | |  | `dtws1` |  |  |
-| `DataExchangeInstruction2` |  | |  | `dtws2` |  |  |
-| `DataExchangeInstruction3` |  | |  | `dtws3` |  |  |
-| `DataExchangeInstruction4` |  | |  | `dtws4` |  |  |
-| `BPActivityCodeGrossIncomeTax` |  | |  | `gricd` |  |  |
-| `Region` |  | |  | `grirg` |  |  |
-| `BPEmploymentTaxDistrType` |  | |  | `gityp` |  |  |
-| `HasPaymentOrder` |  | |  | `xpypr` |  |  |
-| `PaymentReference` |  | |  | `kidno` |  |  |
-| `TaxDeterminationDate` |  | |  | `txdat` |  |  |
-| `ClearingItem` |  | |  | `agzei` |  |  |
-| `BusinessPlace` |  | |  | `bupla` |  |  |
-| `TaxSection` |  | |  | `secco` |  |  |
-| `CostCtrActivityType` |  | |  | `lstar` |  |  |
-| `AccountsReceivableIsPledged` |  | |  | `cession_kz` |  |  |
-| `AcctsReceivablePledgingCode` |  | |  | `cast( P_BSEG_COM.cession_kz as fis_cession_kz_code preserving type )` |  |  |
-| `BusinessProcess` |  | |  | `prznr` |  |  |
-| `GrantID` |  | |  | `grant_nbr` |  |  |
-| `FunctionalArea` |  | |  | `fkber_long` |  |  |
-| `CustomerIsInExecution` |  | |  | `gmvkz` |  |  |
-| `FundedProgram` |  | |  | `measure` |  |  |
-| `InvcItmIsExcldFrmPromptPaytAct` |  | |  | `ppa_ex_ind` |  |  |
-| `LedgerGLLineItem` |  | |  | `docln` |  |  |
-| `Segment` |  | |  | `segment` |  |  |
-| `PartnerSegment` |  | |  | `psegment` |  |  |
-| `PartnerFunctionalArea` |  | |  | `pfkber` |  |  |
-| `HouseBankAccount` |  | |  | `hktid` |  |  |
-| `CostElement` |  | |  | `kstar` |  |  |
-| `ClearingIsLedgerGroupSpecific` |  | |  | `xlgclr` |  |  |
-| `TaxItemAcctgDocItemRef` |  | |  | `taxps` |  |  |
-| `PaymentServiceProvider` |  | |  | `pays_prov` |  |  |
-| `PaymentRefByPaytSrvcProvider` |  | |  | `pays_tran` |  |  |
-| `SEPAMandate` |  | |  | `mndid` |  |  |
-| `ReferenceDocumentType` |  | |  | `awtyp` |  |  |
-| `OriginalReferenceDocument` |  | |  | `awkey` |  |  |
-| `ReferenceDocumentLogicalSystem` |  | |  | `awsys` |  |  |
-| `AccountingDocumentItemRef` |  | |  | `posnr` |  |  |
-| `FiscalPeriod` |  | |  | `h_monat` |  |  |
-| `AccountingDocumentCategory` |  | |  | `h_bstat` |  |  |
-| `PostingDate` |  | |  | `h_budat` |  |  |
-| `DocumentDate` |  | |  | `h_bldat` |  |  |
-| `AccountingDocumentType` |  | |  | `h_blart` |  |  |
-| `NetDueDate` |  | |  | `netdt` |  |  |
-| `CashDiscount1DueDate` |  | |  | `sk1dt` |  |  |
-| `CashDiscount2DueDate` |  | |  | `sk2dt` |  |  |
-| `OffsettingAccount` |  | |  | `gkont` |  |  |
-| `OffsettingAccountType` |  | |  | `gkart` |  |  |
-| `OffsettingChartOfAccounts` |  | |  | `gktopl` |  |  |
-| `PartnerFund` |  | |  | `pgeber` |  |  |
-| `PartnerGrant` |  | |  | `pgrant_nbr` |  |  |
-| `BudgetPeriod` |  | |  | `budget_pd` |  |  |
-| `PartnerBudgetPeriod` |  | |  | `pbudget_pd` |  |  |
-| `BranchCode` |  | |  | `j_1tpbupl` |  |  |
-| `BillingPeriodOfPerfStartDate` |  | |  | `perop_beg` |  |  |
-| `BillingPeriodOfPerfEndDate` |  | |  | `perop_end` |  |  |
-| `JointVentureProductionDate` |  | |  | `cast( P_BSEG_COM.prodper as jv_prodper_cds preserving type )` |  |  |
-| `OplAcctgDocItmCntrySpcfcRef1` |  | |  | `glo_ref1` |  |  |
-| `PaymentReason` |  | |  | `payt_rsn` |  |  |
-| `CashLedgerCompanyCode` |  | |  | `re_bukrs` |  |  |
-| `CashLedgerAccount` |  | |  | `re_account` |  |  |
-| `PubSecBudgetAccountCoCode` |  | |  | `bdgt_account_cocode` |  |  |
-| `PubSecBudgetAccount` |  | |  | `bdgt_account` |  |  |
-| `FinancialServicesProductGroup` |  | |  | `FS_PRODUCT_GROUP` |  |  |
-| `FinancialServicesBranch` |  | |  | `BRANCH_ID` |  |  |
-| `FinancialDataSource` |  | |  | `DATASOURCE_ID` |  |  |
-| `CustomerGroup` |  | |  | `kdgrp` |  |  |
-| `CustomerSupplierCountry` |  | |  | `land1` |  |  |
-| `CustomerSupplierIndustry` |  | |  | `brsch` |  |  |
-| `CompanyCodeCurrency` |  | |  | `h_hwaer` |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `dmbtr_shl` |  |  |
-| `FunctionalCurrency` |  | |  | `rfccur` |  |  |
-| `AmountInFunctionalCurrency` |  | |  | `fcsl_shl` |  |  |
-| `TaxAmountInCoCodeCrcy` |  | |  | `mwsts_shl` |  |  |
-| `TaxBaseAmountInCoCodeCrcy` |  | |  | `hwbas_shl` |  |  |
-| `ValuationDiffAmtInCoCodeCrcy` |  | |  | `bdiff_shl` |  |  |
-| `CashDiscountAmtInCoCodeCrcy` |  | |  | `sknto_shl` |  |  |
-| `TaxBrkdwnAmount1InCoCodeCrcy` |  | |  | `dmbt1_shl` |  |  |
-| `TaxBrkdwnAmount2InCoCodeCrcy` |  | |  | `dmbt2_shl` |  |  |
-| `TaxBrkdwnAmount3InCoCodeCrcy` |  | |  | `dmbt3_shl` |  |  |
-| `NonDcblTaxAmountInCoCodeCrcy` |  | |  | `navhw_shl` |  |  |
-| `InvoiceAmtInCoCodeCrcy` |  | |  | `rewrt_shl` |  |  |
-| `TransactionCurrency` |  | |  | `h_waers` |  |  |
-| `AmountInTransactionCurrency` |  | |  | `wrbtr_shl` |  |  |
-| `OriginalTaxBaseAmount` |  | |  | `txbfw_shl` |  |  |
-| `TaxAmount` |  | |  | `wmwst_shl` |  |  |
-| `TaxBaseAmountInTransCrcy` |  | |  | `fwbas_shl` |  |  |
-| `WithholdingTaxBaseAmount` |  | |  | `qsshb_shl` |  |  |
-| `PlannedAmtInTransactionCrcy` |  | |  | `fdwbt_shl` |  |  |
-| `CashDiscountBaseAmount` |  | |  | `skfbt_shl` |  |  |
-| `CashDiscountAmount` |  | |  | `wskto_shl` |  |  |
-| `NetPaymentAmount` |  | |  | `nebtr_shl` |  |  |
-| `TaxBrkdwnAmount1InTransCrcy` |  | |  | `wrbt1_shl` |  |  |
-| `TaxBrkdwnAmount2InTransCrcy` |  | |  | `wrbt2_shl` |  |  |
-| `TaxBrkdwnAmount3InTransCrcy` |  | |  | `wrbt3_shl` |  |  |
-| `WithholdingTaxAmount` |  | |  | `qbshb_shl` |  |  |
-| `WithholdingTaxExemptionAmt` |  | |  | `qsfbt_shl` |  |  |
-| `NonDcblTaxAmountInTransCrcy` |  | |  | `navfw_shl` |  |  |
-| `InvoiceAmountInFrgnCurrency` |  | |  | `rewwr_shl` |  |  |
-| `BalanceTransactionCurrency` |  | |  | `pswsl` |  |  |
-| `AmountInBalanceTransacCrcy` |  | |  | `pswbt_shl` |  |  |
-| `AdditionalCurrency1` |  | |  | `h_hwae2` |  |  |
-| `ValuationDiffAmtInAddlCrcy1` |  | |  | `bdif2_shl` |  |  |
-| `AmountInAdditionalCurrency1` |  | |  | `dmbe2_shl` |  |  |
-| `TaxAmountInAdditionalCurrency1` |  | |  | `mwst2_shl` |  |  |
-| `AdditionalCurrency2` |  | |  | `h_hwae3` |  |  |
-| `AmountInAdditionalCurrency2` |  | |  | `dmbe3_shl` |  |  |
-| `TaxAmountInAdditionalCurrency2` |  | |  | `mwst3_shl` |  |  |
-| `ValuationDiffAmtInAddlCrcy2` |  | |  | `bdif3_shl` |  |  |
-| `PaymentCurrency` |  | |  | `pycur` |  |  |
-| `AmountInPaymentCurrency` |  | |  | `pyamt_shl` |  |  |
-| `CreditControlAreaCurrency` |  | |  | `t014_waers` |  |  |
-| `HedgedAmount` |  | |  | `absbt_shl` |  |  |
-| `BaseUnit` |  | |  | `meins` |  |  |
-| `Quantity` |  | |  | `menge` |  |  |
-| `GoodsMovementEntryUnit` |  | |  | `erfme` |  |  |
-| `QuantityInEntryUnit` |  | |  | `erfmg` |  |  |
-| `PurchasingDocumentPriceUnit` |  | |  | `bprme` |  |  |
-| `PurchaseOrderQty` |  | |  | `bpmng` |  |  |
-| `MaterialPriceUnitQty` |  | |  | `peinh` |  |  |
-| `AbsoluteAmountInCoCodeCrcy` |  | |  | `dmbtr` |  |  |
-| `AbsoluteAmountInTransacCrcy` |  | |  | `wrbtr` |  |  |
-| `AbsltAmtInAdditionalCurrency1` |  | |  | `dmbe2` |  |  |
-| `AbsltAmtInAdditionalCurrency2` |  | |  | `dmbe3` |  |  |
-| `AbsltAmtInBalanceTransacCrcy` |  | |  | `pswbt` |  |  |
-| `AbsltAmtInFunctionalCurrency` |  | |  | `fcsl` |  |  |
-| `AbsltAmountInPaymentCurrency` |  | |  | `pyamt` |  |  |
-| `HedgedAbsoluteAmount` |  | |  | `absbt` |  |  |
-| `PlannedAbsltAmtInTransCrcy` |  | |  | `fdwbt` |  |  |
-| `CashDiscAbsltAmtInCoCodeCrcy` |  | |  | `sknto` |  |  |
-| `CashDiscountAbsoluteAmount` |  | |  | `wskto` |  |  |
-| `CashDiscountAbsoluteBaseAmount` |  | |  | `skfbt` |  |  |
-| `InvoiceAbsltAmtInCoCodeCrcy` |  | |  | `rewrt` |  |  |
-| `InvoiceAbsltAmtInFrgnCurrency` |  | |  | `rewwr` |  |  |
-| `NetPaymentAbsoluteAmount` |  | |  | `nebtr` |  |  |
-| `NonDcblTaxAbsltAmtInCoCodeCrcy` |  | |  | `navhw` |  |  |
-| `NonDcblTaxAbsltAmtInTransCrcy` |  | |  | `navfw` |  |  |
-| `TaxAbsltAmountInCoCodeCrcy` |  | |  | `mwsts` |  |  |
-| `TaxAbsoluteAmount` |  | |  | `wmwst` |  |  |
-| `TaxAbsltAmtInAddlCurrency1` |  | |  | `mwst2` |  |  |
-| `TaxAbsltAmtInAddlCurrency2` |  | |  | `mwst3` |  |  |
-| `TaxAbsltBaseAmountInCoCodeCrcy` |  | |  | `hwbas` |  |  |
-| `TaxAbsltBaseAmountInTransCrcy` |  | |  | `fwbas` |  |  |
-| `OriglTxAbsltBaseAmountInCCCrcy` |  | |  | `txbhw` |  |  |
-| `OriginalTaxAbsoluteBaseAmount` |  | |  | `txbfw` |  |  |
-| `OriglTxAbsltBaseAmtInAddlCrcy1` |  | |  | `txbh2` |  |  |
-| `OriglTxAbsltBaseAmtInAddlCrcy2` |  | |  | `txbh3` |  |  |
-| `TaxBrkdwnAbsltAmt1InCoCodeCrcy` |  | |  | `dmbt1` |  |  |
-| `TaxBrkdwnAbsltAmt2InCoCodeCrcy` |  | |  | `dmbt2` |  |  |
-| `TaxBrkdwnAbsltAmt3InCoCodeCrcy` |  | |  | `dmbt3` |  |  |
-| `TaxBrkdwnAbsltAmt1InTransCrcy` |  | |  | `wrbt1` |  |  |
-| `TaxBrkdwnAbsltAmt2InTransCrcy` |  | |  | `wrbt2` |  |  |
-| `TaxBrkdwnAbsltAmt3InTransCrcy` |  | |  | `wrbt3` |  |  |
-| `WithholdingTaxAbsoluteAmount` |  | |  | `qbshb` |  |  |
-| `WithholdingTaxAbsoluteBaseAmt` |  | |  | `qsshb` |  |  |
-| `WhldgTaxExemptionAbsltAmount` |  | |  | `qsfbt` |  |  |
-| `ValnDiffAbsltAmtInCoCodeCrcy` |  | |  | `bdiff` |  |  |
-| `ValnDiffAbsltAmtInAddlCrcy1` |  | |  | `bdif2` |  |  |
-| `ValnDiffAbsltAmtInAddlCrcy2` |  | |  | `bdif3` |  |  |
-| `UnadjustedDebitCreditCode` |  | |  | `shkzg_unadjusted` |  |  |
-| `ReceivableFinancingStatus` |  | |  | `rbl_fincg_status` |  |  |
-| `NumberOfItems` |  | |  | `nbritm` |  |  |
-| `EarmarkedFunds` |  | |  | `kblnr` |  |  |
-| `EarmarkedFundsItem` |  | |  | `kblpos` |  |  |
-| `IN_GSTPartner` |  | |  | `gst_part` |  |  |
-| `IN_GSTPlaceOfSupply` |  | |  | `plc_sup` |  |  |
-| `IN_HSNOrSACCode` |  | |  | `hsn_sac` |  |  |
-| `IN_InvoiceReferenceNumber` |  | |  | `irn` |  |  |
-| `OriglTaxBaseAmountInCoCodeCrcy` |  | |  | `txbhw_shl` |  |  |
-| `OriginalTaxBaseAmtInAddlCrcy1` |  | |  | `txbh2_shl` |  |  |
-| `OriginalTaxBaseAmtInAddlCrcy2` |  | |  | `txbh3_shl` |  |  |
-| `DigitalPaymentType` |  | |  | `dp_payment_type` |  |  |
-| `PaymentByDigitalPaymentService` |  | |  | `dp_trans_id` |  |  |
-| `GLAccountAuthorizationGroup` |  | |  | `cast( '' as brgru)` |  |  |
-| `SupplierBasicAuthorizationGrp` |  | |  | `cast( '' as brgru)` |  |  |
-| `CustomerBasicAuthorizationGrp` |  | |  | `cast( '' as brgru)` |  |  |
-| `AcctgDocTypeAuthorizationGroup` |  | |  | `cast( '' as brgru)` |  |  |
-| `OrderType` |  | |  | `cast( '' as aufart)` |  |  |
-| `SalesOrderType` |  | |  | `cast( '' as auart)` |  |  |
-| `AssetClass` |  | |  | `cast( '' as anlkl)` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `AccountingDocument` | ✓ | |  | `belnr` | `CHAR(10)` | Journal Entry |
+| `FiscalYear` | ✓ | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocumentItem` | ✓ | |  | `buzei` | `NUMC(3)` | Journal Entry Posting View Item |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `AccountingDocumentItemType` |  | |  | `buzid` | `CHAR(1)` | Identification of the Line Item |
+| `ClearingDate` |  | |  | `augdt` | `DATS(8)` | Clearing Date |
+| `ClearingCreationDate` |  | |  | `augcp` | `DATS(8)` | Clearing Creation Date |
+| `ClearingJournalEntryFiscalYear` |  | |  | `auggj` | `NUMC(4)` | Fiscal Year of Clearing Journal Entry |
+| `ClearingDocFiscalYear` |  | |  | `cast( P_BSEG_COM.auggj as fis_auggj_no_conv_depre preserving type )` | `NUMC(4)` | Fiscal Year of Clearing Journal Entry (Deprecated) |
+| `ClearingJournalEntry` |  | |  | `augbl` | `CHAR(10)` | Clearing Journal Entry |
+| `ClearingAccountingDocument` |  | |  | `cast( P_BSEG_COM.augbl as fis_augbl_depre preserving type )` | `CHAR(10)` | Clearing Journal Entry (Deprecated) |
+| `PostingKey` |  | |  | `bschl` | `CHAR(2)` | Posting Key |
+| `FinancialAccountType` |  | |  | `koart` | `CHAR(1)` | Account Type |
+| `SpecialGLCode` |  | |  | `umskz` | `CHAR(1)` | Special G/L Indicator |
+| `SpecialGLTransactionType` |  | |  | `umsks` | `CHAR(1)` | Special G/L Transaction Type |
+| `TargetSpecialGLCode` |  | |  | `zumsk` | `CHAR(1)` | Target Special G/L Code |
+| `DebitCreditCode` |  | |  | `shkzg` | `CHAR(1)` | Debit/Credit Code |
+| `BusinessArea` |  | |  | `gsber` | `CHAR(4)` | Business Area |
+| `PartnerBusinessArea` |  | |  | `pargb` | `CHAR(4)` | Partner Business Area |
+| `TaxCode` |  | |  | `mwskz` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `TaxCountry` |  | |  | `tax_country` | `CHAR(3)` | Tax Reporting Country/Region |
+| `TaxRateValidityStartDate` |  | |  | `txdat_from` | `DATS(8)` | Tax Rate Validity Start Date |
+| `WithholdingTaxCode` |  | |  | `qsskz` | `CHAR(2)` | Withholding Tax Code |
+| `TaxType` |  | |  | `mwart` | `CHAR(1)` | Tax Type |
+| `TaxItemGroup` |  | |  | `txgrp` | `NUMC(3)` | Group Indicator for Tax Line Items |
+| `TransactionTypeDetermination` |  | |  | `ktosl` | `CHAR(3)` | Transaction Key |
+| `ValueDate` |  | |  | `valut` | `DATS(8)` | Value Date |
+| `AssignmentReference` |  | |  | `zuonr` | `CHAR(18)` | Assignment Reference |
+| `DocumentItemText` |  | |  | `sgtxt` | `CHAR(50)` | Item Text |
+| `InterestCalculationBlockReason` |  | |  | `cast( P_BSEG_COM.zinkz as fis_dzinkz preserving type )` | `CHAR(2)` | Interest Calculation Block Reason |
+| `PartnerCompany` |  | |  | `vbund` | `CHAR(6)` | Company ID of Trading Partner |
+| `FinancialTransactionType` |  | |  | `bewar` | `CHAR(3)` | Financial Transaction Type |
+| `CorporateGroupAccount` |  | |  | `altkt` | `CHAR(10)` | Corporate Group Account |
+| `PlanningLevel` |  | |  | `fdlev` | `CHAR(2)` | Planning Level |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `CostCenter` |  | |  | `kostl` | `CHAR(10)` | Cost Center |
+| `Project` |  | |  | `projn` | `CHAR(24)` | Project Definition |
+| `OrderID` |  | |  | `aufnr` | `CHAR(12)` | Order ID |
+| `BillingDocument` |  | |  | `vbeln` | `CHAR(10)` | Billing Document |
+| `SalesDocument` |  | |  | `vbel2` | `CHAR(10)` | Sales Document |
+| `SalesDocumentItem` |  | |  | `posn2` | `NUMC(6)` | Sales Document Item |
+| `ScheduleLine` |  | |  | `eten2` | `NUMC(4)` | Schedule Line |
+| `ServiceDocumentType` |  | |  | `service_doc_type` | `CHAR(4)` | Service Document Type |
+| `ServiceDocument` |  | |  | `service_doc_id` | `CHAR(10)` | Service Document ID |
+| `ServiceDocumentItem` |  | |  | `service_doc_item_id` | `NUMC(6)` | Service Document Item ID |
+| `MasterFixedAsset` |  | |  | `anln1` | `CHAR(12)` | Fixed Asset (Main Asset Number) |
+| `FixedAsset` |  | |  | `anln2` | `CHAR(4)` | Asset Subnumber |
+| `AssetTransactionType` |  | |  | `anbwa` | `CHAR(3)` | Asset Transaction Type |
+| `AssetValueDate` |  | |  | `bzdat` | `DATS(8)` | Asset Value Date |
+| `PersonnelNumber` |  | |  | `pernr` | `NUMC(8)` | Personnel Number |
+| `IsSalesRelated` |  | |  | `xumsw` | `CHAR(1)` | Is Sales Related |
+| `LineItemDisplayIsEnabled` |  | |  | `xkres` | `CHAR(1)` | Indicator: Can Line Items Be Displayed by Account? |
+| `IsOpenItemManaged` |  | |  | `xopvw` | `CHAR(1)` | Managed on an Open Item Basis |
+| `AddressAndBankIsSetManually` |  | |  | `cast( P_BSEG_COM.xcpdd as farp_xcpdd )` | `CHAR(1)` | Address and Bank Data is Set Manually |
+| `DownPaymentIsNetProcedure` |  | |  | `xanet` | `CHAR(1)` | Indicator: Down Payment in Net Procedure? |
+| `IsNotCashDiscountLiable` |  | |  | `xskrl` | `CHAR(1)` | Is Not Cash Discount Liable |
+| `SuplrInvcIsCapitalGoodsRelated` |  | |  | `xinve` | `CHAR(1)` | Supplier Invoice Is Capital Goods Related |
+| `IsAutomaticallyCreated` |  | |  | `xauto` | `CHAR(1)` | Is Automatically Created |
+| `IsUsedInPaymentTransaction` |  | |  | `xzahl` | `CHAR(1)` | Is Used In Payment Transaction |
+| `OperationalGLAccount` |  | |  | `saknr` | `CHAR(10)` | Operational General Ledger Account |
+| `GLAccount` |  | |  | `hkont` | `CHAR(10)` | G/L Account |
+| `Customer` |  | |  | `kunnr` | `CHAR(10)` | Customer Number |
+| `Supplier` |  | |  | `lifnr` | `CHAR(10)` | Supplier |
+| `BranchAccount` |  | |  | `filkd` | `CHAR(10)` | Branch Account |
+| `IsBalanceSheetAccount` |  | |  | `xbilk` | `CHAR(1)` | Is Balance Sheet Account |
+| `ProfitLossAccountType` |  | |  | `gvtyp` | `CHAR(2)` | Profit Loss Account Type |
+| `SpecialGLAccountAssignment` |  | |  | `hzuon` | `CHAR(18)` | Assignment Number for Special G/L Accounts |
+| `DueCalculationBaseDate` |  | |  | `zfbdt` | `DATS(8)` | Due Calculation Base Date |
+| `PaymentTerms` |  | |  | `zterm` | `CHAR(4)` | Terms of Payment Key |
+| `CashDiscount1Days` |  | |  | `zbd1t` | `DEC(3)` | Cash Discount Days 1 |
+| `CashDiscount2Days` |  | |  | `zbd2t` | `DEC(3)` | Cash Discount Days 2 |
+| `NetPaymentDays` |  | |  | `zbd3t` | `DEC(3)` | Net Payment Terms Period |
+| `CashDiscount1Percent` |  | |  | `zbd1p` | `DEC(5)` | Cash Discount Percentage 1 |
+| `CashDiscount2Percent` |  | |  | `zbd2p` | `DEC(5)` | Cash Discount Percentage 2 |
+| `PaymentMethod` |  | |  | `zlsch` | `CHAR(1)` | Payment Method |
+| `PaymentBlockingReason` |  | |  | `zlspr` | `CHAR(1)` | Payment Blocking Reason |
+| `FixedCashDiscount` |  | |  | `zbfix` | `CHAR(1)` | Fixed Cash Discount |
+| `HouseBank` |  | |  | `hbkid` | `CHAR(5)` | House Bank Key |
+| `BPBankAccountInternalID` |  | |  | `bvtyp` | `CHAR(4)` | Business Partner Bank Account Internal ID |
+| `TaxDistributionCode1` |  | |  | `mwsk1` | `CHAR(2)` | Tax Code 1 for Distribution |
+| `TaxDistributionCode2` |  | |  | `mwsk2` | `CHAR(2)` | Tax Code 2 for Distribution |
+| `TaxDistributionCode3` |  | |  | `mwsk3` | `CHAR(2)` | Tax Code 3 for Distribution |
+| `InvoiceReference` |  | |  | `rebzg` | `CHAR(10)` | Invoice Reference |
+| `InvoiceReferenceFiscalYear` |  | |  | `rebzj` | `NUMC(4)` | Invoice Reference Fiscal Year |
+| `InvoiceItemReference` |  | |  | `rebzz` | `NUMC(3)` | Invoice Item Reference |
+| `FollowOnDocumentType` |  | |  | `rebzt` | `CHAR(1)` | Follow-On Document Type |
+| `AcctgDocItmCustomsTariffNumber` |  | |  | `zollt` | `CHAR(8)` | Accounting Document Item Customs Tariff Number |
+| `AcctgDocItmCstmsClearanceDate` |  | |  | `zolld` | `DATS(8)` | Accounting Document Item Customs Clearance Date |
+| `StateCentralBankPaymentReason` |  | |  | `lzbkz` | `CHAR(3)` | State Central Bank Indicator |
+| `SupplyingCountry` |  | |  | `landl` | `CHAR(3)` | Supplying Country/Region |
+| `RecrrgSuplrInvcIsSrvcInvoice` |  | |  | `diekz` | `CHAR(1)` | Recurring Supplier Invoice Is Service Invoice |
+| `InvoiceList` |  | |  | `samnr` | `NUMC(8)` | Invoice List |
+| `BillOfExchangeUsageDocument` |  | |  | `disbn` | `CHAR(10)` | Bill of Exchange Usage Document |
+| `BillOfExchangeUsage` |  | |  | `wverw` | `CHAR(1)` | Bill of Exchange Usage Type |
+| `BillOfExchangePaymentRequest` |  | |  | `anfbn` | `CHAR(10)` | Document Number of the Bill of Exchange Payment Request |
+| `BOEPaymentRequestFiscalYear` |  | |  | `anfbj` | `NUMC(4)` | Fiscal Year of the Bill of Exchange Payment Request Document |
+| `BOEPaymentRequestCompanyCode` |  | |  | `anfbu` | `CHAR(4)` | Company Code of the BoE Payment Request Document |
+| `DunningKey` |  | |  | `mschl` | `CHAR(1)` | Dunning Key |
+| `DunningBlockingReason` |  | |  | `mansp` | `CHAR(1)` | Dunning Block Reason |
+| `LastDunningDate` |  | |  | `madat` | `DATS(8)` | Date of Last Dunning Notice |
+| `DunningLevel` |  | |  | `manst` | `NUMC(1)` | Dunning Level |
+| `DunningArea` |  | |  | `maber` | `CHAR(2)` | Dunning Area |
+| `PaytSlipWthRefSubscriber` |  | |  | `esrnr` | `CHAR(11)` | ISR Subscriber Number |
+| `PaytSlipWthRefReference` |  | |  | `esrre` | `CHAR(27)` | ISR Reference Number |
+| `PaytSlipWthRefCheckDigit` |  | |  | `esrpz` | `CHAR(2)` | ISR Check Digit |
+| `WithholdingTaxCertificate` |  | |  | `qsznr` | `CHAR(10)` | Withholding Tax Certificate |
+| `Material` |  | |  | `matnr` | `CHAR(40)` | Material Number |
+| `Product` |  | |  | `cast( P_BSEG_COM.matnr as productnumber )` | `CHAR(40)` | Product |
+| `Plant` |  | |  | `werks` | `CHAR(4)` | Plant |
+| `PurchasingDocument` |  | |  | `ebeln` | `CHAR(10)` | Purchasing Document |
+| `PurchasingDocumentItem` |  | |  | `ebelp` | `NUMC(5)` | Purchasing Document Item |
+| `AccountAssignmentNumber` |  | |  | `zekkn` | `NUMC(2)` | Sequential Number of Account Assignment |
+| `IsCompletelyDelivered` |  | |  | `elikz` | `CHAR(1)` | Is completely delivered |
+| `MaterialPriceControl` |  | |  | `vprsv` | `CHAR(1)` | Material Price Control Indicator |
+| `ValuationArea` |  | |  | `bwkey` | `CHAR(4)` | Valuation Area |
+| `InventoryValuationType` |  | |  | `bwtar` | `CHAR(10)` | Valuation Type |
+| `VATRegistration` |  | |  | `stceg` | `CHAR(20)` | VAT Registration |
+| `DelivOfGoodsDestCountry` |  | |  | `egbld` | `CHAR(3)` | Country/Region of Destination for Delivery of Goods |
+| `DelivOfGoodsOriginCountry` |  | |  | `eglld` | `CHAR(3)` | Delivery Of Goods Origin Country/Region |
+| `PaymentDifferenceReason` |  | |  | `rstgr` | `CHAR(3)` | Payment Difference Reason |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | Profit Center |
+| `JointVenture` |  | |  | `vname` | `CHAR(6)` | Joint Venture |
+| `JointVentureCostRecoveryCode` |  | |  | `recid` | `CHAR(2)` | Recovery Indicator |
+| `JointVentureEquityGroup` |  | |  | `egrup` | `CHAR(3)` | Joint Venture Equity Group |
+| `JointVenturePartner` |  | |  | `cast( P_BSEG_COM.vptnr as jv_part_cds preserving type )` | `CHAR(10)` | Joint Venture Partner |
+| `TreasuryContractType` |  | |  | `vertt` | `CHAR(1)` | Treasury Contract Type |
+| `AssetContract` |  | |  | `vertn` | `CHAR(13)` | Asset Contract |
+| `CashFlowType` |  | |  | `vbewa` | `CHAR(4)` | Flow Type |
+| `TaxJurisdiction` |  | |  | `txjcd` | `CHAR(15)` | Tax Jurisdiction |
+| `REInternalFinNumber` |  | |  | `cast( P_BSEG_COM.imkey as recaimkeyfi preserving type )` | `CHAR(8)` | Internal Key of Real Estate Object (FI) |
+| `RealEstateObject` |  | |  | `imkey` | `CHAR(8)` | Internal Key for Real Estate Object |
+| `SettlementReferenceDate` |  | |  | `dabrz` | `DATS(8)` | Reference Date for Settlement |
+| `CommitmentItem` |  | |  | `fipos` | `CHAR(14)` | Commitment Item |
+| `CommitmentItemShortID` |  | |  | `cast( P_BSEG_COM.fipos as fis_fipos_shortid preserving type )` | `CHAR(14)` | Commitment Item ShortID |
+| `CostObject` |  | |  | `kstrg` | `CHAR(12)` | Cost Object |
+| `ProjectNetwork` |  | |  | `nplnr` | `CHAR(12)` | Network Number for Account Assignment |
+| `OrderInternalBillOfOperations` |  | |  | `aufpl` | `NUMC(10)` | Order Internal Bill of Operations ID |
+| `OrderIntBillOfOperationsItem` |  | |  | `aplzl` | `NUMC(8)` | Order Internal Bill of Operations Item |
+| `WBSElementInternalID` |  | |  | `cast( P_BSEG_COM.projk as fis_wbsint_no_conv preserving type )` | `NUMC(8)` | WBS Element Internal ID |
+| `ProfitabilitySegment` |  | |  | `cast( case when P_BSEG_COM.paobjnr > '9999999999' then '9999999999' else lpad( P_BSEG_COM.paobjnr, 10, '0' ) end as rkeobjnr_numc )` | `NUMC(10)` | Deprecated: Profitability Segment |
+| `ProfitabilitySegment_2` |  | |  | `cast( P_BSEG_COM.paobjnr as rkeobjnr_char )` | `CHAR(10)` | Profitability Segment |
+| `JointVentureBillingType` |  | |  | `cast( P_BSEG_COM.btype as jv_bilind_cds preserving type )` | `CHAR(2)` | Joint Venture Billing Type |
+| `JointVentureEquityType` |  | |  | `etype` | `CHAR(3)` | Joint Venture Equity Type |
+| `IsEUTriangularDeal` |  | |  | `xegdr` | `CHAR(1)` | Is EU Triangular Deal |
+| `CostOriginGroup` |  | |  | `hrkft` | `CHAR(4)` | Origin Group as Subdivision of Cost Element |
+| `CompanyCodeCurrencyDetnMethod` |  | |  | `hwmet` | `CHAR(1)` | Company Code Currency Determination Method |
+| `ClearingIsReversed` |  | |  | `xragl` | `CHAR(1)` | Clearing Is Reversed |
+| `PaymentMethodSupplement` |  | |  | `uzawe` | `CHAR(2)` | Payment Method Supplement |
+| `AlternativeGLAccount` |  | |  | `lokkt` | `CHAR(10)` | Alternative G/L Account Number In Company Code |
+| `FundsCenter` |  | |  | `fistl` | `CHAR(16)` | Funds Management Center |
+| `Fund` |  | |  | `geber` | `CHAR(10)` | Fund |
+| `TaxCompanyCode` |  | |  | `stbuk` | `CHAR(4)` | Tax Company Code |
+| `PartnerProfitCenter` |  | |  | `pprct` | `CHAR(10)` | Partner Profit Center |
+| `Reference1IDByBusinessPartner` |  | |  | `xref1` | `CHAR(12)` | ID of Reference 1 by Business Partner |
+| `Reference2IDByBusinessPartner` |  | |  | `xref2` | `CHAR(12)` | ID of Reference 2 by Business Partner |
+| `EarmarkedFundsDocument` |  | |  | `kblnr` | `CHAR(10)` | Document Number for Earmarked Funds |
+| `EarmarkedFundsDocumentItem` |  | |  | `kblpos` | `NUMC(3)` | Earmarked Funds: Document Item |
+| `IsNegativePosting` |  | |  | `xnegp` | `CHAR(1)` | Is Negative Posting |
+| `PaymentCardItem` |  | |  | `rfzei` | `NUMC(3)` | Payment Card Item |
+| `PaymentCardPaymentSettlement` |  | |  | `ccbtc` | `CHAR(10)` | Payment Card Payment Settlement |
+| `CreditControlArea` |  | |  | `kkber` | `CHAR(4)` | Credit Control Area |
+| `AlternativePayeePayer` |  | |  | `empfb` | `CHAR(10)` | Alternative Payee/Payer |
+| `Reference3IDByBusinessPartner` |  | |  | `xref3` | `CHAR(20)` | ID of Reference 3 by Business Partner |
+| `DataExchangeInstruction1` |  | |  | `dtws1` | `NUMC(2)` | Data Exchange Instruction 1 |
+| `DataExchangeInstruction2` |  | |  | `dtws2` | `NUMC(2)` | Data Exchange Instruction 2 |
+| `DataExchangeInstruction3` |  | |  | `dtws3` | `NUMC(2)` | Data Exchange Instruction 3 |
+| `DataExchangeInstruction4` |  | |  | `dtws4` | `NUMC(2)` | Data Exchange Instruction 4 |
+| `BPActivityCodeGrossIncomeTax` |  | |  | `gricd` | `CHAR(2)` | Business Partner Activity Code Gross Income Tax |
+| `Region` |  | |  | `grirg` | `CHAR(3)` | Region (State, Province, County) |
+| `BPEmploymentTaxDistrType` |  | |  | `gityp` | `CHAR(2)` | Business Partner Employment Tax Distribution Type |
+| `HasPaymentOrder` |  | |  | `xpypr` | `CHAR(1)` | Indicator: Payment Order Exists for this Item |
+| `PaymentReference` |  | |  | `kidno` | `CHAR(30)` | Payment Reference |
+| `TaxDeterminationDate` |  | |  | `txdat` | `DATS(8)` | Date for Determination of Tax Rates |
+| `ClearingItem` |  | |  | `agzei` | `DEC(5)` | Clearing Item |
+| `BusinessPlace` |  | |  | `bupla` | `CHAR(4)` | Business Place |
+| `TaxSection` |  | |  | `secco` | `CHAR(4)` | Tax Section |
+| `CostCtrActivityType` |  | |  | `lstar` | `CHAR(6)` | Activity Type |
+| `AccountsReceivableIsPledged` |  | |  | `cession_kz` | `CHAR(2)` | Accounts Receivable Is Pledged |
+| `AcctsReceivablePledgingCode` |  | |  | `cast( P_BSEG_COM.cession_kz as fis_cession_kz_code preserving type )` | `CHAR(2)` | Accounts Receivable Pledging Code |
+| `BusinessProcess` |  | |  | `prznr` | `CHAR(12)` | Business Process |
+| `GrantID` |  | |  | `grant_nbr` | `CHAR(20)` | Grant |
+| `FunctionalArea` |  | |  | `fkber_long` | `CHAR(16)` | Functional Area |
+| `CustomerIsInExecution` |  | |  | `gmvkz` | `CHAR(1)` | Customer Is In Execution |
+| `FundedProgram` |  | |  | `measure` | `CHAR(24)` | Funded Program |
+| `InvcItmIsExcldFrmPromptPaytAct` |  | |  | `ppa_ex_ind` | `CHAR(1)` | Invoice Item Is Excluded From Prompt Payment Act |
+| `LedgerGLLineItem` |  | |  | `docln` | `CHAR(6)` | General Ledger Journal Entry Line Item |
+| `Segment` |  | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `PartnerSegment` |  | |  | `psegment` | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `PartnerFunctionalArea` |  | |  | `pfkber` | `CHAR(16)` | Partner Functional Area |
+| `HouseBankAccount` |  | |  | `hktid` | `CHAR(5)` | House Bank Account |
+| `CostElement` |  | |  | `kstar` | `CHAR(10)` | Cost Element |
+| `ClearingIsLedgerGroupSpecific` |  | |  | `xlgclr` | `CHAR(1)` | Clearing Is Ledger Group Specific |
+| `TaxItemAcctgDocItemRef` |  | |  | `taxps` | `NUMC(6)` | Tax document item number |
+| `PaymentServiceProvider` |  | |  | `pays_prov` | `CHAR(4)` | Payment Service Provider |
+| `PaymentRefByPaytSrvcProvider` |  | |  | `pays_tran` | `CHAR(35)` | Payment Reference by Payment Service Provider |
+| `SEPAMandate` |  | |  | `mndid` | `CHAR(35)` | Unique Reference to Mandate for each Payee |
+| `ReferenceDocumentType` |  | |  | `awtyp` | `CHAR(5)` | Reference Document Type |
+| `OriginalReferenceDocument` |  | |  | `awkey` | `CHAR(20)` | Original Reference Document |
+| `ReferenceDocumentLogicalSystem` |  | |  | `awsys` | `CHAR(10)` | Logical System of Reference Document |
+| `AccountingDocumentItemRef` |  | |  | `posnr` | `NUMC(10)` | Journal Entry Line Item Reference |
+| `FiscalPeriod` |  | |  | `h_monat` | `NUMC(3)` | Fiscal Period |
+| `AccountingDocumentCategory` |  | |  | `h_bstat` | `CHAR(1)` | Journal Entry Category |
+| `PostingDate` |  | |  | `h_budat` | `DATS(8)` | Posting Date |
+| `DocumentDate` |  | |  | `h_bldat` | `DATS(8)` | Journal Entry Date |
+| `AccountingDocumentType` |  | |  | `h_blart` | `CHAR(2)` | Journal Entry Type |
+| `NetDueDate` |  | |  | `netdt` | `DATS(8)` | Due Date for Net Payment |
+| `CashDiscount1DueDate` |  | |  | `sk1dt` | `DATS(8)` | Due Date for Cash Discount 1 |
+| `CashDiscount2DueDate` |  | |  | `sk2dt` | `DATS(8)` | Cash Discount 2 Due Date |
+| `OffsettingAccount` |  | |  | `gkont` | `CHAR(10)` | Offsetting Account |
+| `OffsettingAccountType` |  | |  | `gkart` | `CHAR(1)` | Offsetting Account Type |
+| `OffsettingChartOfAccounts` |  | |  | `gktopl` | `CHAR(4)` | Offsetting Chart of Accounts |
+| `PartnerFund` |  | |  | `pgeber` | `CHAR(10)` | Partner Fund |
+| `PartnerGrant` |  | |  | `pgrant_nbr` | `CHAR(20)` | Partner Grant |
+| `BudgetPeriod` |  | |  | `budget_pd` | `CHAR(10)` | Budget Period |
+| `PartnerBudgetPeriod` |  | |  | `pbudget_pd` | `CHAR(10)` | FM: Partner Budget Period |
+| `BranchCode` |  | |  | `j_1tpbupl` | `CHAR(5)` | Branch Code |
+| `BillingPeriodOfPerfStartDate` |  | |  | `perop_beg` | `DATS(8)` | Billing Period of Performance Start Date |
+| `BillingPeriodOfPerfEndDate` |  | |  | `perop_end` | `DATS(8)` | Billing Period of Performance End Date |
+| `JointVentureProductionDate` |  | |  | `cast( P_BSEG_COM.prodper as jv_prodper_cds preserving type )` | `DATS(8)` | Joint Venture Production Date |
+| `OplAcctgDocItmCntrySpcfcRef1` |  | |  | `glo_ref1` | `CHAR(50)` | Country/Region Specific Reference 1 on line item |
+| `PaymentReason` |  | |  | `payt_rsn` | `CHAR(4)` | Payment Reason |
+| `CashLedgerCompanyCode` |  | |  | `re_bukrs` | `CHAR(4)` | Cash Origin Company Code |
+| `CashLedgerAccount` |  | |  | `re_account` | `CHAR(10)` | Cash Origin Account |
+| `PubSecBudgetAccountCoCode` |  | |  | `bdgt_account_cocode` | `CHAR(4)` | Budget Account Company Code |
+| `PubSecBudgetAccount` |  | |  | `bdgt_account` | `CHAR(10)` | Budget Account |
+| `FinancialServicesProductGroup` |  | |  | `FS_PRODUCT_GROUP` | `CHAR(10)` | Financial Services Product Group |
+| `FinancialServicesBranch` |  | |  | `BRANCH_ID` | `CHAR(10)` | Financial Services Branch |
+| `FinancialDataSource` |  | |  | `DATASOURCE_ID` | `CHAR(10)` | Financial Data Source |
+| `CustomerGroup` |  | |  | `kdgrp` | `CHAR(2)` | Customer Group |
+| `CustomerSupplierCountry` |  | |  | `land1` | `CHAR(3)` | Customer or Supplier Country/Region |
+| `CustomerSupplierIndustry` |  | |  | `brsch` | `CHAR(4)` | Customer Supplier Industry |
+| `CompanyCodeCurrency` |  | |  | `h_hwaer` | `CUKY(5)` | Company Code Currency |
+| `AmountInCompanyCodeCurrency` |  | |  | `dmbtr_shl` | `CURR(23)` | Amount in Company Code Currency |
+| `FunctionalCurrency` |  | |  | `rfccur` | `CUKY(5)` | Functional Currency |
+| `AmountInFunctionalCurrency` |  | |  | `fcsl_shl` | `CURR(23)` | Amount in Functional Currency |
+| `TaxAmountInCoCodeCrcy` |  | |  | `mwsts_shl` | `CURR(23)` | Signed Tax Amount in Company Code Currency |
+| `TaxBaseAmountInCoCodeCrcy` |  | |  | `hwbas_shl` | `CURR(23)` | Tax Base Amount in Company Code Currency |
+| `ValuationDiffAmtInCoCodeCrcy` |  | |  | `bdiff_shl` | `CURR(23)` | Valuation Difference Amount In Company Code Currency |
+| `CashDiscountAmtInCoCodeCrcy` |  | |  | `sknto_shl` | `CURR(23)` | Cash Discount Amount in Company Code Currency |
+| `TaxBrkdwnAmount1InCoCodeCrcy` |  | |  | `dmbt1_shl` | `CURR(23)` | Tax Breakdown Amount in Company Code Currency (1) |
+| `TaxBrkdwnAmount2InCoCodeCrcy` |  | |  | `dmbt2_shl` | `CURR(23)` | Tax Breakdown Amount in Company Code Currency (2) |
+| `TaxBrkdwnAmount3InCoCodeCrcy` |  | |  | `dmbt3_shl` | `CURR(23)` | Tax Breakdown Amount in Company Code Currency (3) |
+| `NonDcblTaxAmountInCoCodeCrcy` |  | |  | `navhw_shl` | `CURR(23)` | Non Deductible Tax Amount In Company Code Currency |
+| `InvoiceAmtInCoCodeCrcy` |  | |  | `rewrt_shl` | `CURR(23)` | Invoice Amount in Company Code Currency |
+| `TransactionCurrency` |  | |  | `h_waers` | `CUKY(5)` | Transaction Currency |
+| `AmountInTransactionCurrency` |  | |  | `wrbtr_shl` | `CURR(23)` | Amount in Transaction Currency |
+| `OriginalTaxBaseAmount` |  | |  | `txbfw_shl` | `CURR(23)` | Original Tax Base Amount in Transaction Currency |
+| `TaxAmount` |  | |  | `wmwst_shl` | `CURR(23)` | Tax Amount in Transaction Currency |
+| `TaxBaseAmountInTransCrcy` |  | |  | `fwbas_shl` | `CURR(23)` | Tax Base Amount in Transaction Currency |
+| `WithholdingTaxBaseAmount` |  | |  | `qsshb_shl` | `CURR(23)` | Withholding Tax Base Amount |
+| `PlannedAmtInTransactionCrcy` |  | |  | `fdwbt_shl` | `CURR(23)` | Planned Amount in Transaction Currency |
+| `CashDiscountBaseAmount` |  | |  | `skfbt_shl` | `CURR(23)` | Cash Discount Base Amount |
+| `CashDiscountAmount` |  | |  | `wskto_shl` | `CURR(23)` | Cash Discount Amount |
+| `NetPaymentAmount` |  | |  | `nebtr_shl` | `CURR(23)` | Net Payment Amount |
+| `TaxBrkdwnAmount1InTransCrcy` |  | |  | `wrbt1_shl` | `CURR(23)` | Tax Breakdown Amount in Transaction Currency (1) |
+| `TaxBrkdwnAmount2InTransCrcy` |  | |  | `wrbt2_shl` | `CURR(23)` | Tax Breakdown Amount in Transaction Currency (2) |
+| `TaxBrkdwnAmount3InTransCrcy` |  | |  | `wrbt3_shl` | `CURR(23)` | Tax Breakdown Amount in Transaction Currency (3) |
+| `WithholdingTaxAmount` |  | |  | `qbshb_shl` | `CURR(23)` | Withholding Tax Amount |
+| `WithholdingTaxExemptionAmt` |  | |  | `qsfbt_shl` | `CURR(23)` | Withholding Tax-Exemption Amount |
+| `NonDcblTaxAmountInTransCrcy` |  | |  | `navfw_shl` | `CURR(23)` | Non Deductible Tax Amount In Transaction Currency |
+| `InvoiceAmountInFrgnCurrency` |  | |  | `rewwr_shl` | `CURR(23)` | Invoice Amount in Foreign Currency |
+| `BalanceTransactionCurrency` |  | |  | `pswsl` | `CUKY(5)` | Balance Transaction Currency |
+| `AmountInBalanceTransacCrcy` |  | |  | `pswbt_shl` | `CURR(23)` | Amount in Balance Transaction Currency |
+| `AdditionalCurrency1` |  | |  | `h_hwae2` | `CUKY(5)` | Additional Currency 1 |
+| `ValuationDiffAmtInAddlCrcy1` |  | |  | `bdif2_shl` | `CURR(23)` | Valuation Difference Amount in Additional Currency 1 |
+| `AmountInAdditionalCurrency1` |  | |  | `dmbe2_shl` | `CURR(23)` | Amount in Additional Currency 1 |
+| `TaxAmountInAdditionalCurrency1` |  | |  | `mwst2_shl` | `CURR(23)` | Tax Amount in Additional Currency1 |
+| `AdditionalCurrency2` |  | |  | `h_hwae3` | `CUKY(5)` | Additional Currency 2 |
+| `AmountInAdditionalCurrency2` |  | |  | `dmbe3_shl` | `CURR(23)` | Amount in Additional Currency 2 |
+| `TaxAmountInAdditionalCurrency2` |  | |  | `mwst3_shl` | `CURR(23)` | Tax Amount in Additional Currency2 |
+| `ValuationDiffAmtInAddlCrcy2` |  | |  | `bdif3_shl` | `CURR(23)` | Valuation Difference Amount in Additional Currency 2 |
+| `PaymentCurrency` |  | |  | `pycur` | `CUKY(5)` | Currency for Automatic Payment |
+| `AmountInPaymentCurrency` |  | |  | `pyamt_shl` | `CURR(23)` | Amount in Payment Currency |
+| `CreditControlAreaCurrency` |  | |  | `t014_waers` | `CUKY(5)` | Credit Control Area Currency |
+| `HedgedAmount` |  | |  | `absbt_shl` | `CURR(23)` | Credit Management: Hedged Amount |
+| `BaseUnit` |  | |  | `meins` | `UNIT(3)` | Base Unit of Measure |
+| `Quantity` |  | |  | `menge` | `QUAN(23)` | Quantity |
+| `GoodsMovementEntryUnit` |  | |  | `erfme` | `UNIT(3)` | Unit of entry |
+| `QuantityInEntryUnit` |  | |  | `erfmg` | `QUAN(23)` | Quantity in Entry Unit |
+| `PurchasingDocumentPriceUnit` |  | |  | `bprme` | `UNIT(3)` | Purchasing Document Price Unit |
+| `PurchaseOrderQty` |  | |  | `bpmng` | `QUAN(23)` | Purchase Order Quantity |
+| `MaterialPriceUnitQty` |  | |  | `peinh` | `DEC(5)` | Material Price Unit Quantity |
+| `AbsoluteAmountInCoCodeCrcy` |  | |  | `dmbtr` | `CURR(23)` | Absolute Amount in Company Code Currency |
+| `AbsoluteAmountInTransacCrcy` |  | |  | `wrbtr` | `CURR(23)` | Absolute Amount in Transaction Currency |
+| `AbsltAmtInAdditionalCurrency1` |  | |  | `dmbe2` | `CURR(23)` | Absolute Amount in Additional Currency 1 |
+| `AbsltAmtInAdditionalCurrency2` |  | |  | `dmbe3` | `CURR(23)` | Absolute Amount in Additional Currency 2 |
+| `AbsltAmtInBalanceTransacCrcy` |  | |  | `pswbt` | `CURR(23)` | Absolute Amount in Balance Transaction Currency |
+| `AbsltAmtInFunctionalCurrency` |  | |  | `fcsl` | `CURR(23)` | Absolute Amount in Functional Currency |
+| `AbsltAmountInPaymentCurrency` |  | |  | `pyamt` | `CURR(23)` | Absolute Amount in Payment Currency |
+| `HedgedAbsoluteAmount` |  | |  | `absbt` | `CURR(23)` | Hedged Absolute Amount |
+| `PlannedAbsltAmtInTransCrcy` |  | |  | `fdwbt` | `CURR(23)` | Planned Absolute Amount in Transaction Currency |
+| `CashDiscAbsltAmtInCoCodeCrcy` |  | |  | `sknto` | `CURR(23)` | Absolute Amount of Cash Discount in Company Code Currency |
+| `CashDiscountAbsoluteAmount` |  | |  | `wskto` | `CURR(23)` | Absolute Amount of Cash Discount |
+| `CashDiscountAbsoluteBaseAmount` |  | |  | `skfbt` | `CURR(23)` | Absolute Base Amount of Cash Discount |
+| `InvoiceAbsltAmtInCoCodeCrcy` |  | |  | `rewrt` | `CURR(23)` | Absolute Amount of Invoice in Company Code Currency |
+| `InvoiceAbsltAmtInFrgnCurrency` |  | |  | `rewwr` | `CURR(23)` | Absolute Amount of Invoice in Foreign Currency |
+| `NetPaymentAbsoluteAmount` |  | |  | `nebtr` | `CURR(23)` | Absolute Amount of Net Payment |
+| `NonDcblTaxAbsltAmtInCoCodeCrcy` |  | |  | `navhw` | `CURR(23)` | Absolute Amount of Non-Deductible Tax in Company Code Crcy |
+| `NonDcblTaxAbsltAmtInTransCrcy` |  | |  | `navfw` | `CURR(23)` | Absolute Amount of Non-Deductible Tax in Transaction Crcy |
+| `TaxAbsltAmountInCoCodeCrcy` |  | |  | `mwsts` | `CURR(23)` | Absolute Amount of Tax in Company Code Currency |
+| `TaxAbsoluteAmount` |  | |  | `wmwst` | `CURR(23)` | Absolute Amount of Tax in Transaction Currency |
+| `TaxAbsltAmtInAddlCurrency1` |  | |  | `mwst2` | `CURR(23)` | Absolute Amount of Tax in Additional Currency 1 |
+| `TaxAbsltAmtInAddlCurrency2` |  | |  | `mwst3` | `CURR(23)` | Absolute Amount of Tax in Additional Currency 2 |
+| `TaxAbsltBaseAmountInCoCodeCrcy` |  | |  | `hwbas` | `CURR(23)` | Absolute Base Amount of Tax in Company Code Currency |
+| `TaxAbsltBaseAmountInTransCrcy` |  | |  | `fwbas` | `CURR(23)` | Absolute Base Amount of Tax in Transaction Currency |
+| `OriglTxAbsltBaseAmountInCCCrcy` |  | |  | `txbhw` | `CURR(23)` | Absolute Base Amount of Original Tax in CoCode Currency |
+| `OriginalTaxAbsoluteBaseAmount` |  | |  | `txbfw` | `CURR(23)` | Absolute Base Amount of Original Tax |
+| `OriglTxAbsltBaseAmtInAddlCrcy1` |  | |  | `txbh2` | `CURR(23)` | Absolute Base Amount of Original Tax in Additional Crcy 1 |
+| `OriglTxAbsltBaseAmtInAddlCrcy2` |  | |  | `txbh3` | `CURR(23)` | Absolute Base Amount of Original Tax in Additional Crcy 2 |
+| `TaxBrkdwnAbsltAmt1InCoCodeCrcy` |  | |  | `dmbt1` | `CURR(23)` | Absolute Amount of Tax Brkdown in Company Code Currency (1) |
+| `TaxBrkdwnAbsltAmt2InCoCodeCrcy` |  | |  | `dmbt2` | `CURR(23)` | Absolute Amount of Tax Brkdown in Company Code Currency (2) |
+| `TaxBrkdwnAbsltAmt3InCoCodeCrcy` |  | |  | `dmbt3` | `CURR(23)` | Absolute Amount of Tax Brkdown in Company Code Currency (3) |
+| `TaxBrkdwnAbsltAmt1InTransCrcy` |  | |  | `wrbt1` | `CURR(23)` | Absolute Amount of Tax Breakdown in Transaction Currency (1) |
+| `TaxBrkdwnAbsltAmt2InTransCrcy` |  | |  | `wrbt2` | `CURR(23)` | Absolute Amount of Tax Breakdown in Transaction Currency (2) |
+| `TaxBrkdwnAbsltAmt3InTransCrcy` |  | |  | `wrbt3` | `CURR(23)` | Absolute Amount of Tax Breakdown in Transaction Currency (3) |
+| `WithholdingTaxAbsoluteAmount` |  | |  | `qbshb` | `CURR(23)` | Absolute Amount of Withholding Tax |
+| `WithholdingTaxAbsoluteBaseAmt` |  | |  | `qsshb` | `CURR(23)` | Absolute Base Amount of Withholding Tax |
+| `WhldgTaxExemptionAbsltAmount` |  | |  | `qsfbt` | `CURR(23)` | Absolute Amount of Withholding Tax Exemption |
+| `ValnDiffAbsltAmtInCoCodeCrcy` |  | |  | `bdiff` | `CURR(23)` | Absolute Amount of Valuation Difference in CoCode Crcy |
+| `ValnDiffAbsltAmtInAddlCrcy1` |  | |  | `bdif2` | `CURR(23)` | Absolute Amount of Valuation Difference in Additional Crcy 1 |
+| `ValnDiffAbsltAmtInAddlCrcy2` |  | |  | `bdif3` | `CURR(23)` | Absolute Amount of Valuation Difference in Additional Crcy 2 |
+| `UnadjustedDebitCreditCode` |  | |  | `shkzg_unadjusted` | `CHAR(1)` | Unadjusted Debit/Credit Code |
+| `ReceivableFinancingStatus` |  | |  | `rbl_fincg_status` | `CHAR(1)` | Financing Status of Receivable Item |
+| `NumberOfItems` |  | |  | `nbritm` | `DEC(12)` | Number of Items |
+| `EarmarkedFunds` |  | |  | `kblnr` | `CHAR(10)` | Document Number for Earmarked Funds |
+| `EarmarkedFundsItem` |  | |  | `kblpos` | `NUMC(3)` | Earmarked Funds: Document Item |
+| `IN_GSTPartner` |  | |  | `gst_part` | `CHAR(10)` | GST Partner |
+| `IN_GSTPlaceOfSupply` |  | |  | `plc_sup` | `CHAR(3)` | Place of Supply |
+| `IN_HSNOrSACCode` |  | |  | `hsn_sac` | `CHAR(16)` | HSN or SAC Code |
+| `IN_InvoiceReferenceNumber` |  | |  | `irn` | `CHAR(64)` | Invoice Reference Number Identifier for UI |
+| `OriglTaxBaseAmountInCoCodeCrcy` |  | |  | `txbhw_shl` | `CURR(23)` | Base Amount of Original Tax in Company Code Currency |
+| `OriginalTaxBaseAmtInAddlCrcy1` |  | |  | `txbh2_shl` | `CURR(23)` | Base Amount of Original Tax in Additional Currency 1 |
+| `OriginalTaxBaseAmtInAddlCrcy2` |  | |  | `txbh3_shl` | `CURR(23)` | Base Amount of Original Tax in Additional Currency 2 |
+| `DigitalPaymentType` |  | |  | `dp_payment_type` | `CHAR(2)` | Digital Payment Type |
+| `PaymentByDigitalPaymentService` |  | |  | `dp_trans_id` | `CHAR(44)` | Payment By Digital Payment Service |
+| `GLAccountAuthorizationGroup` |  | |  | `cast( '' as brgru)` | `CHAR(4)` | Authorization Group |
+| `SupplierBasicAuthorizationGrp` |  | |  | `cast( '' as brgru)` | `CHAR(4)` | Authorization Group |
+| `CustomerBasicAuthorizationGrp` |  | |  | `cast( '' as brgru)` | `CHAR(4)` | Authorization Group |
+| `AcctgDocTypeAuthorizationGroup` |  | |  | `cast( '' as brgru)` | `CHAR(4)` | Authorization Group |
+| `OrderType` |  | |  | `cast( '' as aufart)` | `CHAR(4)` | Order Type |
+| `SalesOrderType` |  | |  | `cast( '' as auart)` | `CHAR(4)` | Sales Document Type |
+| `AssetClass` |  | |  | `cast( '' as anlkl)` | `CHAR(8)` | Asset Class |
 | `_JournalEntry` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_FiscalYear` | | ✓ | | | | |
