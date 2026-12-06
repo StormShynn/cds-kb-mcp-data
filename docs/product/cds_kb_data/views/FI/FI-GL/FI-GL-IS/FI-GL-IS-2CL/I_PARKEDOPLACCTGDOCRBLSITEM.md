@@ -40,112 +40,112 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SourceCompanyCode` | ✓ | |  | `ausbk` |  |  |
-| `SourceAccountingDocument` | ✓ | |  | `cast( belnr as fis_belnr preserving type )` |  |  |
-| `SourceFiscalYear` | ✓ | |  | `cast( gjahr as fis_gjahr_no_conv preserving type )` |  |  |
-| `ParkedAcctgDocRblsItem` | ✓ | |  | `cast( bzkey as fis_parked_ar_item preserving type )` |  |  |
-| `SourceAccountingDocumentItem` |  | |  | `cast( buzei as fis_buzei preserving type )` |  |  |
-| `FinancialAccountType` |  | |  | `cast( 'D' as farp_koart preserving type )` |  |  |
-| `CompanyCode` |  | |  | `cast( bukrs as fis_bukrs preserving type )` |  |  |
-| `Customer` |  | |  | `cast( kunnr as fis_kunnr preserving type )` |  |  |
-| `PostingKey` |  | |  | `cast( bschl as farp_bschl preserving type )` |  |  |
-| `SpecialGLCode` |  | |  | `cast( umskz as fac_umskz preserving type )` |  |  |
-| `SpecialGLTransactionType` |  | |  | `cast( umsks as farp_umsks preserving type )` |  |  |
-| `DebitCreditCode` |  | |  | `cast( case xnegp when 'X' then case shkzg when 'S' then 'H' when 'H' then 'S' end else shkzg end as fis_shkzg preserving type )` |  |  |
-| `BusinessArea` |  | |  | `cast( gsber as fis_rbusa preserving type )` |  |  |
-| `PartnerBusinessArea` |  | |  | `cast( vbsegd.pargb as fis_pargb preserving type )` |  |  |
-| `TaxCode` |  | |  | `cast( mwskz as farp_mwskz preserving type )` |  |  |
-| `TaxCountry` |  | |  | `tax_country` |  |  |
-| `TaxType` |  | |  | `mwart` |  |  |
-| `ValueDate` |  | |  | `valut` |  |  |
-| `AssignmentReference` |  | |  | `cast( zuonr as fis_zuonr preserving type )` |  |  |
-| `DocumentItemText` |  | |  | `cast( sgtxt as farp_sgtxt )` |  |  |
-| `FinancialTransactionType` |  | |  | `cast( bewar as fis_rmvct preserving type )` |  |  |
-| `AssetTransactionType` |  | |  | `cast( anbwa as fac_anbwa preserving type )` |  |  |
-| `IsSalesRelated` |  | |  | `cast( xumsw as farp_xumsw)` |  |  |
-| `ChartOfAccounts` |  | | `_CompanyCode` | `ChartOfAccounts` |  |  |
-| `GLAccount` |  | |  | `cast( hkont as fis_racct preserving type )` |  |  |
-| `BranchAccount` |  | |  | `cast( filkd as farp_filkd preserving type )` |  |  |
-| `SpecialGLAccountAssignment` |  | |  | `hzuon` |  |  |
-| `DueCalculationBaseDate` |  | |  | `zfbdt` |  |  |
-| `PaymentTerms` |  | |  | `cast( zterm as farp_dzterm preserving type )` |  |  |
-| `CashDiscount1Days` |  | |  | `cast( zbd1t as farp_dzbd1t preserving type )` |  |  |
-| `CashDiscount2Days` |  | |  | `cast( zbd2t as farp_dzbd2t preserving type )` |  |  |
-| `NetPaymentDays` |  | |  | `cast( zbd3t as farp_dzbd3t preserving type )` |  |  |
-| `CashDiscount1Percent` |  | |  | `cast( zbd1p as dzbd1p_farp preserving type )` |  |  |
-| `CashDiscount2Percent` |  | |  | `cast( zbd2p as dzbd2p_farp preserving type )` |  |  |
-| `PaymentMethod` |  | |  | `cast( zlsch as farp_schzw_bseg preserving type )` |  |  |
-| `PaymentBlockingReason` |  | |  | `cast( zlspr as farp_dzlspr preserving type )` |  |  |
-| `HouseBank` |  | |  | `cast( hbkid as farp_hbkid preserving type )` |  |  |
-| `InvoiceReference` |  | |  | `cast( rebzg as farp_rebzg preserving type )` |  |  |
-| `InvoiceReferenceFiscalYear` |  | |  | `cast( rebzj as fis_rebzj preserving type )` |  |  |
-| `InvoiceItemReference` |  | |  | `cast( rebzz as fis_rebzz preserving type )` |  |  |
-| `FollowOnDocumentType` |  | |  | `cast( rebzt as farp_rebzt preserving type )` |  |  |
-| `StateCentralBankPaymentReason` |  | |  | `cast( lzbkz as fac_lzbkz preserving type )` |  |  |
-| `SupplyingCountry` |  | |  | `cast( landl as fac_landl preserving type )` |  |  |
-| `InvoiceList` |  | |  | `cast( samnr as farp_samnr preserving type )` |  |  |
-| `DunningKey` |  | |  | `cast( mschl as farp_mschl preserving type )` |  |  |
-| `DunningBlockingReason` |  | |  | `cast( mansp as farp_mansp preserving type )` |  |  |
-| `LastDunningDate` |  | |  | `cast( madat as farp_madat preserving type )` |  |  |
-| `DunningLevel` |  | |  | `cast( manst as farp_mahns_d preserving type )` |  |  |
-| `DunningArea` |  | |  | `cast( maber as farp_maber preserving type )` |  |  |
-| `VATRegistration` |  | |  | `cast( stceg as farp_stceg preserving type )` |  |  |
-| `PaymentDifferenceReason` |  | |  | `cast( rstgr as farp_rstgr preserving type )` |  |  |
-| `JointVenture` |  | |  | `vname` |  |  |
-| `JointVentureEquityGroup` |  | |  | `cast( egrup as jv_egroup_cds preserving type )` |  |  |
-| `TreasuryContractType` |  | |  | `cast( vertt as fis_rantyp preserving type )` |  |  |
-| `AssetContract` |  | |  | `cast( vertn as fis_ranl preserving type )` |  |  |
-| `CashFlowType` |  | |  | `cast( vbewa as farp_sbewart preserving type )` |  |  |
-| `PlanningLevel` |  | |  | `fdlev` |  |  |
-| `CommitmentItemShortID` |  | |  | `cast( fipos as fis_fipos_shortid preserving type )` |  |  |
-| `PaymentMethodSupplement` |  | |  | `cast( uzawe as farp_uzawe preserving type )` |  |  |
-| `FundsCenter` |  | |  | `cast( fistl as farp_fistl preserving type )` |  |  |
-| `Fund` |  | |  | `geber` |  |  |
-| `Reference1IDByBusinessPartner` |  | |  | `cast( xref1 as farp_xref1 preserving type )` |  |  |
-| `Reference2IDByBusinessPartner` |  | |  | `cast( xref2 as farp_xref2 preserving type )` |  |  |
-| `Reference3IDByBusinessPartner` |  | |  | `cast( xref3 as fis_xref3 preserving type )` |  |  |
-| `CreditControlArea` |  | |  | `cast( kkber as farp_kkber preserving type )` |  |  |
-| `DataExchangeInstruction1` |  | |  | `cast( dtws1 as farp_dtat16 preserving type )` |  |  |
-| `DataExchangeInstruction2` |  | |  | `cast( dtws2 as farp_dtat17 preserving type )` |  |  |
-| `DataExchangeInstruction3` |  | |  | `cast( dtws3 as farp_dtat18 preserving type )` |  |  |
-| `DataExchangeInstruction4` |  | |  | `cast( dtws4 as farp_dtat19 preserving type )` |  |  |
-| `AlternativePayeePayer` |  | |  | `cast( empfb as fis_empfb preserving type )` |  |  |
-| `PaymentReference` |  | |  | `cast( kidno as farp_kidno preserving type )` |  |  |
-| `BusinessPlace` |  | |  | `cast( bupla as farp_bupla preserving type )` |  |  |
-| `TaxSection` |  | |  | `cast( secco as fis_secco preserving type )` |  |  |
-| `GrantID` |  | |  | `grant_nbr` |  |  |
-| `FunctionalArea` |  | |  | `cast( fkber as fm_farea preserving type )` |  |  |
-| `IsNegativePosting` |  | |  | `cast( xnegp as farp_xnegp preserving type )` |  |  |
-| `HouseBankAccount` |  | |  | `cast( hktid as fac_hktid preserving type )` |  |  |
-| `NetDueDate` |  | |  | `cast( netdt as farp_netdt preserving type )` |  |  |
-| `CashDiscount1DueDate` |  | |  | `cast( sk1dt as farp_sk1dt preserving type )` |  |  |
-| `CashDiscount2DueDate` |  | |  | `cast( sk2dt as farp_sk2dt preserving type )` |  |  |
-| `BranchCode` |  | |  | `j_1tpbupl` |  |  |
-| `BudgetPeriod` |  | |  | `budget_pd` |  |  |
-| `BPBankAccountInternalID` |  | |  | `cast( bvtyp as farp_bvtyp preserving type )` |  |  |
-| `PaymentReason` |  | |  | `cast( payt_rsn as farp_payt_rsn preserving type )` |  |  |
-| `JointVentureBillingType` |  | |  | `cast( btype as jv_bilind_cds preserving type )` |  |  |
-| `LineItemIsCompleted` |  | |  | `cast( erlkz as fis_kblerlkz preserving type )` |  |  |
-| `PaymentCurrency` |  | |  | `cast( pycur as farp_pycur preserving type )` |  |  |
-| `TransactionCurrency` |  | | `_ParkedOplAcctgDocument` | `TransactionCurrency` |  |  |
-| `CompanyCodeCurrency` |  | | `_ParkedOplAcctgDocument` | `CompanyCodeCurrency` |  |  |
-| `AdditionalCurrency1` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency1` |  |  |
-| `AdditionalCurrency2` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency2` |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `case shkzg when 'H' then cast( cast(-dmbtr as abap.curr( 23,2)) as fis_hsl preserving type ) else cast( cast( dmbtr as abap.curr( 23,2)) as fis_hsl preserving type ) end` |  |  |
-| `AmountInTransactionCurrency` |  | |  | `case shkzg when 'H' then cast( cast(-wrbtr as abap.curr( 23,2)) as fis_wsl preserving type ) else cast( cast( wrbtr as abap.curr( 23,2)) as fis_wsl preserving type ) end` |  |  |
-| `AmountInAdditionalCurrency1` |  | |  | `case shkzg when 'H' then cast( cast(-dmbe2 as abap.curr( 23,2)) as fis_dmbe2 preserving type ) else cast( cast( dmbe2 as abap.curr( 23,2)) as fis_dmbe2 preserving type ) end` |  |  |
-| `AmountInAdditionalCurrency2` |  | |  | `case shkzg when 'H' then cast( cast(-dmbe3 as abap.curr( 23,2)) as fis_dmbe3 preserving type ) else cast( cast( dmbe3 as abap.curr( 23,2)) as fis_dmbe3 preserving type ) end` |  |  |
-| `TaxBaseAmountInCoCodeCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-hwbas as abap.curr( 23,2)) as hwbas_shl preserving type ) else cast( cast( hwbas as abap.curr( 23,2)) as hwbas_shl preserving type ) end` |  |  |
-| `TaxBaseAmountInTransCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-fwbas as abap.curr( 23,2)) as fwbas_shl preserving type ) else cast( cast( fwbas as abap.curr( 23,2)) as fwbas_shl preserving type ) end` |  |  |
-| `TaxAmountInCoCodeCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-mwsts as abap.curr( 23,2)) as fis_mwsts preserving type ) else cast( cast( mwsts as abap.curr( 23,2)) as fis_mwsts preserving type ) end` |  |  |
-| `TaxAmount` |  | |  | `case shkzg when 'H' then cast( cast(-wmwst as abap.curr( 23,2)) as wmwst_shl preserving type ) else cast( cast( wmwst as abap.curr( 23,2)) as wmwst_shl preserving type ) end` |  |  |
-| `TaxAmountInAdditionalCurrency1` |  | |  | `case shkzg when 'H' then cast( cast(-mwst2 as abap.curr( 23,2)) as fis_mwst2 preserving type ) else cast( cast( mwst2 as abap.curr( 23,2)) as fis_mwst2 preserving type ) end` |  |  |
-| `TaxAmountInAdditionalCurrency2` |  | |  | `case shkzg when 'H' then cast( cast(-mwst3 as abap.curr( 23,2)) as fis_mwst3 preserving type ) else cast( cast( mwst3 as abap.curr( 23,2)) as fis_mwst3 preserving type ) end` |  |  |
-| `PlannedAmtInTransactionCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-fdwbt as abap.curr( 23,2)) as fis_fdwbt preserving type ) else cast( cast( fdwbt as abap.curr( 23,2)) as fis_fdwbt preserving type ) end` |  |  |
-| `AmountInPaymentCurrency` |  | |  | `case shkzg when 'H' then cast( cast(-pyamt as abap.curr( 23,2)) as pyamt_farp preserving type ) else cast( cast( pyamt as abap.curr( 23,2)) as pyamt_farp preserving type ) end` |  |  |
-| `CashDiscountBaseAmount` |  | |  | `case shkzg when 'H' then cast( cast(-skfbt as abap.curr( 23,2)) as fis_skfbt preserving type ) else cast( cast( skfbt as abap.curr( 23,2)) as fis_skfbt preserving type ) end` |  |  |
-| `CashDiscountAmtInCoCodeCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-sknto as abap.curr( 23,2)) as fis_sknto preserving type ) else cast( cast( sknto as abap.curr( 23,2)) as fis_sknto preserving type ) end` |  |  |
-| `CashDiscountAmount` |  | |  | `case shkzg when 'H' then cast( cast(-wskto as abap.curr( 23,2)) as fis_wskto preserving type ) else cast( cast( wskto as abap.curr( 23,2)) as fis_wskto preserving type ) end` |  |  |
+| `SourceCompanyCode` | ✓ | |  | `ausbk` | `CHAR(4)` | Source Company Code |
+| `SourceAccountingDocument` | ✓ | |  | `cast( belnr as fis_belnr preserving type )` | `CHAR(10)` | Journal Entry |
+| `SourceFiscalYear` | ✓ | |  | `cast( gjahr as fis_gjahr_no_conv preserving type )` | `NUMC(4)` | Fiscal Year |
+| `ParkedAcctgDocRblsItem` | ✓ | |  | `cast( bzkey as fis_parked_ar_item preserving type )` | `NUMC(3)` | Id of a receivables item of a parked accounting document |
+| `SourceAccountingDocumentItem` |  | |  | `cast( buzei as fis_buzei preserving type )` | `NUMC(3)` | Journal Entry Posting View Item |
+| `FinancialAccountType` |  | |  | `cast( 'D' as farp_koart preserving type )` | `CHAR(1)` | Account Type |
+| `CompanyCode` |  | |  | `cast( bukrs as fis_bukrs preserving type )` | `CHAR(4)` | Company Code |
+| `Customer` |  | |  | `cast( kunnr as fis_kunnr preserving type )` | `CHAR(10)` | Customer |
+| `PostingKey` |  | |  | `cast( bschl as farp_bschl preserving type )` | `CHAR(2)` | Posting Key |
+| `SpecialGLCode` |  | |  | `cast( umskz as fac_umskz preserving type )` | `CHAR(1)` | Special G/L Indicator |
+| `SpecialGLTransactionType` |  | |  | `cast( umsks as farp_umsks preserving type )` | `CHAR(1)` | Special G/L Transaction Type |
+| `DebitCreditCode` |  | |  | `cast( case xnegp when 'X' then case shkzg when 'S' then 'H' when 'H' then 'S' end else shkzg end as fis_shkzg preserving type )` | `CHAR(1)` | Debit/Credit Code |
+| `BusinessArea` |  | |  | `cast( gsber as fis_rbusa preserving type )` | `CHAR(4)` | Business Area |
+| `PartnerBusinessArea` |  | |  | `cast( vbsegd.pargb as fis_pargb preserving type )` | `CHAR(4)` | Partner Business Area |
+| `TaxCode` |  | |  | `cast( mwskz as farp_mwskz preserving type )` | `CHAR(2)` | Sales/Purchases Tax Code |
+| `TaxCountry` |  | |  | `tax_country` | `CHAR(3)` | Tax Reporting Country/Region |
+| `TaxType` |  | |  | `mwart` | `CHAR(1)` | Tax Type |
+| `ValueDate` |  | |  | `valut` | `DATS(8)` | Value Date |
+| `AssignmentReference` |  | |  | `cast( zuonr as fis_zuonr preserving type )` | `CHAR(18)` | Assignment Reference |
+| `DocumentItemText` |  | |  | `cast( sgtxt as farp_sgtxt )` | `CHAR(50)` | Item Text |
+| `FinancialTransactionType` |  | |  | `cast( bewar as fis_rmvct preserving type )` | `CHAR(3)` | Financial Transaction Type |
+| `AssetTransactionType` |  | |  | `cast( anbwa as fac_anbwa preserving type )` | `CHAR(3)` | Transaction Type |
+| `IsSalesRelated` |  | |  | `cast( xumsw as farp_xumsw)` | `CHAR(1)` | Indicator: Sales-Related Item |
+| `ChartOfAccounts` |  | | `_CompanyCode` | `ChartOfAccounts` | `CHAR(4)` | Chart of Accounts |
+| `GLAccount` |  | |  | `cast( hkont as fis_racct preserving type )` | `CHAR(10)` | G/L Account |
+| `BranchAccount` |  | |  | `cast( filkd as farp_filkd preserving type )` | `CHAR(10)` | Account Number of the Branch |
+| `SpecialGLAccountAssignment` |  | |  | `hzuon` | `CHAR(18)` | Assignment Number for Special G/L Accounts |
+| `DueCalculationBaseDate` |  | |  | `zfbdt` | `DATS(8)` | Baseline Date for Due Date Calculation |
+| `PaymentTerms` |  | |  | `cast( zterm as farp_dzterm preserving type )` | `CHAR(4)` | Terms of Payment Key |
+| `CashDiscount1Days` |  | |  | `cast( zbd1t as farp_dzbd1t preserving type )` | `DEC(3)` | Cash Discount Days 1 |
+| `CashDiscount2Days` |  | |  | `cast( zbd2t as farp_dzbd2t preserving type )` | `DEC(3)` | Cash Discount Days 2 |
+| `NetPaymentDays` |  | |  | `cast( zbd3t as farp_dzbd3t preserving type )` | `DEC(3)` | Net Payment Terms Period |
+| `CashDiscount1Percent` |  | |  | `cast( zbd1p as dzbd1p_farp preserving type )` | `DEC(5)` | Cash Discount Percentage 1 |
+| `CashDiscount2Percent` |  | |  | `cast( zbd2p as dzbd2p_farp preserving type )` | `DEC(5)` | Cash Discount Percentage 2 |
+| `PaymentMethod` |  | |  | `cast( zlsch as farp_schzw_bseg preserving type )` | `CHAR(1)` | Payment Method |
+| `PaymentBlockingReason` |  | |  | `cast( zlspr as farp_dzlspr preserving type )` | `CHAR(1)` | Payment Block on Item |
+| `HouseBank` |  | |  | `cast( hbkid as farp_hbkid preserving type )` | `CHAR(5)` | House Bank Key |
+| `InvoiceReference` |  | |  | `cast( rebzg as farp_rebzg preserving type )` | `CHAR(10)` | Document No. of the Invoice to Which the Transaction Belongs |
+| `InvoiceReferenceFiscalYear` |  | |  | `cast( rebzj as fis_rebzj preserving type )` | `NUMC(4)` | Invoice Reference Fiscal Year |
+| `InvoiceItemReference` |  | |  | `cast( rebzz as fis_rebzz preserving type )` | `NUMC(3)` | Invoice Item Reference |
+| `FollowOnDocumentType` |  | |  | `cast( rebzt as farp_rebzt preserving type )` | `CHAR(1)` | Follow-On Document Type |
+| `StateCentralBankPaymentReason` |  | |  | `cast( lzbkz as fac_lzbkz preserving type )` | `CHAR(3)` | State Central Bank Payment Reason |
+| `SupplyingCountry` |  | |  | `cast( landl as fac_landl preserving type )` | `CHAR(3)` | Supplying Country/Region |
+| `InvoiceList` |  | |  | `cast( samnr as farp_samnr preserving type )` | `NUMC(8)` | Collective Invoice List Number |
+| `DunningKey` |  | |  | `cast( mschl as farp_mschl preserving type )` | `CHAR(1)` | Dunning Key |
+| `DunningBlockingReason` |  | |  | `cast( mansp as farp_mansp preserving type )` | `CHAR(1)` | Dunning Block |
+| `LastDunningDate` |  | |  | `cast( madat as farp_madat preserving type )` | `DATS(8)` | Date of Last Dunning Notice |
+| `DunningLevel` |  | |  | `cast( manst as farp_mahns_d preserving type )` | `NUMC(1)` | Dunning Level |
+| `DunningArea` |  | |  | `cast( maber as farp_maber preserving type )` | `CHAR(2)` | Dunning Area |
+| `VATRegistration` |  | |  | `cast( stceg as farp_stceg preserving type )` | `CHAR(20)` | VAT Registration Number |
+| `PaymentDifferenceReason` |  | |  | `cast( rstgr as farp_rstgr preserving type )` | `CHAR(3)` | Reason Code for Payment Differences |
+| `JointVenture` |  | |  | `vname` | `CHAR(6)` | Joint Venture |
+| `JointVentureEquityGroup` |  | |  | `cast( egrup as jv_egroup_cds preserving type )` | `CHAR(3)` | Joint Venture Equity Group |
+| `TreasuryContractType` |  | |  | `cast( vertt as fis_rantyp preserving type )` | `CHAR(1)` | Treasury Contract Type |
+| `AssetContract` |  | |  | `cast( vertn as fis_ranl preserving type )` | `CHAR(13)` | Asset Contract |
+| `CashFlowType` |  | |  | `cast( vbewa as farp_sbewart preserving type )` | `CHAR(4)` | Flow Type |
+| `PlanningLevel` |  | |  | `fdlev` | `CHAR(2)` | Planning Level |
+| `CommitmentItemShortID` |  | |  | `cast( fipos as fis_fipos_shortid preserving type )` | `CHAR(14)` | Commitment Item ShortID |
+| `PaymentMethodSupplement` |  | |  | `cast( uzawe as farp_uzawe preserving type )` | `CHAR(2)` | Payment Method Supplement |
+| `FundsCenter` |  | |  | `cast( fistl as farp_fistl preserving type )` | `CHAR(16)` | Funds Management Center |
+| `Fund` |  | |  | `geber` | `CHAR(10)` | Fund |
+| `Reference1IDByBusinessPartner` |  | |  | `cast( xref1 as farp_xref1 preserving type )` | `CHAR(12)` | Business Partner Reference Key 1 |
+| `Reference2IDByBusinessPartner` |  | |  | `cast( xref2 as farp_xref2 preserving type )` | `CHAR(12)` | Business Partner Reference Key 2 |
+| `Reference3IDByBusinessPartner` |  | |  | `cast( xref3 as fis_xref3 preserving type )` | `CHAR(20)` | ID of Reference 3 by Business Partner |
+| `CreditControlArea` |  | |  | `cast( kkber as farp_kkber preserving type )` | `CHAR(4)` | Credit Control Area |
+| `DataExchangeInstruction1` |  | |  | `cast( dtws1 as farp_dtat16 preserving type )` | `NUMC(2)` | Instruction Key 1 |
+| `DataExchangeInstruction2` |  | |  | `cast( dtws2 as farp_dtat17 preserving type )` | `NUMC(2)` | Instruction Key 2 |
+| `DataExchangeInstruction3` |  | |  | `cast( dtws3 as farp_dtat18 preserving type )` | `NUMC(2)` | Instruction Key 3 |
+| `DataExchangeInstruction4` |  | |  | `cast( dtws4 as farp_dtat19 preserving type )` | `NUMC(2)` | Instruction Key 4 |
+| `AlternativePayeePayer` |  | |  | `cast( empfb as fis_empfb preserving type )` | `CHAR(10)` | Alternative Payee/Payer |
+| `PaymentReference` |  | |  | `cast( kidno as farp_kidno preserving type )` | `CHAR(30)` | Payment Reference |
+| `BusinessPlace` |  | |  | `cast( bupla as farp_bupla preserving type )` | `CHAR(4)` | Business Place |
+| `TaxSection` |  | |  | `cast( secco as fis_secco preserving type )` | `CHAR(4)` | Tax Section |
+| `GrantID` |  | |  | `grant_nbr` | `CHAR(20)` | Grant |
+| `FunctionalArea` |  | |  | `cast( fkber as fm_farea preserving type )` | `CHAR(16)` | Functional Area |
+| `IsNegativePosting` |  | |  | `cast( xnegp as farp_xnegp preserving type )` | `CHAR(1)` | Indicator: Negative Posting |
+| `HouseBankAccount` |  | |  | `cast( hktid as fac_hktid preserving type )` | `CHAR(5)` | House Bank Account |
+| `NetDueDate` |  | |  | `cast( netdt as farp_netdt preserving type )` | `DATS(8)` | Due Date for Net Payment |
+| `CashDiscount1DueDate` |  | |  | `cast( sk1dt as farp_sk1dt preserving type )` | `DATS(8)` | Due Date for Cash Discount 1 |
+| `CashDiscount2DueDate` |  | |  | `cast( sk2dt as farp_sk2dt preserving type )` | `DATS(8)` | Cash Discount 2 Due Date |
+| `BranchCode` |  | |  | `j_1tpbupl` | `CHAR(5)` | Branch Code |
+| `BudgetPeriod` |  | |  | `budget_pd` | `CHAR(10)` | Budget Period |
+| `BPBankAccountInternalID` |  | |  | `cast( bvtyp as farp_bvtyp preserving type )` | `CHAR(4)` | Business Partner Bank Account Internal ID |
+| `PaymentReason` |  | |  | `cast( payt_rsn as farp_payt_rsn preserving type )` | `CHAR(4)` | Payment Reason |
+| `JointVentureBillingType` |  | |  | `cast( btype as jv_bilind_cds preserving type )` | `CHAR(2)` | Joint Venture Billing Type |
+| `LineItemIsCompleted` |  | |  | `cast( erlkz as fis_kblerlkz preserving type )` | `CHAR(1)` | Indicator: Line Item is Completed |
+| `PaymentCurrency` |  | |  | `cast( pycur as farp_pycur preserving type )` | `CUKY(5)` | Currency for Automatic Payment |
+| `TransactionCurrency` |  | | `_ParkedOplAcctgDocument` | `TransactionCurrency` | `CUKY(5)` | Currency Key |
+| `CompanyCodeCurrency` |  | | `_ParkedOplAcctgDocument` | `CompanyCodeCurrency` | `CUKY(5)` | Company Code Currency |
+| `AdditionalCurrency1` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency1` | `CUKY(5)` | Additional Currency 1 |
+| `AdditionalCurrency2` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency2` | `CUKY(5)` | Additional Currency 2 |
+| `AmountInCompanyCodeCurrency` |  | |  | `case shkzg when 'H' then cast( cast(-dmbtr as abap.curr( 23,2)) as fis_hsl preserving type ) else cast( cast( dmbtr as abap.curr( 23,2)) as fis_hsl preserving type ) end` | `CURR(23)` | Amount in Company Code Currency |
+| `AmountInTransactionCurrency` |  | |  | `case shkzg when 'H' then cast( cast(-wrbtr as abap.curr( 23,2)) as fis_wsl preserving type ) else cast( cast( wrbtr as abap.curr( 23,2)) as fis_wsl preserving type ) end` | `CURR(23)` | Amount in Transaction Currency |
+| `AmountInAdditionalCurrency1` |  | |  | `case shkzg when 'H' then cast( cast(-dmbe2 as abap.curr( 23,2)) as fis_dmbe2 preserving type ) else cast( cast( dmbe2 as abap.curr( 23,2)) as fis_dmbe2 preserving type ) end` | `CURR(23)` | Amount in Additional Currency 1 |
+| `AmountInAdditionalCurrency2` |  | |  | `case shkzg when 'H' then cast( cast(-dmbe3 as abap.curr( 23,2)) as fis_dmbe3 preserving type ) else cast( cast( dmbe3 as abap.curr( 23,2)) as fis_dmbe3 preserving type ) end` | `CURR(23)` | Amount in Additional Currency 2 |
+| `TaxBaseAmountInCoCodeCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-hwbas as abap.curr( 23,2)) as hwbas_shl preserving type ) else cast( cast( hwbas as abap.curr( 23,2)) as hwbas_shl preserving type ) end` | `CURR(23)` | Tax Base Amount in Company Code Currency |
+| `TaxBaseAmountInTransCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-fwbas as abap.curr( 23,2)) as fwbas_shl preserving type ) else cast( cast( fwbas as abap.curr( 23,2)) as fwbas_shl preserving type ) end` | `CURR(23)` | Tax Base Amount in Transaction Currency |
+| `TaxAmountInCoCodeCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-mwsts as abap.curr( 23,2)) as fis_mwsts preserving type ) else cast( cast( mwsts as abap.curr( 23,2)) as fis_mwsts preserving type ) end` | `CURR(23)` | Signed Tax Amount in Company Code Currency |
+| `TaxAmount` |  | |  | `case shkzg when 'H' then cast( cast(-wmwst as abap.curr( 23,2)) as wmwst_shl preserving type ) else cast( cast( wmwst as abap.curr( 23,2)) as wmwst_shl preserving type ) end` | `CURR(23)` | Tax Amount in Transaction Currency |
+| `TaxAmountInAdditionalCurrency1` |  | |  | `case shkzg when 'H' then cast( cast(-mwst2 as abap.curr( 23,2)) as fis_mwst2 preserving type ) else cast( cast( mwst2 as abap.curr( 23,2)) as fis_mwst2 preserving type ) end` | `CURR(23)` | Tax Amount in Additional Currency1 |
+| `TaxAmountInAdditionalCurrency2` |  | |  | `case shkzg when 'H' then cast( cast(-mwst3 as abap.curr( 23,2)) as fis_mwst3 preserving type ) else cast( cast( mwst3 as abap.curr( 23,2)) as fis_mwst3 preserving type ) end` | `CURR(23)` | Tax Amount in Additional Currency2 |
+| `PlannedAmtInTransactionCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-fdwbt as abap.curr( 23,2)) as fis_fdwbt preserving type ) else cast( cast( fdwbt as abap.curr( 23,2)) as fis_fdwbt preserving type ) end` | `CURR(23)` | Planned Amount in Transaction Currency |
+| `AmountInPaymentCurrency` |  | |  | `case shkzg when 'H' then cast( cast(-pyamt as abap.curr( 23,2)) as pyamt_farp preserving type ) else cast( cast( pyamt as abap.curr( 23,2)) as pyamt_farp preserving type ) end` | `CURR(23)` | Amount in Payment Currency |
+| `CashDiscountBaseAmount` |  | |  | `case shkzg when 'H' then cast( cast(-skfbt as abap.curr( 23,2)) as fis_skfbt preserving type ) else cast( cast( skfbt as abap.curr( 23,2)) as fis_skfbt preserving type ) end` | `CURR(23)` | Cash Discount Base Amount |
+| `CashDiscountAmtInCoCodeCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-sknto as abap.curr( 23,2)) as fis_sknto preserving type ) else cast( cast( sknto as abap.curr( 23,2)) as fis_sknto preserving type ) end` | `CURR(23)` | Cash Discount Amount in Company Code Currency |
+| `CashDiscountAmount` |  | |  | `case shkzg when 'H' then cast( cast(-wskto as abap.curr( 23,2)) as fis_wskto preserving type ) else cast( cast( wskto as abap.curr( 23,2)) as fis_wskto preserving type ) end` | `CURR(23)` | Cash Discount Amount |
 | `_SourceCompanyCode` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_SourceFiscalYear` | | ✓ | | | | |

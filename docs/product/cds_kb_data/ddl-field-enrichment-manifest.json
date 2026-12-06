@@ -14803,5 +14803,240 @@
     "attemptedAt": "2026-12-05T16:51:23.382Z",
     "found": true,
     "matched": 343
+  },
+  "I_OPLACCTGDOCITEMCLRGHIST": {
+    "attemptedAt": "2026-12-06T16:51:05.000Z",
+    "found": true,
+    "matched": 21
+  },
+  "I_OPLACCTGDOCITEMFREEDFNDCRCY": {
+    "attemptedAt": "2026-12-06T16:51:05.508Z",
+    "found": true,
+    "matched": 53
+  },
+  "I_OPLACCTGDOCUMENTITEMBROWSER": {
+    "attemptedAt": "2026-12-06T16:51:05.970Z",
+    "found": true,
+    "matched": 235
+  },
+  "I_ORDERPROCESSINGGROUP": {
+    "attemptedAt": "2026-12-06T16:51:06.428Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_ORDERPROCESSINGGROUPTEXT": {
+    "attemptedAt": "2026-12-06T16:51:06.877Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_PARKEDOPLACCTGDOCASSETITEM": {
+    "attemptedAt": "2026-12-06T16:51:07.335Z",
+    "found": true,
+    "matched": 69
+  },
+  "I_PARKEDOPLACCTGDOCGLITEM": {
+    "attemptedAt": "2026-12-06T16:51:07.770Z",
+    "found": true,
+    "matched": 104
+  },
+  "I_PARKEDOPLACCTGDOCITEM": {
+    "attemptedAt": "2026-12-06T16:51:08.230Z",
+    "found": true,
+    "matched": 156
+  },
+  "I_PARKEDOPLACCTGDOCPYBLSITEM": {
+    "attemptedAt": "2026-12-06T16:51:08.787Z",
+    "found": true,
+    "matched": 125
+  },
+  "I_PARKEDOPLACCTGDOCRBLSITEM": {
+    "attemptedAt": "2026-12-06T16:51:09.324Z",
+    "found": true,
+    "matched": 106
+  },
+  "I_PARKEDOPLACCTGDOCUMENT": {
+    "attemptedAt": "2026-12-06T16:51:09.810Z",
+    "found": true,
+    "matched": 36
+  },
+  "I_PARTNERCOMPANYCUSTOMERAUTHZN": {
+    "attemptedAt": "2026-12-06T16:51:10.335Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_PARTNERCOMPANYGLACCTAUTHZN": {
+    "attemptedAt": "2026-12-06T16:51:10.814Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_PARTNERCOMPANYSUPPLIERAUTHZN": {
+    "attemptedAt": "2026-12-06T16:51:11.275Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_PLANNINGCATEGORY": {
+    "attemptedAt": "2026-12-06T16:51:11.801Z",
+    "found": true,
+    "matched": 22
+  },
+  "I_PLANNINGCATEGORYTEXT": {
+    "attemptedAt": "2026-12-06T16:51:12.248Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_PLANNINGCATSOURCEPLANNINGCAT": {
+    "attemptedAt": "2026-12-06T16:51:12.720Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_PLANTHIERARCHY": {
+    "attemptedAt": "2026-12-06T16:51:13.204Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_PLANTHIERARCHYNODE": {
+    "attemptedAt": "2026-12-06T16:51:13.662Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_PLANTHIERARCHYNODETEXT": {
+    "attemptedAt": "2026-12-06T16:51:14.116Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_PLANTHIERARCHYTEXT": {
+    "attemptedAt": "2026-12-06T16:51:14.602Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_PRDETERMINATIONCONTROLSTDVH": {
+    "attemptedAt": "2026-12-06T16:51:15.039Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_PRODUCTGROUPHIERARCHY": {
+    "attemptedAt": "2026-12-06T16:51:15.468Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_PRODUCTGROUPHIERARCHYNODE": {
+    "attemptedAt": "2026-12-06T16:51:15.912Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_PRODUCTGROUPHIERARCHYTEXT": {
+    "attemptedAt": "2026-12-06T16:51:16.422Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_PRODUCTGROUPHIERNODETEXT": {
+    "attemptedAt": "2026-12-06T16:51:17.008Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_RECONCILIATIONACCTTYPE": {
+    "attemptedAt": "2026-12-06T16:51:17.444Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_RECONCILIATIONACCTTYPETEXT": {
+    "attemptedAt": "2026-12-06T16:51:17.905Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_RECURRENCEENDTYPE": {
+    "attemptedAt": "2026-12-06T16:51:18.457Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RECURRENCEENDTYPETEXT": {
+    "attemptedAt": "2026-12-06T16:51:18.918Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RECURRINGJOURNALENTRY": {
+    "attemptedAt": "2026-12-06T16:51:19.401Z",
+    "found": true,
+    "matched": 25
+  },
+  "I_SALESDISTRICTHIERARCHY": {
+    "attemptedAt": "2026-12-06T16:51:19.890Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_SALESDISTRICTHIERARCHYNODE": {
+    "attemptedAt": "2026-12-06T16:51:20.347Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_SALESDISTRICTHIERARCHYTEXT": {
+    "attemptedAt": "2026-12-06T16:51:20.777Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_SALESORGANIZATIONHIERARCHY": {
+    "attemptedAt": "2026-12-06T16:51:21.247Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_SELECTEDCURRENCYBRANCH": {
+    "attemptedAt": "2026-12-06T16:51:21.694Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_SELECTEDCURRENCYBRANCHTEXT": {
+    "attemptedAt": "2026-12-06T16:51:22.152Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_SEMTAGGLACCOUNTHIERARCHY": {
+    "attemptedAt": "2026-12-06T16:51:22.637Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_SLSDISTRICTHIERARCHYNODET": {
+    "attemptedAt": "2026-12-06T16:51:23.120Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_SLSORGANIZATIONHIERARCHYT": {
+    "attemptedAt": "2026-12-06T16:51:23.676Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_SLSORGHIERARCHYNODE": {
+    "attemptedAt": "2026-12-06T16:51:24.128Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_SLSORGHIERARCHYNODET": {
+    "attemptedAt": "2026-12-06T16:51:24.580Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_SPECIALGLCODE": {
+    "attemptedAt": "2026-12-06T16:51:25.061Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_SPECIALGLCODETEXT": {
+    "attemptedAt": "2026-12-06T16:51:25.524Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_STSTCLKEYFIGUREHIERARCHY": {
+    "attemptedAt": "2026-12-06T16:51:25.994Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_STSTCLKEYFIGUREHIERARCHYT": {
+    "attemptedAt": "2026-12-06T16:51:26.426Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_STSTCLKEYFIGUREHIERNODE": {
+    "attemptedAt": "2026-12-06T16:51:26.862Z",
+    "found": true,
+    "matched": 13
   }
 }
