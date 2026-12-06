@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `FunctionalArea` | ✓ | |  | `fkber` |  |  |
-| `FunctionalAreaName` |  | |  | `cast( fkbtx as fis_fkbtx )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `FunctionalArea` | ✓ | |  | `fkber` | `CHAR(16)` | Functional Area |
+| `FunctionalAreaName` |  | |  | `cast( fkbtx as fis_fkbtx )` | `CHAR(25)` | Name of the Functional Area |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

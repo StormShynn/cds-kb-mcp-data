@@ -42,436 +42,436 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SourceLedger` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `FiscalYear` | ✓ | |  |  |  |  |
-| `AccountingDocument` | ✓ | |  |  |  |  |
-| `LedgerGLLineItem` | ✓ | |  |  |  |  |
-| `Ledger` | ✓ | |  |  |  |  |
-| `LedgerFiscalYear` |  | |  |  |  |  |
-| `GLRecordType` |  | |  |  |  |  |
-| `JrnlEntrAltvFYConsecutiveID` |  | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `ControllingArea` |  | |  |  |  |  |
-| `FinancialTransactionType` |  | |  |  |  |  |
-| `BusinessTransactionCategory` |  | |  |  |  |  |
-| `BusinessTransactionType` |  | |  |  |  |  |
-| `FinancialClosingStep` |  | |  |  |  |  |
-| `ControllingBusTransacType` |  | |  |  |  |  |
-| `ReferenceDocumentType` |  | |  |  |  |  |
-| `LogicalSystem` |  | |  |  |  |  |
-| `ReferenceDocumentContext` |  | |  |  |  |  |
-| `ReferenceDocument` |  | |  |  |  |  |
-| `ReferenceDocumentItem` |  | |  |  |  |  |
-| `ReferenceDocumentItemGroup` |  | |  |  |  |  |
-| `IsReversal` |  | |  |  |  |  |
-| `IsReversed` |  | |  |  |  |  |
-| `ReversalReferenceDocumentCntxt` |  | |  |  |  |  |
-| `ReversalReferenceDocument` |  | |  |  |  |  |
-| `IsSettlement` |  | |  |  |  |  |
-| `IsSettled` |  | |  |  |  |  |
-| `PredecessorReferenceDocType` |  | |  |  |  |  |
-| `PredecessorReferenceDocCntxt` |  | |  |  |  |  |
-| `PredecessorReferenceDocument` |  | |  |  |  |  |
-| `PredecessorReferenceDocItem` |  | |  |  |  |  |
-| `PrdcssrJournalEntryCompanyCode` |  | |  |  |  |  |
-| `PrdcssrJournalEntryFiscalYear` |  | |  |  |  |  |
-| `PredecessorJournalEntry` |  | |  |  |  |  |
-| `PredecessorJournalEntryItem` |  | |  |  |  |  |
-| `SourceReferenceDocumentType` |  | |  |  |  |  |
-| `SourceLogicalSystem` |  | |  |  |  |  |
-| `SourceReferenceDocumentCntxt` |  | |  |  |  |  |
-| `SourceReferenceDocument` |  | |  |  |  |  |
-| `SourceReferenceDocumentItem` |  | |  |  |  |  |
-| `SourceReferenceDocSubitem` |  | |  |  |  |  |
-| `IsCommitment` |  | |  |  |  |  |
-| `JrnlEntryItemObsoleteReason` |  | |  |  |  |  |
-| `OrganizationalChange` |  | |  |  |  |  |
-| `AccountingNotificationUUID` |  | |  |  |  |  |
-| `GLAccount` |  | |  |  |  |  |
-| `CostCenter` |  | |  |  |  |  |
-| `ProfitCenter` |  | |  |  |  |  |
-| `FunctionalArea` |  | |  |  |  |  |
-| `BusinessArea` |  | |  |  |  |  |
-| `Segment` |  | |  |  |  |  |
-| `PartnerCostCenter` |  | |  |  |  |  |
-| `PartnerProfitCenter` |  | |  |  |  |  |
-| `PartnerFunctionalArea` |  | |  |  |  |  |
-| `PartnerBusinessArea` |  | |  |  |  |  |
-| `PartnerCompany` |  | |  |  |  |  |
-| `PartnerSegment` |  | |  |  |  |  |
-| `BalanceTransactionCurrency` |  | |  |  |  |  |
-| `AmountInBalanceTransacCrcy` |  | |  |  |  |  |
-| `TransactionCurrency` |  | |  |  |  |  |
-| `AmountInTransactionCurrency` |  | |  |  |  |  |
-| `CompanyCodeCurrency` |  | |  |  |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  |  |  |  |
-| `GlobalCurrency` |  | |  |  |  |  |
-| `AmountInGlobalCurrency` |  | |  |  |  |  |
-| `FunctionalCurrency` |  | |  |  |  |  |
-| `AmountInFunctionalCurrency` |  | |  |  |  |  |
-| `FreeDefinedCurrency1` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency1` |  | |  |  |  |  |
-| `FreeDefinedCurrency2` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency2` |  | |  |  |  |  |
-| `FreeDefinedCurrency3` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency3` |  | |  |  |  |  |
-| `FreeDefinedCurrency4` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency4` |  | |  |  |  |  |
-| `FreeDefinedCurrency5` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency5` |  | |  |  |  |  |
-| `FreeDefinedCurrency6` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency6` |  | |  |  |  |  |
-| `FreeDefinedCurrency7` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency7` |  | |  |  |  |  |
-| `FreeDefinedCurrency8` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency8` |  | |  |  |  |  |
-| `FixedAmountInGlobalCrcy` |  | |  |  |  |  |
-| `FixedAmountInCoCodeCrcy` |  | |  |  |  |  |
-| `GrpValnFixedAmtInGlobCrcy` |  | |  |  |  |  |
-| `PrftCtrValnFxdAmtInGlobCrcy` |  | |  |  |  |  |
-| `TotalPriceVarcInGlobalCrcy` |  | |  |  |  |  |
-| `GrpValnTotPrcVarcInGlobCrcy` |  | |  |  |  |  |
-| `PrftCtrValnTotPrcVarcInGlbCrcy` |  | |  |  |  |  |
-| `FixedPriceVarcInGlobalCrcy` |  | |  |  |  |  |
-| `GrpValnFixedPrcVarcInGlobCrcy` |  | |  |  |  |  |
-| `PrftCtrValnFxdPrcVarcInGlbCrcy` |  | |  |  |  |  |
-| `ControllingObjectCurrency` |  | |  |  |  |  |
-| `AmountInObjectCurrency` |  | |  |  |  |  |
-| `GrantCurrency` |  | |  |  |  |  |
-| `AmountInGrantCurrency` |  | |  |  |  |  |
-| `BaseUnit` |  | |  |  |  |  |
-| `Quantity` |  | |  |  |  |  |
-| `FixedQuantity` |  | |  |  |  |  |
-| `CostSourceUnit` |  | |  |  |  |  |
-| `ValuationQuantity` |  | |  |  |  |  |
-| `ValuationFixedQuantity` |  | |  |  |  |  |
-| `ReferenceQuantityUnit` |  | |  |  |  |  |
-| `ReferenceQuantity` |  | |  |  |  |  |
-| `AdditionalQuantity1Unit` |  | |  |  |  |  |
-| `AdditionalQuantity1` |  | |  |  |  |  |
-| `AdditionalQuantity2Unit` |  | |  |  |  |  |
-| `AdditionalQuantity2` |  | |  |  |  |  |
-| `AdditionalQuantity3Unit` |  | |  |  |  |  |
-| `AdditionalQuantity3` |  | |  |  |  |  |
-| `IncmpltSummableValnQtyUnt` |  | |  |  |  |  |
-| `IncmpltSummableValnQty` |  | |  |  |  |  |
-| `IncmpltSummableValnFxdQty` |  | |  |  |  |  |
-| `DebitCreditCode` |  | |  |  |  |  |
-| `FiscalPeriod` |  | |  |  |  |  |
-| `FiscalYearVariant` |  | |  |  |  |  |
-| `FiscalYearPeriod` |  | |  |  |  |  |
-| `PostingDate` |  | |  |  |  |  |
-| `DocumentDate` |  | |  |  |  |  |
-| `AccountingDocumentType` |  | |  |  |  |  |
-| `AccountingDocumentItem` |  | |  |  |  |  |
-| `AssignmentReference` |  | |  |  |  |  |
-| `AccountingDocumentCategory` |  | |  |  |  |  |
-| `JournalEntryItemCategory` |  | |  |  |  |  |
-| `PostingKey` |  | |  |  |  |  |
-| `TransactionTypeDetermination` |  | |  |  |  |  |
-| `SubLedgerAcctLineItemType` |  | |  |  |  |  |
-| `AccountingDocCreatedByUser` |  | |  |  |  |  |
-| `LastChangeDateTime` |  | |  |  |  |  |
-| `CreationDateTime` |  | |  |  |  |  |
-| `CreationDate` |  | |  |  |  |  |
-| `EliminationProfitCenter` |  | |  |  |  |  |
-| `OriginObjectType` |  | |  |  |  |  |
-| `GLAccountType` |  | |  |  |  |  |
-| `AlternativeGLAccount` |  | |  |  |  |  |
-| `CountryChartOfAccounts` |  | |  |  |  |  |
-| `ConsolidationUnit` |  | |  |  |  |  |
-| `PartnerConsolidationUnit` |  | |  |  |  |  |
-| `Company` |  | |  |  |  |  |
-| `ConsolidationChartOfAccounts` |  | |  |  |  |  |
-| `CnsldtnFinancialStatementItem` |  | |  |  |  |  |
-| `CnsldtnSubitemCategory` |  | |  |  |  |  |
-| `CnsldtnSubitem` |  | |  |  |  |  |
-| `InvoiceReference` |  | |  |  |  |  |
-| `InvoiceReferenceFiscalYear` |  | |  |  |  |  |
-| `FollowOnDocumentType` |  | |  |  |  |  |
-| `InvoiceItemReference` |  | |  |  |  |  |
-| `ReferencePurchaseOrderCategory` |  | |  |  |  |  |
-| `PurchasingDocument` |  | |  |  |  |  |
-| `PurchasingDocumentItem` |  | |  |  |  |  |
-| `AccountAssignmentNumber` |  | |  |  |  |  |
-| `DocumentItemText` |  | |  |  |  |  |
-| `SalesOrder` |  | |  | `cast(I_GLAccountLineItemRawData.SalesDocument as vdm_sales_order preserving type )` |  |  |
-| `SalesOrderItem` |  | |  | `cast(I_GLAccountLineItemRawData.SalesDocumentItem as sales_order_item preserving type )` |  |  |
-| `SalesDocument` |  | |  |  |  |  |
-| `SalesDocumentItem` |  | |  |  |  |  |
-| `Material` |  | |  | `cast(I_GLAccountLineItemRawData.Product as matnr preserving type )` |  |  |
-| `Product` |  | |  |  |  |  |
-| `Plant` |  | |  |  |  |  |
-| `Supplier` |  | |  |  |  |  |
-| `Customer` |  | |  |  |  |  |
-| `ServicesRenderedDate` |  | |  |  |  |  |
-| `PerformancePeriodStartDate` |  | |  |  |  |  |
-| `PerformancePeriodEndDate` |  | |  |  |  |  |
-| `ConditionContract` |  | |  |  |  |  |
-| `ComponentBreakdown` |  | |  |  |  |  |
-| `CompBreakdownScaleNumerator` |  | |  |  |  |  |
-| `FinancialAccountType` |  | |  |  |  |  |
-| `SpecialGLCode` |  | |  |  |  |  |
-| `TaxCode` |  | |  |  |  |  |
-| `TaxCountry` |  | |  |  |  |  |
-| `HouseBank` |  | |  |  |  |  |
-| `HouseBankAccount` |  | |  |  |  |  |
-| `IsOpenItemManaged` |  | |  |  |  |  |
-| `ClearingDate` |  | |  |  |  |  |
-| `ClearingDocFiscalYear` |  | |  | `cast( I_GLAccountLineItemRawData.ClearingJournalEntryFiscalYear as fis_auggj_no_conv_depre preserving type )` |  |  |
-| `ClearingAccountingDocument` |  | |  | `cast( I_GLAccountLineItemRawData.ClearingJournalEntry as fis_augbl_depre preserving type )` |  |  |
-| `ClearingJournalEntryFiscalYear` |  | |  |  |  |  |
-| `ClearingJournalEntry` |  | |  |  |  |  |
-| `ValueDate` |  | |  |  |  |  |
-| `GeneralLedgerAgingScope` |  | |  |  |  |  |
-| `GeneralLedgerAgingIncrement` |  | |  |  |  |  |
-| `AssetDepreciationArea` |  | |  |  |  |  |
-| `MasterFixedAsset` |  | |  |  |  |  |
-| `FixedAsset` |  | |  |  |  |  |
-| `AssetValueDate` |  | |  |  |  |  |
-| `AssetTransactionType` |  | |  |  |  |  |
-| `AssetAcctTransClassfctn` |  | |  |  |  |  |
-| `DepreciationFiscalPeriod` |  | |  |  |  |  |
-| `GroupMasterFixedAsset` |  | |  |  |  |  |
-| `GroupFixedAsset` |  | |  |  |  |  |
-| `AssetClass` |  | |  |  |  |  |
-| `PartnerMasterFixedAsset` |  | |  |  |  |  |
-| `PartnerFixedAsset` |  | |  |  |  |  |
-| `CostEstimate` |  | |  |  |  |  |
-| `InventorySpecialStockValnType` |  | |  | `cast( I_GLAccountLineItemRawData.InventorySpecialStockValnType as fis_invtryspclstockvalntype_d preserving type )` |  |  |
-| `InvtrySpecialStockValnType_2` |  | |  | `InventorySpecialStockValnType` |  |  |
-| `IsSupplierStockValuation` |  | |  |  |  |  |
-| `InventorySpecialStockType` |  | |  |  |  |  |
-| `InventorySpclStkSalesDocument` |  | |  |  |  |  |
-| `InventorySpclStkSalesDocItm` |  | |  |  |  |  |
-| `InvtrySpclStockWBSElmntIntID` |  | |  | `cast( I_GLAccountLineItemRawData.InvtrySpclStockWBSElmntIntID as fis_invspstock_wbsint_no_conv preserving type )` |  |  |
-| `InventorySpclStockWBSElement` |  | |  | `cast( I_GLAccountLineItemRawData.InventorySpclStockWBSElement as fis_invspstock_wbs preserving type )` |  |  |
-| `InventorySpecialStockSupplier` |  | |  |  |  |  |
-| `InventoryValuationType` |  | |  |  |  |  |
-| `ValuationArea` |  | |  |  |  |  |
-| `MaterialLedgerProcessType` |  | |  |  |  |  |
-| `MaterialLedgerCategory` |  | |  |  |  |  |
-| `SlsPriceAmountInCoCodeCrcy` |  | |  |  |  |  |
-| `ProductPriceControl` |  | |  |  |  |  |
-| `CurPlanProjSlsOrdValnStrategy` |  | |  |  |  |  |
-| `SenderCompanyCode` |  | |  |  |  |  |
-| `SenderGLAccount` |  | |  |  |  |  |
-| `SenderAccountAssignment` |  | |  |  |  |  |
-| `SenderAccountAssignmentType` |  | |  |  |  |  |
-| `ControllingObject` |  | |  |  |  |  |
-| `CostOriginGroup` |  | |  |  |  |  |
-| `OriginSenderObject` |  | |  |  |  |  |
-| `ControllingDebitCreditCode` |  | |  |  |  |  |
-| `OriginCtrlgDebitCreditCode` |  | |  |  |  |  |
-| `ControllingObjectDebitType` |  | |  |  |  |  |
-| `QuantityIsIncomplete` |  | |  |  |  |  |
-| `OffsettingAccount` |  | |  |  |  |  |
-| `OffsettingAccountType` |  | |  |  |  |  |
-| `OffsettingChartOfAccounts` |  | |  |  |  |  |
-| `LineItemIsCompleted` |  | |  |  |  |  |
-| `PersonnelNumber` |  | |  |  |  |  |
-| `ControllingObjectClass` |  | |  |  |  |  |
-| `PartnerCompanyCode` |  | |  |  |  |  |
-| `PartnerControllingObjectClass` |  | |  |  |  |  |
-| `OriginCostCenter` |  | |  |  |  |  |
-| `OriginProfitCenter` |  | |  |  |  |  |
-| `OriginOrder` |  | |  |  |  |  |
-| `OriginCostCtrActivityType` |  | |  |  |  |  |
-| `OriginProduct` |  | |  |  |  |  |
-| `VarianceOriginGLAccount` |  | |  |  |  |  |
-| `AccountAssignment` |  | |  |  |  |  |
-| `AccountAssignmentType` |  | |  |  |  |  |
-| `CostCtrActivityType` |  | |  |  |  |  |
-| `OrderID` |  | |  |  |  |  |
-| `OrderCategory` |  | |  |  |  |  |
-| `WBSElementInternalID` |  | |  |  |  |  |
-| `PartnerWBSElementInternalID` |  | |  |  |  |  |
-| `WBSElement` |  | |  | `cast( I_GLAccountLineItemRawData.WBSElement as fis_wbs preserving type )` |  |  |
-| `ProjectInternalID` |  | |  |  |  |  |
-| `PartnerProjectInternalID` |  | |  |  |  |  |
-| `WorkPackage` |  | |  |  |  |  |
-| `Project` |  | |  | `cast( I_GLAccountLineItemRawData.Project as fis_project preserving type )` |  |  |
-| `OperatingConcern` |  | |  |  |  |  |
-| `ProjectNetwork` |  | |  |  |  |  |
-| `RelatedNetworkActivity` |  | |  |  |  |  |
-| `BusinessProcess` |  | |  |  |  |  |
-| `CostObject` |  | |  |  |  |  |
-| `BillableControl` |  | |  |  |  |  |
-| `CostAnalysisResource` |  | |  |  |  |  |
-| `CustomerServiceNotification` |  | |  |  |  |  |
-| `ServiceDocumentType` |  | |  |  |  |  |
-| `ServiceDocument` |  | |  |  |  |  |
-| `ServiceDocumentItem` |  | |  |  |  |  |
-| `PartnerServiceDocumentType` |  | |  |  |  |  |
-| `PartnerServiceDocument` |  | |  |  |  |  |
-| `PartnerServiceDocumentItem` |  | |  |  |  |  |
-| `ServiceContractType` |  | |  |  |  |  |
-| `ServiceContract` |  | |  |  |  |  |
-| `ServiceContractItem` |  | |  |  |  |  |
-| `BusinessSolutionOrder` |  | |  |  |  |  |
-| `BusinessSolutionOrderItem` |  | |  |  |  |  |
-| `ProviderContract` |  | |  |  |  |  |
-| `ProviderContractItem` |  | |  |  |  |  |
-| `RevenueAccountingContract` |  | |  |  |  |  |
-| `PerformanceObligation` |  | |  |  |  |  |
-| `TimeSheetOvertimeCategory` |  | |  |  |  |  |
-| `PartnerAccountAssignment` |  | |  |  |  |  |
-| `PartnerAccountAssignmentType` |  | |  |  |  |  |
-| `PartnerCostCtrActivityType` |  | |  |  |  |  |
-| `PartnerOrder` |  | |  | `cast(I_GLAccountLineItemRawData.PartnerOrder as fis_par_aufnr_depre preserving type )` |  |  |
-| `PartnerOrder_2` |  | |  | `cast(I_GLAccountLineItemRawData.PartnerOrder as fis_par_aufnr preserving type )` |  |  |
-| `PartnerOrderCategory` |  | |  |  |  |  |
-| `PartnerWBSElement` |  | |  | `cast( I_GLAccountLineItemRawData.PartnerWBSElement as fis_partner_wbs preserving type )` |  |  |
-| `PartnerProject` |  | |  | `cast( I_GLAccountLineItemRawData.PartnerProject as fis_part_project preserving type )` |  |  |
-| `PartnerSalesDocument` |  | |  |  |  |  |
-| `PartnerSalesDocumentItem` |  | |  |  |  |  |
-| `PartnerProjectNetwork` |  | |  |  |  |  |
-| `PartnerProjectNetworkActivity` |  | |  |  |  |  |
-| `PartnerBusinessProcess` |  | |  |  |  |  |
-| `PartnerCostObject` |  | |  |  |  |  |
-| `WorkItem` |  | |  |  |  |  |
-| `VarianceOriginGroup` |  | |  |  |  |  |
-| `BillingDocumentType` |  | |  |  |  |  |
-| `SalesOrganization` |  | |  |  |  |  |
-| `DistributionChannel` |  | |  |  |  |  |
-| `OrganizationDivision` |  | |  |  |  |  |
-| `SoldMaterial` |  | |  | `cast(I_GLAccountLineItemRawData.SoldProduct as fis_sold_material preserving type )` |  |  |
-| `SoldProduct` |  | |  |  |  |  |
-| `MaterialGroup` |  | |  | `cast(I_GLAccountLineItemRawData.SoldProductGroup as fis_matkl_pa_depr preserving type )` |  |  |
-| `SoldProductGroup` |  | |  |  |  |  |
-| `CustomerGroup` |  | |  |  |  |  |
-| `CustomerSupplierCountry` |  | |  |  |  |  |
-| `CustomerSupplierIndustry` |  | |  |  |  |  |
-| `SalesDistrict` |  | |  |  |  |  |
-| `BillToParty` |  | |  |  |  |  |
-| `ShipToParty` |  | |  |  |  |  |
-| `CustomerSupplierCorporateGroup` |  | |  |  |  |  |
-| `CashLedgerCompanyCode` |  | |  |  |  |  |
-| `CashLedgerAccount` |  | |  |  |  |  |
-| `FinancialManagementArea` |  | |  |  |  |  |
-| `CommitmentItem` |  | |  |  |  |  |
-| `FundsCenter` |  | |  |  |  |  |
-| `FundedProgram` |  | |  |  |  |  |
-| `Fund` |  | |  |  |  |  |
-| `GrantID` |  | |  |  |  |  |
-| `BudgetPeriod` |  | |  |  |  |  |
-| `PartnerFund` |  | |  |  |  |  |
-| `PartnerGrant` |  | |  |  |  |  |
-| `PartnerBudgetPeriod` |  | |  |  |  |  |
-| `PubSecBudgetAccount` |  | |  |  |  |  |
-| `PubSecBudgetAccountCoCode` |  | |  |  |  |  |
-| `PubSecBudgetCnsmpnDate` |  | |  |  |  |  |
-| `PubSecBudgetCnsmpnFsclPeriod` |  | |  |  |  |  |
-| `PubSecBudgetCnsmpnFsclYear` |  | |  |  |  |  |
-| `PubSecBudgetIsRelevant` |  | |  |  |  |  |
-| `PubSecBudgetCnsmpnType` |  | |  |  |  |  |
-| `PubSecBudgetCnsmpnAmtType` |  | |  |  |  |  |
-| `SponsoredProgram` |  | |  |  |  |  |
-| `SponsoredClass` |  | |  |  |  |  |
-| `EarmarkedFundsDocument` |  | |  |  |  |  |
-| `EarmarkedFundsDocumentItem` |  | |  |  |  |  |
-| `GteeMBudgetValidityNumber` |  | |  |  |  |  |
-| `FinancialServicesProductGroup` |  | |  |  |  |  |
-| `FinancialServicesBranch` |  | |  |  |  |  |
-| `FinancialDataSource` |  | |  |  |  |  |
-| `JointVenture` |  | |  |  |  |  |
-| `JointVentureEquityGroup` |  | |  |  |  |  |
-| `JointVentureCostRecoveryCode` |  | |  |  |  |  |
-| `JointVenturePartner` |  | |  |  |  |  |
-| `JointVentureBillingType` |  | |  |  |  |  |
-| `JointVentureEquityType` |  | |  |  |  |  |
-| `JointVentureProductionDate` |  | |  |  |  |  |
-| `JointVentureBillingDate` |  | |  |  |  |  |
-| `JointVentureOperationalDate` |  | |  |  |  |  |
-| `CutbackRun` |  | |  |  |  |  |
-| `JointVentureAccountingActivity` |  | |  |  |  |  |
-| `PartnerVenture` |  | |  |  |  |  |
-| `PartnerEquityGroup` |  | |  |  |  |  |
-| `SenderCostRecoveryCode` |  | |  |  |  |  |
-| `CutbackAccount` |  | |  |  |  |  |
-| `CutbackCostObject` |  | |  |  |  |  |
-| `REBusinessEntity` |  | |  |  |  |  |
-| `RealEstateBuilding` |  | |  |  |  |  |
-| `RealEstateProperty` |  | |  |  |  |  |
-| `RERentalObject` |  | |  |  |  |  |
-| `RealEstateContract` |  | |  |  |  |  |
-| `REServiceChargeKey` |  | |  |  |  |  |
-| `RESettlementUnitID` |  | |  |  |  |  |
-| `SettlementReferenceDate` |  | |  |  |  |  |
-| `REPartnerBusinessEntity` |  | |  |  |  |  |
-| `RealEstatePartnerBuilding` |  | |  |  |  |  |
-| `RealEstatePartnerProperty` |  | |  |  |  |  |
-| `REPartnerRentalObject` |  | |  |  |  |  |
-| `RealEstatePartnerContract` |  | |  |  |  |  |
-| `REPartnerServiceChargeKey` |  | |  |  |  |  |
-| `REPartnerSettlementUnitID` |  | |  |  |  |  |
-| `PartnerSettlementReferenceDate` |  | |  |  |  |  |
-| `AccrualObjectType` |  | |  |  |  |  |
-| `AccrualObjectLogicalSystem` |  | |  |  |  |  |
-| `AccrualObject` |  | |  |  |  |  |
-| `AccrualSubobject` |  | |  |  |  |  |
-| `AccrualItemType` |  | |  |  |  |  |
-| `AccrualReferenceObject` |  | |  |  |  |  |
-| `AccrualValueDate` |  | |  |  |  |  |
-| `FinancialValuationObjectType` |  | |  |  |  |  |
-| `FinancialValuationObject` |  | |  |  |  |  |
-| `FinancialValuationSubobject` |  | |  |  |  |  |
-| `NetDueDate` |  | |  |  |  |  |
-| `CreditRiskClass` |  | |  |  |  |  |
-| `WorkCenterInternalID` |  | |  |  |  |  |
-| `OrderOperation` |  | |  |  |  |  |
-| `OrderItem` |  | |  |  |  |  |
-| `PartnerOrderItem` |  | |  |  |  |  |
-| `OrderSuboperation` |  | |  |  |  |  |
-| `Equipment` |  | |  |  |  |  |
-| `FunctionalLocation` |  | |  |  |  |  |
-| `Assembly` |  | |  |  |  |  |
-| `MaintenanceActivityType` |  | |  |  |  |  |
-| `MaintenanceOrderPlanningCode` |  | |  |  |  |  |
-| `MaintPriorityType` |  | |  |  |  |  |
-| `MaintPriority` |  | |  |  |  |  |
-| `SuperiorOrder` |  | |  |  |  |  |
-| `ProductGroup` |  | |  |  |  |  |
-| `MaintenanceOrderIsPlanned` |  | |  |  |  |  |
-| `JrnlEntryItemMigrationSource` |  | |  |  |  |  |
-| `DebitAmountInCoCodeCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInCompanyCodeCurrency as fis_dr_hsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_hsl preserving type ) end` |  |  |
-| `CreditAmountInCoCodeCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInCompanyCodeCurrency as fis_cr_hsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_hsl preserving type ) end` |  |  |
-| `DebitAmountInTransCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInTransactionCurrency as fis_dr_wsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_wsl preserving type ) end` |  |  |
-| `CreditAmountInTransCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInTransactionCurrency as fis_cr_wsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_wsl preserving type ) end` |  |  |
-| `DebitAmountInBalanceTransCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInBalanceTransacCrcy as fis_dr_tsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_tsl preserving type ) end` |  |  |
-| `CreditAmountInBalanceTransCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInBalanceTransacCrcy as fis_cr_tsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_tsl preserving type ) end` |  |  |
-| `DebitAmountInGlobalCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInGlobalCurrency as fis_dr_ksl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_ksl preserving type ) end` |  |  |
-| `CreditAmountInGlobalCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInGlobalCurrency as fis_cr_ksl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_ksl preserving type ) end` |  |  |
-| `DebitAmountInFunctionalCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFunctionalCurrency as fis_dr_amt_funccrcy preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_amt_funccrcy preserving type ) end` |  |  |
-| `CreditAmountInFunctionalCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFunctionalCurrency as fis_cr_amt_funccrcy preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_amt_funccrcy preserving type ) end` |  |  |
-| `DebitAmountInFreeDefinedCrcy1` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency1 as fis_dr_osl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_osl preserving type ) end` |  |  |
-| `CreditAmountInFreeDefinedCrcy1` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency1 as fis_cr_osl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_osl preserving type ) end` |  |  |
-| `DebitAmountInFreeDefinedCrcy2` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency2 as fis_dr_vsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_vsl preserving type ) end` |  |  |
-| `CreditAmountInFreeDefinedCrcy2` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency2 as fis_cr_vsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_vsl preserving type ) end` |  |  |
-| `DebitAmountInFreeDefinedCrcy3` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency3 as fis_dr_bsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_bsl preserving type ) end` |  |  |
-| `CreditAmountInFreeDefinedCrcy3` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency3 as fis_cr_bsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_bsl preserving type ) end` |  |  |
-| `DebitAmountInFreeDefinedCrcy4` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency4 as fis_dr_csl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_csl preserving type ) end` |  |  |
-| `CreditAmountInFreeDefinedCrcy4` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency4 as fis_cr_csl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_csl preserving type ) end` |  |  |
-| `DebitAmountInFreeDefinedCrcy5` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency5 as fis_dr_dsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_dsl preserving type ) end` |  |  |
-| `CreditAmountInFreeDefinedCrcy5` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency5 as fis_cr_dsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_dsl preserving type ) end` |  |  |
-| `DebitAmountInFreeDefinedCrcy6` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency6 as fis_dr_esl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_esl preserving type ) end` |  |  |
-| `CreditAmountInFreeDefinedCrcy6` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency6 as fis_cr_esl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_esl preserving type ) end` |  |  |
-| `DebitAmountInFreeDefinedCrcy7` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency7 as fis_dr_fsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_fsl preserving type ) end` |  |  |
-| `CreditAmountInFreeDefinedCrcy7` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency7 as fis_cr_fsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_fsl preserving type ) end` |  |  |
-| `DebitAmountInFreeDefinedCrcy8` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency8 as fis_dr_gsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_gsl preserving type ) end` |  |  |
-| `CreditAmountInFreeDefinedCrcy8` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency8 as fis_cr_gsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_gsl preserving type ) end` |  |  |
-| `IsStatisticalOrder` |  | |  | `cast( ( case when ( I_GLAccountLineItemRawData.AccountAssignmentType != 'OR' and I_GLAccountLineItemRawData.AccountAssignmentType != 'OP' and I_GLAccountLineItemRawData.AccountAssignmentType != 'OV' ) and I_GLAccountLineItemRawData.OrderID != '' then 'X' else ' ' end ) as fins_xaufnr_stat preserving type )` |  |  |
-| `IsStatisticalCostCenter` |  | |  | `cast( ( case when ( I_GLAccountLineItemRawData.AccountAssignmentType != 'KL' and I_GLAccountLineItemRawData.AccountAssignmentType != 'KS' ) and I_GLAccountLineItemRawData.CostCenter != '' then 'X' else ' ' end ) as fins_xkostl_stat preserving type )` |  |  |
-| `IsStatisticalSalesDocument` |  | |  | `cast( ( case when I_GLAccountLineItemRawData.AccountAssignmentType != 'VB' and I_GLAccountLineItemRawData.SalesDocument != '' then 'X' else ' ' end ) as fis_xkdpos_stat preserving type )` |  |  |
-| `WBSIsStatisticalWBSElement` |  | |  | `cast( ( case when ( I_GLAccountLineItemRawData.AccountAssignmentType != 'PR' ) and ( I_GLAccountLineItemRawData.WBSElementInternalID != '00000000' ) then 'X' else ' ' end ) as fins_xps_posid_stat preserving type )` |  |  |
-| `NumberOfItems` |  | |  | `cast( cast(1 as abap.dec( 12, 0 )) as fis_nbritm preserving type )` |  |  |
-| `GLAccountAuthorizationGroup` |  | |  | `cast( '' as fis_brgru_glaccount)` |  |  |
-| `SupplierBasicAuthorizationGrp` |  | |  | `cast( '' as fis_brgru_supplier)` |  |  |
-| `CustomerBasicAuthorizationGrp` |  | |  | `cast( '' as fis_brgru_customer)` |  |  |
-| `AcctgDocTypeAuthorizationGroup` |  | |  | `cast( '' as fis_brgru_acctgdoctype)` |  |  |
-| `OrderType` |  | |  | `cast( '' as aufart)` |  |  |
-| `SalesOrderType` |  | |  | `cast( '' as auart)` |  |  |
+| `SourceLedger` | ✓ | |  |  | `CHAR(2)` | Source Ledger |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `FiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `AccountingDocument` | ✓ | |  |  | `CHAR(10)` | Journal Entry |
+| `LedgerGLLineItem` | ✓ | |  |  | `CHAR(6)` | General Ledger Journal Entry Line Item |
+| `Ledger` | ✓ | |  |  | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `LedgerFiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year of Ledger |
+| `GLRecordType` |  | |  |  | `CHAR(1)` | Record Type |
+| `JrnlEntrAltvFYConsecutiveID` |  | |  |  | `CHAR(10)` | Shifted Fiscal Year Consecutive ID |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `ControllingArea` |  | |  |  | `CHAR(4)` | Controlling Area |
+| `FinancialTransactionType` |  | |  |  | `CHAR(3)` | Financial Transaction Type |
+| `BusinessTransactionCategory` |  | |  |  | `CHAR(4)` | Business Transaction Category |
+| `BusinessTransactionType` |  | |  |  | `CHAR(4)` | Business Transaction Type |
+| `FinancialClosingStep` |  | |  |  | `NUMC(3)` | Financial Closing Step |
+| `ControllingBusTransacType` |  | |  |  | `CHAR(4)` | CO Business Transaction |
+| `ReferenceDocumentType` |  | |  |  | `CHAR(5)` | Reference Document Type |
+| `LogicalSystem` |  | |  |  | `CHAR(10)` | Logical System |
+| `ReferenceDocumentContext` |  | |  |  | `CHAR(10)` | Reference Document Context |
+| `ReferenceDocument` |  | |  |  | `CHAR(10)` | Reference Doc. Number |
+| `ReferenceDocumentItem` |  | |  |  | `NUMC(6)` | Reference Document Item |
+| `ReferenceDocumentItemGroup` |  | |  |  | `NUMC(6)` | Reference Document Item Group |
+| `IsReversal` |  | |  |  | `CHAR(1)` | Indicator: Item is Reversing Another Item |
+| `IsReversed` |  | |  |  | `CHAR(1)` | Indicator: Item is Reversed |
+| `ReversalReferenceDocumentCntxt` |  | |  |  | `CHAR(10)` | Reversal Reference Document Context |
+| `ReversalReferenceDocument` |  | |  |  | `CHAR(10)` | Reversal Reference Document |
+| `IsSettlement` |  | |  |  | `CHAR(1)` | Indicator: Item is Settling or Transferring Another Item |
+| `IsSettled` |  | |  |  | `CHAR(1)` | Indicator: Line Item is Settled or Transferred |
+| `PredecessorReferenceDocType` |  | |  |  | `CHAR(5)` | Predecessor Reference Document Type |
+| `PredecessorReferenceDocCntxt` |  | |  |  | `CHAR(10)` | Predecessor Reference Document Context |
+| `PredecessorReferenceDocument` |  | |  |  | `CHAR(10)` | Predecessor Reference Document |
+| `PredecessorReferenceDocItem` |  | |  |  | `NUMC(6)` | Predecessor Reference Document Item |
+| `PrdcssrJournalEntryCompanyCode` |  | |  |  | `CHAR(4)` | Preceding Journal Entry Company Code |
+| `PrdcssrJournalEntryFiscalYear` |  | |  |  | `NUMC(4)` | Preceding Journal Entry Fiscal Year |
+| `PredecessorJournalEntry` |  | |  |  | `CHAR(10)` | Preceding Journal Entry Document Number |
+| `PredecessorJournalEntryItem` |  | |  |  | `CHAR(6)` | Preceding Journal Entry Line Item |
+| `SourceReferenceDocumentType` |  | |  |  | `CHAR(5)` | Source Reference Document Type |
+| `SourceLogicalSystem` |  | |  |  | `CHAR(10)` | Source Logical System |
+| `SourceReferenceDocumentCntxt` |  | |  |  | `CHAR(10)` | Source Reference Document Context |
+| `SourceReferenceDocument` |  | |  |  | `CHAR(10)` | Source Reference Document |
+| `SourceReferenceDocumentItem` |  | |  |  | `NUMC(6)` | Source Reference Document Item |
+| `SourceReferenceDocSubitem` |  | |  |  | `NUMC(6)` | Source Reference Document Subitem |
+| `IsCommitment` |  | |  |  | `CHAR(1)` | Indicator: Is Commitment |
+| `JrnlEntryItemObsoleteReason` |  | |  |  | `CHAR(1)` | Journal Entry Item Obsolete Reason |
+| `OrganizationalChange` |  | |  |  | `CHAR(10)` | Orgl Change |
+| `AccountingNotificationUUID` |  | |  |  | `RAW(16)` | Accounting Notification UUID |
+| `GLAccount` |  | |  |  | `CHAR(10)` | G/L Account |
+| `CostCenter` |  | |  |  | `CHAR(10)` | Cost Center |
+| `ProfitCenter` |  | |  |  | `CHAR(10)` | Profit Center |
+| `FunctionalArea` |  | |  |  | `CHAR(16)` | Functional Area |
+| `BusinessArea` |  | |  |  | `CHAR(4)` | Business Area |
+| `Segment` |  | |  |  | `CHAR(10)` | Segment for Segmental Reporting |
+| `PartnerCostCenter` |  | |  |  | `CHAR(10)` | Partner Cost Center |
+| `PartnerProfitCenter` |  | |  |  | `CHAR(10)` | Partner Profit Center |
+| `PartnerFunctionalArea` |  | |  |  | `CHAR(16)` | Partner Functional Area |
+| `PartnerBusinessArea` |  | |  |  | `CHAR(4)` | Partner Business Area |
+| `PartnerCompany` |  | |  |  | `CHAR(6)` | Company ID of Trading Partner |
+| `PartnerSegment` |  | |  |  | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `BalanceTransactionCurrency` |  | |  |  | `CUKY(5)` | Balance Transaction Currency |
+| `AmountInBalanceTransacCrcy` |  | |  |  | `CURR(23)` | Amount in Balance Transaction Currency |
+| `TransactionCurrency` |  | |  |  | `CUKY(5)` | Transaction Currency |
+| `AmountInTransactionCurrency` |  | |  |  | `CURR(23)` | Amount in Transaction Currency |
+| `CompanyCodeCurrency` |  | |  |  | `CUKY(5)` | Company Code Currency |
+| `AmountInCompanyCodeCurrency` |  | |  |  | `CURR(23)` | Amount in Company Code Currency |
+| `GlobalCurrency` |  | |  |  | `CUKY(5)` | Global Currency |
+| `AmountInGlobalCurrency` |  | |  |  | `CURR(23)` | Amount in Global Currency |
+| `FunctionalCurrency` |  | |  |  | `CUKY(5)` | Functional Currency |
+| `AmountInFunctionalCurrency` |  | |  |  | `CURR(23)` | Amount in Functional Currency |
+| `FreeDefinedCurrency1` |  | |  |  | `CUKY(5)` | Freely Defined Currency 1 |
+| `AmountInFreeDefinedCurrency1` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 1 |
+| `FreeDefinedCurrency2` |  | |  |  | `CUKY(5)` | Freely Defined Currency 2 |
+| `AmountInFreeDefinedCurrency2` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 2 |
+| `FreeDefinedCurrency3` |  | |  |  | `CUKY(5)` | Freely Defined Currency 3 |
+| `AmountInFreeDefinedCurrency3` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 3 |
+| `FreeDefinedCurrency4` |  | |  |  | `CUKY(5)` | Freely Defined Currency 4 |
+| `AmountInFreeDefinedCurrency4` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 4 |
+| `FreeDefinedCurrency5` |  | |  |  | `CUKY(5)` | Freely Defined Currency 5 |
+| `AmountInFreeDefinedCurrency5` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 5 |
+| `FreeDefinedCurrency6` |  | |  |  | `CUKY(5)` | Freely Defined Currency 6 |
+| `AmountInFreeDefinedCurrency6` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 6 |
+| `FreeDefinedCurrency7` |  | |  |  | `CUKY(5)` | Freely Defined Currency 7 |
+| `AmountInFreeDefinedCurrency7` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 7 |
+| `FreeDefinedCurrency8` |  | |  |  | `CUKY(5)` | Freely Defined Currency 8 |
+| `AmountInFreeDefinedCurrency8` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 8 |
+| `FixedAmountInGlobalCrcy` |  | |  |  | `CURR(23)` | Fixed Amount in Global Currency |
+| `FixedAmountInCoCodeCrcy` |  | |  |  | `CURR(23)` | Fixed Amount in Company Currency |
+| `GrpValnFixedAmtInGlobCrcy` |  | |  |  | `CURR(23)` | Group Valuation Fixed Amount in Global Currency |
+| `PrftCtrValnFxdAmtInGlobCrcy` |  | |  |  | `CURR(23)` | Profit Center Valuation Fixed Amount in Global Currency |
+| `TotalPriceVarcInGlobalCrcy` |  | |  |  | `CURR(23)` | Total Price Variance in Global Currency |
+| `GrpValnTotPrcVarcInGlobCrcy` |  | |  |  | `CURR(23)` | Group Valuation Total Price Variance in Global Currency |
+| `PrftCtrValnTotPrcVarcInGlbCrcy` |  | |  |  | `CURR(23)` | Profit Center Valuation Total Price Variance in Global Cur. |
+| `FixedPriceVarcInGlobalCrcy` |  | |  |  | `CURR(23)` | Fixed Price Variance in Global Currency |
+| `GrpValnFixedPrcVarcInGlobCrcy` |  | |  |  | `CURR(23)` | Group Valuation Fixed Price Variance in Global Currency |
+| `PrftCtrValnFxdPrcVarcInGlbCrcy` |  | |  |  | `CURR(23)` | Profit Center Valuation Fixed Price Variance in Global Cur. |
+| `ControllingObjectCurrency` |  | |  |  | `CUKY(5)` | CO Object Currency |
+| `AmountInObjectCurrency` |  | |  |  | `CURR(23)` | Amount in Object Currency |
+| `GrantCurrency` |  | |  |  | `CUKY(5)` | Grant currency |
+| `AmountInGrantCurrency` |  | |  |  | `CURR(23)` | Grant Amount in Grant Currency |
+| `BaseUnit` |  | |  |  | `UNIT(3)` | Base Unit of Measure |
+| `Quantity` |  | |  |  | `QUAN(23)` | Quantity |
+| `FixedQuantity` |  | |  |  | `QUAN(23)` | Fixed Quantity |
+| `CostSourceUnit` |  | |  |  | `UNIT(3)` | Cost Source Unit |
+| `ValuationQuantity` |  | |  |  | `QUAN(23)` | Valuation Quantity |
+| `ValuationFixedQuantity` |  | |  |  | `QUAN(23)` | Valuation Fixed Quantity |
+| `ReferenceQuantityUnit` |  | |  |  | `UNIT(3)` | Unit of Measure for Reference Quantity |
+| `ReferenceQuantity` |  | |  |  | `QUAN(23)` | Reference quantity |
+| `AdditionalQuantity1Unit` |  | |  |  | `UNIT(3)` | Additional Quantity 1 Unit |
+| `AdditionalQuantity1` |  | |  |  | `QUAN(23)` | Additional Quantity 1 |
+| `AdditionalQuantity2Unit` |  | |  |  | `UNIT(3)` | Additional Quantity 2 Unit |
+| `AdditionalQuantity2` |  | |  |  | `QUAN(23)` | Additional Quantity 2 |
+| `AdditionalQuantity3Unit` |  | |  |  | `UNIT(3)` | Additional Quantity 3 Unit |
+| `AdditionalQuantity3` |  | |  |  | `QUAN(23)` | Additional Quantity 3 |
+| `IncmpltSummableValnQtyUnt` |  | |  |  | `UNIT(3)` | Incomplete Summable Valuation Quantity Unit |
+| `IncmpltSummableValnQty` |  | |  |  | `QUAN(23)` | Incomplete Summable Valuation Quantity |
+| `IncmpltSummableValnFxdQty` |  | |  |  | `QUAN(23)` | Incomplete Summable Valuation Fix Quantity |
+| `DebitCreditCode` |  | |  |  | `CHAR(1)` | Debit/Credit Code |
+| `FiscalPeriod` |  | |  |  | `NUMC(3)` | Fiscal Period |
+| `FiscalYearVariant` |  | |  |  | `CHAR(2)` | Fiscal Year Variant |
+| `FiscalYearPeriod` |  | |  |  | `NUMC(7)` | Fiscal Year Period |
+| `PostingDate` |  | |  |  | `DATS(8)` | Posting Date |
+| `DocumentDate` |  | |  |  | `DATS(8)` | Journal Entry Date |
+| `AccountingDocumentType` |  | |  |  | `CHAR(2)` | Journal Entry Type |
+| `AccountingDocumentItem` |  | |  |  | `NUMC(3)` | Journal Entry Posting View Item |
+| `AssignmentReference` |  | |  |  | `CHAR(18)` | Assignment Reference |
+| `AccountingDocumentCategory` |  | |  |  | `CHAR(1)` | Journal Entry Category |
+| `JournalEntryItemCategory` |  | |  |  | `CHAR(5)` | Journal Entry Item Category |
+| `PostingKey` |  | |  |  | `CHAR(2)` | Posting Key |
+| `TransactionTypeDetermination` |  | |  |  | `CHAR(3)` | Transaction Key |
+| `SubLedgerAcctLineItemType` |  | |  |  | `NUMC(5)` | Subledger-Specific Line Item Type |
+| `AccountingDocCreatedByUser` |  | |  |  | `CHAR(12)` | User that created the journal entry |
+| `LastChangeDateTime` |  | |  |  | `DEC(15)` | Last Change Date Time |
+| `CreationDateTime` |  | |  |  | `DEC(15)` | Creation Date Time |
+| `CreationDate` |  | |  |  | `DATS(8)` | Creation Date |
+| `EliminationProfitCenter` |  | |  |  | `CHAR(10)` | Elimination Profit Center |
+| `OriginObjectType` |  | |  |  | `NUMC(2)` | Type of Origin Object |
+| `GLAccountType` |  | |  |  | `CHAR(1)` | Type of a General Ledger Account |
+| `AlternativeGLAccount` |  | |  |  | `CHAR(10)` | Alternative G/L Account Number In Company Code |
+| `CountryChartOfAccounts` |  | |  |  | `CHAR(4)` | Alternative Chart of Accounts for Country/Region |
+| `ConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `PartnerConsolidationUnit` |  | |  |  | `CHAR(18)` | Partner Consolidation Unit |
+| `Company` |  | |  |  | `CHAR(6)` | Company |
+| `ConsolidationChartOfAccounts` |  | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFinancialStatementItem` |  | |  |  | `CHAR(10)` | Consolidation Financial Statement Item |
+| `CnsldtnSubitemCategory` |  | |  |  | `CHAR(3)` | Consolidation Subitem Category |
+| `CnsldtnSubitem` |  | |  |  | `CHAR(10)` | Consolidation Subitem |
+| `InvoiceReference` |  | |  |  | `CHAR(10)` | Invoice Reference |
+| `InvoiceReferenceFiscalYear` |  | |  |  | `NUMC(4)` | Invoice Reference Fiscal Year |
+| `FollowOnDocumentType` |  | |  |  | `CHAR(1)` | Follow-On Document Type |
+| `InvoiceItemReference` |  | |  |  | `NUMC(3)` | Invoice Item Reference |
+| `ReferencePurchaseOrderCategory` |  | |  |  | `NUMC(3)` | Category of Reference Purchase Order |
+| `PurchasingDocument` |  | |  |  | `CHAR(10)` | Purchasing Document |
+| `PurchasingDocumentItem` |  | |  |  | `NUMC(5)` | Purchasing Document Item |
+| `AccountAssignmentNumber` |  | |  |  | `NUMC(2)` | Account Assignment Number |
+| `DocumentItemText` |  | |  |  | `CHAR(50)` | Item Text |
+| `SalesOrder` |  | |  | `cast(I_GLAccountLineItemRawData.SalesDocument as vdm_sales_order preserving type )` | `CHAR(10)` | Sales Order |
+| `SalesOrderItem` |  | |  | `cast(I_GLAccountLineItemRawData.SalesDocumentItem as sales_order_item preserving type )` | `NUMC(6)` | Sales Order Item |
+| `SalesDocument` |  | |  |  | `CHAR(10)` | Sales Document |
+| `SalesDocumentItem` |  | |  |  | `NUMC(6)` | Sales Document Item |
+| `Material` |  | |  | `cast(I_GLAccountLineItemRawData.Product as matnr preserving type )` | `CHAR(40)` | Material Number |
+| `Product` |  | |  |  | `CHAR(40)` | Product |
+| `Plant` |  | |  |  | `CHAR(4)` | Plant |
+| `Supplier` |  | |  |  | `CHAR(10)` | Supplier |
+| `Customer` |  | |  |  | `CHAR(10)` | Customer Number |
+| `ServicesRenderedDate` |  | |  |  | `DATS(8)` | Date on which services are rendered |
+| `PerformancePeriodStartDate` |  | |  |  | `DATS(8)` | Billing Period of Performance Start Date |
+| `PerformancePeriodEndDate` |  | |  |  | `DATS(8)` | Billing Period of Performance End Date |
+| `ConditionContract` |  | |  |  | `CHAR(10)` | Condition Contract |
+| `ComponentBreakdown` |  | |  |  | `CHAR(16)` | Component Breakdown |
+| `CompBreakdownScaleNumerator` |  | |  |  | `DEC(23)` | Component Breakdown Scale Numerator |
+| `FinancialAccountType` |  | |  |  | `CHAR(1)` | Account Type |
+| `SpecialGLCode` |  | |  |  | `CHAR(1)` | Special G/L Indicator |
+| `TaxCode` |  | |  |  | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `TaxCountry` |  | |  |  | `CHAR(3)` | Tax Reporting Country/Region |
+| `HouseBank` |  | |  |  | `CHAR(5)` | House Bank Key |
+| `HouseBankAccount` |  | |  |  | `CHAR(5)` | House Bank Account |
+| `IsOpenItemManaged` |  | |  |  | `CHAR(1)` | Managed on an Open Item Basis |
+| `ClearingDate` |  | |  |  | `DATS(8)` | Clearing Date |
+| `ClearingDocFiscalYear` |  | |  | `cast( I_GLAccountLineItemRawData.ClearingJournalEntryFiscalYear as fis_auggj_no_conv_depre preserving type )` | `NUMC(4)` | Fiscal Year of Clearing Journal Entry (Deprecated) |
+| `ClearingAccountingDocument` |  | |  | `cast( I_GLAccountLineItemRawData.ClearingJournalEntry as fis_augbl_depre preserving type )` | `CHAR(10)` | Clearing Journal Entry (Deprecated) |
+| `ClearingJournalEntryFiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year of Clearing Journal Entry |
+| `ClearingJournalEntry` |  | |  |  | `CHAR(10)` | Clearing Journal Entry |
+| `ValueDate` |  | |  |  | `DATS(8)` | Value Date |
+| `GeneralLedgerAgingScope` |  | |  |  | `CHAR(10)` | General Ledger Aging Scope |
+| `GeneralLedgerAgingIncrement` |  | |  |  | `CHAR(15)` | General Ledger Aging Increment |
+| `AssetDepreciationArea` |  | |  |  | `NUMC(2)` | Asset Depreciation Area (Real or Derived) |
+| `MasterFixedAsset` |  | |  |  | `CHAR(12)` | Fixed Asset (Main Asset Number) |
+| `FixedAsset` |  | |  |  | `CHAR(4)` | Asset Subnumber |
+| `AssetValueDate` |  | |  |  | `DATS(8)` | Asset Value Date |
+| `AssetTransactionType` |  | |  |  | `CHAR(3)` | Asset Transaction Type |
+| `AssetAcctTransClassfctn` |  | |  |  | `CHAR(2)` | Transaction Type Category |
+| `DepreciationFiscalPeriod` |  | |  |  | `NUMC(3)` | Fiscal Period of Depreciation |
+| `GroupMasterFixedAsset` |  | |  |  | `CHAR(12)` | Group Asset |
+| `GroupFixedAsset` |  | |  |  | `CHAR(4)` | Group Asset Subnumber |
+| `AssetClass` |  | |  |  | `CHAR(8)` | Asset Class |
+| `PartnerMasterFixedAsset` |  | |  |  | `CHAR(12)` | Partner Fixed Asset (Partner Main Asset Number) |
+| `PartnerFixedAsset` |  | |  |  | `CHAR(4)` | Partner Asset Subnumber |
+| `CostEstimate` |  | |  |  | `NUMC(12)` | Cost Estimate |
+| `InventorySpecialStockValnType` |  | |  | `cast( I_GLAccountLineItemRawData.InventorySpecialStockValnType as fis_invtryspclstockvalntype_d preserving type )` | `CHAR(1)` | Inventory Special Stock Valuation Type (Deprecated) |
+| `InvtrySpecialStockValnType_2` |  | |  | `InventorySpecialStockValnType` | `CHAR(1)` | Inventory Special Stock Valuation Type |
+| `IsSupplierStockValuation` |  | |  |  | `CHAR(1)` | Is Supplier Stock Valuation |
+| `InventorySpecialStockType` |  | |  |  | `CHAR(1)` | Inventory Special Stock Type |
+| `InventorySpclStkSalesDocument` |  | |  |  | `CHAR(10)` | Inventory Special Stock Sales Document |
+| `InventorySpclStkSalesDocItm` |  | |  |  | `NUMC(6)` | Inventory Special Stock Sales Document Item |
+| `InvtrySpclStockWBSElmntIntID` |  | |  | `cast( I_GLAccountLineItemRawData.InvtrySpclStockWBSElmntIntID as fis_invspstock_wbsint_no_conv preserving type )` | `NUMC(8)` | Inventory Special Stock WBS Element Internal ID |
+| `InventorySpclStockWBSElement` |  | |  | `cast( I_GLAccountLineItemRawData.InventorySpclStockWBSElement as fis_invspstock_wbs preserving type )` | `CHAR(24)` | Inventory Special Stock WBS Element |
+| `InventorySpecialStockSupplier` |  | |  |  | `CHAR(10)` | Supplier of Inventory Special Stock |
+| `InventoryValuationType` |  | |  |  | `CHAR(10)` | Inventory Valuation Type |
+| `ValuationArea` |  | |  |  | `CHAR(4)` | Valuation Area |
+| `MaterialLedgerProcessType` |  | |  |  | `CHAR(4)` | Material Ledger Process Type (Procurement/Consumption) |
+| `MaterialLedgerCategory` |  | |  |  | `CHAR(2)` | Category in Material Ledger Update Structure |
+| `SlsPriceAmountInCoCodeCrcy` |  | |  |  | `CURR(23)` | Sales Price Amount in Company Code Currency |
+| `ProductPriceControl` |  | |  |  | `CHAR(1)` | Product Price Control Indicator |
+| `CurPlanProjSlsOrdValnStrategy` |  | |  |  | `CHAR(1)` | Current Plan Project Sales Order Valuation Strategy |
+| `SenderCompanyCode` |  | |  |  | `CHAR(4)` | Company Code in Sender System |
+| `SenderGLAccount` |  | |  |  | `CHAR(10)` | Sender G/L Account |
+| `SenderAccountAssignment` |  | |  |  | `CHAR(30)` | Sender Account Assignment |
+| `SenderAccountAssignmentType` |  | |  |  | `CHAR(2)` | Account Assignment Type in Sender System |
+| `ControllingObject` |  | |  |  | `CHAR(22)` | Controlling Object |
+| `CostOriginGroup` |  | |  |  | `CHAR(4)` | Origin Group as Subdivision of Cost Element |
+| `OriginSenderObject` |  | |  |  | `CHAR(22)` | Origin Sender Object |
+| `ControllingDebitCreditCode` |  | |  |  | `CHAR(1)` | Controlling Debit Credit Code |
+| `OriginCtrlgDebitCreditCode` |  | |  |  | `CHAR(1)` | Debit/Credit Indicator (Origin) |
+| `ControllingObjectDebitType` |  | |  |  | `NUMC(1)` | Controlling Object Debit Type |
+| `QuantityIsIncomplete` |  | |  |  | `NUMC(1)` | Indicator: Quantity is Incomplete |
+| `OffsettingAccount` |  | |  |  | `CHAR(10)` | Offsetting Account |
+| `OffsettingAccountType` |  | |  |  | `CHAR(1)` | Offsetting Account Type |
+| `OffsettingChartOfAccounts` |  | |  |  | `CHAR(4)` | Offsetting Chart of Accounts |
+| `LineItemIsCompleted` |  | |  |  | `CHAR(1)` | Indicator: Line Item is Completed |
+| `PersonnelNumber` |  | |  |  | `NUMC(8)` | Personnel Number |
+| `ControllingObjectClass` |  | |  |  | `CHAR(2)` | Controlling Object Class |
+| `PartnerCompanyCode` |  | |  |  | `CHAR(4)` | Partner Company Code |
+| `PartnerControllingObjectClass` |  | |  |  | `CHAR(2)` | Partner Controlling Object Class |
+| `OriginCostCenter` |  | |  |  | `CHAR(10)` | Origin Cost Center |
+| `OriginProfitCenter` |  | |  |  | `CHAR(10)` | Origin Profit Center |
+| `OriginOrder` |  | |  |  | `CHAR(12)` | Origin Order |
+| `OriginCostCtrActivityType` |  | |  |  | `CHAR(6)` | Origin Cost Center Activity Type |
+| `OriginProduct` |  | |  |  | `CHAR(40)` | Origin Product |
+| `VarianceOriginGLAccount` |  | |  |  | `CHAR(10)` | Origin G/L Account of a Variance |
+| `AccountAssignment` |  | |  |  | `CHAR(30)` | Account Assignment |
+| `AccountAssignmentType` |  | |  |  | `CHAR(2)` | Account Assignment Type |
+| `CostCtrActivityType` |  | |  |  | `CHAR(6)` | Activity Type |
+| `OrderID` |  | |  |  | `CHAR(12)` | Order ID |
+| `OrderCategory` |  | |  |  | `NUMC(2)` | Order Category |
+| `WBSElementInternalID` |  | |  |  | `NUMC(8)` | WBS Element Internal ID |
+| `PartnerWBSElementInternalID` |  | |  |  | `NUMC(8)` | Partner WBS Element Internal ID |
+| `WBSElement` |  | |  | `cast( I_GLAccountLineItemRawData.WBSElement as fis_wbs preserving type )` | `CHAR(24)` | WBS Element |
+| `ProjectInternalID` |  | |  |  | `NUMC(8)` | Project Internal ID |
+| `PartnerProjectInternalID` |  | |  |  | `NUMC(8)` | Partner Project Internal ID |
+| `WorkPackage` |  | |  |  | `CHAR(50)` | Plan Item |
+| `Project` |  | |  | `cast( I_GLAccountLineItemRawData.Project as fis_project preserving type )` | `CHAR(24)` | Project |
+| `OperatingConcern` |  | |  |  | `CHAR(4)` | Operating Concern |
+| `ProjectNetwork` |  | |  |  | `CHAR(12)` | Network Number for Account Assignment |
+| `RelatedNetworkActivity` |  | |  |  | `CHAR(4)` | Related Network Activity |
+| `BusinessProcess` |  | |  |  | `CHAR(12)` | Business Process |
+| `CostObject` |  | |  |  | `CHAR(12)` | Cost Object |
+| `BillableControl` |  | |  |  | `CHAR(2)` | Billable Control |
+| `CostAnalysisResource` |  | |  |  | `CHAR(10)` | Cost Analysis Resource |
+| `CustomerServiceNotification` |  | |  |  | `CHAR(12)` | Customer Service Notification |
+| `ServiceDocumentType` |  | |  |  | `CHAR(4)` | Service Document Type |
+| `ServiceDocument` |  | |  |  | `CHAR(10)` | Service Document ID |
+| `ServiceDocumentItem` |  | |  |  | `NUMC(6)` | Service Document Item ID |
+| `PartnerServiceDocumentType` |  | |  |  | `CHAR(4)` | Partner Service Document Type |
+| `PartnerServiceDocument` |  | |  |  | `CHAR(10)` | Partner Service Document |
+| `PartnerServiceDocumentItem` |  | |  |  | `NUMC(6)` | Partner Service Document Item |
+| `ServiceContractType` |  | |  |  | `CHAR(4)` | Service Contract Type |
+| `ServiceContract` |  | |  |  | `CHAR(10)` | Service Contract ID |
+| `ServiceContractItem` |  | |  |  | `NUMC(6)` | Service Contract Item ID |
+| `BusinessSolutionOrder` |  | |  |  | `CHAR(10)` | Solution Order |
+| `BusinessSolutionOrderItem` |  | |  |  | `NUMC(6)` | Solution Order Item |
+| `ProviderContract` |  | |  |  | `CHAR(20)` | Provider Contract |
+| `ProviderContractItem` |  | |  |  | `NUMC(6)` | Provider Contract Item |
+| `RevenueAccountingContract` |  | |  |  | `CHAR(14)` | Revenue Accounting Contract |
+| `PerformanceObligation` |  | |  |  | `CHAR(16)` | Performance Obligation |
+| `TimeSheetOvertimeCategory` |  | |  |  | `CHAR(4)` | Overtime Category |
+| `PartnerAccountAssignment` |  | |  |  | `CHAR(30)` | Partner Account Assignment |
+| `PartnerAccountAssignmentType` |  | |  |  | `CHAR(2)` | Partner Account Assignment Type |
+| `PartnerCostCtrActivityType` |  | |  |  | `CHAR(6)` | Partner Cost Center Activity Type |
+| `PartnerOrder` |  | |  | `cast(I_GLAccountLineItemRawData.PartnerOrder as fis_par_aufnr_depre preserving type )` | `CHAR(12)` | Partner Order (Deprecated) |
+| `PartnerOrder_2` |  | |  | `cast(I_GLAccountLineItemRawData.PartnerOrder as fis_par_aufnr preserving type )` | `CHAR(12)` | Partner Order |
+| `PartnerOrderCategory` |  | |  |  | `NUMC(2)` | Partner Order Category |
+| `PartnerWBSElement` |  | |  | `cast( I_GLAccountLineItemRawData.PartnerWBSElement as fis_partner_wbs preserving type )` | `CHAR(24)` | Partner WBS Element |
+| `PartnerProject` |  | |  | `cast( I_GLAccountLineItemRawData.PartnerProject as fis_part_project preserving type )` | `CHAR(24)` | Partner Project |
+| `PartnerSalesDocument` |  | |  |  | `CHAR(10)` | Partner Sales Document |
+| `PartnerSalesDocumentItem` |  | |  |  | `NUMC(6)` | Partner Sales Document Item |
+| `PartnerProjectNetwork` |  | |  |  | `CHAR(12)` | Partner Project Network |
+| `PartnerProjectNetworkActivity` |  | |  |  | `CHAR(4)` | Partner Project Network Activity |
+| `PartnerBusinessProcess` |  | |  |  | `CHAR(12)` | Partner Business Process |
+| `PartnerCostObject` |  | |  |  | `CHAR(12)` | Partner Cost Object |
+| `WorkItem` |  | |  |  | `CHAR(10)` | Work Item ID |
+| `VarianceOriginGroup` |  | |  |  | `CHAR(4)` | Variance Origin Group |
+| `BillingDocumentType` |  | |  |  | `CHAR(4)` | Billing Type |
+| `SalesOrganization` |  | |  |  | `CHAR(4)` | Sales Organization |
+| `DistributionChannel` |  | |  |  | `CHAR(2)` | Distribution Channel |
+| `OrganizationDivision` |  | |  |  | `CHAR(2)` | Division |
+| `SoldMaterial` |  | |  | `cast(I_GLAccountLineItemRawData.SoldProduct as fis_sold_material preserving type )` | `CHAR(40)` | Sold Material |
+| `SoldProduct` |  | |  |  | `CHAR(40)` | Product Sold |
+| `MaterialGroup` |  | |  | `cast(I_GLAccountLineItemRawData.SoldProductGroup as fis_matkl_pa_depr preserving type )` | `CHAR(9)` | Product Sold Group (Deprecated) |
+| `SoldProductGroup` |  | |  |  | `CHAR(9)` | Product Sold Group |
+| `CustomerGroup` |  | |  |  | `CHAR(2)` | Customer Group |
+| `CustomerSupplierCountry` |  | |  |  | `CHAR(3)` | Customer or Supplier Country/Region |
+| `CustomerSupplierIndustry` |  | |  |  | `CHAR(4)` | Customer Supplier Industry |
+| `SalesDistrict` |  | |  |  | `CHAR(6)` | Sales District |
+| `BillToParty` |  | |  |  | `CHAR(10)` | Bill-to Party |
+| `ShipToParty` |  | |  |  | `CHAR(10)` | Ship-to Party |
+| `CustomerSupplierCorporateGroup` |  | |  |  | `CHAR(10)` | Customer Supplier Corporate Group |
+| `CashLedgerCompanyCode` |  | |  |  | `CHAR(4)` | Cash Origin Company Code |
+| `CashLedgerAccount` |  | |  |  | `CHAR(10)` | Cash Origin Account |
+| `FinancialManagementArea` |  | |  |  | `CHAR(4)` | Financial Management Area |
+| `CommitmentItem` |  | |  |  | `CHAR(24)` | Commitment Item |
+| `FundsCenter` |  | |  |  | `CHAR(16)` | Funds Management Center |
+| `FundedProgram` |  | |  |  | `CHAR(24)` | Funded Program |
+| `Fund` |  | |  |  | `CHAR(10)` | Fund |
+| `GrantID` |  | |  |  | `CHAR(20)` | Grant |
+| `BudgetPeriod` |  | |  |  | `CHAR(10)` | Budget Period |
+| `PartnerFund` |  | |  |  | `CHAR(10)` | Partner Fund |
+| `PartnerGrant` |  | |  |  | `CHAR(20)` | Partner Grant |
+| `PartnerBudgetPeriod` |  | |  |  | `CHAR(10)` | FM: Partner Budget Period |
+| `PubSecBudgetAccount` |  | |  |  | `CHAR(10)` | Budget Account |
+| `PubSecBudgetAccountCoCode` |  | |  |  | `CHAR(4)` | Budget Account Company Code |
+| `PubSecBudgetCnsmpnDate` |  | |  |  | `DATS(8)` | Budget Consumption Date |
+| `PubSecBudgetCnsmpnFsclPeriod` |  | |  |  | `NUMC(3)` | CC Fiscal Period for Budget Consumption Date |
+| `PubSecBudgetCnsmpnFsclYear` |  | |  |  | `NUMC(4)` | CC Fiscal Year for Budget Consumption Date |
+| `PubSecBudgetIsRelevant` |  | |  |  | `CHAR(1)` | Budget-Relevant Indicator |
+| `PubSecBudgetCnsmpnType` |  | |  |  | `CHAR(2)` | Budget Consumption Type |
+| `PubSecBudgetCnsmpnAmtType` |  | |  |  | `CHAR(4)` | Budget Consumption Amount Type |
+| `SponsoredProgram` |  | |  |  | `CHAR(20)` | Sponsored Program |
+| `SponsoredClass` |  | |  |  | `CHAR(20)` | Sponsored Class |
+| `EarmarkedFundsDocument` |  | |  |  | `CHAR(10)` | Earmarked Funds Document |
+| `EarmarkedFundsDocumentItem` |  | |  |  | `NUMC(3)` | Earmarked Funds Document Item |
+| `GteeMBudgetValidityNumber` |  | |  |  | `CHAR(3)` | Budget Validity Number |
+| `FinancialServicesProductGroup` |  | |  |  | `CHAR(10)` | Financial Services Product Group |
+| `FinancialServicesBranch` |  | |  |  | `CHAR(10)` | Financial Services Branch |
+| `FinancialDataSource` |  | |  |  | `CHAR(10)` | Financial Data Source |
+| `JointVenture` |  | |  |  | `CHAR(6)` | Joint Venture |
+| `JointVentureEquityGroup` |  | |  |  | `CHAR(3)` | Joint Venture Equity Group |
+| `JointVentureCostRecoveryCode` |  | |  |  | `CHAR(2)` | Joint Venture Cost Recovery Code |
+| `JointVenturePartner` |  | |  |  | `CHAR(10)` | Joint Venture Partner |
+| `JointVentureBillingType` |  | |  |  | `CHAR(2)` | Joint Venture Billing Type |
+| `JointVentureEquityType` |  | |  |  | `CHAR(3)` | Joint Venture Equity Type |
+| `JointVentureProductionDate` |  | |  |  | `DATS(8)` | Joint Venture Production Date |
+| `JointVentureBillingDate` |  | |  |  | `DATS(8)` | Joint Venture Billing Date |
+| `JointVentureOperationalDate` |  | |  |  | `DATS(8)` | Joint Venture Operational Date |
+| `CutbackRun` |  | |  |  | `DEC(21)` | Cutback Run |
+| `JointVentureAccountingActivity` |  | |  |  | `CHAR(2)` | Joint Venture Accounting Activity |
+| `PartnerVenture` |  | |  |  | `CHAR(6)` | Partner Venture |
+| `PartnerEquityGroup` |  | |  |  | `CHAR(3)` | Partner Equity Group |
+| `SenderCostRecoveryCode` |  | |  |  | `CHAR(2)` | Sender Cost Recovery Code |
+| `CutbackAccount` |  | |  |  | `CHAR(10)` | Cutback Account |
+| `CutbackCostObject` |  | |  |  | `CHAR(22)` | Cutback Cost Object |
+| `REBusinessEntity` |  | |  |  | `CHAR(8)` | RE Business Entity |
+| `RealEstateBuilding` |  | |  |  | `CHAR(8)` | Real Estate Building |
+| `RealEstateProperty` |  | |  |  | `CHAR(8)` | Real Estate Property |
+| `RERentalObject` |  | |  |  | `CHAR(8)` | RE Rental Object |
+| `RealEstateContract` |  | |  |  | `CHAR(13)` | Real Estate Contract Number |
+| `REServiceChargeKey` |  | |  |  | `CHAR(4)` | RE Service Charge Key |
+| `RESettlementUnitID` |  | |  |  | `CHAR(5)` | RE Settlement Unit |
+| `SettlementReferenceDate` |  | |  |  | `DATS(8)` | Settlement Reference Date |
+| `REPartnerBusinessEntity` |  | |  |  | `CHAR(8)` | RE Partner Business Entity |
+| `RealEstatePartnerBuilding` |  | |  |  | `CHAR(8)` | Real Estate Partner Building |
+| `RealEstatePartnerProperty` |  | |  |  | `CHAR(8)` | Real Estate Partner Property |
+| `REPartnerRentalObject` |  | |  |  | `CHAR(8)` | RE Partner Rental Object |
+| `RealEstatePartnerContract` |  | |  |  | `CHAR(13)` | Real Estate Partner Contract |
+| `REPartnerServiceChargeKey` |  | |  |  | `CHAR(4)` | RE Partner Service Charge Key |
+| `REPartnerSettlementUnitID` |  | |  |  | `CHAR(5)` | RE Partner Settlement Unit |
+| `PartnerSettlementReferenceDate` |  | |  |  | `DATS(8)` | Partner Reference Date for Settlement |
+| `AccrualObjectType` |  | |  |  | `CHAR(4)` | Type of the Accrual Object |
+| `AccrualObjectLogicalSystem` |  | |  |  | `CHAR(10)` | Logical System of the Accrual Object |
+| `AccrualObject` |  | |  |  | `CHAR(32)` | Identifier of the Accrual Object |
+| `AccrualSubobject` |  | |  |  | `CHAR(32)` | Identifier of the Accrual Subobject |
+| `AccrualItemType` |  | |  |  | `CHAR(11)` | Type of the Item of the Accrual Subobject |
+| `AccrualReferenceObject` |  | |  |  | `CHAR(32)` | Accrual Reference Object |
+| `AccrualValueDate` |  | |  |  | `DATS(8)` | Accrual Value Date |
+| `FinancialValuationObjectType` |  | |  |  | `CHAR(4)` | Financial Valuation Object Type |
+| `FinancialValuationObject` |  | |  |  | `CHAR(32)` | Financial Valuation Object |
+| `FinancialValuationSubobject` |  | |  |  | `CHAR(32)` | Financial Valuation Subobject |
+| `NetDueDate` |  | |  |  | `DATS(8)` | Net Due Date |
+| `CreditRiskClass` |  | |  |  | `CHAR(3)` | Credit Risk Class |
+| `WorkCenterInternalID` |  | |  |  | `NUMC(8)` | Object ID of the resource |
+| `OrderOperation` |  | |  |  | `CHAR(4)` | Order Operation |
+| `OrderItem` |  | |  |  | `NUMC(4)` | Number of Order Item |
+| `PartnerOrderItem` |  | |  |  | `NUMC(4)` | Partner Order Item Number |
+| `OrderSuboperation` |  | |  |  | `CHAR(4)` | Order Suboperation |
+| `Equipment` |  | |  |  | `CHAR(18)` | Equipment Number |
+| `FunctionalLocation` |  | |  |  | `CHAR(30)` | Functional Location |
+| `Assembly` |  | |  |  | `CHAR(40)` | Assembly |
+| `MaintenanceActivityType` |  | |  |  | `CHAR(3)` | Maintenance activity type |
+| `MaintenanceOrderPlanningCode` |  | |  |  | `CHAR(1)` | Maintenance order planning indicator |
+| `MaintPriorityType` |  | |  |  | `CHAR(2)` | Priority Type |
+| `MaintPriority` |  | |  |  | `CHAR(1)` | Priority |
+| `SuperiorOrder` |  | |  |  | `CHAR(12)` | Number of Superior Order |
+| `ProductGroup` |  | |  |  | `CHAR(9)` | Product Group for Maintenance Orders |
+| `MaintenanceOrderIsPlanned` |  | |  |  | `CHAR(1)` | Planned Parts/Work |
+| `JrnlEntryItemMigrationSource` |  | |  |  | `CHAR(1)` | Journal Entry Item Migration Source |
+| `DebitAmountInCoCodeCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInCompanyCodeCurrency as fis_dr_hsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_hsl preserving type ) end` | `CURR(23)` | Debit Amount in Company Code Currency |
+| `CreditAmountInCoCodeCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInCompanyCodeCurrency as fis_cr_hsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_hsl preserving type ) end` | `CURR(23)` | Credit Amount in Company Code Currency |
+| `DebitAmountInTransCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInTransactionCurrency as fis_dr_wsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_wsl preserving type ) end` | `CURR(23)` | Debit Amount in Transaction Currency |
+| `CreditAmountInTransCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInTransactionCurrency as fis_cr_wsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_wsl preserving type ) end` | `CURR(23)` | Credit Amount in Transaction Currency |
+| `DebitAmountInBalanceTransCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInBalanceTransacCrcy as fis_dr_tsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_tsl preserving type ) end` | `CURR(23)` | Debit Amount in Balance Transaction Currency |
+| `CreditAmountInBalanceTransCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInBalanceTransacCrcy as fis_cr_tsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_tsl preserving type ) end` | `CURR(23)` | Credit Amount in Balance Transaction Currency |
+| `DebitAmountInGlobalCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInGlobalCurrency as fis_dr_ksl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_ksl preserving type ) end` | `CURR(23)` | Debit Amount in Global Currency |
+| `CreditAmountInGlobalCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInGlobalCurrency as fis_cr_ksl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_ksl preserving type ) end` | `CURR(23)` | Credit Amount in Global Currency |
+| `DebitAmountInFunctionalCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFunctionalCurrency as fis_dr_amt_funccrcy preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_amt_funccrcy preserving type ) end` | `CURR(23)` | Debit Amount in Functional Currency |
+| `CreditAmountInFunctionalCrcy` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFunctionalCurrency as fis_cr_amt_funccrcy preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_amt_funccrcy preserving type ) end` | `CURR(23)` | Credit Amount in Functional Currency |
+| `DebitAmountInFreeDefinedCrcy1` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency1 as fis_dr_osl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_osl preserving type ) end` | `CURR(23)` | Debit Amount in Free Defined Currency 1 |
+| `CreditAmountInFreeDefinedCrcy1` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency1 as fis_cr_osl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_osl preserving type ) end` | `CURR(23)` | Credit Amount in Free Defined Currency 1 |
+| `DebitAmountInFreeDefinedCrcy2` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency2 as fis_dr_vsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_vsl preserving type ) end` | `CURR(23)` | Debit Amount in Free Defined Currency 2 |
+| `CreditAmountInFreeDefinedCrcy2` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency2 as fis_cr_vsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_vsl preserving type ) end` | `CURR(23)` | Credit Amount in Free Defined Currency 2 |
+| `DebitAmountInFreeDefinedCrcy3` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency3 as fis_dr_bsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_bsl preserving type ) end` | `CURR(23)` | Debit Amount in Free Defined Currency 3 |
+| `CreditAmountInFreeDefinedCrcy3` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency3 as fis_cr_bsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_bsl preserving type ) end` | `CURR(23)` | Credit Amount in Free Defined Currency 3 |
+| `DebitAmountInFreeDefinedCrcy4` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency4 as fis_dr_csl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_csl preserving type ) end` | `CURR(23)` | Debit Amount in Free Defined Currency 4 |
+| `CreditAmountInFreeDefinedCrcy4` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency4 as fis_cr_csl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_csl preserving type ) end` | `CURR(23)` | Credit Amount in Free Defined Currency 4 |
+| `DebitAmountInFreeDefinedCrcy5` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency5 as fis_dr_dsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_dsl preserving type ) end` | `CURR(23)` | Debit Amount in Free Defined Currency 5 |
+| `CreditAmountInFreeDefinedCrcy5` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency5 as fis_cr_dsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_dsl preserving type ) end` | `CURR(23)` | Credit Amount in Free Defined Currency 5 |
+| `DebitAmountInFreeDefinedCrcy6` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency6 as fis_dr_esl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_esl preserving type ) end` | `CURR(23)` | Debit Amount in Free Defined Currency 6 |
+| `CreditAmountInFreeDefinedCrcy6` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency6 as fis_cr_esl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_esl preserving type ) end` | `CURR(23)` | Credit Amount in Free Defined Currency 6 |
+| `DebitAmountInFreeDefinedCrcy7` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency7 as fis_dr_fsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_fsl preserving type ) end` | `CURR(23)` | Debit Amount in Free Defined Currency 7 |
+| `CreditAmountInFreeDefinedCrcy7` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency7 as fis_cr_fsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_fsl preserving type ) end` | `CURR(23)` | Credit Amount in Free Defined Currency 7 |
+| `DebitAmountInFreeDefinedCrcy8` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'S' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency8 as fis_dr_gsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_dr_gsl preserving type ) end` | `CURR(23)` | Debit Amount in Free Defined Currency 8 |
+| `CreditAmountInFreeDefinedCrcy8` |  | |  | `case I_GLAccountLineItemRawData.DebitCreditCode when 'H' then cast( I_GLAccountLineItemRawData.AmountInFreeDefinedCurrency8 as fis_cr_gsl preserving type ) else cast( cast( 0 as abap.curr( 23,2) ) as fis_cr_gsl preserving type ) end` | `CURR(23)` | Credit Amount in Free Defined Currency 8 |
+| `IsStatisticalOrder` |  | |  | `cast( ( case when ( I_GLAccountLineItemRawData.AccountAssignmentType != 'OR' and I_GLAccountLineItemRawData.AccountAssignmentType != 'OP' and I_GLAccountLineItemRawData.AccountAssignmentType != 'OV' ) and I_GLAccountLineItemRawData.OrderID != '' then 'X' else ' ' end ) as fins_xaufnr_stat preserving type )` | `CHAR(1)` | Indicator: Internal Order is Statistical Account Assignment |
+| `IsStatisticalCostCenter` |  | |  | `cast( ( case when ( I_GLAccountLineItemRawData.AccountAssignmentType != 'KL' and I_GLAccountLineItemRawData.AccountAssignmentType != 'KS' ) and I_GLAccountLineItemRawData.CostCenter != '' then 'X' else ' ' end ) as fins_xkostl_stat preserving type )` | `CHAR(1)` | Indicator: Cost Center is Statistical Account Assignment |
+| `IsStatisticalSalesDocument` |  | |  | `cast( ( case when I_GLAccountLineItemRawData.AccountAssignmentType != 'VB' and I_GLAccountLineItemRawData.SalesDocument != '' then 'X' else ' ' end ) as fis_xkdpos_stat preserving type )` | `CHAR(1)` | Sales Document is statistical |
+| `WBSIsStatisticalWBSElement` |  | |  | `cast( ( case when ( I_GLAccountLineItemRawData.AccountAssignmentType != 'PR' ) and ( I_GLAccountLineItemRawData.WBSElementInternalID != '00000000' ) then 'X' else ' ' end ) as fins_xps_posid_stat preserving type )` | `CHAR(1)` | Indicator: WBS Element is Statistical Account Assignment |
+| `NumberOfItems` |  | |  | `cast( cast(1 as abap.dec( 12, 0 )) as fis_nbritm preserving type )` | `DEC(12)` | Number of Items |
+| `GLAccountAuthorizationGroup` |  | |  | `cast( '' as fis_brgru_glaccount)` | `CHAR(4)` | G/L Account Authorization Group |
+| `SupplierBasicAuthorizationGrp` |  | |  | `cast( '' as fis_brgru_supplier)` | `CHAR(4)` | Supplier Basic Authorization Group |
+| `CustomerBasicAuthorizationGrp` |  | |  | `cast( '' as fis_brgru_customer)` | `CHAR(4)` | Customer Basic Authorization Group |
+| `AcctgDocTypeAuthorizationGroup` |  | |  | `cast( '' as fis_brgru_acctgdoctype)` | `CHAR(4)` | Accounting Document Type Authorization Group |
+| `OrderType` |  | |  | `cast( '' as aufart)` | `CHAR(4)` | Order Type |
+| `SalesOrderType` |  | |  | `cast( '' as auart)` | `CHAR(4)` | Sales Document Type |
 | `_WBSElement` | | ✓ | | | | |
 | `_WBSElementText` | | ✓ | | | | |
 | `_PartnerWBSElement` | | ✓ | | | | |

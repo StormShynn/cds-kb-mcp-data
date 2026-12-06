@@ -54,11 +54,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessTransactionType` | ✓ | |  | `cast(cbttype as fis_custbttype preserving type )` |  |  |
-| `BusinessTransactionCategory` |  | |  | `cast(bttype as fis_bttype preserving type )` |  |  |
-| `BusTransIsSubjToPerdControl` |  | |  | `xperiodcontrol` |  |  |
-| `PeriodControlIsLedgerSpecific` |  | |  | `xperiodbyledger` |  |  |
-| `BusinessTransTypeIsInactive` |  | |  | `inactive` |  |  |
+| `BusinessTransactionType` | ✓ | |  | `cast(cbttype as fis_custbttype preserving type )` | `CHAR(4)` | Business Transaction Type |
+| `BusinessTransactionCategory` |  | |  | `cast(bttype as fis_bttype preserving type )` | `CHAR(4)` | Business Transaction Category |
+| `BusTransIsSubjToPerdControl` |  | |  | `xperiodcontrol` | `CHAR(1)` | Indicator: Business Transaction Relevant for Period Control |
+| `PeriodControlIsLedgerSpecific` |  | |  | `xperiodbyledger` | `CHAR(1)` | Indicator : Period Control by Ledger |
+| `BusinessTransTypeIsInactive` |  | |  | `inactive` | `CHAR(1)` | Indicator: Business Transaction Type is inactive |
 | `_Text` | | ✓ | | | | |
 | `_BusTransacTypeHierNode` | | ✓ | | | | |
 | `_BusinessTransactionCategory` | | ✓ | | | | |

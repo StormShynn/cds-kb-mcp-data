@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  | `ktopl` |  |  |
-| `GLAccount` | ✓ | |  | `saknr` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `GLAccountName` |  | |  | `cast( txt20 as fis_txt20_skat_20 preserving type )` |  |  |
-| `GLAccountLongName` |  | |  | `cast( txt50 as fis_txt50_skat preserving type )` |  |  |
-| `LastChangeDateTime` |  | |  | `last_changed_ts` |  |  |
+| `ChartOfAccounts` | ✓ | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `GLAccount` | ✓ | |  | `saknr` | `CHAR(10)` | G/L Account Number |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `GLAccountName` |  | |  | `cast( txt20 as fis_txt20_skat_20 preserving type )` | `CHAR(20)` | G/L Account Name |
+| `GLAccountLongName` |  | |  | `cast( txt50 as fis_txt50_skat preserving type )` | `CHAR(50)` | G/L Account Long Name |
+| `LastChangeDateTime` |  | |  | `last_changed_ts` | `DEC(15)` | UTC Time Stamp in Short Form (YYYYMMDDhhmmss) |
 | `_ChartOfAccountsText` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |

@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `MultiCurrencyAccountingCode` | ✓ | |  | `mcakey` |  |  |
+| `MultiCurrencyAccountingCode` | ✓ | |  | `mcakey` | `CHAR(5)` | MCA Key |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

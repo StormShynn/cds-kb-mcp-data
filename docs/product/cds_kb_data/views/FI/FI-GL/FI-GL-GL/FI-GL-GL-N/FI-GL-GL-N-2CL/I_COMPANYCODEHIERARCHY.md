@@ -41,13 +41,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCodeHierarchy` | ✓ | |  | `cast ( hrrp_dir_n.hryid_42 as fis_hryid_ccode_42 preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dir_n.hryvalto as fis_datbi preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast(hrrp_dir_n.hryvalfrom as fis_datab preserving type )` |  |  |
-| `LastChangedByUser` |  | |  | `upduser` |  |  |
-| `LastChangeDateTime` |  | |  | `updtime` |  |  |
-| `LastChangeTime` |  | |  | `updtime` |  |  |
-| `HierarchyShortID` |  | |  | `hrysid` |  |  |
+| `CompanyCodeHierarchy` | ✓ | |  | `cast ( hrrp_dir_n.hryid_42 as fis_hryid_ccode_42 preserving type )` | `CHAR(42)` | Company Code Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dir_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `cast(hrrp_dir_n.hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `LastChangedByUser` |  | |  | `upduser` | `CHAR(12)` | Last Changed By |
+| `LastChangeDateTime` |  | |  | `updtime` | `DEC(15)` | Last Updated At (Timestamp) |
+| `LastChangeTime` |  | |  | `updtime` | `DEC(15)` | Last Updated At (Timestamp) |
+| `HierarchyShortID` |  | |  | `hrysid` | `CHAR(20)` | Hierarchy ID |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

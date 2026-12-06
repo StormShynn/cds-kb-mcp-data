@@ -40,18 +40,18 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `land1` |  |  |
-| `WithholdingTaxType` | ✓ | |  | `witht` |  |  |
-| `WithholdingTaxCode` | ✓ | |  | `wt_withcd` |  |  |
-| `OfficialWhldgTaxCode` |  | |  | `qscod` |  |  |
-| `WhldgTaxRelevantPercent` |  | |  | `qproz` |  |  |
-| `WithholdingTaxPercent` |  | |  | `qsatz` |  |  |
-| `WhldgTaxCalcFormulaIsUsed` |  | |  | `xqfor` |  |  |
-| `Region` |  | |  | `regio` |  |  |
-| `ProvincialTaxCode` |  | |  | `fprcd` |  |  |
-| `WithholdingTaxIncomeType` |  | |  | `qekar` |  |  |
-| `WithholdingTaxPostingRule` |  | |  | `wt_posin` |  |  |
-| `WhldgTaxReferenceText` |  | |  | `withcd2` |  |  |
+| `Country` | ✓ | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `WithholdingTaxType` | ✓ | |  | `witht` | `CHAR(2)` | Indicator for Withholding Tax Type |
+| `WithholdingTaxCode` | ✓ | |  | `wt_withcd` | `CHAR(2)` | Withholding Tax Code |
+| `OfficialWhldgTaxCode` |  | |  | `qscod` | `CHAR(4)` | Official Withholding Tax Key |
+| `WhldgTaxRelevantPercent` |  | |  | `qproz` | `DEC(5)` | Percentage Subject to Withholding Tax |
+| `WithholdingTaxPercent` |  | |  | `qsatz` | `DEC(7)` | Withholding Tax Rate |
+| `WhldgTaxCalcFormulaIsUsed` |  | |  | `xqfor` | `CHAR(1)` | Indicator: Calculate Withholding Tax According to Formula? |
+| `Region` |  | |  | `regio` | `CHAR(3)` | Region (State, Province, County) |
+| `ProvincialTaxCode` |  | |  | `fprcd` | `CHAR(3)` | Provincial Tax Code |
+| `WithholdingTaxIncomeType` |  | |  | `qekar` | `CHAR(4)` | Income Type |
+| `WithholdingTaxPostingRule` |  | |  | `wt_posin` | `CHAR(1)` | Posting Indicator |
+| `WhldgTaxReferenceText` |  | |  | `withcd2` | `CHAR(16)` | Withholding Tax Key |
 | `_Country` | | ✓ | | | | |
 | `_CodeText` | | ✓ | | | | |
 

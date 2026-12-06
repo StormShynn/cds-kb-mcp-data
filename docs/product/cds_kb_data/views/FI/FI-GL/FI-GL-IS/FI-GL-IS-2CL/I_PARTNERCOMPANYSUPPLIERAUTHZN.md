@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Supplier` | ✓ | |  |  |  |  |
-| `PartnerCompany` |  | |  | `TradingPartner` |  |  |
-| `AuthorizationGroup` |  | |  |  |  |  |
+| `Supplier` | ✓ | |  |  | `CHAR(10)` | Account Number of Supplier |
+| `PartnerCompany` |  | |  | `TradingPartner` | `CHAR(6)` | Company ID of Trading Partner |
+| `AuthorizationGroup` |  | |  |  | `CHAR(4)` | Authorization Group |
 
 ## Source Code
 

@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ReversalReason` | ✓ | |  |  |  |  |
+| `ReversalReason` | ✓ | |  |  | `CHAR(2)` | Reason for Reversal or Inverse Posting |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

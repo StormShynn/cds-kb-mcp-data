@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingDebitCreditCode` | ✓ | |  | `substring(domvalue_l, 1, 1)` |  |  |
-| `Language` | ✓ | |  | `cast(ddlanguage as spras preserving type )` |  |  |
-| `ControllingDebitCreditCodeName` |  | |  | `ddtext` |  |  |
+| `ControllingDebitCreditCode` | ✓ | |  | `substring(domvalue_l, 1, 1)` | `CHAR(1)` |  |
+| `Language` | ✓ | |  | `cast(ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `ControllingDebitCreditCodeName` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

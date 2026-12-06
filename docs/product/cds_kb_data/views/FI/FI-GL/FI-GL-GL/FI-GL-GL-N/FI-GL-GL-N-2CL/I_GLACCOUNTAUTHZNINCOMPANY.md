@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PartnerCompany` | ✓ | |  |  |  |  |
-| `GLAccount` | ✓ | |  |  |  |  |
-| `AuthorizationGroup` |  | |  |  |  |  |
+| `PartnerCompany` | ✓ | |  |  | `CHAR(6)` | Company ID of Trading Partner |
+| `GLAccount` | ✓ | |  |  | `CHAR(10)` | G/L Account Number |
+| `AuthorizationGroup` |  | |  |  | `CHAR(4)` | Authorization Group |
 
 ## Source Code
 

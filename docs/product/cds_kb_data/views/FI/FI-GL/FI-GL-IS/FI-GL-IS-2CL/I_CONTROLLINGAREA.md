@@ -39,23 +39,23 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  | `cast( tka01.kokrs as fis_kokrs preserving type )` |  |  |
-| `FiscalYearVariant` |  | |  | `cast( tka01.lmona as fis_periv preserving type )` |  |  |
-| `ControllingAreaName` |  | |  | `cast( tka01.bezei as fis_kokrs_name preserving type )` |  |  |
-| `ControllingAreaCurrency` |  | |  | `cast( tka01.waers as fis_kwaer preserving type )` |  |  |
-| `ChartOfAccounts` |  | |  | `cast( tka01.ktopl as fis_ktopl preserving type )` |  |  |
-| `CostCenterStandardHierarchy` |  | |  | `cast( tka01.khinr as fis_ksthi preserving type )` |  |  |
-| `OperatingConcern` |  | |  | `erkrs` |  |  |
-| `ProfitCenterStandardHierarchy` |  | |  | `cast( tka01.phinr as fis_prctr_std_hier preserving type )` |  |  |
-| `BusinessProcessStandardHier` |  | |  | `cast( tka01.bphinr as fis_co_bphinr preserving type )` |  |  |
-| `CreditDownPaymentDefaultGLAcct` |  | |  | `cast( tka01.kstar_fin as fis_kstar_fin preserving type )` |  |  |
-| `DebitDownPaymentDefaultGLAcct` |  | |  | `cast( tka01.kstar_fid as fis_kstar_fid preserving type )` |  |  |
-| `ControllingAreaCurrencyRole` |  | |  | `cast( tka01.ctyp as fis_co_ctyp preserving type )` |  |  |
-| `FinancialManagementArea` |  | |  | `fikrs` |  |  |
-| `ControllingAreaResponsibleUser` |  | |  | `cast( tka01.vname as fis_co_vname preserving type )` |  |  |
-| `DefaultProfitCenter` |  | |  | `cast( tka01.defprctr as fis_defprctr preserving type )` |  |  |
-| `CtrlgStdFinStatementVersion` |  | |  | `cast( tka01.leading_fsv as fis_leading_fsv preserving type )` |  |  |
-| `ProfitCenterAccountingCurrency` |  | |  | `case tka01.pcacurtp when '20' then cast( tka01.waers as fis_pcacur preserving type ) when '30' then cast( I_SAPClient.GroupCurrency as fis_pcacur preserving type ) else cast( tka01.pcacur as fis_pcacur preserving type ) end` |  |  |
+| `ControllingArea` | ✓ | |  | `cast( tka01.kokrs as fis_kokrs preserving type )` | `CHAR(4)` | Controlling Area |
+| `FiscalYearVariant` |  | |  | `cast( tka01.lmona as fis_periv preserving type )` | `CHAR(2)` | Fiscal Year Variant |
+| `ControllingAreaName` |  | |  | `cast( tka01.bezei as fis_kokrs_name preserving type )` | `CHAR(25)` | Controlling Area Name |
+| `ControllingAreaCurrency` |  | |  | `cast( tka01.waers as fis_kwaer preserving type )` | `CUKY(5)` | Controlling Area Currency |
+| `ChartOfAccounts` |  | |  | `cast( tka01.ktopl as fis_ktopl preserving type )` | `CHAR(4)` | Chart of Accounts |
+| `CostCenterStandardHierarchy` |  | |  | `cast( tka01.khinr as fis_ksthi preserving type )` | `CHAR(12)` | Cost Center Standard Hierarchy |
+| `OperatingConcern` |  | |  | `erkrs` | `CHAR(4)` | Operating Concern |
+| `ProfitCenterStandardHierarchy` |  | |  | `cast( tka01.phinr as fis_prctr_std_hier preserving type )` | `CHAR(12)` | Profit Center Standard Hierarchy |
+| `BusinessProcessStandardHier` |  | |  | `cast( tka01.bphinr as fis_co_bphinr preserving type )` | `CHAR(12)` | Business Process Standard Hierarchy Area |
+| `CreditDownPaymentDefaultGLAcct` |  | |  | `cast( tka01.kstar_fin as fis_kstar_fin preserving type )` | `CHAR(10)` | Default General Ledger Account for Supplier Down Payments |
+| `DebitDownPaymentDefaultGLAcct` |  | |  | `cast( tka01.kstar_fid as fis_kstar_fid preserving type )` | `CHAR(10)` | Default General Ledger Account for Customer Down Payments |
+| `ControllingAreaCurrencyRole` |  | |  | `cast( tka01.ctyp as fis_co_ctyp preserving type )` | `CHAR(2)` | Currency Type for Controlling Area |
+| `FinancialManagementArea` |  | |  | `fikrs` | `CHAR(4)` | Financial Management Area |
+| `ControllingAreaResponsibleUser` |  | |  | `cast( tka01.vname as fis_co_vname preserving type )` | `CHAR(12)` | Responsible User of Controlling Area |
+| `DefaultProfitCenter` |  | |  | `cast( tka01.defprctr as fis_defprctr preserving type )` | `CHAR(10)` | Default Profit Center for Nonassigned Processes |
+| `CtrlgStdFinStatementVersion` |  | |  | `cast( tka01.leading_fsv as fis_leading_fsv preserving type )` | `CHAR(42)` | Leading Controlling Financial Statement Version |
+| `ProfitCenterAccountingCurrency` |  | |  | `case tka01.pcacurtp when '20' then cast( tka01.waers as fis_pcacur preserving type ) when '30' then cast( I_SAPClient.GroupCurrency as fis_pcacur preserving type ) else cast( tka01.pcacur as fis_pcacur preserving type ) end` | `CUKY(5)` | Local Currency for Profit Center Accounting |
 | `_ChartOfAccountsText` | | ✓ | | | | |
 | `_FinancialStatementVersion` | | ✓ | | | | |
 | `_FinancialStatementVersionText` | | ✓ | | | | |

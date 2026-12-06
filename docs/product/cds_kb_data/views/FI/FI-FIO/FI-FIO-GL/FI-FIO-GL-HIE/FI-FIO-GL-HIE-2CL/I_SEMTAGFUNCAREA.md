@@ -37,12 +37,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccountHierarchy` | ✓ | |  |  |  |  |
-| `HierarchyNode` | ✓ | |  |  |  |  |
-| `SemanticTag` | ✓ | |  |  |  |  |
-| `ValidityEndDate` | ✓ | |  |  |  |  |
-| `ValidityStartDate` | ✓ | |  |  |  |  |
-| `FunctionalArea` | ✓ | |  |  |  |  |
+| `GLAccountHierarchy` | ✓ | |  |  | `CHAR(42)` | Financial Statement Version |
+| `HierarchyNode` | ✓ | |  |  | `CHAR(50)` | Hierarchy node |
+| `SemanticTag` | ✓ | |  |  | `CHAR(10)` | Semantic Tag of a Hierarchy Node |
+| `ValidityEndDate` | ✓ | |  |  | `DATS(8)` | Valid To Date |
+| `ValidityStartDate` | ✓ | |  |  | `DATS(8)` | Valid-From Date |
+| `FunctionalArea` | ✓ | |  |  | `CHAR(16)` | Functional Area |
 | `_Hierarchy` | | ✓ | | | | |
 | `_GLAccountHierarchyNode` | | ✓ | | | | |
 | `_SemanticTag` | | ✓ | | | | |

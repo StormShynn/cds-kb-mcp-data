@@ -44,8 +44,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccount` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  |  |  |  |
+| `GLAccount` | ✓ | |  |  | `CHAR(10)` | G/L Account Number |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
 | `_Text` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 

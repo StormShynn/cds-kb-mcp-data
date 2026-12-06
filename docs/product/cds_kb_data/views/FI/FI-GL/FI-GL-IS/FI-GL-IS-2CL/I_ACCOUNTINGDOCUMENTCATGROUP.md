@@ -53,7 +53,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccountingDocumentCatGroup` | ✓ | |  | `cast( dd07l.domvalue_l as fis_bstat_grp )` |  |  |
+| `AccountingDocumentCatGroup` | ✓ | |  | `cast( dd07l.domvalue_l as fis_bstat_grp )` | `CHAR(1)` | Journal Entry Category Group |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -39,129 +39,129 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Ledger` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `FiscalYear` | ✓ | |  |  |  |  |
-| `AccountingDocument` | ✓ | |  |  |  |  |
-| `LedgerGLLineItem` | ✓ | |  |  |  |  |
-| `LedgerFiscalYear` |  | |  |  |  |  |
-| `GLRecordType` |  | |  |  |  |  |
-| `GLAccount` |  | |  |  |  |  |
-| `BusinessArea` |  | |  |  |  |  |
-| `PartnerBusinessArea` |  | |  |  |  |  |
-| `AccountingDocumentCategory` |  | |  |  |  |  |
-| `CostCenter` |  | |  |  |  |  |
-| `ProfitCenter` |  | |  |  |  |  |
-| `FunctionalArea` |  | |  |  |  |  |
-| `ControllingArea` |  | |  |  |  |  |
-| `Segment` |  | |  |  |  |  |
-| `PartnerCostCenter` |  | |  |  |  |  |
-| `PartnerProfitCenter` |  | |  |  |  |  |
-| `PartnerFunctionalArea` |  | |  |  |  |  |
-| `PartnerCompany` |  | |  |  |  |  |
-| `FiscalPeriod` |  | |  |  |  |  |
-| `FiscalYearVariant` |  | |  |  |  |  |
-| `FiscalYearPeriod` |  | |  |  |  |  |
-| `AccountingDocumentType` |  | |  |  |  |  |
-| `PostingKey` |  | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `CountryChartOfAccounts` |  | |  |  |  |  |
-| `PostingDate` |  | |  |  |  |  |
-| `DocumentDate` |  | |  |  |  |  |
-| `PartnerSegment` |  | |  |  |  |  |
-| `DebitCreditCode` |  | |  |  |  |  |
-| `JrnlEntrAltvFYConsecutiveID` |  | |  |  |  |  |
-| `AccountingDocumentItem` |  | |  |  |  |  |
-| `AssignmentReference` |  | |  |  |  |  |
-| `JournalEntryItemCategory` |  | |  |  |  |  |
-| `CreationDateTime` |  | |  |  |  |  |
-| `GLAccountType` |  | |  |  |  |  |
-| `DocumentItemText` |  | |  |  |  |  |
-| `ConsolidationUnit` |  | |  |  |  |  |
-| `PartnerConsolidationUnit` |  | |  |  |  |  |
-| `Company` |  | |  |  |  |  |
-| `ConsolidationChartOfAccounts` |  | |  |  |  |  |
-| `CnsldtnFinancialStatementItem` |  | |  |  |  |  |
-| `CnsldtnSubitemCategory` |  | |  |  |  |  |
-| `CnsldtnSubitem` |  | |  |  |  |  |
-| `CustomerGroup` |  | |  |  |  |  |
-| `CustomerSupplierCountry` |  | |  |  |  |  |
-| `CustomerSupplierIndustry` |  | |  |  |  |  |
-| `FinancialServicesProductGroup` |  | |  |  |  |  |
-| `FinancialServicesBranch` |  | |  |  |  |  |
-| `FinancialDataSource` |  | |  |  |  |  |
-| `BalanceTransactionCurrency` |  | |  |  |  |  |
-| `AmountInBalanceTransacCrcy` |  | |  |  |  |  |
-| `PriorDayBalInBalTransCrcy` |  | |  |  |  |  |
-| `CurDayActyAmtInBalTransCrcy` |  | |  |  |  |  |
-| `PriorMonthBalInBalTransCrcy` |  | |  |  |  |  |
-| `CurMonthActyAmtInBalTransCrcy` |  | |  |  |  |  |
-| `YTDBalInBalTransCrcy` |  | |  |  |  |  |
-| `MTDAvgDailyBalInBalTransCrcy` |  | |  |  |  |  |
-| `QTDAvgDailyBalInBalTransCrcy` |  | |  |  |  |  |
-| `YTDAvgDailyBalInBalTransCrcy` |  | |  |  |  |  |
-| `MTDAvgActyAmtInBalTransCrcy` |  | |  |  |  |  |
-| `QTDActyAmtInBalTransCrcy` |  | |  |  |  |  |
-| `CompanyCodeCurrency` |  | |  |  |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  |  |  |  |
-| `PriorDayBalInCCCrcy` |  | |  |  |  |  |
-| `CurDayActyAmtInCCCrcy` |  | |  |  |  |  |
-| `PriorMonthBalInCCCrcy` |  | |  |  |  |  |
-| `CurMonthActyAmtInCCCrcy` |  | |  |  |  |  |
-| `YTDBalInCCCrcy` |  | |  |  |  |  |
-| `MTDAvgDailyBalInCCCrcy` |  | |  |  |  |  |
-| `QTDAvgDailyBalInCCCrcy` |  | |  |  |  |  |
-| `YTDAvgDailyBalInCCCrcy` |  | |  |  |  |  |
-| `MTDAvgActyAmtInCCCrcy` |  | |  |  |  |  |
-| `QTDActyAmtInCCCrcy` |  | |  |  |  |  |
-| `GlobalCurrency` |  | |  |  |  |  |
-| `AmountInGlobalCurrency` |  | |  |  |  |  |
-| `PriorDayBalInGlobCrcy` |  | |  |  |  |  |
-| `CurDayActyAmtInGlobCrcy` |  | |  |  |  |  |
-| `PriorMonthBalInGlobCrcy` |  | |  |  |  |  |
-| `CurMonthActyAmtInGlobCrcy` |  | |  |  |  |  |
-| `YTDBalInGlobCrcy` |  | |  |  |  |  |
-| `MTDAvgDailyBalInGlobCrcy` |  | |  |  |  |  |
-| `QTDAvgDailyBalInGlobCrcy` |  | |  |  |  |  |
-| `YTDAvgDailyBalInGlobCrcy` |  | |  |  |  |  |
-| `MTDAvgActyAmtInGlobCrcy` |  | |  |  |  |  |
-| `QTDActyAmtInGlobCrcy` |  | |  |  |  |  |
-| `FunctionalCurrency` |  | |  |  |  |  |
-| `AmountInFunctionalCurrency` |  | |  |  |  |  |
-| `PriorDayBalInFuncnlCrcy` |  | |  |  |  |  |
-| `CurDayActyAmtInFuncnlCrcy` |  | |  |  |  |  |
-| `PriorMonthBalInFuncnlCrcy` |  | |  |  |  |  |
-| `CurMonthActyAmtInFuncnlCrcy` |  | |  |  |  |  |
-| `YTDBalInFuncnlCrcy` |  | |  |  |  |  |
-| `MTDAvgDailyBalInFuncnlCrcy` |  | |  |  |  |  |
-| `QTDAvgDailyBalInFuncnlCrcy` |  | |  |  |  |  |
-| `YTDAvgDailyBalInFuncnlCrcy` |  | |  |  |  |  |
-| `MTDAvgActyAmtInFuncnlCrcy` |  | |  |  |  |  |
-| `QTDActyAmtInFuncnlCrcy` |  | |  |  |  |  |
-| `FreeDefinedCurrency1` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency1` |  | |  |  |  |  |
-| `PriorDayBalInFDCrcy1` |  | |  |  |  |  |
-| `CurDayActyAmtInFDCrcy1` |  | |  |  |  |  |
-| `PriorMonthBalInFDCrcy1` |  | |  |  |  |  |
-| `CurMonthActyAmtInFDCrcy1` |  | |  |  |  |  |
-| `YTDBalInFDCrcy1` |  | |  |  |  |  |
-| `MTDAvgDailyBalInFDCrcy1` |  | |  |  |  |  |
-| `QTDAvgDailyBalInFDCrcy1` |  | |  |  |  |  |
-| `YTDAvgDailyBalInFDCrcy1` |  | |  |  |  |  |
-| `MTDAvgActyAmtInFDCrcy1` |  | |  |  |  |  |
-| `QTDActyAmtInFDCrcy1` |  | |  |  |  |  |
-| `FreeDefinedCurrency2` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency2` |  | |  |  |  |  |
-| `PriorDayBalInFDCrcy2` |  | |  |  |  |  |
-| `CurDayActyAmtInFDCrcy2` |  | |  |  |  |  |
-| `PriorMonthBalInFDCrcy2` |  | |  |  |  |  |
-| `CurMonthActyAmtInFDCrcy2` |  | |  |  |  |  |
-| `YTDBalInFDCrcy2` |  | |  |  |  |  |
-| `MTDAvgDailyBalInFDCrcy2` |  | |  |  |  |  |
-| `QTDAvgDailyBalInFDCrcy2` |  | |  |  |  |  |
-| `YTDAvgDailyBalInFDCrcy2` |  | |  |  |  |  |
-| `MTDAvgActyAmtInFDCrcy2` |  | |  |  |  |  |
-| `QTDActyAmtInFDCrcy2` |  | |  |  |  |  |
+| `Ledger` | ✓ | |  |  | `CHAR(2)` | Source Ledger |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `FiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `AccountingDocument` | ✓ | |  |  | `CHAR(10)` | Document Number of an Accounting Document |
+| `LedgerGLLineItem` | ✓ | |  |  | `CHAR(6)` | Six-Character General Ledger Line Item |
+| `LedgerFiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year of Ledger |
+| `GLRecordType` |  | |  |  | `CHAR(1)` | Record Type |
+| `GLAccount` |  | |  |  | `CHAR(10)` | G/L Account |
+| `BusinessArea` |  | |  |  | `CHAR(4)` | Business Area |
+| `PartnerBusinessArea` |  | |  |  | `CHAR(4)` | Trading Partner's Business Area |
+| `AccountingDocumentCategory` |  | |  |  | `CHAR(1)` | Document Status |
+| `CostCenter` |  | |  |  | `CHAR(10)` | Cost Center |
+| `ProfitCenter` |  | |  |  | `CHAR(10)` | Profit Center |
+| `FunctionalArea` |  | |  |  | `CHAR(16)` | Functional Area |
+| `ControllingArea` |  | |  |  | `CHAR(4)` | Controlling Area |
+| `Segment` |  | |  |  | `CHAR(10)` | Segment for Segmental Reporting |
+| `PartnerCostCenter` |  | |  |  | `CHAR(10)` | Partner Cost Center |
+| `PartnerProfitCenter` |  | |  |  | `CHAR(10)` | Partner Profit Center |
+| `PartnerFunctionalArea` |  | |  |  | `CHAR(16)` | Partner Functional Area |
+| `PartnerCompany` |  | |  |  | `CHAR(6)` | Company ID of Trading Partner |
+| `FiscalPeriod` |  | |  |  | `NUMC(3)` | Posting Period |
+| `FiscalYearVariant` |  | |  |  | `CHAR(2)` | Fiscal Year Variant |
+| `FiscalYearPeriod` |  | |  |  | `NUMC(7)` | Fiscal Year Period |
+| `AccountingDocumentType` |  | |  |  | `CHAR(2)` | Journal Entry Type |
+| `PostingKey` |  | |  |  | `CHAR(2)` | Posting Key |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `CountryChartOfAccounts` |  | |  |  | `CHAR(4)` | Alternative Chart of Accounts for Country/Region |
+| `PostingDate` |  | |  |  | `DATS(8)` | Posting Date in the Document |
+| `DocumentDate` |  | |  |  | `DATS(8)` | Document Date in Document |
+| `PartnerSegment` |  | |  |  | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `DebitCreditCode` |  | |  |  | `CHAR(1)` | Debit/Credit Indicator |
+| `JrnlEntrAltvFYConsecutiveID` |  | |  |  | `CHAR(10)` | Ledger specific Accounting Document Number |
+| `AccountingDocumentItem` |  | |  |  | `NUMC(3)` | Number of Line Item Within Accounting Document |
+| `AssignmentReference` |  | |  |  | `CHAR(18)` | Assignment Number |
+| `JournalEntryItemCategory` |  | |  |  | `CHAR(5)` | Journal Entry Item Category |
+| `CreationDateTime` |  | |  |  | `DEC(15)` | Time Stamp of Creation |
+| `GLAccountType` |  | |  |  | `CHAR(1)` | Type of a General Ledger Account |
+| `DocumentItemText` |  | |  |  | `CHAR(50)` | Item Text |
+| `ConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `PartnerConsolidationUnit` |  | |  |  | `CHAR(18)` | Partner Consolidation Unit |
+| `Company` |  | |  |  | `CHAR(6)` | Company |
+| `ConsolidationChartOfAccounts` |  | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFinancialStatementItem` |  | |  |  | `CHAR(10)` | Consolidation Financial Statement Item |
+| `CnsldtnSubitemCategory` |  | |  |  | `CHAR(3)` | Consolidation Subitem Category |
+| `CnsldtnSubitem` |  | |  |  | `CHAR(10)` | Consolidation Subitem |
+| `CustomerGroup` |  | |  |  | `CHAR(2)` | Customer Group |
+| `CustomerSupplierCountry` |  | |  |  | `CHAR(3)` | Customer or Supplier Country/Region |
+| `CustomerSupplierIndustry` |  | |  |  | `CHAR(4)` | Customer Supplier Industry |
+| `FinancialServicesProductGroup` |  | |  |  | `CHAR(10)` | Product Group (Financial Services) |
+| `FinancialServicesBranch` |  | |  |  | `CHAR(10)` | Branch (Financial Services) |
+| `FinancialDataSource` |  | |  |  | `CHAR(10)` | Data Source |
+| `BalanceTransactionCurrency` |  | |  |  | `CUKY(5)` | Balance Transaction Currency |
+| `AmountInBalanceTransacCrcy` |  | |  |  | `CURR(23)` | Amount in Balance Transaction Currency |
+| `PriorDayBalInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInBalTransCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInBalTransCrcy` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInBalTransCrcy` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInBalTransCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `CompanyCodeCurrency` |  | |  |  | `CUKY(5)` | Company Code Currency |
+| `AmountInCompanyCodeCurrency` |  | |  |  | `CURR(23)` | Amount in Company Code Currency |
+| `PriorDayBalInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInCCCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInCCCrcy` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInCCCrcy` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInCCCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `GlobalCurrency` |  | |  |  | `CUKY(5)` | Global Currency |
+| `AmountInGlobalCurrency` |  | |  |  | `CURR(23)` | Amount in Global Currency |
+| `PriorDayBalInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInGlobCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInGlobCrcy` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInGlobCrcy` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInGlobCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `FunctionalCurrency` |  | |  |  | `CUKY(5)` | Functional Currency |
+| `AmountInFunctionalCurrency` |  | |  |  | `CURR(23)` | Amount in Functional Currency |
+| `PriorDayBalInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInFuncnlCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInFuncnlCrcy` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInFuncnlCrcy` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInFuncnlCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `FreeDefinedCurrency1` |  | |  |  | `CUKY(5)` | Freely Defined Currency 1 |
+| `AmountInFreeDefinedCurrency1` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 1 |
+| `PriorDayBalInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInFDCrcy1` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInFDCrcy1` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInFDCrcy1` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInFDCrcy1` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `FreeDefinedCurrency2` |  | |  |  | `CUKY(5)` | Freely Defined Currency 2 |
+| `AmountInFreeDefinedCurrency2` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 2 |
+| `PriorDayBalInFDCrcy2` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInFDCrcy2` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInFDCrcy2` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInFDCrcy2` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInFDCrcy2` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInFDCrcy2` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInFDCrcy2` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInFDCrcy2` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInFDCrcy2` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInFDCrcy2` |  | |  |  | `DEC(23)` |  |
 | `_JournalEntry` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_CompanyCodeText` | | ✓ | | | | |

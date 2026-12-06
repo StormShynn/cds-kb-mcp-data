@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `LedgerGroup` | ✓ | |  | `ldgrp` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `LedgerGroupName` |  | |  | `name` |  |  |
+| `LedgerGroup` | ✓ | |  | `ldgrp` | `CHAR(4)` | Ledger Group |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `LedgerGroupName` |  | |  | `name` | `CHAR(50)` | Text Field |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

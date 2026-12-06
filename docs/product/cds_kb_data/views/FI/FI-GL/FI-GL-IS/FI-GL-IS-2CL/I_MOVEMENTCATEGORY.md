@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AssetAcctTransClassfctn` | ✓ | |  | `movcat` |  |  |
+| `AssetAcctTransClassfctn` | ✓ | |  | `movcat` | `CHAR(2)` | Transaction Type Category |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

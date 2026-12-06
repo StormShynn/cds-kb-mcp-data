@@ -39,28 +39,28 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CalendarDate` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  | `cast( I_CompanyCode.CompanyCode as fis_bukrs preserving type )` |  |  |
-| `FiscalYearVariant` |  | |  |  |  |  |
-| `FiscalYear` |  | |  |  |  |  |
-| `FiscalYearStartDate` |  | |  |  |  |  |
-| `FiscalYearEndDate` |  | |  |  |  |  |
-| `FiscalPeriod` |  | |  |  |  |  |
-| `FiscalPeriodStartDate` |  | |  |  |  |  |
-| `FiscalPeriodEndDate` |  | |  |  |  |  |
-| `FiscalQuarter` |  | |  |  |  |  |
-| `FiscalQuarterStartDate` |  | |  |  |  |  |
-| `FiscalQuarterEndDate` |  | |  |  |  |  |
-| `FiscalWeek` |  | |  |  |  |  |
-| `FiscalWeekStartDate` |  | |  |  |  |  |
-| `FiscalWeekEndDate` |  | |  |  |  |  |
-| `FiscalYearPeriod` |  | |  |  |  |  |
-| `FiscalYearQuarter` |  | |  |  |  |  |
-| `FiscalYearWeek` |  | |  |  |  |  |
-| `FiscalYearConsecutiveNumber` |  | |  |  |  |  |
-| `FiscalPeriodConsecutiveNumber` |  | |  |  |  |  |
-| `FiscalQuarterConsecutiveNumber` |  | |  |  |  |  |
-| `FiscalWeekConsecutiveNumber` |  | |  |  |  |  |
+| `CalendarDate` | ✓ | |  |  | `DATS(8)` | Calendar Date |
+| `CompanyCode` | ✓ | |  | `cast( I_CompanyCode.CompanyCode as fis_bukrs preserving type )` | `CHAR(4)` | Company Code |
+| `FiscalYearVariant` |  | |  |  | `CHAR(2)` | Fiscal Year Variant |
+| `FiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year |
+| `FiscalYearStartDate` |  | |  |  | `DATS(8)` | Start Date of Fiscal Year |
+| `FiscalYearEndDate` |  | |  |  | `DATS(8)` | End Date of Fiscal Year |
+| `FiscalPeriod` |  | |  |  | `NUMC(3)` | Fiscal Period |
+| `FiscalPeriodStartDate` |  | |  |  | `DATS(8)` | Start Date of Fiscal Period |
+| `FiscalPeriodEndDate` |  | |  |  | `DATS(8)` | End Date of Fiscal Period |
+| `FiscalQuarter` |  | |  |  | `NUMC(1)` | Fiscal Quarter |
+| `FiscalQuarterStartDate` |  | |  |  | `DATS(8)` | Start Date of Fiscal Quarter |
+| `FiscalQuarterEndDate` |  | |  |  | `DATS(8)` | End Date of Fiscal Quarter |
+| `FiscalWeek` |  | |  |  | `NUMC(2)` | Fiscal Week |
+| `FiscalWeekStartDate` |  | |  |  | `DATS(8)` | Start Date of Fiscal Week |
+| `FiscalWeekEndDate` |  | |  |  | `DATS(8)` | End Date of Fiscal Week |
+| `FiscalYearPeriod` |  | |  |  | `NUMC(7)` | Fiscal Year + Fiscal Period |
+| `FiscalYearQuarter` |  | |  |  | `NUMC(5)` | Fiscal Year + Fiscal Quarter |
+| `FiscalYearWeek` |  | |  |  | `NUMC(6)` | Fiscal Year + Fiscal Week |
+| `FiscalYearConsecutiveNumber` |  | |  |  | `INT4(10)` | Fiscal Year (Integer) |
+| `FiscalPeriodConsecutiveNumber` |  | |  |  | `INT4(10)` | Fiscal Year Period (Numbering) |
+| `FiscalQuarterConsecutiveNumber` |  | |  |  | `INT4(10)` | Fiscal Year Quarter (Numbering) |
+| `FiscalWeekConsecutiveNumber` |  | |  |  | `INT4(10)` | Fiscal Year Week (Numbering) |
 | `_CompanyCode` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

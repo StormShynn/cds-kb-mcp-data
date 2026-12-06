@@ -40,42 +40,42 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SourceCompanyCode` | ✓ | |  | `ausbk` |  |  |
-| `CompanyCode` | ✓ | |  | `cast( bukrs as fis_bukrs preserving type )` |  |  |
-| `SourceAccountingDocument` | ✓ | |  | `cast( belnr as fis_belnr preserving type )` |  |  |
-| `SourceFiscalYear` | ✓ | |  | `cast( gjahr as fis_gjahr_no_conv )` |  |  |
-| `AccountingDocumentCategory` |  | |  | `cast( bstat as farp_bstat_d preserving type )` |  |  |
-| `AccountingDocumentType` |  | |  | `cast( blart as farp_blart preserving type )` |  |  |
-| `DocumentDate` |  | |  | `cast( bldat as fis_bldat preserving type )` |  |  |
-| `PostingDate` |  | |  | `cast( budat as fis_budat preserving type )` |  |  |
-| `FiscalPeriod` |  | |  | `cast( cast( concat( '0', monat ) as abap.numc( 3 ) ) as fins_fiscalperiod )` |  |  |
-| `ExchangeRateDate` |  | |  | `cast( wwert as vdm_v_exchange_rate_date preserving type)` |  |  |
-| `AccountingDocumentCreationDate` |  | |  | `cast( cpudt as farp_cpudt preserving type )` |  |  |
-| `CreationTime` |  | |  | `cast( cputm as ttet_dt_cr_time preserving type )` |  |  |
-| `LastManualChangeDate` |  | |  | `cast ( aedat as fis_lastmanualchangedate preserving type )` |  |  |
-| `LastAutomaticChangeDate` |  | |  | `cast ( upddt as fis_lastautomaticchangedate preserving type )` |  |  |
-| `LastChangeDate` |  | |  | `cast ( case when ( upddt is not initial and upddt > aedat ) then upddt when aedat is not initial then cast ( aedat as ttet_dt_chg_date preserving type ) else cast ( cpudt as ttet_dt_chg_date preserving type ) end as ttet_dt_chg_date )` |  |  |
-| `AccountingDocCreatedByUser` |  | |  | `cast( usnam as fis_usnam preserving type)` |  |  |
-| `TransactionCode` |  | |  | `tcode` |  |  |
-| `IntercompanyTransaction` |  | |  | `cast( bvorg as fac_bvorg preserving type )` |  |  |
-| `DocumentReferenceID` |  | |  | `cast( xblnr as fis_xblnr1 preserving type )` |  |  |
-| `AccountingDocumentHeaderText` |  | |  | `bktxt` |  |  |
-| `FinancialManagementArea` |  | |  | `fikrs` |  |  |
-| `TransactionCurrency` |  | |  | `waers` |  |  |
-| `CompanyCodeCurrency` |  | |  | `cast( hwaer as fis_hwaer )` |  |  |
-| `AdditionalCurrency1` |  | |  | `cast( hwae2 as fis_hwae2 )` |  |  |
-| `AdditionalCurrency2` |  | |  | `cast( hwae3 as fis_hwae3 )` |  |  |
-| `AdditionalCurrency1Role` |  | |  | `cast( curt2 as fis_adl1_currole )` |  |  |
-| `AdditionalCurrency2Role` |  | |  | `cast( curt3 as fis_adl2_currole )` |  |  |
-| `ReferenceDocumentType` |  | |  | `cast( awtyp as fis_awtyp preserving type )` |  |  |
-| `OriginalReferenceDocument` |  | |  | `cast( awkey as fac_awkey preserving type )` |  |  |
-| `ReferenceDocumentLogicalSystem` |  | |  | `cast(awsys as fis_awsys preserving type)` |  |  |
-| `Branch` |  | |  | `cast( brnch as fis_j_1abrnch preserving type)` |  |  |
-| `InvoiceReceiptDate` |  | |  | `cast( reindat as fis_reindat )` |  |  |
-| `LedgerGroup` |  | |  | `ldgrp` |  |  |
-| `PartnerCompany` |  | |  | `vbund` |  |  |
-| `TaxReportingDate` |  | |  | `vatdate` |  |  |
-| `TaxIsCalculatedAutomatically` |  | |  | `cast( xmwst as fis_xmwst )` |  |  |
+| `SourceCompanyCode` | ✓ | |  | `ausbk` | `CHAR(4)` | Source Company Code |
+| `CompanyCode` | ✓ | |  | `cast( bukrs as fis_bukrs preserving type )` | `CHAR(4)` | Company Code |
+| `SourceAccountingDocument` | ✓ | |  | `cast( belnr as fis_belnr preserving type )` | `CHAR(10)` | Journal Entry |
+| `SourceFiscalYear` | ✓ | |  | `cast( gjahr as fis_gjahr_no_conv )` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocumentCategory` |  | |  | `cast( bstat as farp_bstat_d preserving type )` | `CHAR(1)` | Document Status |
+| `AccountingDocumentType` |  | |  | `cast( blart as farp_blart preserving type )` | `CHAR(2)` | Journal Entry Type |
+| `DocumentDate` |  | |  | `cast( bldat as fis_bldat preserving type )` | `DATS(8)` | Journal Entry Date |
+| `PostingDate` |  | |  | `cast( budat as fis_budat preserving type )` | `DATS(8)` | Posting Date |
+| `FiscalPeriod` |  | |  | `cast( cast( concat( '0', monat ) as abap.numc( 3 ) ) as fins_fiscalperiod )` | `NUMC(3)` | Fiscal Period |
+| `ExchangeRateDate` |  | |  | `cast( wwert as vdm_v_exchange_rate_date preserving type)` | `DATS(8)` | Exchange Rate Date |
+| `AccountingDocumentCreationDate` |  | |  | `cast( cpudt as farp_cpudt preserving type )` | `DATS(8)` | Accounting Document Entry Date |
+| `CreationTime` |  | |  | `cast( cputm as ttet_dt_cr_time preserving type )` | `TIMS(6)` | Creation Time |
+| `LastManualChangeDate` |  | |  | `cast ( aedat as fis_lastmanualchangedate preserving type )` | `DATS(8)` | Calendar date of the last manual change in document |
+| `LastAutomaticChangeDate` |  | |  | `cast ( upddt as fis_lastautomaticchangedate preserving type )` | `DATS(8)` | Calendar date of the last automatic change in document |
+| `LastChangeDate` |  | |  | `cast ( case when ( upddt is not initial and upddt > aedat ) then upddt when aedat is not initial then cast ( aedat as ttet_dt_chg_date preserving type ) else cast ( cpudt as ttet_dt_chg_date preserving type ) end as ttet_dt_chg_date )` | `DATS(8)` | Last Change Date |
+| `AccountingDocCreatedByUser` |  | |  | `cast( usnam as fis_usnam preserving type)` | `CHAR(12)` | User that created the journal entry |
+| `TransactionCode` |  | |  | `tcode` | `CHAR(20)` | Transaction Code |
+| `IntercompanyTransaction` |  | |  | `cast( bvorg as fac_bvorg preserving type )` | `CHAR(16)` | Intercompany Transaction Number |
+| `DocumentReferenceID` |  | |  | `cast( xblnr as fis_xblnr1 preserving type )` | `CHAR(16)` | Document Reference ID |
+| `AccountingDocumentHeaderText` |  | |  | `bktxt` | `CHAR(25)` | Document Header Text |
+| `FinancialManagementArea` |  | |  | `fikrs` | `CHAR(4)` | Financial Management Area |
+| `TransactionCurrency` |  | |  | `waers` | `CUKY(5)` | Currency Key |
+| `CompanyCodeCurrency` |  | |  | `cast( hwaer as fis_hwaer )` | `CUKY(5)` | Company Code Currency |
+| `AdditionalCurrency1` |  | |  | `cast( hwae2 as fis_hwae2 )` | `CUKY(5)` | Additional Currency 1 |
+| `AdditionalCurrency2` |  | |  | `cast( hwae3 as fis_hwae3 )` | `CUKY(5)` | Additional Currency 2 |
+| `AdditionalCurrency1Role` |  | |  | `cast( curt2 as fis_adl1_currole )` | `CHAR(2)` | Additional Currency 1 Role  (Currency Type) |
+| `AdditionalCurrency2Role` |  | |  | `cast( curt3 as fis_adl2_currole )` | `CHAR(2)` | Additional Currency 2 Role  (Currency Type) |
+| `ReferenceDocumentType` |  | |  | `cast( awtyp as fis_awtyp preserving type )` | `CHAR(5)` | Reference Document Type |
+| `OriginalReferenceDocument` |  | |  | `cast( awkey as fac_awkey preserving type )` | `CHAR(20)` | Object key |
+| `ReferenceDocumentLogicalSystem` |  | |  | `cast(awsys as fis_awsys preserving type)` | `CHAR(10)` | Logical System of Reference Document |
+| `Branch` |  | |  | `cast( brnch as fis_j_1abrnch preserving type)` | `CHAR(4)` | Branch |
+| `InvoiceReceiptDate` |  | |  | `cast( reindat as fis_reindat )` | `DATS(8)` | Invoice Receipt Date |
+| `LedgerGroup` |  | |  | `ldgrp` | `CHAR(4)` | Ledger Group |
+| `PartnerCompany` |  | |  | `vbund` | `CHAR(6)` | Company ID of Trading Partner |
+| `TaxReportingDate` |  | |  | `vatdate` | `DATS(8)` | Tax Reporting Date |
+| `TaxIsCalculatedAutomatically` |  | |  | `cast( xmwst as fis_xmwst )` | `CHAR(1)` | Tax Is Automatically Calculated |
 | `_SourceCompanyCode` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_SourceFiscalYear` | | ✓ | | | | |

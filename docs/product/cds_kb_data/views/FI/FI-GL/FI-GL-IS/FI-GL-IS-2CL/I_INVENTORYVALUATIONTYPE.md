@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `InventoryValuationType` | ✓ | |  | `cast( t149d.bwtar as fis_inventory_valuation_type preserving type )` |  |  |
-| `AcctCategoryRef` |  | |  | `cast( t149d.kkref as fis_acct_category_ref preserving type )` |  |  |
-| `InternalPurchasingRule` |  | |  | `cast( t149d.bsint as fis_internal_purchasing_rule preserving type )` |  |  |
-| `ExternalPurchasingRule` |  | |  | `cast( t149d.bsext as fis_external_purchasing_rule preserving type )` |  |  |
+| `InventoryValuationType` | ✓ | |  | `cast( t149d.bwtar as fis_inventory_valuation_type preserving type )` | `CHAR(10)` | Inventory Valuation Type |
+| `AcctCategoryRef` |  | |  | `cast( t149d.kkref as fis_acct_category_ref preserving type )` | `CHAR(4)` | Account Category Reference |
+| `InternalPurchasingRule` |  | |  | `cast( t149d.bsint as fis_internal_purchasing_rule preserving type )` | `CHAR(1)` | Internal Purchasing Rule |
+| `ExternalPurchasingRule` |  | |  | `cast( t149d.bsext as fis_external_purchasing_rule preserving type )` | `CHAR(1)` | External Purchasing Rule |
 
 ## Source Code
 

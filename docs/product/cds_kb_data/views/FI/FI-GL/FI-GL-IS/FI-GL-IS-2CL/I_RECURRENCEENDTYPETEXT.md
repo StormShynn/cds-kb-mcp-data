@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras preserving type )` |  |  |
-| `RecurrenceEndType` | ✓ | |  | `cast ( substring( dd07t.domvalue_l, 1, 1 ) as fac_rjet_end_by_type )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
-| `RecurrenceEndTypeName` |  | |  | `ddtext` |  |  |
+| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `RecurrenceEndType` | ✓ | |  | `cast ( substring( dd07t.domvalue_l, 1, 1 ) as fac_rjet_end_by_type )` | `CHAR(1)` | Recurrence End Type |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
+| `RecurrenceEndTypeName` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_RecurrenceEndType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

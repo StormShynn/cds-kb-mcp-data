@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialStatementVariant` | ✓ | |  | `versn` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `FinancialStatementVariantName` |  | |  | `vstxt` |  |  |
+| `FinancialStatementVariant` | ✓ | |  | `versn` | `CHAR(4)` | Financial Statement Version |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `FinancialStatementVariantName` |  | |  | `vstxt` | `CHAR(50)` | Financial Statement Version Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations
