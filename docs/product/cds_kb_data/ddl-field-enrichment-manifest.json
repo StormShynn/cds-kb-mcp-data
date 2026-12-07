@@ -15038,5 +15038,240 @@
     "attemptedAt": "2026-12-06T16:51:26.862Z",
     "found": true,
     "matched": 13
+  },
+  "I_STSTCLKEYFIGUREHIERNODET": {
+    "attemptedAt": "2026-12-07T21:28:05.889Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_TAXCALCULATIONPROCEDURE": {
+    "attemptedAt": "2026-12-07T21:28:06.477Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_TAXCODE": {
+    "attemptedAt": "2026-12-07T21:28:06.934Z",
+    "found": true,
+    "matched": 16
+  },
+  "I_TAXCODERATE": {
+    "attemptedAt": "2026-12-07T21:28:07.467Z",
+    "found": true,
+    "matched": 25
+  },
+  "I_TAXCODESTDVH": {
+    "attemptedAt": "2026-12-07T21:28:07.960Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_TAXCODETEXT": {
+    "attemptedAt": "2026-12-07T21:28:08.468Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_TAXCODEVALUEHELP": {
+    "attemptedAt": "2026-12-07T21:28:08.923Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_TAXJURISDICTION": {
+    "attemptedAt": "2026-12-07T21:28:09.404Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_TAXJURISDICTIONTEXT": {
+    "attemptedAt": "2026-12-07T21:28:09.841Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_TAXTYPE": {
+    "attemptedAt": "2026-12-07T21:28:10.376Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_TAXTYPETEXT": {
+    "attemptedAt": "2026-12-07T21:28:10.827Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_TRANSACTIONTYPESTDGLACCT": {
+    "attemptedAt": "2026-12-07T21:28:11.273Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_USERSETGETPARAMFORCTRLGAREA": {
+    "attemptedAt": "2026-12-07T21:28:11.752Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_USERSETTINGSFORCOMPANYCODE": {
+    "attemptedAt": "2026-12-07T21:28:12.259Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_VIRTUALPLANNINGCATEGORY": {
+    "attemptedAt": "2026-12-07T21:28:12.739Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_WITHHOLDINGTAXCODE": {
+    "attemptedAt": "2026-12-07T21:28:13.210Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_BILLINGPROFITCTRTOSLSORDITEM": {
+    "attemptedAt": "2026-12-07T21:28:13.637Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_ORGANIZATIONALCHANGE": {
+    "attemptedAt": "2026-12-07T21:28:14.216Z",
+    "found": true,
+    "matched": 16
+  },
+  "I_ORGANIZATIONALCHANGEORDERTP": {
+    "attemptedAt": "2026-12-07T21:28:14.380Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_ORGANIZATIONALCHANGEORDERTP\" (404)"
+  },
+  "I_ORGANIZATIONALCHANGETEXT": {
+    "attemptedAt": "2026-12-07T21:28:15.139Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_ORGANIZATIONALCHANGETEXTTP": {
+    "attemptedAt": "2026-12-07T21:28:15.331Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_ORGANIZATIONALCHANGETEXTTP\" (404)"
+  },
+  "I_ORGANIZATIONALCHANGETP": {
+    "attemptedAt": "2026-12-07T21:28:15.824Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_ORGANIZATIONALCHANGETP\" (404)"
+  },
+  "I_ORGANIZATIONALCHANGEVH": {
+    "attemptedAt": "2026-12-07T21:28:16.544Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_ORGLCHANGEACTIVITYTP": {
+    "attemptedAt": "2026-12-07T21:28:16.707Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_ORGLCHANGEACTIVITYTP\" (404)"
+  },
+  "I_ORGLCHANGECOCODESELECTIONTP": {
+    "attemptedAt": "2026-12-07T21:28:17.109Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_ORGLCHANGECOCODESELECTIONTP\" (404)"
+  },
+  "I_ORGLCHANGEOBJECTTYPEVH": {
+    "attemptedAt": "2026-12-07T21:28:17.898Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_ORGLCHANGEPRFTCTRSELECTIONTP": {
+    "attemptedAt": "2026-12-07T21:28:18.074Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_ORGLCHANGEPRFTCTRSELECTIONTP\" (404)"
+  },
+  "I_ORGLCHANGEPRODUCTTP": {
+    "attemptedAt": "2026-12-07T21:28:18.470Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_ORGLCHANGEPRODUCTTP\" (404)"
+  },
+  "I_ORGLCHANGEPROJECTTP": {
+    "attemptedAt": "2026-12-07T21:28:18.916Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_ORGLCHANGEPROJECTTP\" (404)"
+  },
+  "I_ORGLCHANGEWBSELEMENTTP": {
+    "attemptedAt": "2026-12-07T21:28:19.330Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_ORGLCHANGEWBSELEMENTTP\" (404)"
+  },
+  "I_PRFTCTRDRVTNSRCETYPEVH": {
+    "attemptedAt": "2026-12-07T21:28:20.140Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_PROFITCENTERTOCOSTCENTER": {
+    "attemptedAt": "2026-12-07T21:28:20.627Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_PROFITCENTERTOFIXEDASSET": {
+    "attemptedAt": "2026-12-07T21:28:21.171Z",
+    "found": true,
+    "matched": 16
+  },
+  "I_PROFITCENTERTONETWORKACTY": {
+    "attemptedAt": "2026-12-07T21:28:21.665Z",
+    "found": true,
+    "matched": 16
+  },
+  "I_PROFITCENTERTOOPENITEM": {
+    "attemptedAt": "2026-12-07T21:28:22.125Z",
+    "found": true,
+    "matched": 14
+  },
+  "I_PROFITCENTERTOORDER": {
+    "attemptedAt": "2026-12-07T21:28:22.599Z",
+    "found": true,
+    "matched": 16
+  },
+  "I_PROFITCENTERTOPRODUCT": {
+    "attemptedAt": "2026-12-07T21:28:23.201Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_PROFITCENTERTOPROJECT": {
+    "attemptedAt": "2026-12-07T21:28:23.678Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_PROFITCENTERTOPURORDERITEM": {
+    "attemptedAt": "2026-12-07T21:28:24.166Z",
+    "found": true,
+    "matched": 23
+  },
+  "I_PROFITCENTERTOSALESORDERITEM": {
+    "attemptedAt": "2026-12-07T21:28:24.608Z",
+    "found": true,
+    "matched": 17
+  },
+  "I_PROFITCENTERTOWBSELEMENT": {
+    "attemptedAt": "2026-12-07T21:28:25.174Z",
+    "found": true,
+    "matched": 13
+  },
+  "I_JP_PRPTYTXRPTCITY": {
+    "attemptedAt": "2026-12-07T21:28:25.653Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_JP_PRPTYTXRPTCITYT": {
+    "attemptedAt": "2026-12-07T21:28:26.159Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_JP_PRPTYTXRPTCLASSFCTNKEY": {
+    "attemptedAt": "2026-12-07T21:28:26.599Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_JP_PRPTYTXRPTCLASSFCTNKEYT": {
+    "attemptedAt": "2026-12-07T21:28:27.044Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_RU_ASSETDEPRECIATIONGROUP": {
+    "attemptedAt": "2026-12-07T21:28:27.515Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_RU_ASSETDEPRECIATIONGROUPT": {
+    "attemptedAt": "2026-12-07T21:28:28.073Z",
+    "found": true,
+    "matched": 5
   }
 }

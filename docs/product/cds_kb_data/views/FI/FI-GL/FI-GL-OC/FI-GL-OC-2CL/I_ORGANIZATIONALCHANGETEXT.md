@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `OrganizationalChange` | ✓ | |  | `orgl_change` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `OrganizationalChangeName` |  | |  | `orgl_change_name` |  |  |
-| `LastChangeDateTime` |  | |  | `last_changed_on` |  |  |
-| `LastChangedByUser` |  | |  | `last_changed_by` |  |  |
+| `OrganizationalChange` | ✓ | |  | `orgl_change` | `CHAR(10)` | Orgl Change |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `OrganizationalChangeName` |  | |  | `orgl_change_name` | `CHAR(30)` | Orgl Change Name |
+| `LastChangeDateTime` |  | |  | `last_changed_on` | `DEC(15)` | Last Changed On |
+| `LastChangedByUser` |  | |  | `last_changed_by` | `CHAR(12)` | Last Changed By User |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

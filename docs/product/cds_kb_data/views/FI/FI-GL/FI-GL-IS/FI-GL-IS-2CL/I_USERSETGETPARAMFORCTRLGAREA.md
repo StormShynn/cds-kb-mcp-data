@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessUser` | ✓ | |  |  |  |  |
-| `ControllingArea` |  | |  |  |  |  |
-| `CtrlgStdFinStatementVersion` |  | |  |  |  |  |
-| `FiscalYearVariant` |  | |  |  |  |  |
+| `BusinessUser` | ✓ | |  |  | `CHAR(12)` | User ID |
+| `ControllingArea` |  | |  |  | `CHAR(4)` | Controlling Area |
+| `CtrlgStdFinStatementVersion` |  | |  |  | `CHAR(42)` | Leading Controlling Financial Statement Version |
+| `FiscalYearVariant` |  | |  |  | `CHAR(2)` | Fiscal Year Variant |
 
 ## Source Code
 

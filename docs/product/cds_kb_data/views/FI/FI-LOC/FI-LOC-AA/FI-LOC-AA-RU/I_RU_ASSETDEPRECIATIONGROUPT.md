@@ -40,11 +40,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `land1` |  |  |
-| `RU_AssetOKOF` | ✓ | |  | `okof` |  |  |
-| `RU_AssetDepreciationGroup` | ✓ | |  | `depr_group` |  |  |
-| `Language` | ✓ | |  | `sprsl` |  |  |
-| `RU_AssetDepreciationGroupDesc` |  | |  | `description` |  |  |
+| `Country` | ✓ | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `RU_AssetOKOF` | ✓ | |  | `okof` | `CHAR(16)` | OKOF Code |
+| `RU_AssetDepreciationGroup` | ✓ | |  | `depr_group` | `CHAR(4)` | Depreciation Group |
+| `Language` | ✓ | |  | `sprsl` | `LANG(1)` | Language Key |
+| `RU_AssetDepreciationGroupDesc` |  | |  | `description` | `CHAR(255)` | Comment for the OKOF Code/Depreciation Group Combination |
 | `_Country` | | ✓ | | | | |
 | `_RU_AssetOKOF` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |

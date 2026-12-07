@@ -40,22 +40,22 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `TaxCalculationProcedure` | ✓ | |  | `kalsm` |  |  |
-| `TaxCode` | ✓ | |  | `cast(mwskz as fis_mwskz preserving type)` |  |  |
-| `TaxType` |  | |  | `mwart` |  |  |
-| `TargetTaxCode` |  | |  | `cast(zmwsk as farp_dzmwsk preserving type)` |  |  |
-| `EUTaxClassification` |  | |  | `egrkz` |  |  |
-| `IsSalesTaxes` |  | |  | `xslta` |  |  |
-| `TaxCategory` |  | |  | `cast(txind as smwsk)` |  |  |
-| `UnitedStatesTaxCategory` |  | |  | `cast(txind as txind_007a preserving type)` |  |  |
-| `TaxReturnCountry` |  | |  | `lstml` |  |  |
-| `TaxTolerancePercent` |  | |  | `cast(tolerance as fot_tax_tolerance preserving type)` |  |  |
-| `EUAcqnInputTaxCode` |  | |  | `zmwsk_ese` |  |  |
-| `EUAcqnOutputTaxCode` |  | |  | `zmwsk_esa` |  |  |
-| `TaxCodeIsInactive` |  | |  | `xinact` |  |  |
-| `MiniOneStopShopTxRptgCntry` |  | |  | `mossc` |  |  |
-| `OneStopShopTaxReportingCountry` |  | |  | `mossc` |  |  |
-| `OneStopShopScheme` |  | |  | `oss_classification` |  |  |
+| `TaxCalculationProcedure` | ✓ | |  | `kalsm` | `CHAR(6)` | Procedure (Pricing, Output Control, Acct. Det., Costing,...) |
+| `TaxCode` | ✓ | |  | `cast(mwskz as fis_mwskz preserving type)` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `TaxType` |  | |  | `mwart` | `CHAR(1)` | Tax Type |
+| `TargetTaxCode` |  | |  | `cast(zmwsk as farp_dzmwsk preserving type)` | `CHAR(2)` | Target Tax Code (for Deferred Tax) |
+| `EUTaxClassification` |  | |  | `egrkz` | `CHAR(1)` | EU Code |
+| `IsSalesTaxes` |  | |  | `xslta` | `CHAR(1)` | Indicator: Tax Code for Sales Taxes |
+| `TaxCategory` |  | |  | `cast(txind as smwsk)` | `CHAR(2)` | Tax Category in Account Master Record |
+| `UnitedStatesTaxCategory` |  | |  | `cast(txind as txind_007a preserving type)` | `CHAR(1)` | Tax Category for US Taxes |
+| `TaxReturnCountry` |  | |  | `lstml` | `CHAR(3)` | Country/Region for Tax Report |
+| `TaxTolerancePercent` |  | |  | `cast(tolerance as fot_tax_tolerance preserving type)` | `DEC(3)` | Tolerance Percentage Rate for Tax Calculation |
+| `EUAcqnInputTaxCode` |  | |  | `zmwsk_ese` | `CHAR(2)` | Target Tax Code for Deferred EU Acquisition Tax, Input Tax |
+| `EUAcqnOutputTaxCode` |  | |  | `zmwsk_esa` | `CHAR(2)` | Target Tax Code for Deferred EU Acquisition Tax, Output Tax |
+| `TaxCodeIsInactive` |  | |  | `xinact` | `CHAR(1)` | Set Tax Code to "Inactive" - No Further Use |
+| `MiniOneStopShopTxRptgCntry` |  | |  | `mossc` | `CHAR(3)` | One-Stop Shop Tax Reporting Country/Region |
+| `OneStopShopTaxReportingCountry` |  | |  | `mossc` | `CHAR(3)` | One-Stop Shop Tax Reporting Country/Region |
+| `OneStopShopScheme` |  | |  | `oss_classification` | `CHAR(1)` | One-Stop Shop Procedure |
 | `_Text` | | ✓ | | | | |
 | `_TaxType` | | ✓ | | | | |
 | `_TaxCalculationProcedure` | | ✓ | | | | |

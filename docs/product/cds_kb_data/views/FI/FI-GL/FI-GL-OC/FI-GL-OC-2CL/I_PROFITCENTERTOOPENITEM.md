@@ -42,20 +42,20 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SplitOpenItemKey` | ✓ | |  | `open_item_id` |  |  |
-| `ValidityStartDate` | ✓ | |  | `valid_from` |  |  |
-| `ValidityEndDate` |  | |  | `valid_to` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `CompanyCode` |  | |  | `bukrs` |  |  |
-| `ProfitCenterBeforeOrglChange` |  | |  | `prctr_old` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `OrganizationalChange` |  | |  | `orgl_change` |  |  |
-| `OrglChangeReassignmentStatus` |  | |  | `reassgmt_status` |  |  |
-| `ProfitCenterDerivationSrceType` |  | |  | `prctr_drvtn_source_type` |  |  |
-| `AccountingDocument` |  | |  | `cast( belnr as farp_belnr_d preserving type )` |  |  |
-| `FiscalYear` |  | |  | `cast( gjahr as fis_gjahr_no_conv preserving type )` |  |  |
-| `AccountingDocumentItem` |  | |  | `buzei` |  |  |
-| `SplitInformationSequenceNumber` |  | |  | `spl_no` |  |  |
+| `SplitOpenItemKey` | ✓ | |  | `open_item_id` | `CHAR(30)` | OrgChange: Open Item ID |
+| `ValidityStartDate` | ✓ | |  | `valid_from` | `DATS(8)` | Valid from |
+| `ValidityEndDate` |  | |  | `valid_to` | `DATS(8)` | Valid to |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `CompanyCode` |  | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `ProfitCenterBeforeOrglChange` |  | |  | `prctr_old` | `CHAR(10)` | Old Profit Center |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | New Profit Center |
+| `OrganizationalChange` |  | |  | `orgl_change` | `CHAR(10)` | Orgl Change |
+| `OrglChangeReassignmentStatus` |  | |  | `reassgmt_status` | `CHAR(4)` | Reassgmt Status |
+| `ProfitCenterDerivationSrceType` |  | |  | `prctr_drvtn_source_type` | `CHAR(2)` | Profit Center Derivation Source |
+| `AccountingDocument` |  | |  | `cast( belnr as farp_belnr_d preserving type )` | `CHAR(10)` | Journal Entry |
+| `FiscalYear` |  | |  | `cast( gjahr as fis_gjahr_no_conv preserving type )` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocumentItem` |  | |  | `buzei` | `NUMC(3)` | Number of Line Item Within Accounting Document |
+| `SplitInformationSequenceNumber` |  | |  | `spl_no` | `NUMC(6)` | Sequence Number of Splitting Information |
 | `_OrglChgReassignmentStatus` | | ✓ | | | | |
 | `_ProfitCtrDerivationSrceType` | | ✓ | | | | |
 | `_OrglChange` | | ✓ | | | | |
