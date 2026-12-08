@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PaymentReqnStrategyStatus` | ✓ | |  | `cast( substring( domvalue_l, 1, 2 ) as payreqn_stgy_status preserving type)` |  |  |
-| `Language` | ✓ | |  | `cast ( ddlanguage as spras preserving type )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
-| `PaymentReqnStrategyStatusName` |  | |  | `cast( ddtext as payreqn_stgy_status_name preserving type )` |  |  |
+| `PaymentReqnStrategyStatus` | ✓ | |  | `cast( substring( domvalue_l, 1, 2 ) as payreqn_stgy_status preserving type)` | `CHAR(2)` | Status of Payment Requisition Strategy |
+| `Language` | ✓ | |  | `cast ( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
+| `PaymentReqnStrategyStatusName` |  | |  | `cast( ddtext as payreqn_stgy_status_name preserving type )` | `CHAR(60)` | Payment Requisition Strategy Status Name |
 | `_Language` | | ✓ | | | | |
 | `_StrategyStatus` | | ✓ | | | | |
 

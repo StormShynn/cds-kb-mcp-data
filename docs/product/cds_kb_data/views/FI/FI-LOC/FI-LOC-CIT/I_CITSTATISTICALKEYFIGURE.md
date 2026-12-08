@@ -39,16 +39,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CITKeyFigureUUID` | ✓ | |  | `uuid` |  |  |
-| `CompanyCode` |  | |  | `companycode` |  |  |
-| `CITStatisticalKeyFigure` | ✓ | |  | `keyfigure` |  |  |
-| `CITStatisticalKeyFigureType` | ✓ | |  | `keyfiguretype` |  |  |
-| `UnitOfMeasure` |  | |  | `unitofmeasure` |  |  |
-| `Currency` |  | |  | `currency` |  |  |
-| `CreatedByUserName` |  | |  | `cast(created_by as cruser preserving type)` |  |  |
-| `CreationDateTime` |  | |  | `cast(created_at as creation_date_time preserving type)` |  |  |
-| `LastChangedByUserName` |  | |  | `cast(changed_by as last_changed_by_user preserving type)` |  |  |
-| `ChangedDateTime` |  | |  | `cast(changed_at as last_changed_date_time preserving type)` |  |  |
+| `CITKeyFigureUUID` | ✓ | |  | `uuid` | `RAW(16)` | UUID for Corporate Income Tax Statistical Key Figure |
+| `CompanyCode` |  | |  | `companycode` | `CHAR(4)` | Company Code |
+| `CITStatisticalKeyFigure` | ✓ | |  | `keyfigure` | `CHAR(40)` | Statistical Key Figure for CIT |
+| `CITStatisticalKeyFigureType` | ✓ | |  | `keyfiguretype` | `CHAR(1)` | Type of Statistical Key Figure for CIT |
+| `UnitOfMeasure` |  | |  | `unitofmeasure` | `UNIT(3)` | Unit of Measurement of Statistical Key Figure for CIT |
+| `Currency` |  | |  | `currency` | `CUKY(5)` | Currency of Statistical Key Figure for CIT |
+| `CreatedByUserName` |  | |  | `cast(created_by as cruser preserving type)` | `CHAR(12)` | Created By |
+| `CreationDateTime` |  | |  | `cast(created_at as creation_date_time preserving type)` | `DEC(21)` | Date and Time of Creation |
+| `LastChangedByUserName` |  | |  | `cast(changed_by as last_changed_by_user preserving type)` | `CHAR(12)` | User Who Last Changed the Business Document |
+| `ChangedDateTime` |  | |  | `cast(changed_at as last_changed_date_time preserving type)` | `DEC(21)` | Date and Time of Last Change |
 
 ## Associations
 

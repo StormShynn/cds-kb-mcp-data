@@ -55,29 +55,29 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `WorkflowTaskInternalID` | ✓ | | `_WorkflowTask` | `WorkflowTaskInternalID` |  |  |
-| `PaymentRequisitionNumber` |  | | `_CnPayRequisition` | `PaymentRequisitionNumber` |  |  |
-| `CompanyCode` |  | | `_CnPayRequisition` | `CompanyCode` |  |  |
-| `PaymentRequisitionStatus` |  | | `_CnPayRequisition` | `PaymentRequisitionStatus` |  |  |
-| `Supplier` |  | | `_CnPayRequisition` | `Supplier` |  |  |
-| `PaymentRequisitionPriority` |  | | `_CnPayRequisition` | `PaymentRequisitionPriority` |  |  |
-| `PaytRequisitionAmtInTransCrcy` |  | | `_CnPayRequisition` | `PaytRequisitionAmtInTransCrcy` |  |  |
-| `Currency` |  | | `_CnPayRequisition` | `Currency` |  |  |
-| `PaymentRequisitionType` |  | | `_CnPayRequisition` | `PaymentRequisitionType` |  |  |
-| `PaymentMethod` |  | | `_CnPayRequisition` | `PaymentMethod` |  |  |
-| `WorkflowApproverNote` |  | | `_CnPayRequisition` | `WorkflowApproverNote` |  |  |
-| `PlannedPaymentDate` |  | | `_CnPayRequisition` | `PlannedPaymentDate` |  |  |
-| `PaymentDifferenceReason` |  | | `_CnPayRequisition` | `PaymentDifferenceReason` |  |  |
-| `CreatedByUser` |  | | `_CnPayRequisition` | `CreatedByUser` |  |  |
-| `CreatedByUserDescription` |  | | `_User` | `UserDescription` |  |  |
-| `PayReqnWrkflwTskCrtnUTCDate` |  | |  | `cast(tstmp_to_dats( cast(_WorkflowTask.WrkflwTskCreationUTCDateTime as abap.dec( 15, 0 )), 'UTC', $session.client, 'NULL' ) as sww_lsd )` |  |  |
-| `PayReqnWrkflwTskCrtnUTCTime` |  | |  | `cast(tstmp_to_tims( cast(_WorkflowTask.WrkflwTskCreationUTCDateTime as abap.dec( 15, 0 )), 'UTC', $session.client, 'NULL' ) as sww_lst )` |  |  |
-| `PayReqnWrkflwTskDuUTCDte` |  | |  | `cast(tstmp_to_dats( cast(_WorkflowTask._TaskDueDate.WorkflowTaskDueUTCDateTime as abap.dec( 15, 0 )), 'UTC', $session.client, 'NULL' ) as sww_lsd )` |  |  |
-| `PayReqnWrkflwTskDuUTCTme` |  | |  | `cast(tstmp_to_tims( cast(_WorkflowTask._TaskDueDate.WorkflowTaskDueUTCDateTime as abap.dec( 15, 0 )), 'UTC', $session.client, 'NULL' ) as sww_lst )` |  |  |
-| `CreationDateTime` |  | | `_CnPayRequisition` | `CreationDateTime` |  |  |
-| `LastChangedByUser` |  | | `_CnPayRequisition` | `LastChangedByUser` |  |  |
-| `ChangedOnDateTime` |  | | `_CnPayRequisition` | `ChangedOnDateTime` |  |  |
-| `WorkflowTaskURL` |  | | `_WorkflowTaskURL` | `WorkflowTaskURL` |  |  |
+| `WorkflowTaskInternalID` | ✓ | | `_WorkflowTask` | `WorkflowTaskInternalID` | `NUMC(12)` | Work item ID |
+| `PaymentRequisitionNumber` |  | | `_CnPayRequisition` | `PaymentRequisitionNumber` | `NUMC(10)` | Payment Requisition Number |
+| `CompanyCode` |  | | `_CnPayRequisition` | `CompanyCode` | `CHAR(4)` | Company Code |
+| `PaymentRequisitionStatus` |  | | `_CnPayRequisition` | `PaymentRequisitionStatus` | `CHAR(2)` | Payment Requisition Status |
+| `Supplier` |  | | `_CnPayRequisition` | `Supplier` | `CHAR(10)` | Account Number of Supplier |
+| `PaymentRequisitionPriority` |  | | `_CnPayRequisition` | `PaymentRequisitionPriority` | `CHAR(1)` | Priority |
+| `PaytRequisitionAmtInTransCrcy` |  | | `_CnPayRequisition` | `PaytRequisitionAmtInTransCrcy` | `CURR(23)` | Payment Requisition Amount |
+| `Currency` |  | | `_CnPayRequisition` | `Currency` | `CUKY(5)` | Currency Key |
+| `PaymentRequisitionType` |  | | `_CnPayRequisition` | `PaymentRequisitionType` | `CHAR(1)` | Payment Requisition Type |
+| `PaymentMethod` |  | | `_CnPayRequisition` | `PaymentMethod` | `CHAR(1)` | Preferred Payment Method |
+| `WorkflowApproverNote` |  | | `_CnPayRequisition` | `WorkflowApproverNote` | `CHAR(200)` | Reject Reason |
+| `PlannedPaymentDate` |  | | `_CnPayRequisition` | `PlannedPaymentDate` | `DATS(8)` | Planned Payment Date |
+| `PaymentDifferenceReason` |  | | `_CnPayRequisition` | `PaymentDifferenceReason` | `CHAR(3)` | Reason Code for Payment Differences |
+| `CreatedByUser` |  | | `_CnPayRequisition` | `CreatedByUser` | `CHAR(12)` | Created By User |
+| `CreatedByUserDescription` |  | | `_User` | `UserDescription` | `CHAR(80)` | User Description |
+| `PayReqnWrkflwTskCrtnUTCDate` |  | |  | `cast(tstmp_to_dats( cast(_WorkflowTask.WrkflwTskCreationUTCDateTime as abap.dec( 15, 0 )), 'UTC', $session.client, 'NULL' ) as sww_lsd )` | `DATS(8)` | Latest Start Date for Work Item |
+| `PayReqnWrkflwTskCrtnUTCTime` |  | |  | `cast(tstmp_to_tims( cast(_WorkflowTask.WrkflwTskCreationUTCDateTime as abap.dec( 15, 0 )), 'UTC', $session.client, 'NULL' ) as sww_lst )` | `TIMS(6)` | Latest start time for work item |
+| `PayReqnWrkflwTskDuUTCDte` |  | |  | `cast(tstmp_to_dats( cast(_WorkflowTask._TaskDueDate.WorkflowTaskDueUTCDateTime as abap.dec( 15, 0 )), 'UTC', $session.client, 'NULL' ) as sww_lsd )` | `DATS(8)` | Latest Start Date for Work Item |
+| `PayReqnWrkflwTskDuUTCTme` |  | |  | `cast(tstmp_to_tims( cast(_WorkflowTask._TaskDueDate.WorkflowTaskDueUTCDateTime as abap.dec( 15, 0 )), 'UTC', $session.client, 'NULL' ) as sww_lst )` | `TIMS(6)` | Latest start time for work item |
+| `CreationDateTime` |  | | `_CnPayRequisition` | `CreationDateTime` | `DEC(21)` | Creation Date and Time |
+| `LastChangedByUser` |  | | `_CnPayRequisition` | `LastChangedByUser` | `CHAR(12)` | Changed By |
+| `ChangedOnDateTime` |  | | `_CnPayRequisition` | `ChangedOnDateTime` | `DEC(21)` | Change Date and Time |
+| `WorkflowTaskURL` |  | | `_WorkflowTaskURL` | `WorkflowTaskURL` | `SSTR(1333)` | Workflow: Workflow Task URL |
 
 ## Associations
 

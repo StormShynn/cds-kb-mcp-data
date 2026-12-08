@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `land1` |  |  |
-| `RU_AssetOKOF` | ✓ | |  | `okof` |  |  |
+| `Country` | ✓ | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `RU_AssetOKOF` | ✓ | |  | `okof` | `CHAR(16)` | OKOF Code |
 | `_Country` | | ✓ | | | | |
 | `_CountryText` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |

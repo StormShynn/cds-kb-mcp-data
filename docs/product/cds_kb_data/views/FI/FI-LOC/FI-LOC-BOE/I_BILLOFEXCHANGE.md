@@ -52,38 +52,38 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `AccountingDocument` | ✓ | |  | `belnr` |  |  |
-| `FiscalYear` | ✓ | |  | `cast(gjahr as fis_gjahr_no_conv preserving type)` |  |  |
-| `AccountingDocumentItem` | ✓ | |  | `buzei` |  |  |
-| `Cheque` |  | |  | `cast(boeno as chect)` |  |  |
-| `BillOfExchangeIssueDate` |  | |  | `wdate` |  |  |
-| `BillOfExchangeUsageDate` |  | |  | `wverd` |  |  |
-| `BillOfExchangeUsage` |  | |  | `cast( wevwv as farp_wverw preserving type )` |  |  |
-| `PlannedBillOfExchangeUsage` |  | |  | `wevwv` |  |  |
-| `BillOfExchangeDrawer` |  | |  | `wname` |  |  |
-| `BillOfExchangeDrawerCityName` |  | |  | `wort1` |  |  |
-| `BillOfExchangeDrawee` |  | |  | `wbzog` |  |  |
-| `BillOfExchangeDraweeCityName` |  | |  | `wort2` |  |  |
-| `BillOfExchangeDomicileText` |  | |  | `wbank` |  |  |
-| `BillOfExchangeIsAccepted` |  | |  | `xaktz` |  |  |
-| `Region` |  | |  | `regio` |  |  |
-| `BillOfExchangeDocumentStatus` |  | |  | `wstat` |  |  |
-| `BillOfExchangeIsProtested` |  | |  | `wgbkz` |  |  |
-| `BillOfExchangeProtest` |  | |  | `wgbkz` |  |  |
-| `BillOfExchangeIsOnDemand` |  | |  | `xsiwe` |  |  |
-| `BusinessPlace` |  | |  | `bupla` |  |  |
-| `BusinessSectionCode` |  | |  | `secco` |  |  |
-| `BillOfExchangePortfolio` |  | |  | `portf` |  |  |
-| `BillOfExchangeCntrlBankLocText` |  | |  | `wlzbp` |  |  |
-| `BOEDraweeBankKey` |  | |  | `bank` |  |  |
-| `BillOfExchangeDataAgingDate` |  | |  | `_dataaging` |  |  |
-| `IsBusinessPurposeCompleted` |  | |  | `cast( ' ' as cvp_xblck preserving type )` |  |  |
-| `AuthorizationGroup` |  | |  | `cast( ' ' as brgru preserving type )` |  |  |
-| `BankAccount` |  | |  | `accou` |  |  |
-| `BOESupplierForPresentation` |  | |  | `vendr` |  |  |
-| `BOEReferenceProcedure` |  | |  | `reference_procedure` |  |  |
-| `BOEReferenceObjectKey` |  | |  | `reference_object_key` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `AccountingDocument` | ✓ | |  | `belnr` | `CHAR(10)` | Document Number of an Accounting Document |
+| `FiscalYear` | ✓ | |  | `cast(gjahr as fis_gjahr_no_conv preserving type)` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocumentItem` | ✓ | |  | `buzei` | `NUMC(3)` | Number of Line Item Within Accounting Document |
+| `Cheque` |  | |  | `cast(boeno as chect)` | `CHAR(13)` | Check number |
+| `BillOfExchangeIssueDate` |  | |  | `wdate` | `DATS(8)` | Bill of Exchange Issue Date |
+| `BillOfExchangeUsageDate` |  | |  | `wverd` | `DATS(8)` | Date of Bill of Exchange Usage |
+| `BillOfExchangeUsage` |  | |  | `cast( wevwv as farp_wverw preserving type )` | `CHAR(1)` | Bill of Exchange Usage Type |
+| `PlannedBillOfExchangeUsage` |  | |  | `wevwv` | `CHAR(1)` | Planned Usage of the Bill of Exchange |
+| `BillOfExchangeDrawer` |  | |  | `wname` | `CHAR(30)` | Name of Bill of Exchange Drawer |
+| `BillOfExchangeDrawerCityName` |  | |  | `wort1` | `CHAR(30)` | City of Bill of Exchange Drawer |
+| `BillOfExchangeDrawee` |  | |  | `wbzog` | `CHAR(30)` | Bill of Exchange Drawee |
+| `BillOfExchangeDraweeCityName` |  | |  | `wort2` | `CHAR(30)` | City of Bill of Exchange Drawee |
+| `BillOfExchangeDomicileText` |  | |  | `wbank` | `CHAR(60)` | Bank Address Where a Bill of Exchange Can Be Paid (Domestic) |
+| `BillOfExchangeIsAccepted` |  | |  | `xaktz` | `CHAR(1)` | Indicator: Bill of Exchange Was Accepted |
+| `Region` |  | |  | `regio` | `CHAR(3)` | Region (State, Province, County) |
+| `BillOfExchangeDocumentStatus` |  | |  | `wstat` | `CHAR(1)` | Bill of Exchange Status |
+| `BillOfExchangeIsProtested` |  | |  | `wgbkz` | `CHAR(1)` | Indicator for the Bill of Exchange Protest |
+| `BillOfExchangeProtest` |  | |  | `wgbkz` | `CHAR(1)` | Indicator for the Bill of Exchange Protest |
+| `BillOfExchangeIsOnDemand` |  | |  | `xsiwe` | `CHAR(1)` | Indicator: Bill on Demand |
+| `BusinessPlace` |  | |  | `bupla` | `CHAR(4)` | Business Place |
+| `BusinessSectionCode` |  | |  | `secco` | `CHAR(4)` | Section Code |
+| `BillOfExchangePortfolio` |  | |  | `portf` | `CHAR(10)` | Bill of Exchange Portfolio |
+| `BillOfExchangeCntrlBankLocText` |  | |  | `wlzbp` | `CHAR(60)` | State Central Bank Location |
+| `BOEDraweeBankKey` |  | |  | `bank` | `CHAR(15)` | Bank Keys |
+| `BillOfExchangeDataAgingDate` |  | |  | `_dataaging` | `DATS(8)` | Data Filter Value for Data Aging |
+| `IsBusinessPurposeCompleted` |  | |  | `cast( ' ' as cvp_xblck preserving type )` | `CHAR(1)` | Business Purpose Completed Flag |
+| `AuthorizationGroup` |  | |  | `cast( ' ' as brgru preserving type )` | `CHAR(4)` | Authorization Group |
+| `BankAccount` |  | |  | `accou` | `CHAR(18)` | Bank Account Number |
+| `BOESupplierForPresentation` |  | |  | `vendr` | `CHAR(16)` | Account Number of Supplier |
+| `BOEReferenceProcedure` |  | |  | `reference_procedure` | `CHAR(2)` | Reference Procedure |
+| `BOEReferenceObjectKey` |  | |  | `reference_object_key` | `CHAR(32)` | Reference Object Key |
 | `_OperationalAcctgDocItem` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_FiscalYear` | | ✓ | | | | |

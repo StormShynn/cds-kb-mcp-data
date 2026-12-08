@@ -15273,5 +15273,240 @@
     "attemptedAt": "2026-12-07T21:28:28.073Z",
     "found": true,
     "matched": 5
+  },
+  "I_RU_ASSETOKOF": {
+    "attemptedAt": "2026-12-08T20:03:32.484Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RU_ASSETOKOFTEXT": {
+    "attemptedAt": "2026-12-08T20:03:32.990Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_FIXEDASSETNATLCLFN": {
+    "attemptedAt": "2026-12-08T20:03:33.573Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_FIXEDASSETNATLCLFNTEXT": {
+    "attemptedAt": "2026-12-08T20:03:34.156Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_TAXDEPRECIATIONGROUP": {
+    "attemptedAt": "2026-12-08T20:03:34.804Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_TAXDEPRECIATIONGROUPTEXT": {
+    "attemptedAt": "2026-12-08T20:03:35.292Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_BILLOFEXCHANGE": {
+    "attemptedAt": "2026-12-08T20:03:35.794Z",
+    "found": true,
+    "matched": 32
+  },
+  "I_BILLOFEXCHANGEUSAGEDATA": {
+    "attemptedAt": "2026-12-08T20:03:36.287Z",
+    "found": true,
+    "matched": 25
+  },
+  "I_BUSINESSPLACE": {
+    "attemptedAt": "2026-12-08T20:03:36.804Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_BUSINESSPLACETEXT": {
+    "attemptedAt": "2026-12-08T20:03:37.304Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_BUSINESSPLACEVH": {
+    "attemptedAt": "2026-12-08T20:03:37.789Z",
+    "found": true,
+    "matched": 3
+  },
+  "C_CITITEMCLASSIFICATIONTP": {
+    "attemptedAt": "2026-12-08T20:03:37.947Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"C_CITITEMCLASSIFICATIONTP\" (404)"
+  },
+  "D_CITCHECKAUTHORIZATIONP": {
+    "attemptedAt": "2026-12-08T20:03:38.397Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"D_CITCHECKAUTHORIZATIONP\" (404)"
+  },
+  "D_CITCHECKAUTHORIZATIONR": {
+    "attemptedAt": "2026-12-08T20:03:38.906Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"D_CITCHECKAUTHORIZATIONR\" (404)"
+  },
+  "D_CITCLASSIFYPARAMETER": {
+    "attemptedAt": "2026-12-08T20:03:39.416Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"D_CITCLASSIFYPARAMETER\" (404)"
+  },
+  "D_CITINITIATEPARAMETER": {
+    "attemptedAt": "2026-12-08T20:03:39.846Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"D_CITINITIATEPARAMETER\" (404)"
+  },
+  "D_CITINITIATERESULT": {
+    "attemptedAt": "2026-12-08T20:03:40.289Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"D_CITINITIATERESULT\" (404)"
+  },
+  "D_CITRECLASSIFYPARAMETER": {
+    "attemptedAt": "2026-12-08T20:03:40.710Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"D_CITRECLASSIFYPARAMETER\" (404)"
+  },
+  "D_CITSPLITPARAMETER": {
+    "attemptedAt": "2026-12-08T20:03:41.125Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"D_CITSPLITPARAMETER\" (404)"
+  },
+  "I_CITCLASSFCTNCONFIGURATION": {
+    "attemptedAt": "2026-12-08T20:03:41.988Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_CITCLASSFCTNCONFIGURATIONVH": {
+    "attemptedAt": "2026-12-08T20:03:42.480Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CITCLASSIFICATIONCODEVH": {
+    "attemptedAt": "2026-12-08T20:03:43.072Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CITCLFNITEMINCONSTCYCODETEXT": {
+    "attemptedAt": "2026-12-08T20:03:43.637Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CITCLFNITEMINCONSTCYCODEVH": {
+    "attemptedAt": "2026-12-08T20:03:44.139Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CITITEMCLASSIFICATION": {
+    "attemptedAt": "2026-12-08T20:03:44.702Z",
+    "found": true,
+    "matched": 18
+  },
+  "I_CITITEMCLASSIFICATIONCUBE": {
+    "attemptedAt": "2026-12-08T20:03:45.177Z",
+    "found": true,
+    "matched": 177
+  },
+  "I_CITITEMCLASSIFICATIONLOG": {
+    "attemptedAt": "2026-12-08T20:03:45.680Z",
+    "found": true,
+    "matched": 19
+  },
+  "I_CITITEMCLASSIFICATION_2": {
+    "attemptedAt": "2026-12-08T20:03:46.160Z",
+    "found": true,
+    "matched": 18
+  },
+  "I_CITREPORTINGITEM": {
+    "attemptedAt": "2026-12-08T20:03:46.635Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_CITREPORTINGLINE": {
+    "attemptedAt": "2026-12-08T20:03:47.108Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_CITREPORTINGLINETEXT": {
+    "attemptedAt": "2026-12-08T20:03:47.567Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CITREPORTVERSION": {
+    "attemptedAt": "2026-12-08T20:03:48.147Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CITSETTLEMENTLOG": {
+    "attemptedAt": "2026-12-08T20:03:48.630Z",
+    "found": true,
+    "matched": 12
+  },
+  "I_CITSETTLEMENTTEXT": {
+    "attemptedAt": "2026-12-08T20:03:49.088Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CITSTATISTICALKEYFIGURE": {
+    "attemptedAt": "2026-12-08T20:03:49.554Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_CITSTATISTICALKEYVALUE": {
+    "attemptedAt": "2026-12-08T20:03:50.108Z",
+    "found": true,
+    "matched": 9
+  },
+  "C_CN_PAYREQNWRKFLWAPPRVLTMPL": {
+    "attemptedAt": "2026-12-08T20:03:50.592Z",
+    "found": true,
+    "matched": 23
+  },
+  "C_CN_PAYREQNWRKFLWNOTIFTMPL": {
+    "attemptedAt": "2026-12-08T20:03:51.093Z",
+    "found": true,
+    "matched": 23
+  },
+  "I_CN_BILLOFEXCHANGEBLOCKTEXT": {
+    "attemptedAt": "2026-12-08T20:03:51.567Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CN_BILLOFEXCHANGEBLOCKVH": {
+    "attemptedAt": "2026-12-08T20:03:52.014Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CN_PAYMENTREQUISITIONTYPEVH": {
+    "attemptedAt": "2026-12-08T20:03:52.486Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CN_PAYTREQNSTRATEGYSTATUST": {
+    "attemptedAt": "2026-12-08T20:03:52.967Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CN_PAYTREQNSTRATEGYSTATUSVH": {
+    "attemptedAt": "2026-12-08T20:03:53.568Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CN_PAYTREQUISITIONPRIORITYT": {
+    "attemptedAt": "2026-12-08T20:03:54.036Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CN_PAYTREQUISITIONPRIORITYVH": {
+    "attemptedAt": "2026-12-08T20:03:54.516Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CN_PAYTREQUISITIONSTATUSTEXT": {
+    "attemptedAt": "2026-12-08T20:03:55.093Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CN_PAYTREQUISITIONSTATUSVH": {
+    "attemptedAt": "2026-12-08T20:03:55.618Z",
+    "found": true,
+    "matched": 2
   }
 }
