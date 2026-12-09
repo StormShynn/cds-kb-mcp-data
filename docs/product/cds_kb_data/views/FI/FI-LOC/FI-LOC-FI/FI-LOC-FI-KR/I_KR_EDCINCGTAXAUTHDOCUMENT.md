@@ -41,42 +41,42 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `EDCTaxAuthRecordUUID` | ✓ | |  | `edoc_guid` |  |  |
-| `TaxInvoiceApprovalNmbr` |  | |  | `apprvl_no` |  |  |
-| `Currency` |  | |  | `cast('KRW' as waers)` |  |  |
-| `EDCTaxableAmount` |  | |  | `cast((TATaxItem.tax_base_amt / 100) as hwbas)` |  |  |
-| `EDCTaxAmount` |  | |  | `cast((TATaxItem.tax_amount / 100) as hwbas)` |  |  |
-| `TotalAmountInCoCodeCrcy` |  | |  | `cast(TATaxItem.amount / 100 as hwbas)` |  |  |
-| `KR_EDocTransferDate` |  | |  | `transfer_date` |  |  |
-| `AccountingDocument` |  | |  | `belnr` |  |  |
-| `InvoiceDate` |  | |  | `invoice_date` |  |  |
-| `KR_ElectronicDocumentIssueDate` |  | |  | `issue_date` |  |  |
-| `KR_EDocSuplrRegistrationNumber` |  | |  | `s_supplier_stcd2` |  |  |
-| `KR_EDocSupplierBusinessPlace` |  | |  | `s_business_place` |  |  |
-| `KR_EDocSupplierCompanyName` |  | |  | `s_company_name` |  |  |
-| `KR_EDocSuplrRepresentativeName` |  | |  | `s_repres` |  |  |
-| `KR_EDocSupplierAddress` |  | |  | `s_address` |  |  |
-| `KR_EDocBuyerRegistrationNumber` |  | |  | `b_supplier_stcd2` |  |  |
-| `KR_EDocBuyerBusinessPlace` |  | |  | `b_business_place` |  |  |
-| `KR_EDocBuyerCompanyName` |  | |  | `b_company_name` |  |  |
-| `KR_EDocBuyerRepresentativeName` |  | |  | `b_repres` |  |  |
-| `KR_EDocBuyerAddress` |  | |  | `b_address` |  |  |
-| `KR_EDocTxInvoiceClassification` |  | |  | `invc_clfn` |  |  |
-| `KR_EDocInvoiceType` |  | |  | `invoice_type` |  |  |
-| `KR_EDocIssuanceType` |  | |  | `issuance_type` |  |  |
-| `KR_ElectronicDocumentRemark` |  | |  | `remark` |  |  |
-| `KR_EDocReceiptBilling` |  | |  | `rcpt_billg` |  |  |
-| `KR_EDocBuyrRespPersnEmlAddr1` |  | |  | `buyer_email` |  |  |
-| `KR_EDocBuyrRespPersnEmlAddr2` |  | |  | `buyer_email1` |  |  |
-| `KR_EDocBuyrRespPersnEmlAddr3` |  | |  | `buyer_email2` |  |  |
-| `KR_ElectronicDocumentItemDate` |  | |  | `item_date` |  |  |
-| `KR_ElectronicDocumentItemName` |  | |  | `item_name` |  |  |
-| `KR_ElectronicDocumentItemUnit` |  | |  | `cast(TATaxItem.item_unit as edc_kr_item_unit)` |  |  |
-| `KR_EDocItemQuantity` |  | |  | `cast(TATaxItem.item_quantity as edc_kr_item_quantity)` |  |  |
-| `KR_EDocItmUntPriceInCoCodeCrcy` |  | |  | `cast(TATaxItem.item_unit_price as edoc_kr_item_unit_price)` |  |  |
-| `TaxBaseAmountInCoCodeCrcy` |  | |  | `cast((TATaxItem.item_base_amt / 100) as hwbas)` |  |  |
-| `TaxAmountInCoCodeCrcy` |  | |  | `cast((TATaxItem.item_tax_amount / 100) as hwbas)` |  |  |
-| `KR_EDocItemRemark` |  | |  | `item_remarks` |  |  |
+| `EDCTaxAuthRecordUUID` | ✓ | |  | `edoc_guid` | `CHAR(32)` | eDocument: GUID |
+| `TaxInvoiceApprovalNmbr` |  | |  | `apprvl_no` | `CHAR(27)` | Approval ID for Tax Invoice of South Korea |
+| `Currency` |  | |  | `cast('KRW' as waers)` | `CUKY(5)` | Currency Key |
+| `EDCTaxableAmount` |  | |  | `cast((TATaxItem.tax_base_amt / 100) as hwbas)` | `CURR(23)` | Tax Base Amount in Local Currency |
+| `EDCTaxAmount` |  | |  | `cast((TATaxItem.tax_amount / 100) as hwbas)` | `CURR(23)` | Tax Base Amount in Local Currency |
+| `TotalAmountInCoCodeCrcy` |  | |  | `cast(TATaxItem.amount / 100 as hwbas)` | `CURR(23)` | Tax Base Amount in Local Currency |
+| `KR_EDocTransferDate` |  | |  | `transfer_date` | `DATS(8)` | Transfer Date of Tax Invoice |
+| `AccountingDocument` |  | |  | `belnr` | `CHAR(10)` | Document Number of an Invoice Document |
+| `InvoiceDate` |  | |  | `invoice_date` | `DATS(8)` | Invoice Date in Document |
+| `KR_ElectronicDocumentIssueDate` |  | |  | `issue_date` | `DATS(8)` | Issue Date |
+| `KR_EDocSuplrRegistrationNumber` |  | |  | `s_supplier_stcd2` | `CHAR(11)` | Supplier: Business Registration Number |
+| `KR_EDocSupplierBusinessPlace` |  | |  | `s_business_place` | `CHAR(4)` | Supplier: Business Place |
+| `KR_EDocSupplierCompanyName` |  | |  | `s_company_name` | `CHAR(30)` | Supplier: Company Name |
+| `KR_EDocSuplrRepresentativeName` |  | |  | `s_repres` | `CHAR(100)` | Supplier: Representative Name |
+| `KR_EDocSupplierAddress` |  | |  | `s_address` | `CHAR(100)` | Supplier: Address |
+| `KR_EDocBuyerRegistrationNumber` |  | |  | `b_supplier_stcd2` | `CHAR(11)` | Buyer: Business Registration Number |
+| `KR_EDocBuyerBusinessPlace` |  | |  | `b_business_place` | `CHAR(4)` | Buyer: Business Place |
+| `KR_EDocBuyerCompanyName` |  | |  | `b_company_name` | `CHAR(30)` | Buyer: Company Name |
+| `KR_EDocBuyerRepresentativeName` |  | |  | `b_repres` | `CHAR(100)` | Buyer: Representative Name |
+| `KR_EDocBuyerAddress` |  | |  | `b_address` | `CHAR(100)` | Buyer: Address |
+| `KR_EDocTxInvoiceClassification` |  | |  | `invc_clfn` | `CHAR(20)` | Classification for Electronic Tax Invoice |
+| `KR_EDocInvoiceType` |  | |  | `invoice_type` | `CHAR(20)` | Type of Electronic Tax Invoice |
+| `KR_EDocIssuanceType` |  | |  | `issuance_type` | `CHAR(30)` | Issue Type |
+| `KR_ElectronicDocumentRemark` |  | |  | `remark` | `CHAR(100)` | Remark |
+| `KR_EDocReceiptBilling` |  | |  | `rcpt_billg` | `CHAR(20)` | Billing or Receipt |
+| `KR_EDocBuyrRespPersnEmlAddr1` |  | |  | `buyer_email` | `CHAR(100)` | Supplier: Email Address of Person Responsible |
+| `KR_EDocBuyrRespPersnEmlAddr2` |  | |  | `buyer_email1` | `CHAR(100)` | Buyer: Email Address 1 of Person Responsible |
+| `KR_EDocBuyrRespPersnEmlAddr3` |  | |  | `buyer_email2` | `CHAR(100)` | Buyer: Email Address 2 of Person Responsible |
+| `KR_ElectronicDocumentItemDate` |  | |  | `item_date` | `DATS(8)` | Item Date |
+| `KR_ElectronicDocumentItemName` |  | |  | `item_name` | `CHAR(100)` | Item Name |
+| `KR_ElectronicDocumentItemUnit` |  | |  | `cast(TATaxItem.item_unit as edc_kr_item_unit)` | `UNIT(3)` | Item Unit |
+| `KR_EDocItemQuantity` |  | |  | `cast(TATaxItem.item_quantity as edc_kr_item_quantity)` | `QUAN(13)` | Item Quantity |
+| `KR_EDocItmUntPriceInCoCodeCrcy` |  | |  | `cast(TATaxItem.item_unit_price as edoc_kr_item_unit_price)` | `DEC(18)` | Unit Price of Item |
+| `TaxBaseAmountInCoCodeCrcy` |  | |  | `cast((TATaxItem.item_base_amt / 100) as hwbas)` | `CURR(23)` | Tax Base Amount in Local Currency |
+| `TaxAmountInCoCodeCrcy` |  | |  | `cast((TATaxItem.item_tax_amount / 100) as hwbas)` | `CURR(23)` | Tax Base Amount in Local Currency |
+| `KR_EDocItemRemark` |  | |  | `item_remarks` | `CHAR(100)` | Item Remarks |
 
 ## Source Code
 

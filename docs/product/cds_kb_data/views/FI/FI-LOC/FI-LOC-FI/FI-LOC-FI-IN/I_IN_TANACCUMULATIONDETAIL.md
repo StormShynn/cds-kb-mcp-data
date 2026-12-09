@@ -39,16 +39,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CustomerSupplierAccount` | ✓ | |  | `accno` |  |  |
-| `WithholdingTaxType` | ✓ | |  | `witht` |  |  |
-| `WithholdingTaxCode` | ✓ | |  | `wt_withcd` |  |  |
-| `TaxSection` | ✓ | |  | `secco` |  |  |
-| `ExemptionDateBegin` | ✓ | |  | `wt_date` |  |  |
-| `FinancialAccountType` | ✓ | |  | `koart` |  |  |
-| `BusinessPartnerPanNumber` | ✓ | |  | `pan_no` |  |  |
-| `IN_AccumulationAmount` |  | |  | `acc_amt` |  |  |
-| `CompanyCodeCurrency` |  | |  | `cast (abap.cuky'INR' as fis_hwaer)` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CustomerSupplierAccount` | ✓ | |  | `accno` | `CHAR(10)` | Vendor/Customer Account Number |
+| `WithholdingTaxType` | ✓ | |  | `witht` | `CHAR(2)` | Indicator for Withholding Tax Type |
+| `WithholdingTaxCode` | ✓ | |  | `wt_withcd` | `CHAR(2)` | Withholding Tax Code |
+| `TaxSection` | ✓ | |  | `secco` | `CHAR(4)` | Section Code |
+| `ExemptionDateBegin` | ✓ | |  | `wt_date` | `DATS(8)` | Valid From |
+| `FinancialAccountType` | ✓ | |  | `koart` | `CHAR(1)` | Account Type |
+| `BusinessPartnerPanNumber` | ✓ | |  | `pan_no` | `CHAR(40)` | Permanent Account Number |
+| `IN_AccumulationAmount` |  | |  | `acc_amt` | `CURR(23)` | Withholding Tax Base Amount (Local Currency) |
+| `CompanyCodeCurrency` |  | |  | `cast (abap.cuky'INR' as fis_hwaer)` | `CUKY(5)` | Company Code Currency |
 
 ## Source Code
 

@@ -55,11 +55,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `land1` |  |  |
-| `Region` | ✓ | |  | `regio` |  |  |
-| `GrossIncomeTaxActivityCode` | ✓ | |  | `j_1agicd` |  |  |
-| `AR_ActivityCodeValidityAsText` | ✓ | |  | `cast( ( 99999999 - cast( j_1avaldat as abap.int4) ) as abap.char( 12 ) )` |  |  |
-| `AR_ActivityCodeTaxRate` |  | |  | `j_1agiper` |  |  |
+| `Country` | ✓ | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `Region` | ✓ | |  | `regio` | `CHAR(3)` | Region (State, Province, County) |
+| `GrossIncomeTaxActivityCode` | ✓ | |  | `j_1agicd` | `CHAR(2)` | Activity Code for Gross Income Tax |
+| `AR_ActivityCodeValidityAsText` | ✓ | |  | `cast( ( 99999999 - cast( j_1avaldat as abap.int4) ) as abap.char( 12 ) )` | `CHAR(12)` |  |
+| `AR_ActivityCodeTaxRate` |  | |  | `j_1agiper` | `DEC(4)` | Gross Income Tax Rate |
 
 ## Source Code
 

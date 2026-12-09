@@ -15508,5 +15508,240 @@
     "attemptedAt": "2026-12-08T20:03:55.618Z",
     "found": true,
     "matched": 2
+  },
+  "I_CN_PAYTREQUISITIONTYPETEXT": {
+    "attemptedAt": "2026-12-09T23:07:33.951Z",
+    "found": true,
+    "matched": 4
+  },
+  "C_CN_PAYMENTRELEASELISTEMLTMPL": {
+    "attemptedAt": "2026-12-09T23:07:34.544Z",
+    "found": true,
+    "matched": 14
+  },
+  "I_CN_BANKRECEIPT": {
+    "attemptedAt": "2026-12-09T23:07:35.014Z",
+    "found": true,
+    "matched": 41
+  },
+  "I_CN_BANKRECNCLNMATCHTYPE": {
+    "attemptedAt": "2026-12-09T23:07:35.540Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CN_BANKRECNCLNMATCHTYPETEXT": {
+    "attemptedAt": "2026-12-09T23:07:36.055Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CN_BANKRECONCILIATIONSTS": {
+    "attemptedAt": "2026-12-09T23:07:36.491Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CN_BANKRECONCILIATIONSTSTEXT": {
+    "attemptedAt": "2026-12-09T23:07:36.927Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CN_RECONCILIATIONLEDGER": {
+    "attemptedAt": "2026-12-09T23:07:37.371Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_PAYMENTRELEASELISTITEMBASIC": {
+    "attemptedAt": "2026-12-09T23:07:37.802Z",
+    "found": true,
+    "matched": 131
+  },
+  "I_AR_GROSSINCOMETAXCOEFFICIENT": {
+    "attemptedAt": "2026-12-09T23:07:38.249Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_AR_GROSSINCOMETAXPERCENTAGE": {
+    "attemptedAt": "2026-12-09T23:07:38.697Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CH_PAYTSLIPWTHREFCONTROLDATA": {
+    "attemptedAt": "2026-12-09T23:07:39.135Z",
+    "found": true,
+    "matched": 15
+  },
+  "I_CL_DOCTYPEVCHRTYPEASSGMT": {
+    "attemptedAt": "2026-12-09T23:07:39.639Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CL_GLACCTADDLATTRIBUTES": {
+    "attemptedAt": "2026-12-09T23:07:40.083Z",
+    "found": true,
+    "matched": 5
+  },
+  "C_CO_DIANSTRPEMPLOYEEOPENITEMC": {
+    "attemptedAt": "2026-12-09T23:07:40.673Z",
+    "found": true,
+    "matched": 25
+  },
+  "I_EMLTMPLCUSTOMERDOWNPAYMENT": {
+    "attemptedAt": "2026-12-09T23:07:41.135Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_IN_TANACCUMULATIONDETAIL": {
+    "attemptedAt": "2026-12-09T23:07:41.581Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_IN_TANEXEMPTIONDETAIL": {
+    "attemptedAt": "2026-12-09T23:07:42.046Z",
+    "found": true,
+    "matched": 14
+  },
+  "C_JP_ANNEX204ARBOOKQUERY": {
+    "attemptedAt": "2026-12-09T23:07:42.479Z",
+    "found": true,
+    "matched": 27
+  },
+  "C_JP_ANNEX205APBOOKQUERY": {
+    "attemptedAt": "2026-12-09T23:07:42.952Z",
+    "found": true,
+    "matched": 34
+  },
+  "I_JP_SUPLRINVCSMMRYDOCOUTPUT": {
+    "attemptedAt": "2026-12-09T23:07:43.399Z",
+    "found": true,
+    "matched": 15
+  },
+  "I_JP_ANNEX204ARBOOKCUBE": {
+    "attemptedAt": "2026-12-09T23:07:43.879Z",
+    "found": true,
+    "matched": 28
+  },
+  "I_JP_ANNEX205APBOOKCUBE": {
+    "attemptedAt": "2026-12-09T23:07:44.322Z",
+    "found": true,
+    "matched": 35
+  },
+  "I_JP_INVCSMMRYITEM": {
+    "attemptedAt": "2026-12-09T23:07:44.756Z",
+    "found": true,
+    "matched": 30
+  },
+  "I_JP_INVCSMMRYMONTHLYINVOICE": {
+    "attemptedAt": "2026-12-09T23:07:45.238Z",
+    "found": true,
+    "matched": 24
+  },
+  "I_JP_INVCSMMRYPAYERINVOICE": {
+    "attemptedAt": "2026-12-09T23:07:45.766Z",
+    "found": true,
+    "matched": 26
+  },
+  "I_JP_INVOICESUMMARYDOCUMENT": {
+    "attemptedAt": "2026-12-09T23:07:46.245Z",
+    "found": true,
+    "matched": 26
+  },
+  "I_JP_INVOICESUMMARYHIERARCHY": {
+    "attemptedAt": "2026-12-09T23:07:46.688Z",
+    "found": true,
+    "matched": 18
+  },
+  "I_BUSINESSTYPEVH": {
+    "attemptedAt": "2026-12-09T23:07:47.187Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_INDUSTRYTYPEVH": {
+    "attemptedAt": "2026-12-09T23:07:47.630Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_KR_BUSINESSPLACE": {
+    "attemptedAt": "2026-12-09T23:07:48.325Z",
+    "found": true,
+    "matched": 27
+  },
+  "I_KR_CUSTVAT": {
+    "attemptedAt": "2026-12-09T23:07:48.752Z",
+    "found": true,
+    "matched": 18
+  },
+  "I_KR_EDCINCGTAXAUTHDOCUMENT": {
+    "attemptedAt": "2026-12-09T23:07:49.209Z",
+    "found": true,
+    "matched": 36
+  },
+  "I_KR_EDCOUTGTAXAUTHDOCUMENT": {
+    "attemptedAt": "2026-12-09T23:07:49.636Z",
+    "found": true,
+    "matched": 36
+  },
+  "I_KR_SUPPLIERVATINFORMATION": {
+    "attemptedAt": "2026-12-09T23:07:50.110Z",
+    "found": true,
+    "matched": 12
+  },
+  "I_MX_EXTPAYMENTMETHODMAPPING": {
+    "attemptedAt": "2026-12-09T23:07:50.593Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_MX_SUPPLIERTRANSACTIONTYPE": {
+    "attemptedAt": "2026-12-09T23:07:51.177Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_MX_TRANSACTIONTYPE": {
+    "attemptedAt": "2026-12-09T23:07:51.630Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_MX_TRANSACTIONTYPETEXT": {
+    "attemptedAt": "2026-12-09T23:07:52.087Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_STRPGLACCOUNTLOG": {
+    "attemptedAt": "2026-12-09T23:07:52.527Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_PH_ALPHANUMERICTAXCODE": {
+    "attemptedAt": "2026-12-09T23:07:52.965Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_PH_ALPHANUMERICTAXCODETEXT": {
+    "attemptedAt": "2026-12-09T23:07:53.407Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_PH_TAXBALANCEGROUPBYINDUSTRY": {
+    "attemptedAt": "2026-12-09T23:07:53.876Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_RO_BUSINESSPARTNERTAXTYPE": {
+    "attemptedAt": "2026-12-09T23:07:54.403Z",
+    "found": true,
+    "matched": 7
+  },
+  "C_RU_EXCHDIFF": {
+    "attemptedAt": "2026-12-09T23:07:54.837Z",
+    "found": true,
+    "matched": 32
+  },
+  "I_UA_RECNCLNRPTEMLTEMPLATE": {
+    "attemptedAt": "2026-12-09T23:07:55.281Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_BOPFORM": {
+    "attemptedAt": "2026-12-09T23:07:55.718Z",
+    "found": true,
+    "matched": 2
   }
 }

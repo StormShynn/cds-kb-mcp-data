@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessType` | ✓ | |  | `transaction_type` |  |  |
-| `TaxItemGroupingVersion` | ✓ | |  | `version` |  |  |
-| `OrderType` | ✓ | |  | `ord_type` |  |  |
+| `BusinessType` | ✓ | |  | `transaction_type` | `NUMC(2)` | Transaction Type |
+| `TaxItemGroupingVersion` | ✓ | |  | `version` | `CHAR(4)` | Grouping Version for Advance Return for Tax on Sales/Purch. |
+| `OrderType` | ✓ | |  | `ord_type` | `NUMC(2)` | Order Type |
 | `_TransactionType` | | ✓ | | | | |
 
 ## Associations
