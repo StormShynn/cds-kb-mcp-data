@@ -52,16 +52,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `Branch` | ✓ | |  | `branch` |  |  |
-| `AddressID` |  | |  | `adrnr` |  |  |
-| `BusinessPlaceName` |  | |  | `case when _NFBusinessPlaceText[language = $session.system_language].name is not null then _NFBusinessPlaceText[language = $session.system_language].name else name end` |  |  |
-| `BR_BusinessPlacePartOfCNPJ` |  | |  | `cast(case when NFBusinessPlace.cgc_branch > '9999' then '0000' else NFBusinessPlace.cgc_branch end as logbr_cgcbra_numc )` |  |  |
-| `BR_BusinessPlacePartOfCNPJ_2` |  | |  | `cgc_branch` |  |  |
-| `BusinessPlaceStateTaxNumber` |  | |  | `state_insc` |  |  |
-| `BusPlaceMunicipalTaxNumber` |  | |  | `munic_insc` |  |  |
-| `BR_SUFRAMACode` |  | |  | `suframa` |  |  |
-| `BusinessPlaceActivity` |  | |  | `spedactind` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `Branch` | ✓ | |  | `branch` | `CHAR(4)` | Business Place |
+| `AddressID` |  | |  | `adrnr` | `CHAR(10)` | Address |
+| `BusinessPlaceName` |  | |  | `case when _NFBusinessPlaceText[language = $session.system_language].name is not null then _NFBusinessPlaceText[language = $session.system_language].name else name end` | `CHAR(30)` | Name |
+| `BR_BusinessPlacePartOfCNPJ` |  | |  | `cast(case when NFBusinessPlace.cgc_branch > '9999' then '0000' else NFBusinessPlace.cgc_branch end as logbr_cgcbra_numc )` | `NUMC(4)` | CNPJ Business Place |
+| `BR_BusinessPlacePartOfCNPJ_2` |  | |  | `cgc_branch` | `CHAR(4)` | CNPJ of Business Place |
+| `BusinessPlaceStateTaxNumber` |  | |  | `state_insc` | `CHAR(18)` | State Tax Number |
+| `BusPlaceMunicipalTaxNumber` |  | |  | `munic_insc` | `CHAR(20)` | Municipal Tax Number |
+| `BR_SUFRAMACode` |  | |  | `suframa` | `CHAR(9)` | Suframa Code |
+| `BusinessPlaceActivity` |  | |  | `spedactind` | `CHAR(1)` | SPED Activity Indicator |
 
 ## Associations
 

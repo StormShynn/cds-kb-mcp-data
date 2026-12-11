@@ -53,16 +53,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BOPRptgCntry` | ✓ | |  | `country` |  |  |
-| `BOPForm` | ✓ | |  | `form` |  |  |
-| `BOPFormItem` | ✓ | |  | `item` |  |  |
-| `BOPFormItemRule` | ✓ | |  | `rule_id` |  |  |
-| `BOPChtAccts` |  | |  | `chartofaccounts` |  |  |
-| `BOPLowrBndryGLAcct` |  | |  | `account_from` |  |  |
-| `BOPUprBndryGLAcct` |  | |  | `account_to` |  |  |
-| `BOPTaxCode` |  | |  | `taxcode` |  |  |
-| `BOPAcctgDocType` |  | |  | `doctype` |  |  |
-| `BOPTriangularDealRelevancy` |  | |  | `boptriangulardealrelevancy` |  |  |
+| `BOPRptgCntry` | ✓ | |  | `country` | `CHAR(3)` | Reporting Country/Region |
+| `BOPForm` | ✓ | |  | `form` | `CHAR(6)` | Form |
+| `BOPFormItem` | ✓ | |  | `item` | `CHAR(10)` | Form Item |
+| `BOPFormItemRule` | ✓ | |  | `rule_id` | `NUMC(4)` | Form Item Rule |
+| `BOPChtAccts` |  | |  | `chartofaccounts` | `CHAR(4)` | Chart of Accounts |
+| `BOPLowrBndryGLAcct` |  | |  | `account_from` | `CHAR(10)` | Account Interval Lower Limit |
+| `BOPUprBndryGLAcct` |  | |  | `account_to` | `CHAR(10)` | Account Interval Upper Limit |
+| `BOPTaxCode` |  | |  | `taxcode` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `BOPAcctgDocType` |  | |  | `doctype` | `CHAR(2)` | Journal Entry Type |
+| `BOPTriangularDealRelevancy` |  | |  | `boptriangulardealrelevancy` | `CHAR(1)` | BOP Triangular Deal Relevancy |
 | `_BOPRptgCntry` | | ✓ | | | | |
 | `_BOPForm` | | ✓ | | | | |
 | `_BOPFormItem` | | ✓ | | | | |

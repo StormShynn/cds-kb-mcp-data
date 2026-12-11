@@ -39,14 +39,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` |  |  |
-| `CN_CADEReportType` | ✓ | |  | `cade_report_type` |  |  |
-| `Language` | ✓ | | `_StatutoryReportDesc` | `Language` |  |  |
-| `FinStmntFormStruc` |  | |  | `idcn_fsckey` |  |  |
-| `FinancialStatementVariant` |  | |  | `versn_011` |  |  |
-| `ProductHierarchyName` |  | |  | `fclm_hier_name` |  |  |
-| `ReportingName` |  | | `_StatutoryReportDesc` | `DomainText` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` | `CHAR(10)` | National Standard Release Version for CADE |
+| `CN_CADEReportType` | ✓ | |  | `cade_report_type` | `CHAR(2)` | Report Type for CADE |
+| `Language` | ✓ | | `_StatutoryReportDesc` | `Language` | `LANG(1)` | Language Key |
+| `FinStmntFormStruc` |  | |  | `idcn_fsckey` | `CHAR(4)` | Form Structure Key |
+| `FinancialStatementVariant` |  | |  | `versn_011` | `CHAR(4)` | Financial Statement Version |
+| `ProductHierarchyName` |  | |  | `fclm_hier_name` | `CHAR(30)` | Hierarchy Name |
+| `ReportingName` |  | | `_StatutoryReportDesc` | `DomainText` | `CHAR(60)` | Short Text for Fixed Values |
 
 ## Associations
 

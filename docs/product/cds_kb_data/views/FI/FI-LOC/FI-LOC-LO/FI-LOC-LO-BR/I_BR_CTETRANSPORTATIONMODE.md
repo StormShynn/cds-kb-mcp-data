@@ -54,7 +54,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_CTeTransportationMode` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 1 ) as abap.char( 1 ) ) as logbr_transportation_mode preserving type )` |  |  |
+| `BR_CTeTransportationMode` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 1 ) as abap.char( 1 ) ) as logbr_transportation_mode preserving type )` | `CHAR(1)` | Transportation Mode |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

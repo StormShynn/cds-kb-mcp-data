@@ -51,9 +51,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras )` |  |  |
-| `BOPTriangularDealRelevancy` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as boptriangulardealrelevancy )` |  |  |
-| `BOPTriangularDealRelevancyName` |  | |  | `cast ( ddtext as glo_bop_tri_deal_rel_name )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras )` | `LANG(1)` | Language Key |
+| `BOPTriangularDealRelevancy` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as boptriangulardealrelevancy )` | `CHAR(1)` | BOP Triangular Deal Relevancy |
+| `BOPTriangularDealRelevancyName` |  | |  | `cast ( ddtext as glo_bop_tri_deal_rel_name )` | `CHAR(60)` | Description for BOP Triangular Deal Relevancy Indicator |
 | `_BOPTriangularDealRelevancy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

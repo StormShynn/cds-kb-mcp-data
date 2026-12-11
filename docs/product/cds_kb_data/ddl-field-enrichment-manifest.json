@@ -15743,5 +15743,240 @@
     "attemptedAt": "2026-12-09T23:07:55.718Z",
     "found": true,
     "matched": 2
+  },
+  "I_BOPFORMITEM": {
+    "attemptedAt": "2026-12-11T01:10:02.701Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BOPFORMITEMRULE": {
+    "attemptedAt": "2026-12-11T01:10:03.275Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_BOPFORMITEMTEXT": {
+    "attemptedAt": "2026-12-11T01:10:03.789Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_BOPFORMTOCNTRY": {
+    "attemptedAt": "2026-12-11T01:10:04.281Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BOPTRIANGULARDEALRELEVANCY": {
+    "attemptedAt": "2026-12-11T01:10:04.766Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BOPTRIANGULARDEALRELEVANCYT": {
+    "attemptedAt": "2026-12-11T01:10:05.252Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CN_CADECSTMSUBSIDIARYITEMVAL": {
+    "attemptedAt": "2026-12-11T01:10:05.798Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_CN_CADECUSTOMSUBSIDIARYITEM": {
+    "attemptedAt": "2026-12-11T01:10:06.268Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_CN_CADEDEPRECIATIONKEYINFO": {
+    "attemptedAt": "2026-12-11T01:10:06.783Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CN_CADEEXCHANGERATE": {
+    "attemptedAt": "2026-12-11T01:10:07.364Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CN_CADEFINSTMNTVERSASSGMT": {
+    "attemptedAt": "2026-12-11T01:10:07.838Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CN_CADEJOURNALENTRYDOCTYPE": {
+    "attemptedAt": "2026-12-11T01:10:08.450Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_CN_CADEJOURNALENTRYMAPPING": {
+    "attemptedAt": "2026-12-11T01:10:08.974Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_CN_CADESTATUTORYREPORTTYPE": {
+    "attemptedAt": "2026-12-11T01:10:09.550Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_CN_CADESUBSIDIARYACCTGITEM": {
+    "attemptedAt": "2026-12-11T01:10:10.075Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_ACCOUNTINGDOCUMENTODN": {
+    "attemptedAt": "2026-12-11T01:10:10.577Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_AE_CNSMPNTAXCTRLCODE": {
+    "attemptedAt": "2026-12-11T01:10:11.064Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_AE_CNSMPNTAXCTRLCODETXT": {
+    "attemptedAt": "2026-12-11T01:10:11.633Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_BR_ASSIGNVEHICLETYPETOUSAGE": {
+    "attemptedAt": "2026-12-11T01:10:12.170Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_BR_BILLOFLADINGTYPE": {
+    "attemptedAt": "2026-12-11T01:10:12.664Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_BILLOFLADINGTYPETEXT": {
+    "attemptedAt": "2026-12-11T01:10:13.213Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_BUSINESSPLACE": {
+    "attemptedAt": "2026-12-11T01:10:13.688Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_BR_CNAE": {
+    "attemptedAt": "2026-12-11T01:10:14.203Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_CNAETEXT": {
+    "attemptedAt": "2026-12-11T01:10:14.657Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_CNPJOFSEFAZ": {
+    "attemptedAt": "2026-12-11T01:10:15.133Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_COLLECTIONPAYMENTFORM": {
+    "attemptedAt": "2026-12-11T01:10:15.705Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_COLLECTIONPAYMENTFORMTEXT": {
+    "attemptedAt": "2026-12-11T01:10:16.229Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_CREDITCARDCOMPANY": {
+    "attemptedAt": "2026-12-11T01:10:16.691Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_CREDITCARDCOMPANYTEXT": {
+    "attemptedAt": "2026-12-11T01:10:17.166Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_CTEDOCUMENTTYPE": {
+    "attemptedAt": "2026-12-11T01:10:17.715Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_CTEDOCUMENTTYPETEXT": {
+    "attemptedAt": "2026-12-11T01:10:18.288Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_CTEFISCALDOCPARTNER": {
+    "attemptedAt": "2026-12-11T01:10:18.836Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_CTEFISCALDOCPARTNERTEXT": {
+    "attemptedAt": "2026-12-11T01:10:19.339Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_CTEPARTNERSERVICETAKER": {
+    "attemptedAt": "2026-12-11T01:10:19.820Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_CTEPARTNERSERVICETAKERT": {
+    "attemptedAt": "2026-12-11T01:10:20.346Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_CTESERVICETYPE": {
+    "attemptedAt": "2026-12-11T01:10:20.894Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_CTESERVICETYPETEXT": {
+    "attemptedAt": "2026-12-11T01:10:21.378Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_CTETRANSPORTATIONMODE": {
+    "attemptedAt": "2026-12-11T01:10:21.886Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_CTETRANSPORTATIONMODETEXT": {
+    "attemptedAt": "2026-12-11T01:10:22.378Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_DUETYPE": {
+    "attemptedAt": "2026-12-11T01:10:22.837Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_DUETYPETEXT": {
+    "attemptedAt": "2026-12-11T01:10:23.321Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_FREIGHTPAYER": {
+    "attemptedAt": "2026-12-11T01:10:23.837Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_FREIGHTPAYERTEXT": {
+    "attemptedAt": "2026-12-11T01:10:24.454Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_ICMSBASEDETN": {
+    "attemptedAt": "2026-12-11T01:10:24.958Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_ICMSBASEDETNTEXT": {
+    "attemptedAt": "2026-12-11T01:10:25.411Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_ICMSEXEMPTIONREASON": {
+    "attemptedAt": "2026-12-11T01:10:25.988Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_ICMSEXEMPTIONREASONTEXT": {
+    "attemptedAt": "2026-12-11T01:10:26.486Z",
+    "found": true,
+    "matched": 3
   }
 }
