@@ -38,9 +38,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `EarmarkedFundsDecisionReason` | ✓ | |  | `fmreason` |  |  |
-| `EmrkdFndsDecisionReasonType` |  | |  | `reasontyp` |  |  |
-| `EmrkdFndsDcsnRsnIsFinal` |  | |  | `wftrigger` |  |  |
+| `EarmarkedFundsDecisionReason` | ✓ | |  | `fmreason` | `CHAR(2)` | Reason for Decision for Workflow |
+| `EmrkdFndsDecisionReasonType` |  | |  | `reasontyp` | `CHAR(1)` | Type of Decision for Workflow |
+| `EmrkdFndsDcsnRsnIsFinal` |  | |  | `wftrigger` | `CHAR(1)` | Final Decision Indicator |
 | `_EarmarkedFundsDcsnRsnType` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

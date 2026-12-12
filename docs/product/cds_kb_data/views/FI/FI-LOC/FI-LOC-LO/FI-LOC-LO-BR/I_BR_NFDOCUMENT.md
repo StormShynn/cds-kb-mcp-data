@@ -55,178 +55,178 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `cast(j_1bnfdoc.docnum as logbr_docnum preserving type)` |  |  |
-| `BR_NFPartnerFunction` |  | |  | `parvw` |  |  |
-| `BR_NFPartner` |  | |  | `parid` |  |  |
-| `BR_NFPartnerName1` |  | |  | `name1` |  |  |
-| `BR_NFPartnerName2` |  | |  | `name2` |  |  |
-| `BR_NFPartnerName3` |  | |  | `name3` |  |  |
-| `BR_NFPartnerName4` |  | |  | `name4` |  |  |
-| `PartnerIsOneTimeAccount` |  | |  | `parxcpdk` |  |  |
-| `BR_NFPartnerType` |  | |  | `cast(j_1bnfdoc.partyp as logbr_nfpartnertype preserving type)` |  |  |
-| `BR_NFPartnerStreetName` |  | |  | `stras` |  |  |
-| `BusinessPartnerHouseNumber` |  | |  | `house_num1` |  |  |
-| `BPHsNmbrSuplmntTxt` |  | |  | `house_num2` |  |  |
-| `BR_NFPartnerCityName` |  | |  | `ort01` |  |  |
-| `BR_NFPartnerRegionCode` |  | |  | `regio` |  |  |
-| `BR_NFPartnerDistrictName` |  | |  | `ort02` |  |  |
-| `BR_NFPartnerCountryCode` |  | |  | `land1` |  |  |
-| `BR_NFPartnerPostalCode` |  | |  | `pstlz` |  |  |
-| `BR_NFPartnerIsNaturalPerson` |  | |  | `cast(j_1bnfdoc.stkzn as logbr_nfnaturalperson preserving type)` |  |  |
-| `BR_NFPartnerCNPJ` |  | |  | `cast(case when j_1bnfdoc.cgc > '99999999999999' then '00000000000000' else j_1bnfdoc.cgc end as logbr_cnpj_numc )` |  |  |
-| `BR_NFPartnerCNPJ_2` |  | |  | `cast(j_1bnfdoc.cgc as logbr_nfpartnercnpj preserving type)` |  |  |
-| `BR_NFPartnerCPF` |  | |  | `cast(j_1bnfdoc.cpf as logbr_nfpartnercpf preserving type)` |  |  |
-| `PhoneNumber` |  | |  | `telf1` |  |  |
-| `BR_NFPartnerStateTaxNumber` |  | |  | `stains` |  |  |
-| `BR_NFPartnerMunicipalTaxNumber` |  | |  | `munins` |  |  |
-| `BR_NFPartnerStateTaxNumberST` |  | |  | `iest_partner` |  |  |
-| `BR_NFPartnerCNAE` |  | |  | `cnae_partner` |  |  |
-| `BR_NFPartnerTaxRegimenCode` |  | |  | `crt_partner` |  |  |
-| `BR_PartnerCFOPCategory` |  | |  | `indust` |  |  |
-| `BR_SUFRAMACode` |  | |  | `isuf` |  |  |
-| `BR_SPEDTaxCategory` |  | |  | `itmf_pco_category` |  |  |
-| `ReportingIncgOrOutgDate` |  | |  | `itmf_repdat` |  |  |
-| `BR_NFPartnerTaxJurisdiction` |  | |  | `txjcd` |  |  |
-| `BR_NFObservationText` |  | |  | `observat` |  |  |
-| `MeansOfTransportType` |  | |  | `cast(j_1bnfdoc.traty as logbr_traty preserving type)` |  |  |
-| `MeansOfTransport` |  | |  | `cast(j_1bnfdoc.traid as logbr_traid preserving type)` |  |  |
-| `IncotermsClassification` |  | |  | `inco1` |  |  |
-| `IncotermsTransferLocation` |  | |  | `inco2` |  |  |
-| `ShippingPoint` |  | |  | `vstel` |  |  |
-| `BR_NFShippingUnitBrand` |  | |  | `cast(j_1bnfdoc.shpmrk as logbr_shpmrk preserving type)` |  |  |
-| `BR_NFShippingUnitNumber` |  | |  | `cast(j_1bnfdoc.shpnum as logbr_shpnum preserving type)` |  |  |
-| `BR_NFNumberOfPackages` |  | |  | `cast(j_1bnfdoc.anzpk as logbr_anzpk preserving type)` |  |  |
-| `BR_NFShippingUnit` |  | |  | `cast(j_1bnfdoc.shpunt as logbr_shpunt preserving type)` |  |  |
-| `BR_NFArrivalOrDepartureDate` |  | |  | `dsaient` |  |  |
-| `HeaderWeightUnit` |  | |  | `gewei` |  |  |
-| `HeaderNetWeight` |  | |  | `cast(j_1bnfdoc.ntgew as logbr_ntgew_15 preserving type)` |  |  |
-| `HeaderGrossWeight` |  | |  | `cast(j_1bnfdoc.brgew as logbr_brgew_15 preserving type)` |  |  |
-| `BR_NFArrivalOrDepartureTime` |  | |  | `cast(j_1bnfdoc.hsaient as logbr_dep_arr_time preserving type)` |  |  |
-| `BR_WhldgICMSForTranspCFOP` |  | |  | `cast(j_1bnfdoc.rettransp_cfop as logbr_transport_whldg_cfop preserving type)` |  |  |
-| `BR_WhldgICMSForTranspCity` |  | |  | `rettransp_cmunfg` |  |  |
-| `CreatedByUser` |  | |  | `cast(j_1bnfdoc.crenam as logbr_crenam preserving type)` |  |  |
-| `CreationDate` |  | |  | `cast(j_1bnfdoc.credat as logbr_credat preserving type)` |  |  |
-| `CreationTime` |  | |  | `cast(j_1bnfdoc.cretim as logbr_cretim preserving type)` |  |  |
-| `LogicalSystem` |  | |  | `cast(j_1bnfdoc.awsys as logbr_logsystem preserving type)` |  |  |
-| `LastChangedByUser` |  | |  | `cast(j_1bnfdoc.chanam as logbr_chanam preserving type)` |  |  |
-| `LastChangeDate` |  | |  | `cast(j_1bnfdoc.chadat as logbr_chadat preserving type)` |  |  |
-| `LastChangeTime` |  | |  | `cast(j_1bnfdoc.chatim as logbr_chatim preserving type)` |  |  |
-| `PaymentTerms` |  | |  | `cast(j_1bnfdoc.zterm as logbr_dzterm preserving type)` |  |  |
-| `BR_NFIsPrinted` |  | |  | `cast(j_1bnfdoc.printd as logbr_nfprinted preserving type)` |  |  |
-| `BR_NFIsCreatedManually` |  | |  | `cast(j_1bnfdoc.manual as logbr_manual preserving type)` |  |  |
-| `BR_NFIsIncomingIssdByCust` |  | |  | `entrad` |  |  |
-| `BR_NFIsCanceled` |  | |  | `cast(j_1bnfdoc.cancel as logbr_nfcancelled preserving type)` |  |  |
-| `BR_NFIsChargingInvoice` |  | |  | `cast(j_1bnfdoc.fatura as logbr_nffatura preserving type)` |  |  |
-| `BR_NFDirection` |  | |  | `cast(j_1bnfdoc.direct as logbr_nfdirection preserving type)` |  |  |
-| `BR_NFType` |  | |  | `cast(j_1bnfdoc.nftype as logbr_nftype preserving type)` |  |  |
-| `BR_NFDocumentType` |  | |  | `cast(j_1bnfdoc.doctyp as logbr_nfdocumenttype preserving type)` |  |  |
-| `BR_NFModel` |  | |  | `cast(j_1bnfdoc.model as logbr_model preserving type)` |  |  |
-| `BR_NFNumber` |  | |  | `cast(ltrim(j_1bnfdoc.nfnum, '0') as logbr_nfnumb)` |  |  |
-| `BR_NFSeries` |  | |  | `cast(j_1bnfdoc.series as logbr_nf_series preserving type)` |  |  |
-| `BR_NFSubSeries` |  | |  | `subser` |  |  |
-| `BR_NFSituationCode` |  | |  | `cod_sit` |  |  |
-| `BR_NFIssuedBy` |  | |  | `cast(j_1bnfdoc.ind_emit as logbr_nfissuer preserving type)` |  |  |
-| `BR_NFIsContingency` |  | |  | `cast(j_1bnfdoc.conting as logbr_nfcontingency preserving type)` |  |  |
-| `BR_NFAuthznProtocolNumber` |  | |  | `authcod` |  |  |
-| `BR_NFAuthznProtocolNumber16` |  | |  | `authcod16` |  |  |
-| `BR_NFAuthenticationDate` |  | |  | `cast(j_1bnfdoc.authdate as logbr_authdate preserving type)` |  |  |
-| `BR_NFAuthenticationTime` |  | |  | `cast(j_1bnfdoc.authtime as logbr_authtime preserving type)` |  |  |
-| `BR_NFeXMLVersion` |  | |  | `xmlvers` |  |  |
-| `SupplierInvoice` |  | |  | `nfat` |  |  |
-| `BR_NFOriginalAmount` |  | |  | `cast(j_1bnfdoc.vorig as logbr_invoiceoriginalamount)` |  |  |
-| `BR_NFDiscountAmount` |  | |  | `cast(j_1bnfdoc.vdesc as logbr_invoicediscountamount)` |  |  |
-| `BR_NFNetAmount` |  | |  | `cast(j_1bnfdoc.vliq as logbr_invoicenetamount)` |  |  |
-| `BR_NFCommitmentNote` |  | |  | `xnemp` |  |  |
-| `SugarcaneHarvest` |  | |  | `cast(j_1bnfdoc.safra as logbr_harvest_id preserving type)` |  |  |
-| `SugarcaneRefMonthYear` |  | |  | `cast(j_1bnfdoc.ref_month_year as logbr_ref_month_year preserving type)` |  |  |
-| `SugarcaneCurMnthQtyUnit` |  | |  | `cast('kg' as msehi)` |  |  |
-| `SugarcaneCurrentMonthQty` |  | |  | `cast(j_1bnfdoc.qtotmes as logbr_currentmonthamount)` |  |  |
-| `SugarcaneLastMnthQtyUnit` |  | |  | `cast('kg' as msehi)` |  |  |
-| `SugarcaneLastMnthQuantity` |  | |  | `cast(j_1bnfdoc.qtotant as logbr_lastmonthamount)` |  |  |
-| `SugarcaneSumBothMnthsQtyUnit` |  | |  | `cast('kg' as msehi)` |  |  |
-| `SugarcaneSumBothMonthsQty` |  | |  | `cast(j_1bnfdoc.qtotger as logbr_sumofbothmonths)` |  |  |
-| `SugarcaneSuppliesAmount` |  | |  | `cast(j_1bnfdoc.vfor as logbr_suppliesamount)` |  |  |
-| `SugarcaneTotalDeductionAmount` |  | |  | `cast(j_1bnfdoc.vtotded as logbr_totaldeduction)` |  |  |
-| `SugarcaneSuppliesNetAmt` |  | |  | `cast(j_1bnfdoc.vliqfor as logbr_suppliesnetamount)` |  |  |
-| `BR_NFeDocumentStatus` |  | |  | `cast(j_1bnfdoc.docstat as logbr_nfedocstatus preserving type)` |  |  |
-| `BR_NFIsFinalConsumer` |  | |  | `ind_final` |  |  |
-| `BR_NFeCustomerPresence` |  | |  | `cast(j_1bnfdoc.ind_pres as logbr_nfe_indpres preserving type)` |  |  |
-| `BR_NFeDestination` |  | |  | `cast(j_1bnfdoc.id_dest as logbr_nfe_iddest preserving type)` |  |  |
-| `CompanyCode` |  | |  | `bukrs` |  |  |
-| `BR_NFPostingDate` |  | |  | `cast(j_1bnfdoc.pstdat as logbr_pstdat preserving type)` |  |  |
-| `BusinessPlace` |  | |  | `cast(j_1bnfdoc.branch as logbr_branc_ preserving type)` |  |  |
-| `BR_BusinessPlaceCNPJ` |  | |  | `cast(case when j_1bnfdoc.cnpj_bupla > '99999999999999' then '00000000000000' else j_1bnfdoc.cnpj_bupla end as logbr_cnpj_numc )` |  |  |
-| `BR_BusinessPlaceCNPJ_2` |  | |  | `cast(j_1bnfdoc.cnpj_bupla as logbr_cnpj_bupla preserving type)` |  |  |
-| `BusinessPlaceStateTaxNumber` |  | |  | `cast(j_1bnfdoc.ie_bupla as logbr_stains_bupla preserving type)` |  |  |
-| `BR_BusPlaceStateTaxNumberST` |  | |  | `cast(j_1bnfdoc.iest_bupla as logbr_staist_bupla preserving type)` |  |  |
-| `BusPlaceMunicipalTaxNumber` |  | |  | `cast(j_1bnfdoc.im_bupla as logbr_munins_bupla preserving type)` |  |  |
-| `BR_BusinessPlaceCNAE` |  | |  | `cast(j_1bnfdoc.cnae_bupla as logbr_cnae_bupla preserving type)` |  |  |
-| `BusinessPlaceTaxRegimenCode` |  | |  | `cast(j_1bnfdoc.crt_bupla as logbr_crt_bupla preserving type)` |  |  |
-| `BR_NFTotalAmount` |  | |  | `nftot` |  |  |
-| `SalesDocumentCurrency` |  | |  | `waerk` |  |  |
-| `AccountingDocument` |  | |  | `cast(j_1bnfdoc.belnr as logbr_belnr_d preserving type)` |  |  |
-| `BR_NFFiscalYear` |  | |  | `gjahr` |  |  |
-| `BR_NFWithholdingAmount` |  | |  | `cast(j_1bnfdoc.witha as logbr_withholding_amount preserving type)` |  |  |
-| `BR_PaymentForm` |  | |  | `cast(j_1bnfdoc.indpag as j_1bnfe_indpag preserving type)` |  |  |
-| `FreightPayer` |  | |  | `cast(j_1bnfdoc.modfrete as logbr_freight_mode preserving type)` |  |  |
-| `BR_ANTTCarrierRegistration` |  | |  | `cast(j_1bnfdoc.rntc as logbr_nat_cargo_carrier preserving type)` |  |  |
-| `BR_NFeNumber` |  | |  | `cast(ltrim(j_1bnfdoc.nfenum, '0') as logbr_nfnum9 preserving type)` |  |  |
-| `WagonID` |  | |  | `cast(j_1bnfdoc.vagao as logbr_wagon_id preserving type)` |  |  |
-| `FerryBoatID` |  | |  | `cast(j_1bnfdoc.balsa as logbr_ferryboad_id preserving type)` |  |  |
-| `BR_NFExportShipmentPlace` |  | |  | `xlocembarq` |  |  |
-| `BR_NFExportShipmentRegion` |  | |  | `cast(j_1bnfdoc.ufembarq as logbr_shipment_place_uf preserving type)` |  |  |
-| `BR_NFExportDispatchLocation` |  | |  | `cast(j_1bnfdoc.xlocdespacho as logbr_nfe_dispatch preserving type)` |  |  |
-| `BR_NFIssueDate` |  | |  | `cast(j_1bnfdoc.docdat as logbr_docdat preserving type)` |  |  |
-| `BR_NFIsMunicipal` |  | |  | `cast(municipal as logbr_municipal preserving type)` |  |  |
-| `BR_NFOperationTypeDesc` |  | |  | `cast(j_1bnfdoc.natop as logbr_op_nature_desc preserving type)` |  |  |
-| `BR_IsNFe` |  | |  | `cast(j_1bnfdoc.nfe as logbr_nfe preserving type)` |  |  |
-| `BR_NFCancellationDate` |  | |  | `cast(j_1bnfdoc.candat as logbr_candat preserving type)` |  |  |
-| `BR_NFHasFollowOnDocument` |  | |  | `cast(j_1bnfdoc.subseq as logbr_subseq preserving type)` |  |  |
-| `BR_NFReferenceDocument` |  | |  | `ltrim(j_1bnfdoc.docref, '0')` |  |  |
-| `LicensePlate` |  | |  | `placa` |  |  |
-| `VehicleRegion` |  | |  | `uf1` |  |  |
-| `BR_UtilsNFNumber` |  | |  | `cast(ltrim(j_1bnfdoc.nfnum_utilities, '0') as logbr_nfnum)` |  |  |
-| `BR_NFPartnerPlaceType` |  | |  | `cast(j_1bnfdoc.partner_role as logbr_part_role preserving type)` |  |  |
-| `ChangeAmount` |  | |  | `cast(j_1bnfdoc.v_troco as logbr_vtroco)` |  |  |
-| `BR_NFFiscalCouponDocModel` |  | |  | `mod` |  |  |
-| `BR_NFOperationOrderNumber` |  | |  | `ncoo` |  |  |
-| `BR_NFPartnerForeignIdn` |  | |  | `cast(j_1bnfdoc.foreignid as logbr_foreignid preserving type)` |  |  |
-| `BR_NFIsCalculatedByTaxService` |  | |  | `cast(j_1bnfdoc.tax_services_calc as logbr_tax_service_calculated preserving type )` |  |  |
-| `BR_NFeIntermediatorTransaction` |  | |  | `cast(j_1bnfdoc.indintermed as logbr_nfe_indintermed preserving type )` |  |  |
-| `BR_NFeIntermediatorRegistry` |  | |  | `cast(j_1bnfdoc.idcadinttran as logbr_nfe_idcadinttran preserving type )` |  |  |
-| `BR_NFeIntermediatorCNPJ` |  | |  | `cast(case when j_1bnfdoc.cnpjintermed > '99999999999999' then '00000000000000' else j_1bnfdoc.cnpjintermed end as logbr_cnpj_numc )` |  |  |
-| `BR_NFeIntermediatorCNPJ_2` |  | |  | `cast(j_1bnfdoc.cnpjintermed as logbr_nfe_cnpjintermed preserving type )` |  |  |
-| `BR_CTeDocumentType` |  | |  | `cast(j_1bnfdoc.cte_type as logbr_type_cte preserving type)` |  |  |
-| `BR_CTeMainProductTransported` |  | |  | `cast(j_1bnfdoc.main_product as logbr_main_prod_cte preserving type)` |  |  |
-| `BR_CTeTotalGoodsAmount` |  | |  | `cast(j_1bnfdoc.total_ref_amt as logbr_goods_total_amnt_cte preserving type)` |  |  |
-| `BR_CTePartnerServiceTaker` |  | |  | `cte_serv_taker` |  |  |
-| `BR_CTeFiscalDocumentPartner` |  | |  | `cte_partner` |  |  |
-| `BR_CTeServiceType` |  | |  | `serv_tp` |  |  |
-| `BR_CTeTransportationMode` |  | |  | `cast(j_1bnfdoc.transp_mode as logbr_transportation_mode preserving type)` |  |  |
-| `BR_CTeEstimatedDeliveryDate` |  | |  | `pln_dt_dlv` |  |  |
-| `BR_CTeIsTruckFullyLoaded` |  | |  | `ftl_ind` |  |  |
-| `BR_CTeJurisdictionCodeOrigin` |  | |  | `cte_strt_lct` |  |  |
-| `BR_CTeJurisdictionCodeDest` |  | |  | `cte_end_lct` |  |  |
-| `BR_NFSVerificationCode` |  | |  | `cast(j_1bnfdoc.checod as logbr_nfs_verification_code preserving type)` |  |  |
-| `BR_NFSNumber` |  | |  | `prefno` |  |  |
-| `BR_NFHasServiceItem` |  | |  | `nfesrv` |  |  |
-| `BR_TransportPermitGuideType` |  | |  | `cast(j_1bnfdoc.tpguia as logbr_tpguia preserving type)` |  |  |
-| `BR_TransportPermitIssuingState` |  | |  | `cast(j_1bnfdoc.ufguia as logbr_ufguia preserving type)` |  |  |
-| `BR_TransportPermitGuideSeries` |  | |  | `cast(j_1bnfdoc.serieguia as logbr_serieguia preserving type)` |  |  |
-| `BR_TransportPermitGuideNumber` |  | |  | `cast(j_1bnfdoc.nguia as logbr_nguia preserving type)` |  |  |
-| `BR_DebitNFType` |  | |  | `cast(j_1bnfdoc.tpnfdebito as logbr_tpnfdebito preserving type)` |  |  |
-| `BR_CreditNFType` |  | |  | `cast(j_1bnfdoc.tpnfcredito as logbr_tpnfcredito preserving type)` |  |  |
-| `BR_GovernmentEntityType` |  | |  | `tpentegov` |  |  |
-| `BR_GovPurRateReducnPercent` |  | |  | `predutor` |  |  |
-| `BR_GvmntEntityOperationType` |  | |  | `tpopergov` |  |  |
-| `IsBusinessPurposeCompleted` |  | |  | `case when _Vendor.IsBusinessPurposeCompleted = 'X' or _Customer.IsBusinessPurposeCompleted = 'X' or _BR_NFPartnerBusProposeCpl.IsBusinessPurposeCompleted = 'X' then 'X' else '' end` |  |  |
-| `BR_NFPartnerAuthorizationGroup` |  | |  | `case when j_1bnfdoc.partyp = 'V' then _Vendor.AuthorizationGroup else _Customer.AuthorizationGroup end` |  |  |
-| `BR_GoodsDeliveryEstimatedDate` |  | |  | `cast(j_1bnfdoc.dpreventrega as j_1b_dpreventregadisp preserving type)` |  |  |
-| `CompanyCodeName` |  | | `_CompanyCode` | `CompanyCodeName` |  |  |
-| `CountryShortName` |  | | `_CountryText` | `CountryShortName` |  |  |
-| `IncotermsClassificationName` |  | | `_IncotermsClassificationText` | `IncotermsClassificationName` |  |  |
-| `CurrencyName` |  | | `_CurrencyText` | `CurrencyName` |  |  |
-| `BR_CFOPDesc` |  | | `_CFOPText` | `BR_CFOPDesc` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `cast(j_1bnfdoc.docnum as logbr_docnum preserving type)` | `NUMC(10)` | Document Number |
+| `BR_NFPartnerFunction` |  | |  | `parvw` | `CHAR(2)` | Nota Fiscal Partner Function |
+| `BR_NFPartner` |  | |  | `parid` | `CHAR(10)` | Partner ID (Customer, Vendor, Business Place) |
+| `BR_NFPartnerName1` |  | |  | `name1` | `CHAR(35)` | Name |
+| `BR_NFPartnerName2` |  | |  | `name2` | `CHAR(35)` | Name 2 |
+| `BR_NFPartnerName3` |  | |  | `name3` | `CHAR(35)` | Name 3 |
+| `BR_NFPartnerName4` |  | |  | `name4` | `CHAR(35)` | Name 4 |
+| `PartnerIsOneTimeAccount` |  | |  | `parxcpdk` | `CHAR(1)` | Indicator: Is the Account a One-Time Account? |
+| `BR_NFPartnerType` |  | |  | `cast(j_1bnfdoc.partyp as logbr_nfpartnertype preserving type)` | `CHAR(1)` | Type |
+| `BR_NFPartnerStreetName` |  | |  | `stras` | `CHAR(35)` | Street and House Number |
+| `BusinessPartnerHouseNumber` |  | |  | `house_num1` | `CHAR(10)` | House Number |
+| `BPHsNmbrSuplmntTxt` |  | |  | `house_num2` | `CHAR(10)` | House number supplement |
+| `BR_NFPartnerCityName` |  | |  | `ort01` | `CHAR(35)` | City |
+| `BR_NFPartnerRegionCode` |  | |  | `regio` | `CHAR(3)` | Region (State, Province, County) |
+| `BR_NFPartnerDistrictName` |  | |  | `ort02` | `CHAR(35)` | District |
+| `BR_NFPartnerCountryCode` |  | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `BR_NFPartnerPostalCode` |  | |  | `pstlz` | `CHAR(10)` | Postal Code |
+| `BR_NFPartnerIsNaturalPerson` |  | |  | `cast(j_1bnfdoc.stkzn as logbr_nfnaturalperson preserving type)` | `CHAR(1)` | Natural Person |
+| `BR_NFPartnerCNPJ` |  | |  | `cast(case when j_1bnfdoc.cgc > '99999999999999' then '00000000000000' else j_1bnfdoc.cgc end as logbr_cnpj_numc )` | `NUMC(14)` | [DEPRECATED] CNPJ Numeric |
+| `BR_NFPartnerCNPJ_2` |  | |  | `cast(j_1bnfdoc.cgc as logbr_nfpartnercnpj preserving type)` | `CHAR(14)` | National Registry of Legal Entities (CNPJ) |
+| `BR_NFPartnerCPF` |  | |  | `cast(j_1bnfdoc.cpf as logbr_nfpartnercpf preserving type)` | `NUMC(11)` | CPF number |
+| `PhoneNumber` |  | |  | `telf1` | `CHAR(30)` | Addresses: telephone no. |
+| `BR_NFPartnerStateTaxNumber` |  | |  | `stains` | `CHAR(18)` | State Tax Number |
+| `BR_NFPartnerMunicipalTaxNumber` |  | |  | `munins` | `CHAR(20)` | Municipal Tax Number |
+| `BR_NFPartnerStateTaxNumberST` |  | |  | `iest_partner` | `CHAR(18)` | State Tax Number of Partner (SubTrib) |
+| `BR_NFPartnerCNAE` |  | |  | `cnae_partner` | `CHAR(7)` | CNAE Code of Partner |
+| `BR_NFPartnerTaxRegimenCode` |  | |  | `crt_partner` | `CHAR(1)` | Tax Regimen Code (CRT) of Partner |
+| `BR_PartnerCFOPCategory` |  | |  | `indust` | `CHAR(2)` | Customer's CFOP category |
+| `BR_SUFRAMACode` |  | |  | `isuf` | `CHAR(9)` | SUFRAMA Subscription of Partner |
+| `BR_SPEDTaxCategory` |  | |  | `itmf_pco_category` | `CHAR(1)` | Tax Category |
+| `ReportingIncgOrOutgDate` |  | |  | `itmf_repdat` | `DATS(8)` | TMF Reporting Date |
+| `BR_NFPartnerTaxJurisdiction` |  | |  | `txjcd` | `CHAR(15)` | Tax Jurisdiction |
+| `BR_NFObservationText` |  | |  | `observat` | `CHAR(50)` | Legal Books Mod. 1 + 2: Header text for observations column |
+| `MeansOfTransportType` |  | |  | `cast(j_1bnfdoc.traty as logbr_traty preserving type)` | `CHAR(4)` | Means of Transport |
+| `MeansOfTransport` |  | |  | `cast(j_1bnfdoc.traid as logbr_traid preserving type)` | `CHAR(20)` | Transport ID |
+| `IncotermsClassification` |  | |  | `inco1` | `CHAR(3)` | Incoterms (Part 1) |
+| `IncotermsTransferLocation` |  | |  | `inco2` | `CHAR(28)` | Incoterms (Part 2) |
+| `ShippingPoint` |  | |  | `vstel` | `CHAR(4)` | Shipping Point / Receiving Point |
+| `BR_NFShippingUnitBrand` |  | |  | `cast(j_1bnfdoc.shpmrk as logbr_shpmrk preserving type)` | `CHAR(20)` | Shipping Unit Mark |
+| `BR_NFShippingUnitNumber` |  | |  | `cast(j_1bnfdoc.shpnum as logbr_shpnum preserving type)` | `CHAR(20)` | Shipping Unit Number |
+| `BR_NFNumberOfPackages` |  | |  | `cast(j_1bnfdoc.anzpk as logbr_anzpk preserving type)` | `NUMC(5)` | Number of Packages |
+| `BR_NFShippingUnit` |  | |  | `cast(j_1bnfdoc.shpunt as logbr_shpunt preserving type)` | `UNIT(3)` | Shipping Unit |
+| `BR_NFArrivalOrDepartureDate` |  | |  | `dsaient` | `DATS(8)` | Goods Departure or Arrival Date |
+| `HeaderWeightUnit` |  | |  | `gewei` | `UNIT(3)` | Unit of Weight |
+| `HeaderNetWeight` |  | |  | `cast(j_1bnfdoc.ntgew as logbr_ntgew_15 preserving type)` | `QUAN(15)` | Net Weight |
+| `HeaderGrossWeight` |  | |  | `cast(j_1bnfdoc.brgew as logbr_brgew_15 preserving type)` | `QUAN(15)` | Gross Weight |
+| `BR_NFArrivalOrDepartureTime` |  | |  | `cast(j_1bnfdoc.hsaient as logbr_dep_arr_time preserving type)` | `TIMS(6)` | Departure/Arrival Time |
+| `BR_WhldgICMSForTranspCFOP` |  | |  | `cast(j_1bnfdoc.rettransp_cfop as logbr_transport_whldg_cfop preserving type)` | `CHAR(10)` | CFOP of ICMS Withholding for Transportation |
+| `BR_WhldgICMSForTranspCity` |  | |  | `rettransp_cmunfg` | `NUMC(7)` | City Code |
+| `CreatedByUser` |  | |  | `cast(j_1bnfdoc.crenam as logbr_crenam preserving type)` | `CHAR(12)` | User who created the document |
+| `CreationDate` |  | |  | `cast(j_1bnfdoc.credat as logbr_credat preserving type)` | `DATS(8)` | Document Creation Date |
+| `CreationTime` |  | |  | `cast(j_1bnfdoc.cretim as logbr_cretim preserving type)` | `TIMS(6)` | Document Creation Time |
+| `LogicalSystem` |  | |  | `cast(j_1bnfdoc.awsys as logbr_logsystem preserving type)` | `CHAR(10)` | Logical System |
+| `LastChangedByUser` |  | |  | `cast(j_1bnfdoc.chanam as logbr_chanam preserving type)` | `CHAR(12)` | User who last changed the document |
+| `LastChangeDate` |  | |  | `cast(j_1bnfdoc.chadat as logbr_chadat preserving type)` | `DATS(8)` | Date when document was changed |
+| `LastChangeTime` |  | |  | `cast(j_1bnfdoc.chatim as logbr_chatim preserving type)` | `TIMS(6)` | Time when the document was last changed |
+| `PaymentTerms` |  | |  | `cast(j_1bnfdoc.zterm as logbr_dzterm preserving type)` | `CHAR(4)` | Terms of Payment Key |
+| `BR_NFIsPrinted` |  | |  | `cast(j_1bnfdoc.printd as logbr_nfprinted preserving type)` | `CHAR(1)` | Nota Fiscal Was Printed |
+| `BR_NFIsCreatedManually` |  | |  | `cast(j_1bnfdoc.manual as logbr_manual preserving type)` | `CHAR(1)` | Manually Created |
+| `BR_NFIsIncomingIssdByCust` |  | |  | `entrad` | `CHAR(1)` | Nota Fiscal Entrada |
+| `BR_NFIsCanceled` |  | |  | `cast(j_1bnfdoc.cancel as logbr_nfcancelled preserving type)` | `CHAR(1)` | Nota Fiscal Cancelled |
+| `BR_NFIsChargingInvoice` |  | |  | `cast(j_1bnfdoc.fatura as logbr_nffatura preserving type)` | `CHAR(1)` | NF is a fatura |
+| `BR_NFDirection` |  | |  | `cast(j_1bnfdoc.direct as logbr_nfdirection preserving type)` | `CHAR(1)` | Movement Direction |
+| `BR_NFType` |  | |  | `cast(j_1bnfdoc.nftype as logbr_nftype preserving type)` | `CHAR(2)` | Nota Fiscal Type |
+| `BR_NFDocumentType` |  | |  | `cast(j_1bnfdoc.doctyp as logbr_nfdocumenttype preserving type)` | `CHAR(1)` | Document Type |
+| `BR_NFModel` |  | |  | `cast(j_1bnfdoc.model as logbr_model preserving type)` | `NUMC(2)` | Nota Fiscal Model |
+| `BR_NFNumber` |  | |  | `cast(ltrim(j_1bnfdoc.nfnum, '0') as logbr_nfnumb)` | `NUMC(6)` | Nota Fiscal Number |
+| `BR_NFSeries` |  | |  | `cast(j_1bnfdoc.series as logbr_nf_series preserving type)` | `CHAR(3)` | Nota Fiscal Series |
+| `BR_NFSubSeries` |  | |  | `subser` | `CHAR(2)` | Sub series |
+| `BR_NFSituationCode` |  | |  | `cod_sit` | `CHAR(2)` | Status Code of Fiscal Document |
+| `BR_NFIssuedBy` |  | |  | `cast(j_1bnfdoc.ind_emit as logbr_nfissuer preserving type)` | `CHAR(1)` | Nota Fiscal Issued By |
+| `BR_NFIsContingency` |  | |  | `cast(j_1bnfdoc.conting as logbr_nfcontingency preserving type)` | `CHAR(1)` | Contingency Indicator for Nota Fiscal |
+| `BR_NFAuthznProtocolNumber` |  | |  | `authcod` | `CHAR(15)` | Protocol Number |
+| `BR_NFAuthznProtocolNumber16` |  | |  | `authcod16` | `CHAR(16)` | Protocol Number |
+| `BR_NFAuthenticationDate` |  | |  | `cast(j_1bnfdoc.authdate as logbr_authdate preserving type)` | `DATS(8)` | Processing Date |
+| `BR_NFAuthenticationTime` |  | |  | `cast(j_1bnfdoc.authtime as logbr_authtime preserving type)` | `TIMS(6)` | Processing Time |
+| `BR_NFeXMLVersion` |  | |  | `xmlvers` | `DEC(4)` | XML Version |
+| `SupplierInvoice` |  | |  | `nfat` | `CHAR(20)` | Invoice Number |
+| `BR_NFOriginalAmount` |  | |  | `cast(j_1bnfdoc.vorig as logbr_invoiceoriginalamount)` | `DEC(15)` | Invoice Original Amount |
+| `BR_NFDiscountAmount` |  | |  | `cast(j_1bnfdoc.vdesc as logbr_invoicediscountamount)` | `DEC(15)` | Invoice Discount Amount |
+| `BR_NFNetAmount` |  | |  | `cast(j_1bnfdoc.vliq as logbr_invoicenetamount)` | `DEC(15)` | Invoice Net Amount |
+| `BR_NFCommitmentNote` |  | |  | `xnemp` | `CHAR(22)` | Commitment Note |
+| `SugarcaneHarvest` |  | |  | `cast(j_1bnfdoc.safra as logbr_harvest_id preserving type)` | `CHAR(9)` | Harvest ID |
+| `SugarcaneRefMonthYear` |  | |  | `cast(j_1bnfdoc.ref_month_year as logbr_ref_month_year preserving type)` | `CHAR(7)` | Reference Month/Year |
+| `SugarcaneCurMnthQtyUnit` |  | |  | `cast('kg' as msehi)` | `UNIT(3)` | Unit of Measurement |
+| `SugarcaneCurrentMonthQty` |  | |  | `cast(j_1bnfdoc.qtotmes as logbr_currentmonthamount)` | `DEC(15)` | Current Month Amount |
+| `SugarcaneLastMnthQtyUnit` |  | |  | `cast('kg' as msehi)` | `UNIT(3)` | Unit of Measurement |
+| `SugarcaneLastMnthQuantity` |  | |  | `cast(j_1bnfdoc.qtotant as logbr_lastmonthamount)` | `DEC(15)` | Last Month Amount |
+| `SugarcaneSumBothMnthsQtyUnit` |  | |  | `cast('kg' as msehi)` | `UNIT(3)` | Unit of Measurement |
+| `SugarcaneSumBothMonthsQty` |  | |  | `cast(j_1bnfdoc.qtotger as logbr_sumofbothmonths)` | `DEC(15)` | Sum of Both Months |
+| `SugarcaneSuppliesAmount` |  | |  | `cast(j_1bnfdoc.vfor as logbr_suppliesamount)` | `DEC(15)` | Supplies Amount |
+| `SugarcaneTotalDeductionAmount` |  | |  | `cast(j_1bnfdoc.vtotded as logbr_totaldeduction)` | `DEC(15)` | Total Deduction |
+| `SugarcaneSuppliesNetAmt` |  | |  | `cast(j_1bnfdoc.vliqfor as logbr_suppliesnetamount)` | `DEC(15)` | Supplies Net Amount |
+| `BR_NFeDocumentStatus` |  | |  | `cast(j_1bnfdoc.docstat as logbr_nfedocstatus preserving type)` | `CHAR(1)` | Document Status |
+| `BR_NFIsFinalConsumer` |  | |  | `ind_final` | `CHAR(1)` | NF-e Final Consumer Identification |
+| `BR_NFeCustomerPresence` |  | |  | `cast(j_1bnfdoc.ind_pres as logbr_nfe_indpres preserving type)` | `CHAR(1)` | Customer Presence |
+| `BR_NFeDestination` |  | |  | `cast(j_1bnfdoc.id_dest as logbr_nfe_iddest preserving type)` | `CHAR(1)` | Destination |
+| `CompanyCode` |  | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `BR_NFPostingDate` |  | |  | `cast(j_1bnfdoc.pstdat as logbr_pstdat preserving type)` | `DATS(8)` | Posting Date |
+| `BusinessPlace` |  | |  | `cast(j_1bnfdoc.branch as logbr_branc_ preserving type)` | `CHAR(4)` | Business Place |
+| `BR_BusinessPlaceCNPJ` |  | |  | `cast(case when j_1bnfdoc.cnpj_bupla > '99999999999999' then '00000000000000' else j_1bnfdoc.cnpj_bupla end as logbr_cnpj_numc )` | `NUMC(14)` | [DEPRECATED] CNPJ Numeric |
+| `BR_BusinessPlaceCNPJ_2` |  | |  | `cast(j_1bnfdoc.cnpj_bupla as logbr_cnpj_bupla preserving type)` | `CHAR(14)` | Business Place CNPJ |
+| `BusinessPlaceStateTaxNumber` |  | |  | `cast(j_1bnfdoc.ie_bupla as logbr_stains_bupla preserving type)` | `CHAR(18)` | State Tax Number |
+| `BR_BusPlaceStateTaxNumberST` |  | |  | `cast(j_1bnfdoc.iest_bupla as logbr_staist_bupla preserving type)` | `CHAR(18)` | State Tax Number (ST) |
+| `BusPlaceMunicipalTaxNumber` |  | |  | `cast(j_1bnfdoc.im_bupla as logbr_munins_bupla preserving type)` | `CHAR(20)` | Municipal Tax Number |
+| `BR_BusinessPlaceCNAE` |  | |  | `cast(j_1bnfdoc.cnae_bupla as logbr_cnae_bupla preserving type)` | `CHAR(7)` | Business Place CNAE |
+| `BusinessPlaceTaxRegimenCode` |  | |  | `cast(j_1bnfdoc.crt_bupla as logbr_crt_bupla preserving type)` | `CHAR(1)` | Business Place CRT |
+| `BR_NFTotalAmount` |  | |  | `nftot` | `CURR(15)` | Total value including all taxes |
+| `SalesDocumentCurrency` |  | |  | `waerk` | `CUKY(5)` | SD Document Currency |
+| `AccountingDocument` |  | |  | `cast(j_1bnfdoc.belnr as logbr_belnr_d preserving type)` | `CHAR(10)` | Accounting Document |
+| `BR_NFFiscalYear` |  | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `BR_NFWithholdingAmount` |  | |  | `cast(j_1bnfdoc.witha as logbr_withholding_amount preserving type)` | `CURR(15)` | Withholding Amount |
+| `BR_PaymentForm` |  | |  | `cast(j_1bnfdoc.indpag as j_1bnfe_indpag preserving type)` | `CHAR(1)` | Payment Form Indicator |
+| `FreightPayer` |  | |  | `cast(j_1bnfdoc.modfrete as logbr_freight_mode preserving type)` | `CHAR(1)` | Freight Mode |
+| `BR_ANTTCarrierRegistration` |  | |  | `cast(j_1bnfdoc.rntc as logbr_nat_cargo_carrier preserving type)` | `CHAR(20)` | Cargo Carrier ID |
+| `BR_NFeNumber` |  | |  | `cast(ltrim(j_1bnfdoc.nfenum, '0') as logbr_nfnum9 preserving type)` | `CHAR(9)` | Nine-Digit Number |
+| `WagonID` |  | |  | `cast(j_1bnfdoc.vagao as logbr_wagon_id preserving type)` | `CHAR(20)` | Wagon ID |
+| `FerryBoatID` |  | |  | `cast(j_1bnfdoc.balsa as logbr_ferryboad_id preserving type)` | `CHAR(20)` | Ferryboat ID |
+| `BR_NFExportShipmentPlace` |  | |  | `xlocembarq` | `CHAR(60)` | Shipment Place (Export) |
+| `BR_NFExportShipmentRegion` |  | |  | `cast(j_1bnfdoc.ufembarq as logbr_shipment_place_uf preserving type)` | `CHAR(3)` | Shipment Region |
+| `BR_NFExportDispatchLocation` |  | |  | `cast(j_1bnfdoc.xlocdespacho as logbr_nfe_dispatch preserving type)` | `CHAR(60)` | Dispatch Location |
+| `BR_NFIssueDate` |  | |  | `cast(j_1bnfdoc.docdat as logbr_docdat preserving type)` | `DATS(8)` | Document Date |
+| `BR_NFIsMunicipal` |  | |  | `cast(municipal as logbr_municipal preserving type)` | `CHAR(1)` | Municipal Fiscal Document |
+| `BR_NFOperationTypeDesc` |  | |  | `cast(j_1bnfdoc.natop as logbr_op_nature_desc preserving type)` | `CHAR(60)` | Operation Type |
+| `BR_IsNFe` |  | |  | `cast(j_1bnfdoc.nfe as logbr_nfe preserving type)` | `CHAR(1)` | Electronic Fiscal Document |
+| `BR_NFCancellationDate` |  | |  | `cast(j_1bnfdoc.candat as logbr_candat preserving type)` | `DATS(8)` | Cancellation Date |
+| `BR_NFHasFollowOnDocument` |  | |  | `cast(j_1bnfdoc.subseq as logbr_subseq preserving type)` | `CHAR(1)` | Follow-On Document |
+| `BR_NFReferenceDocument` |  | |  | `ltrim(j_1bnfdoc.docref, '0')` | `CHAR(10)` |  |
+| `LicensePlate` |  | |  | `placa` | `CHAR(7)` | Vehicle License Plate |
+| `VehicleRegion` |  | |  | `uf1` | `CHAR(3)` | Region of Vehicle |
+| `BR_UtilsNFNumber` |  | |  | `cast(ltrim(j_1bnfdoc.nfnum_utilities, '0') as logbr_nfnum)` | `NUMC(9)` | Number for Non-Electronic Documents |
+| `BR_NFPartnerPlaceType` |  | |  | `cast(j_1bnfdoc.partner_role as logbr_part_role preserving type)` | `CHAR(1)` | Nota Fiscal Partner Place Type |
+| `ChangeAmount` |  | |  | `cast(j_1bnfdoc.v_troco as logbr_vtroco)` | `DEC(15)` | Change Amount |
+| `BR_NFFiscalCouponDocModel` |  | |  | `mod` | `CHAR(2)` | Fiscal Coupon Document Model |
+| `BR_NFOperationOrderNumber` |  | |  | `ncoo` | `NUMC(6)` | Operation Order Counter Number |
+| `BR_NFPartnerForeignIdn` |  | |  | `cast(j_1bnfdoc.foreignid as logbr_foreignid preserving type)` | `CHAR(20)` | Foreign Identification |
+| `BR_NFIsCalculatedByTaxService` |  | |  | `cast(j_1bnfdoc.tax_services_calc as logbr_tax_service_calculated preserving type )` | `CHAR(1)` | Tax Calculated by External Tax Calculation Engines |
+| `BR_NFeIntermediatorTransaction` |  | |  | `cast(j_1bnfdoc.indintermed as logbr_nfe_indintermed preserving type )` | `CHAR(1)` | Intermediator Indicator |
+| `BR_NFeIntermediatorRegistry` |  | |  | `cast(j_1bnfdoc.idcadinttran as logbr_nfe_idcadinttran preserving type )` | `CHAR(60)` | Intermediator Identification Registry |
+| `BR_NFeIntermediatorCNPJ` |  | |  | `cast(case when j_1bnfdoc.cnpjintermed > '99999999999999' then '00000000000000' else j_1bnfdoc.cnpjintermed end as logbr_cnpj_numc )` | `NUMC(14)` | [DEPRECATED] CNPJ Numeric |
+| `BR_NFeIntermediatorCNPJ_2` |  | |  | `cast(j_1bnfdoc.cnpjintermed as logbr_nfe_cnpjintermed preserving type )` | `CHAR(14)` | CNPJ of the Intermediary |
+| `BR_CTeDocumentType` |  | |  | `cast(j_1bnfdoc.cte_type as logbr_type_cte preserving type)` | `CHAR(1)` | CT-e Type |
+| `BR_CTeMainProductTransported` |  | |  | `cast(j_1bnfdoc.main_product as logbr_main_prod_cte preserving type)` | `CHAR(60)` | Main Product |
+| `BR_CTeTotalGoodsAmount` |  | |  | `cast(j_1bnfdoc.total_ref_amt as logbr_goods_total_amnt_cte preserving type)` | `CURR(15)` | Total Amount of Goods |
+| `BR_CTePartnerServiceTaker` |  | |  | `cte_serv_taker` | `CHAR(1)` | CT-e Partner as Service Taker |
+| `BR_CTeFiscalDocumentPartner` |  | |  | `cte_partner` | `CHAR(1)` | CT-e Partner in Fiscal Document |
+| `BR_CTeServiceType` |  | |  | `serv_tp` | `CHAR(1)` | Service Type Indicator |
+| `BR_CTeTransportationMode` |  | |  | `cast(j_1bnfdoc.transp_mode as logbr_transportation_mode preserving type)` | `CHAR(1)` | Transportation Mode |
+| `BR_CTeEstimatedDeliveryDate` |  | |  | `pln_dt_dlv` | `DATS(8)` | Estimated Delivery Date |
+| `BR_CTeIsTruckFullyLoaded` |  | |  | `ftl_ind` | `CHAR(1)` | Full Truck Load Indicator |
+| `BR_CTeJurisdictionCodeOrigin` |  | |  | `cte_strt_lct` | `CHAR(15)` | Jurisdiction Code of the Point of Origin |
+| `BR_CTeJurisdictionCodeDest` |  | |  | `cte_end_lct` | `CHAR(15)` | Jurisdiction Code of the Final Destination |
+| `BR_NFSVerificationCode` |  | |  | `cast(j_1bnfdoc.checod as logbr_nfs_verification_code preserving type)` | `CHAR(20)` | Verification Code |
+| `BR_NFSNumber` |  | |  | `prefno` | `CHAR(20)` | Service NF-e Number |
+| `BR_NFHasServiceItem` |  | |  | `nfesrv` | `CHAR(1)` | Service NF/NF-e |
+| `BR_TransportPermitGuideType` |  | |  | `cast(j_1bnfdoc.tpguia as logbr_tpguia preserving type)` | `NUMC(2)` | Guide Type - Transport Permit |
+| `BR_TransportPermitIssuingState` |  | |  | `cast(j_1bnfdoc.ufguia as logbr_ufguia preserving type)` | `CHAR(3)` | Issuing State (UF) |
+| `BR_TransportPermitGuideSeries` |  | |  | `cast(j_1bnfdoc.serieguia as logbr_serieguia preserving type)` | `CHAR(9)` | Guide Series - Permit |
+| `BR_TransportPermitGuideNumber` |  | |  | `cast(j_1bnfdoc.nguia as logbr_nguia preserving type)` | `NUMC(9)` | Guide Number - Transport Permit |
+| `BR_DebitNFType` |  | |  | `cast(j_1bnfdoc.tpnfdebito as logbr_tpnfdebito preserving type)` | `CHAR(2)` | Type of Debit Nota Fiscal |
+| `BR_CreditNFType` |  | |  | `cast(j_1bnfdoc.tpnfcredito as logbr_tpnfcredito preserving type)` | `CHAR(2)` | Type of Credit Nota Fiscal |
+| `BR_GovernmentEntityType` |  | |  | `tpentegov` | `CHAR(1)` | Government Entity Type |
+| `BR_GovPurRateReducnPercent` |  | |  | `predutor` | `DEC(7)` | Percentage of Tax Rate Reduction for Government Purchases |
+| `BR_GvmntEntityOperationType` |  | |  | `tpopergov` | `CHAR(1)` | Type of Operation with Government Entity or Real Estate |
+| `IsBusinessPurposeCompleted` |  | |  | `case when _Vendor.IsBusinessPurposeCompleted = 'X' or _Customer.IsBusinessPurposeCompleted = 'X' or _BR_NFPartnerBusProposeCpl.IsBusinessPurposeCompleted = 'X' then 'X' else '' end` | `CHAR(1)` |  |
+| `BR_NFPartnerAuthorizationGroup` |  | |  | `case when j_1bnfdoc.partyp = 'V' then _Vendor.AuthorizationGroup else _Customer.AuthorizationGroup end` | `CHAR(4)` | Authorization Group |
+| `BR_GoodsDeliveryEstimatedDate` |  | |  | `cast(j_1bnfdoc.dpreventrega as j_1b_dpreventregadisp preserving type)` | `DATS(8)` | Estimated Date for Goods Delivery or Availability |
+| `CompanyCodeName` |  | | `_CompanyCode` | `CompanyCodeName` | `CHAR(25)` | Name of Company Code or Company |
+| `CountryShortName` |  | | `_CountryText` | `CountryShortName` | `CHAR(15)` | Name of Country/Region (Short) |
+| `IncotermsClassificationName` |  | | `_IncotermsClassificationText` | `IncotermsClassificationName` | `CHAR(30)` | Incoterms Classification Description |
+| `CurrencyName` |  | | `_CurrencyText` | `CurrencyName` | `CHAR(40)` | Description |
+| `BR_CFOPDesc` |  | | `_CFOPText` | `BR_CFOPDesc` | `CHAR(50)` | CFOP description |
 | `_SugarcaneCurMnthQtyUnit` | | ✓ | | | | |
 | `_SugarcaneLastMnthQtyUnit` | | ✓ | | | | |
 | `_SugarcaneSumBothMnthsQtyUnit` | | ✓ | | | | |

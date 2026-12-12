@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `TaxJurisdictionCalcProcedure` | ✓ | |  | `kalsm` |  |  |
-| `TaxJurisdiction` | ✓ | |  | `cast( txjcd as fis_txjcd )` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `TaxJurisdictionName` |  | |  | `text1` |  |  |
+| `TaxJurisdictionCalcProcedure` | ✓ | |  | `kalsm` | `CHAR(6)` | Costing Sheet |
+| `TaxJurisdiction` | ✓ | |  | `cast( txjcd as fis_txjcd )` | `CHAR(15)` | Tax Jurisdiction |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `TaxJurisdictionName` |  | |  | `text1` | `CHAR(50)` | Description |
 | `_Language` | | ✓ | | | | |
 | `_TaxJurisCalcProcedure` | | ✓ | | | | |
 

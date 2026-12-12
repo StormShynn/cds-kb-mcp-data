@@ -52,10 +52,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `cast (bukrs as fis_bukrs preserving type )` |  |  |
-| `AccountingClerk` | ✓ | |  | `cast (busab as farp_busab preserving type )` |  |  |
-| `AccountingClerkName` |  | |  | `cast (sname as farp_sname_001s preserving type )` |  |  |
-| `UserID` |  | |  | `cast( usnam as vdm_userid preserving type )` |  |  |
+| `CompanyCode` | ✓ | |  | `cast (bukrs as fis_bukrs preserving type )` | `CHAR(4)` | Company Code |
+| `AccountingClerk` | ✓ | |  | `cast (busab as farp_busab preserving type )` | `CHAR(2)` | Accounting Clerk |
+| `AccountingClerkName` |  | |  | `cast (sname as farp_sname_001s preserving type )` | `CHAR(30)` | Name of Accounting Clerk |
+| `UserID` |  | |  | `cast( usnam as vdm_userid preserving type )` | `CHAR(12)` | User ID |
 | `_Company` | | ✓ | | | | |
 
 ## Associations

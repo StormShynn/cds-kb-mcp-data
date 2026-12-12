@@ -43,9 +43,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BankReconciliationStatus` | ✓ | |  | `cast(left(domvalue_l,1) as epic_br_rcon_status preserving type )` |  |  |
-| `Language` | ✓ | |  | `cast(ddlanguage as spras preserving type )` |  |  |
-| `BankReconciliationStatusName` |  | |  | `cast(ddtext as epic_br_rcon_status_txt preserving type )` |  |  |
+| `BankReconciliationStatus` | ✓ | |  | `cast(left(domvalue_l,1) as epic_br_rcon_status preserving type )` | `CHAR(1)` | Bank Reconciliation Status |
+| `Language` | ✓ | |  | `cast(ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BankReconciliationStatusName` |  | |  | `cast(ddtext as epic_br_rcon_status_txt preserving type )` | `CHAR(60)` | Description of Bank Reconciliation Status |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

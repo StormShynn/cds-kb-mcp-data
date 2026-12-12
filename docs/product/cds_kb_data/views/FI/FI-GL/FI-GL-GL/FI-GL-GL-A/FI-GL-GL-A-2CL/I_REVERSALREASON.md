@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ReversalReason` | ✓ | |  | `stgrd` |  |  |
-| `IsNegativePosting` |  | |  | `xnegp` |  |  |
+| `ReversalReason` | ✓ | |  | `stgrd` | `CHAR(2)` | Reason for Reversal or Inverse Posting |
+| `IsNegativePosting` |  | |  | `xnegp` | `CHAR(1)` | Indicator: Generate Negative Postings |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

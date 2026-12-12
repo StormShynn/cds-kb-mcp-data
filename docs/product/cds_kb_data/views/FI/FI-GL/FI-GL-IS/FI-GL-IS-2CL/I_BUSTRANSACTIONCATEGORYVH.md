@@ -52,7 +52,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessTransactionCategory` | ✓ | |  |  |  |  |
+| `BusinessTransactionCategory` | ✓ | |  |  | `CHAR(4)` | Business Transaction Category |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

@@ -53,40 +53,40 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NFItemType` | ✓ | |  | `itmtyp` |  |  |
-| `BR_NFeIsDefaultItemType` |  | |  | `defaulttyp` |  |  |
-| `BR_NFeICMSStatisticCode` |  | |  | `icmsstat` |  |  |
-| `BR_NFeIPIStatisticCode` |  | |  | `ipistat` |  |  |
-| `BR_NFeIsCheckGoodIssue` |  | |  | `checkgrgi` |  |  |
-| `BR_NFeIsUniqueItemType` |  | |  | `uniqueiv` |  |  |
-| `BR_NFeIsCheckPerformReference` |  | |  | `norefiv` |  |  |
-| `BR_NfeIsIgnoredRefInInvtryMgmt` |  | |  | `ignoreim` |  |  |
-| `BR_NFeChkRefBsdOnDirectionCode` |  | |  | `checkdir` |  |  |
-| `BR_NFeIsUnqItmForInvtryMgmt` |  | |  | `uniqueim` |  |  |
-| `BR_NFeIsRefMaterialRequired` |  | |  | `refmd` |  |  |
-| `BR_NFeIsObsvnFieldRequired` |  | |  | `observat` |  |  |
-| `BR_NFeIsICMSBaseStoredOthBase` |  | |  | `excothbasicms` |  |  |
-| `BR_NFeIsIPIBaseStoredOthBase` |  | |  | `excothbasipi` |  |  |
-| `BR_NFeIsAllTxStoredOthBase` |  | |  | `othbas` |  |  |
-| `BR_NFeIsTaxBaseAmountIgnored` |  | |  | `ignoretotal` |  |  |
-| `BR_NFeIsSkipItemInReporting` |  | |  | `skip` |  |  |
-| `BR_NFeIsTxCodeFrmPrecdgDocUsed` |  | |  | `redmwskz` |  |  |
-| `BR_NFeMainItemInvtryMgmtCode` |  | |  | `mainitem1` |  |  |
-| `BR_NFeMainItemInvtryMgmt2Code` |  | |  | `mainitem2` |  |  |
-| `BR_NFeMainItemInvtryMgmt3Code` |  | |  | `mainitem3` |  |  |
-| `BR_NFeMainItemInvtryMgmt4Code` |  | |  | `mainitem4` |  |  |
-| `BR_NFeMainItemInvtryMgmt5Code` |  | |  | `mainitem5` |  |  |
-| `BR_NFeMainItemInvtryMgmt6Code` |  | |  | `mainitem6` |  |  |
-| `BR_NFeMainItemInvtryMgmt7Code` |  | |  | `mainitem7` |  |  |
-| `BR_NFeMainItemInvtryMgmt8Code` |  | |  | `mainitem8` |  |  |
-| `BR_NFeMainItemInvtryMgmt9Code` |  | |  | `mainitem9` |  |  |
-| `BR_NFeMainItemInvtryMgmt10Code` |  | |  | `mainitem10` |  |  |
-| `BR_NFeIsItmTypeUsdForTransfers` |  | |  | `transfer` |  |  |
-| `BR_NFeIsThirdPtyShipmentItems` |  | |  | `trdparty` |  |  |
-| `BR_NFeTextNumber` |  | |  | `textmod1` |  |  |
-| `BR_NFeText2Number` |  | |  | `textmod2` |  |  |
-| `BR_NFeHasToClearReference` |  | |  | `clearref1` |  |  |
-| `BR_NFeHasToClearReference2` |  | |  | `clearref2` |  |  |
+| `BR_NFItemType` | ✓ | |  | `itmtyp` | `CHAR(2)` | Nota Fiscal Item Type |
+| `BR_NFeIsDefaultItemType` |  | |  | `defaulttyp` | `CHAR(1)` | Default Item Type for Nota Fiscal |
+| `BR_NFeICMSStatisticCode` |  | |  | `icmsstat` | `CHAR(1)` | ICMS Statistic Flag for Nota Fiscal Tax Items |
+| `BR_NFeIPIStatisticCode` |  | |  | `ipistat` | `CHAR(1)` | IPI Statistic Flag for Nota Fiscal Tax Items |
+| `BR_NFeIsCheckGoodIssue` |  | |  | `checkgrgi` | `CHAR(1)` | Check Goods Issue/Goods Receipt |
+| `BR_NFeIsUniqueItemType` |  | |  | `uniqueiv` | `CHAR(1)` | Unique Item Types for All Nota Fiscal Items |
+| `BR_NFeIsCheckPerformReference` |  | |  | `norefiv` | `CHAR(1)` | Perform Reference Check for Unique Items |
+| `BR_NfeIsIgnoredRefInInvtryMgmt` |  | |  | `ignoreim` | `CHAR(1)` | Ignore Reference in Inventory Management |
+| `BR_NFeChkRefBsdOnDirectionCode` |  | |  | `checkdir` | `CHAR(1)` | Check Reference Based on Direction |
+| `BR_NFeIsUnqItmForInvtryMgmt` |  | |  | `uniqueim` | `CHAR(1)` | Unique Item for Inventory Management |
+| `BR_NFeIsRefMaterialRequired` |  | |  | `refmd` | `CHAR(1)` | Reference Material Document Required |
+| `BR_NFeIsObsvnFieldRequired` |  | |  | `observat` | `CHAR(1)` | Check for Observations |
+| `BR_NFeIsICMSBaseStoredOthBase` |  | |  | `excothbasicms` | `CHAR(1)` | ICMS Base Stored in Excluded or Other Base |
+| `BR_NFeIsIPIBaseStoredOthBase` |  | |  | `excothbasipi` | `CHAR(1)` | IPI Base Stored in Excluded or Other Base |
+| `BR_NFeIsAllTxStoredOthBase` |  | |  | `othbas` | `CHAR(1)` | ICMS Base Stored in Excluded or Other Base |
+| `BR_NFeIsTaxBaseAmountIgnored` |  | |  | `ignoretotal` | `CHAR(1)` | Ignore Total |
+| `BR_NFeIsSkipItemInReporting` |  | |  | `skip` | `CHAR(1)` | Skip Item |
+| `BR_NFeIsTxCodeFrmPrecdgDocUsed` |  | |  | `redmwskz` | `CHAR(1)` | Redetermination of Tax Code in SD |
+| `BR_NFeMainItemInvtryMgmtCode` |  | |  | `mainitem1` | `CHAR(2)` | Main record type for mixed case in inventory management |
+| `BR_NFeMainItemInvtryMgmt2Code` |  | |  | `mainitem2` | `CHAR(2)` | Main record type for mixed case in inventory management |
+| `BR_NFeMainItemInvtryMgmt3Code` |  | |  | `mainitem3` | `CHAR(2)` | Main record type for mixed case in inventory management |
+| `BR_NFeMainItemInvtryMgmt4Code` |  | |  | `mainitem4` | `CHAR(2)` | Main record type for mixed case in inventory management |
+| `BR_NFeMainItemInvtryMgmt5Code` |  | |  | `mainitem5` | `CHAR(2)` | Main record type for mixed case in inventory management |
+| `BR_NFeMainItemInvtryMgmt6Code` |  | |  | `mainitem6` | `CHAR(2)` | Main record type for mixed case in inventory management |
+| `BR_NFeMainItemInvtryMgmt7Code` |  | |  | `mainitem7` | `CHAR(2)` | Main record type for mixed case in inventory management |
+| `BR_NFeMainItemInvtryMgmt8Code` |  | |  | `mainitem8` | `CHAR(2)` | Main record type for mixed case in inventory management |
+| `BR_NFeMainItemInvtryMgmt9Code` |  | |  | `mainitem9` | `CHAR(2)` | Main record type for mixed case in inventory management |
+| `BR_NFeMainItemInvtryMgmt10Code` |  | |  | `mainitem10` | `CHAR(2)` | Main record type for mixed case in inventory management |
+| `BR_NFeIsItmTypeUsdForTransfers` |  | |  | `transfer` | `CHAR(1)` | Item Type for Transfers |
+| `BR_NFeIsThirdPtyShipmentItems` |  | |  | `trdparty` | `CHAR(1)` | Third-Party Shipment Item from Supplier |
+| `BR_NFeTextNumber` |  | |  | `textmod1` | `NUMC(3)` | Number of the Report Text |
+| `BR_NFeText2Number` |  | |  | `textmod2` | `NUMC(3)` | Number of the Report Text |
+| `BR_NFeHasToClearReference` |  | |  | `clearref1` | `CHAR(1)` | Clear Reference in Modelos 1 and 2 |
+| `BR_NFeHasToClearReference2` |  | |  | `clearref2` | `CHAR(1)` | Clear Reference in Modelos 1 and 2 |
 | `_BR_NFeTextNumber` | | ✓ | | | | |
 | `_BR_NFeTextNumber2` | | ✓ | | | | |
 

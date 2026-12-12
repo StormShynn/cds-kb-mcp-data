@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `cast( t001.bukrs as fis_bukrs preserving type )` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `FiscalYear` | ✓ | |  | `cast( finsc_period.fiscal_year as fis_gjahr_no_conv preserving type )` |  |  |
-| `FiscalPeriod` | ✓ | |  | `cast( t009c.poper as fins_fiscalperiod preserving type )` |  |  |
-| `FiscalYearVariant` |  | |  | `cast( t009c.periv as fis_periv preserving type )` |  |  |
-| `FiscalPeriodName` |  | |  | `ltext` |  |  |
+| `CompanyCode` | ✓ | |  | `cast( t001.bukrs as fis_bukrs preserving type )` | `CHAR(4)` | Company Code |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `FiscalYear` | ✓ | |  | `cast( finsc_period.fiscal_year as fis_gjahr_no_conv preserving type )` | `NUMC(4)` | Fiscal Year |
+| `FiscalPeriod` | ✓ | |  | `cast( t009c.poper as fins_fiscalperiod preserving type )` | `NUMC(3)` | Fiscal Period |
+| `FiscalYearVariant` |  | |  | `cast( t009c.periv as fis_periv preserving type )` | `CHAR(2)` | Fiscal Year Variant |
+| `FiscalPeriodName` |  | |  | `ltext` | `CHAR(20)` | Period name long text |
 | `_CompanyCode` | | ✓ | | | | |
 | `_FiscalYearVariant` | | ✓ | | | | |
 | `_FiscalYear` | | ✓ | | | | |

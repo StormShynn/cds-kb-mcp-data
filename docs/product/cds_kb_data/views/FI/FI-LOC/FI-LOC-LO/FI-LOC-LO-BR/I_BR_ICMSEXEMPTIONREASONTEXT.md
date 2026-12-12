@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_ICMSExemptionReason` | ✓ | |  | `cast( substring(domvalue_l, 1, 2) as logbr_icmsexemptionreason preserving type )` |  |  |
-| `BR_ICMSExemptionReasonDesc` |  | |  | `ddtext` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_ICMSExemptionReason` | ✓ | |  | `cast( substring(domvalue_l, 1, 2) as logbr_icmsexemptionreason preserving type )` | `CHAR(2)` | Exemption Reason |
+| `BR_ICMSExemptionReasonDesc` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_BR_ICMSExemptionReason` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

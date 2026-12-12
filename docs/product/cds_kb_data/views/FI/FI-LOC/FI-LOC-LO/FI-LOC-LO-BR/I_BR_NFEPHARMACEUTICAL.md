@@ -54,12 +54,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` |  |  |
-| `BR_ANVISACode` |  | |  | `cast(cprodanvisa as logbr_anvisa_code preserving type)` |  |  |
-| `MedicineConsumerMaxPrice` |  | |  | `cast(vpmc as logbr_consumermaxprice)` |  |  |
-| `BR_ANVISAExemptionReasonText` |  | |  | `cast(exemp_reason as logbr_exemp_reason preserving type)` |  |  |
-| `SalesDocumentCurrency` |  | | `_BR_NFDocumentCurrency` | `SalesDocumentCurrency` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` | `NUMC(6)` | Document Item Number |
+| `BR_ANVISACode` |  | |  | `cast(cprodanvisa as logbr_anvisa_code preserving type)` | `CHAR(13)` | ANVISA Code |
+| `MedicineConsumerMaxPrice` |  | |  | `cast(vpmc as logbr_consumermaxprice)` | `DEC(15)` | Consumer Maximum Price |
+| `BR_ANVISAExemptionReasonText` |  | |  | `cast(exemp_reason as logbr_exemp_reason preserving type)` | `CHAR(255)` | ANVISA Exemption Reason |
+| `SalesDocumentCurrency` |  | | `_BR_NFDocumentCurrency` | `SalesDocumentCurrency` | `CUKY(5)` | SD Document Currency |
 | `_SalesDocumentCurrency` | | ✓ | | | | |
 | `_BR_NotaFiscal` | | ✓ | | | | |
 

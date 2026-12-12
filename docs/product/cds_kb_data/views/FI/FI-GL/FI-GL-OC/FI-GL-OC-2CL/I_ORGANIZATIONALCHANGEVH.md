@@ -40,11 +40,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `OrganizationalChange` | ✓ | |  | `orgl_change` |  |  |
-| `OrganizationalChangeName` |  | |  | `_Text[1:Language=$session.system_language].OrganizationalChangeName` |  |  |
-| `OrglChangeEffectiveDate` |  | |  | `effective_date` |  |  |
-| `OrglChangeCreatedByUser` |  | |  | `created_by_user` |  |  |
-| `OrglChangeLastChangedByUser` |  | |  | `last_changed_by_user` |  |  |
+| `OrganizationalChange` | ✓ | |  | `orgl_change` | `CHAR(10)` | Orgl Change |
+| `OrganizationalChangeName` |  | |  | `_Text[1:Language=$session.system_language].OrganizationalChangeName` | `CHAR(30)` | Orgl Change Name |
+| `OrglChangeEffectiveDate` |  | |  | `effective_date` | `DATS(8)` | Effective Date |
+| `OrglChangeCreatedByUser` |  | |  | `created_by_user` | `CHAR(12)` | Created by |
+| `OrglChangeLastChangedByUser` |  | |  | `last_changed_by_user` | `CHAR(12)` | Last Changed by |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

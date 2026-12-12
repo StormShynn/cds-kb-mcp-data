@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  | `hrycls` |  |  |
-| `StatisticalKeyFigureHierarchy` | ✓ | |  | `hryid_42` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dirt_n.hryvalto as fis_datbi preserving type )` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ValidityStartDate` |  | |  | `cast(hrrp_dirt_n.hryvalfrom as fis_datab preserving type )` |  |  |
-| `StatKeyFigureHierarchyName` |  | |  | `hrytxt` |  |  |
+| `ControllingArea` | ✓ | |  | `hrycls` | `CHAR(12)` | Hierarchy Class |
+| `StatisticalKeyFigureHierarchy` | ✓ | |  | `hryid_42` | `CHAR(42)` | Hierarchy ID |
+| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dirt_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ValidityStartDate` |  | |  | `cast(hrrp_dirt_n.hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `StatKeyFigureHierarchyName` |  | |  | `hrytxt` | `CHAR(50)` | Hierarchy description |
 | `_ControllingAreaText` | | ✓ | | | | |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |

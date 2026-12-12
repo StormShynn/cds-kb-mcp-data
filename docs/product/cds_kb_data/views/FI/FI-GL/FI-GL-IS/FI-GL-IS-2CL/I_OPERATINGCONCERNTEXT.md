@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `OperatingConcern` | ✓ | |  | `erkrs` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `OperatingConcernName` |  | |  | `erkrs_bz` |  |  |
+| `OperatingConcern` | ✓ | |  | `erkrs` | `CHAR(4)` | Operating Concern |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `OperatingConcernName` |  | |  | `erkrs_bz` | `CHAR(30)` | Description of operating concern |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

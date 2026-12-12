@@ -39,13 +39,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` |  | |  | `true key cast( hrrp_dir_n.kokrs as fis_kokrs preserving type )` |  |  |
-| `StatisticalKeyFigureHierarchy` | ✓ | |  | `hryid_42` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dir_n.hryvalto as fis_datbi preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast(hrrp_dir_n.hryvalfrom as fis_datab preserving type )` |  |  |
-| `LastChangedByUser` |  | |  | `upduser` |  |  |
-| `LastChangeDateTime` |  | |  | `updtime` |  |  |
-| `HierarchyShortID` |  | |  | `hrysid` |  |  |
+| `ControllingArea` |  | |  | `true key cast( hrrp_dir_n.kokrs as fis_kokrs preserving type )` | `CHAR(4)` | Controlling Area |
+| `StatisticalKeyFigureHierarchy` | ✓ | |  | `hryid_42` | `CHAR(42)` | Hierarchy ID |
+| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dir_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `cast(hrrp_dir_n.hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `LastChangedByUser` |  | |  | `upduser` | `CHAR(12)` | Last Changed By |
+| `LastChangeDateTime` |  | |  | `updtime` | `DEC(15)` | Last Updated At (Timestamp) |
+| `HierarchyShortID` |  | |  | `hrysid` | `CHAR(20)` | Hierarchy ID |
 | `_ControllingAreaText` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 | `_ControllingArea` | | ✓ | | | | |

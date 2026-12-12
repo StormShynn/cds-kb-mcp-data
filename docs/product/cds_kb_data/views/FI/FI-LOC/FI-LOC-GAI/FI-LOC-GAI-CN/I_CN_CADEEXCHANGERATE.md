@@ -40,11 +40,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` |  |  |
-| `ExchangeRateType` | ✓ | |  | `kurst` |  |  |
-| `CN_CADEExchangeRateTypeName` |  | |  | `cade_er_desc` |  |  |
-| `ExchangeRateTypeName` |  | | `_Text` | `curvw` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` | `CHAR(10)` | National Standard Release Version for CADE |
+| `ExchangeRateType` | ✓ | |  | `kurst` | `CHAR(4)` | Exchange Rate Type |
+| `CN_CADEExchangeRateTypeName` |  | |  | `cade_er_desc` | `CHAR(60)` | Exchange Rate Type Name for CADE |
+| `ExchangeRateTypeName` |  | | `_Text` | `curvw` | `CHAR(40)` | Exchange rate type usage |
 
 ## Associations
 

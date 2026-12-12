@@ -41,24 +41,24 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CITClassificationUUID` | ✓ | |  | `uuid` |  |  |
-| `SourceLedger` |  | |  | `sourceledger` |  |  |
-| `CompanyCode` |  | |  | `bukrs` |  |  |
-| `FiscalYear` |  | |  | `gjahr` |  |  |
-| `AccountingDocument` |  | |  | `belnr` |  |  |
-| `LedgerGLLineItem` |  | |  | `docln` |  |  |
-| `Ledger` |  | |  | `ledger` |  |  |
-| `CITReportingDate` |  | |  | `repdate` |  |  |
-| `CorporateIncomeTaxHierarchy` |  | |  | `hryid` |  |  |
-| `CITClassificationCode` |  | |  | `clsfcode` |  |  |
-| `CITItemAmountInDisplayCurrency` |  | |  | `amount` |  |  |
-| `Currency` |  | |  | `currency` |  |  |
-| `ReferenceDocument` |  | |  | `awref` |  |  |
-| `BalanceCarryforwardStatus` |  | |  | `bcf` |  |  |
-| `CreationDateTime` |  | |  | `cast(created_at as creation_date_time preserving type )` |  |  |
-| `CreatedByUserName` |  | |  | `cast (created_by as cruser preserving type )` |  |  |
-| `ChangedDateTime` |  | |  | `cast (changed_at as last_changed_date_time preserving type )` |  |  |
-| `LastChangedByUserName` |  | |  | `cast (changed_by as last_changed_by_user preserving type )` |  |  |
+| `CITClassificationUUID` | ✓ | |  | `uuid` | `RAW(16)` | Global Unique ID for table |
+| `SourceLedger` |  | |  | `sourceledger` | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `CompanyCode` |  | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `FiscalYear` |  | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocument` |  | |  | `belnr` | `CHAR(10)` | Document Number of an Accounting Document |
+| `LedgerGLLineItem` |  | |  | `docln` | `CHAR(6)` | Six-Character General Ledger Line Item |
+| `Ledger` |  | |  | `ledger` | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `CITReportingDate` |  | |  | `repdate` | `DATS(8)` | Reporting Date |
+| `CorporateIncomeTaxHierarchy` |  | |  | `hryid` | `CHAR(42)` | Corporate Income Tax Hierarchy |
+| `CITClassificationCode` |  | |  | `clsfcode` | `CHAR(40)` | CIT Classification Code |
+| `CITItemAmountInDisplayCurrency` |  | |  | `amount` | `CURR(23)` | CIT Amount |
+| `Currency` |  | |  | `currency` | `CUKY(5)` | CIT Currency |
+| `ReferenceDocument` |  | |  | `awref` | `CHAR(10)` | Reference Doc. Number |
+| `BalanceCarryforwardStatus` |  | |  | `bcf` | `CHAR(1)` | Corporate Incom Tax Balance Carry Forward Item |
+| `CreationDateTime` |  | |  | `cast(created_at as creation_date_time preserving type )` | `DEC(21)` | Date and Time of Creation |
+| `CreatedByUserName` |  | |  | `cast (created_by as cruser preserving type )` | `CHAR(12)` | Created By |
+| `ChangedDateTime` |  | |  | `cast (changed_at as last_changed_date_time preserving type )` | `DEC(21)` | Date and Time of Last Change |
+| `LastChangedByUserName` |  | |  | `cast (changed_by as last_changed_by_user preserving type )` | `CHAR(12)` | User Who Last Changed the Business Document |
 
 ## Associations
 

@@ -52,7 +52,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccountAssignmentType` | ✓ | |  | `cast(obart as fis_obart preserving type )` |  |  |
+| `AccountAssignmentType` | ✓ | |  | `cast(obart as fis_obart preserving type )` | `CHAR(2)` | Account Assignment Type |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

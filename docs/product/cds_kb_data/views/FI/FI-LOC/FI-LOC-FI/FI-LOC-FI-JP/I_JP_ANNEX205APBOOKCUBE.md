@@ -40,41 +40,41 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Supplier` | ✓ | |  |  |  |  |
-| `SourceLedger` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `FiscalYear` | ✓ | |  |  |  |  |
-| `AccountingDocument` | ✓ | |  |  |  |  |
-| `LedgerGLLineItem` | ✓ | |  |  |  |  |
-| `Ledger` | ✓ | |  |  |  |  |
-| `PurchasingDocument` |  | |  |  |  |  |
-| `JP_Annex205APLeadingAcctgDoc` |  | |  |  |  |  |
-| `AccountingDocumentType` |  | |  |  |  |  |
-| `FiscalPeriod` |  | |  |  |  |  |
-| `PostingDate` |  | |  |  |  |  |
-| `DocumentDate` |  | |  |  |  |  |
-| `ClearingDate` |  | |  |  |  |  |
-| `AccountingDocumentHeaderText` |  | | `_Header` | `AccountingDocumentHeaderText` |  |  |
-| `DocumentItemText` |  | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `GLAccount` |  | |  |  |  |  |
-| `ReferenceDocument` |  | |  |  |  |  |
-| `ReferenceDocumentItem` |  | |  |  |  |  |
-| `PurchasingDocumentItem` |  | |  |  |  |  |
-| `Product` |  | |  |  |  |  |
-| `DebitCreditCodeName` |  | |  |  |  |  |
-| `DebitCreditCode` |  | |  |  |  |  |
-| `TransactionCurrency` |  | |  |  |  |  |
-| `AmountInTransactionCurrency` |  | |  | `cast( AmountInTransactionCurrency as fis_wsl preserving type )` |  |  |
-| `CompanyCodeCurrency` |  | |  |  |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `cast( AmountInCompanyCodeCurrency as fis_hsl preserving type )` |  |  |
-| `AcctsPyblAmtInCCCrcy` |  | |  | `case FinancialAccountType when 'K' then cast( AmountInCompanyCodeCurrency as fins_cfs_accpay preserving type ) else cast ( cast ('0' as abap.curr( 23,2)) as fins_cfs_accpay preserving type ) end` |  |  |
-| `BaseUnit` |  | |  |  |  |  |
-| `Quantity` |  | |  | `cast( abs(Quantity) as glo_jp_anx20_quantity preserving type )` |  |  |
-| `OrderPriceUnit` |  | | `_PurchasingDocumentItem` | `OrderPriceUnit` |  |  |
-| `NetPriceQuantity` |  | |  | `cast( _PurchasingDocumentItem.NetPriceQuantity as glo_jp_netpriceqty )` |  |  |
-| `NetPriceAmount` |  | | `_PurchasingDocumentItem` | `NetPriceAmount` |  |  |
-| `DocumentCurrency` |  | | `_PurchasingDocumentItem` | `DocumentCurrency` |  |  |
+| `Supplier` | ✓ | |  |  | `CHAR(10)` | Supplier |
+| `SourceLedger` | ✓ | |  |  | `CHAR(2)` | Source Ledger |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `FiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `AccountingDocument` | ✓ | |  |  | `CHAR(10)` | Journal Entry |
+| `LedgerGLLineItem` | ✓ | |  |  | `CHAR(6)` | General Ledger Journal Entry Line Item |
+| `Ledger` | ✓ | |  |  | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `PurchasingDocument` |  | |  |  | `CHAR(10)` | Purchasing Document |
+| `JP_Annex205APLeadingAcctgDoc` |  | |  |  | `CHAR(10)` | Japan Annex21(5) Leading Accounting Document Number |
+| `AccountingDocumentType` |  | |  |  | `CHAR(2)` | Journal Entry Type |
+| `FiscalPeriod` |  | |  |  | `NUMC(3)` | Fiscal Period |
+| `PostingDate` |  | |  |  | `DATS(8)` | Posting Date |
+| `DocumentDate` |  | |  |  | `DATS(8)` | Journal Entry Date |
+| `ClearingDate` |  | |  |  | `DATS(8)` | Clearing Date |
+| `AccountingDocumentHeaderText` |  | | `_Header` | `AccountingDocumentHeaderText` | `CHAR(25)` | Document Header Text |
+| `DocumentItemText` |  | |  |  | `CHAR(50)` | Item Text |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `GLAccount` |  | |  |  | `CHAR(10)` | G/L Account |
+| `ReferenceDocument` |  | |  |  | `CHAR(10)` | Reference Doc. Number |
+| `ReferenceDocumentItem` |  | |  |  | `NUMC(6)` | Reference Document Item |
+| `PurchasingDocumentItem` |  | |  |  | `NUMC(5)` | Purchasing Document Item |
+| `Product` |  | |  |  | `CHAR(40)` | Product |
+| `DebitCreditCodeName` |  | |  |  | `CHAR(60)` | Debit/Credit Code Name |
+| `DebitCreditCode` |  | |  |  | `CHAR(1)` | Debit/Credit Code |
+| `TransactionCurrency` |  | |  |  | `CUKY(5)` | Transaction Currency |
+| `AmountInTransactionCurrency` |  | |  | `cast( AmountInTransactionCurrency as fis_wsl preserving type )` | `CURR(23)` | Amount in Transaction Currency |
+| `CompanyCodeCurrency` |  | |  |  | `CUKY(5)` | Company Code Currency |
+| `AmountInCompanyCodeCurrency` |  | |  | `cast( AmountInCompanyCodeCurrency as fis_hsl preserving type )` | `CURR(23)` | Amount in Company Code Currency |
+| `AcctsPyblAmtInCCCrcy` |  | |  | `case FinancialAccountType when 'K' then cast( AmountInCompanyCodeCurrency as fins_cfs_accpay preserving type ) else cast ( cast ('0' as abap.curr( 23,2)) as fins_cfs_accpay preserving type ) end` | `CURR(23)` | Increase (Decrease) in Accounts Payable (Net) |
+| `BaseUnit` |  | |  |  | `UNIT(3)` | Base Unit of Measure |
+| `Quantity` |  | |  | `cast( abs(Quantity) as glo_jp_anx20_quantity preserving type )` | `QUAN(23)` | Quantity of Japan Annex21 |
+| `OrderPriceUnit` |  | | `_PurchasingDocumentItem` | `OrderPriceUnit` | `UNIT(3)` | Order Price Unit (Purchasing) |
+| `NetPriceQuantity` |  | |  | `cast( _PurchasingDocumentItem.NetPriceQuantity as glo_jp_netpriceqty )` | `QUAN(5)` | Net price quantity |
+| `NetPriceAmount` |  | | `_PurchasingDocumentItem` | `NetPriceAmount` | `CURR(11)` | Net Price in Purchasing Document (in Document Currency) |
+| `DocumentCurrency` |  | | `_PurchasingDocumentItem` | `DocumentCurrency` | `CUKY(5)` | Currency Key |
 | `_SourceLedger` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_FiscalYear` | | ✓ | | | | |

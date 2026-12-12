@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `InventorySpecialStockValnType` | ✓ | |  | `cast( dd07l.domvalue_l as fis_inventoryspclstockvalntype )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `InventorySpecialStockValnType` | ✓ | |  | `cast( dd07l.domvalue_l as fis_inventoryspclstockvalntype )` | `CHAR(1)` | Inventory Special Stock Valuation Type |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

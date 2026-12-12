@@ -54,17 +54,17 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `cast(AFDFDocumentKey1 as bukrs )` |  |  |
-| `AccountingDocument` | ✓ | |  | `cast(AFDFDocumentKey2 as farp_belnr_d )` |  |  |
-| `FiscalYear` | ✓ | |  | `cast(AFDFDocumentKey3 as gjahr )` |  |  |
-| `OfficialDocumentNumberType` | ✓ | |  |  |  |  |
-| `AFDFUniqueKeyUUID` |  | |  |  |  |  |
-| `AFDFDocumentType` |  | |  |  |  |  |
-| `AFDFRecordType` |  | |  |  |  |  |
-| `OfficialDocumentNumberCountry` |  | |  |  |  |  |
-| `OfficialDocumentNumber` |  | |  |  |  |  |
-| `ODNLegalDateTimeText` |  | |  |  |  |  |
-| `OfficialDocumentNumberIntType` |  | |  |  |  |  |
+| `CompanyCode` | ✓ | |  | `cast(AFDFDocumentKey1 as bukrs )` | `CHAR(4)` | Company Code |
+| `AccountingDocument` | ✓ | |  | `cast(AFDFDocumentKey2 as farp_belnr_d )` | `CHAR(10)` | Journal Entry |
+| `FiscalYear` | ✓ | |  | `cast(AFDFDocumentKey3 as gjahr )` | `NUMC(4)` | Fiscal Year |
+| `OfficialDocumentNumberType` | ✓ | |  |  | `CHAR(6)` | Official Document Number Type |
+| `AFDFUniqueKeyUUID` |  | |  |  | `RAW(16)` | Globally Unique Identifier |
+| `AFDFDocumentType` |  | |  |  | `CHAR(3)` | AFD Document Type |
+| `AFDFRecordType` |  | |  |  | `CHAR(20)` | AFD Record Type |
+| `OfficialDocumentNumberCountry` |  | |  |  | `CHAR(3)` | Official Document Number Country/Region |
+| `OfficialDocumentNumber` |  | |  |  | `CHAR(200)` | DEPRECATED: ODN Value (200 Characters) |
+| `ODNLegalDateTimeText` |  | |  |  | `CHAR(30)` | ODN Legal Timestamp |
+| `OfficialDocumentNumberIntType` |  | |  |  | `CHAR(6)` | Official Document Number Internal Type |
 
 ## Source Code
 

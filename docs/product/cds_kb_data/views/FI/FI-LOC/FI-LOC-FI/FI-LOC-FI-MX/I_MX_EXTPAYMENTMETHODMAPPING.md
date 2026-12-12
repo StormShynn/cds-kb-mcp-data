@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PaymentMethod` | ✓ | |  | `zlsch` |  |  |
-| `MX_ExternalPaymentMethod` |  | |  | `ext_payt_meth` |  |  |
-| `MX_ExtPaymentMethodDescription` |  | |  | `_Text[1:Language = $session.system_language].DomainText` |  |  |
+| `PaymentMethod` | ✓ | |  | `zlsch` | `CHAR(1)` | Payment Method |
+| `MX_ExternalPaymentMethod` |  | |  | `ext_payt_meth` | `CHAR(2)` | External Payment Method for Mexico |
+| `MX_ExtPaymentMethodDescription` |  | |  | `_Text[1:Language = $session.system_language].DomainText` | `CHAR(60)` | Short Text for Fixed Values |
 
 ## Associations
 

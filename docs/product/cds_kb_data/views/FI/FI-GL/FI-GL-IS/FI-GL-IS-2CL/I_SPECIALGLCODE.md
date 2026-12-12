@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SpecialGLCode` | ✓ | |  | `umskz` |  |  |
-| `FinancialAccountType` | ✓ | |  | `koart` |  |  |
-| `SpecialGLTransactionType` |  | |  | `umsks` |  |  |
-| `CreditLimitIsChecked` |  | |  | `klimp` |  |  |
-| `IsNotedItmWithoutBalUpdt` |  | |  | `merkp` |  |  |
+| `SpecialGLCode` | ✓ | |  | `umskz` | `CHAR(1)` | Special G/L Indicator |
+| `FinancialAccountType` | ✓ | |  | `koart` | `CHAR(1)` | Account Type |
+| `SpecialGLTransactionType` |  | |  | `umsks` | `CHAR(1)` | Special G/L Transaction Type |
+| `CreditLimitIsChecked` |  | |  | `klimp` | `CHAR(1)` | Indicator: Take into Account for Credit Limit ? |
+| `IsNotedItmWithoutBalUpdt` |  | |  | `merkp` | `CHAR(1)` | Indicator: Noted Item Without Balance Update? |
 | `_Text` | | ✓ | | | | |
 | `_FinancialAccountType` | | ✓ | | | | |
 

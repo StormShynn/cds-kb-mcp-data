@@ -58,9 +58,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_MaterialUsage` | ✓ | |  | `cast ( domvalue_l as logbr_matuse )` |  |  |
-| `BR_MaterialUsageDesc` |  | |  | `cast ( ddtext as logbr_matusedesc preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_MaterialUsage` | ✓ | |  | `cast ( domvalue_l as logbr_matuse )` | `CHAR(1)` | Material Usage |
+| `BR_MaterialUsageDesc` |  | |  | `cast ( ddtext as logbr_matusedesc preserving type )` | `CHAR(60)` | Material Usage Description |
 | `_BR_MaterialUsage` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

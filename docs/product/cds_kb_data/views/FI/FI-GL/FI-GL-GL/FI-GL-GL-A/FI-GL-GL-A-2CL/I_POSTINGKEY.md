@@ -39,13 +39,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PostingKey` | ✓ | |  | `cast(tbsl.bschl as fis_bschl preserving type)` |  |  |
-| `DebitCreditCode` |  | |  | `cast(tbsl.shkzg as fis_shkzg preserving type )` |  |  |
-| `FinancialAccountType` |  | |  | `cast(tbsl.koart as farp_koart preserving type )` |  |  |
-| `IsSalesRelated` |  | |  | `cast(tbsl.xumsw as farp_xumsw preserving type)` |  |  |
-| `IsUsedInPaymentTransaction` |  | |  | `xzahl` |  |  |
-| `ReversalPostingKey` |  | |  | `stbsl` |  |  |
-| `IsSpecialGLTransaction` |  | |  | `xsonu` |  |  |
+| `PostingKey` | ✓ | |  | `cast(tbsl.bschl as fis_bschl preserving type)` | `CHAR(2)` | Posting Key |
+| `DebitCreditCode` |  | |  | `cast(tbsl.shkzg as fis_shkzg preserving type )` | `CHAR(1)` | Debit/Credit Code |
+| `FinancialAccountType` |  | |  | `cast(tbsl.koart as farp_koart preserving type )` | `CHAR(1)` | Account Type |
+| `IsSalesRelated` |  | |  | `cast(tbsl.xumsw as farp_xumsw preserving type)` | `CHAR(1)` | Indicator: Sales-Related Item |
+| `IsUsedInPaymentTransaction` |  | |  | `xzahl` | `CHAR(1)` | Indicator: Is Posting Key Used in a Payment Transaction? |
+| `ReversalPostingKey` |  | |  | `stbsl` | `CHAR(2)` | Posting Key for Reversal/Reverse Entry |
+| `IsSpecialGLTransaction` |  | |  | `xsonu` | `CHAR(1)` | Indicator: Posting Key for Special G/L Transactions |
 | `_PostingKeyText` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

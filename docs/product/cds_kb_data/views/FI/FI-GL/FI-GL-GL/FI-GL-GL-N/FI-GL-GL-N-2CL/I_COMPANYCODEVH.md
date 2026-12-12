@@ -42,19 +42,19 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CompanyCodeName` |  | |  | `butxt` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `CityName` |  | |  | `ort01` |  |  |
-| `Country` |  | |  | `land1` |  |  |
-| `Currency` |  | |  | `waers` |  |  |
-| `Language` |  | |  | `spras` |  |  |
-| `ChartOfAccounts` |  | |  | `ktopl` |  |  |
-| `FiscalYearVariant` |  | |  | `periv` |  |  |
-| `Company` |  | |  | `rcomp` |  |  |
-| `CreditControlArea` |  | |  | `kkber` |  |  |
-| `CountryChartOfAccounts` |  | |  | `cast(t001.ktop2 as fis_ktop2 preserving type)` |  |  |
-| `FinancialManagementArea` |  | |  | `fikrs` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CompanyCodeName` |  | |  | `butxt` | `CHAR(25)` | Name of Company Code or Company |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `CityName` |  | |  | `ort01` | `CHAR(25)` | City |
+| `Country` |  | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `Currency` |  | |  | `waers` | `CUKY(5)` | Currency Key |
+| `Language` |  | |  | `spras` | `LANG(1)` | Language Key |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `FiscalYearVariant` |  | |  | `periv` | `CHAR(2)` | Fiscal Year Variant |
+| `Company` |  | |  | `rcomp` | `CHAR(6)` | Company |
+| `CreditControlArea` |  | |  | `kkber` | `CHAR(4)` | Credit Control Area |
+| `CountryChartOfAccounts` |  | |  | `cast(t001.ktop2 as fis_ktop2 preserving type)` | `CHAR(4)` | Alternative Chart of Accounts for Country/Region |
+| `FinancialManagementArea` |  | |  | `fikrs` | `CHAR(4)` | Financial Management Area |
 | `_Currency` | | ✓ | | | | |
 | `_Country` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |

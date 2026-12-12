@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  |  |  |  |
-| `OffsettingAccountType` | ✓ | |  |  |  |  |
-| `OffsettingAccount` | ✓ | |  |  |  |  |
-| `OffsettingAccountName` |  | |  |  |  |  |
-| `OffsettingAccountShortName` |  | |  |  |  |  |
+| `ChartOfAccounts` | ✓ | |  |  | `CHAR(4)` | Chart of Accounts |
+| `OffsettingAccountType` | ✓ | |  |  | `CHAR(1)` | Offsetting Account Type |
+| `OffsettingAccount` | ✓ | |  |  | `CHAR(10)` | Offsetting Account |
+| `OffsettingAccountName` |  | |  |  | `CHAR(80)` | Name of Offsetting Account |
+| `OffsettingAccountShortName` |  | |  |  | `CHAR(35)` | Short Name of Offsetting Account |
 | `_ChartOfAccounts` | | ✓ | | | | |
 | `_GLAccount` | | ✓ | | | | |
 | `_GLAccountInChartOfAccounts` | | ✓ | | | | |

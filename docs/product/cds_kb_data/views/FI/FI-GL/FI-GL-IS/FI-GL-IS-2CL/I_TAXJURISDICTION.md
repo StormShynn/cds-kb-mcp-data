@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `TaxJurisdictionCalcProcedure` | ✓ | |  | `kalsm` |  |  |
-| `TaxJurisdiction` | ✓ | |  | `cast( txjcd as fis_txjcd )` |  |  |
-| `CashDiscountBaseAmtIsNetAmt` |  | |  | `xskfn` |  |  |
-| `TaxBaseAmountIsNetAmount` |  | |  | `xmwsn` |  |  |
+| `TaxJurisdictionCalcProcedure` | ✓ | |  | `kalsm` | `CHAR(6)` | Costing Sheet |
+| `TaxJurisdiction` | ✓ | |  | `cast( txjcd as fis_txjcd )` | `CHAR(15)` | Tax Jurisdiction |
+| `CashDiscountBaseAmtIsNetAmt` |  | |  | `xskfn` | `CHAR(1)` | Indicator: Discount base amount is the net value |
+| `TaxBaseAmountIsNetAmount` |  | |  | `xmwsn` | `CHAR(1)` | Indicator: Base amount for tax is net of discount ? |
 | `_Text` | | ✓ | | | | |
 | `_TaxJurisCalcProcedure` | | ✓ | | | | |
 

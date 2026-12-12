@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SegmentHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid as fis_hryid_segment preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `hryvalto` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ValidityStartDate` |  | |  | `hryvalfrom` |  |  |
-| `SegmentHierarchyName` |  | |  | `cast(hrytxt as fis_hryn_segment preserving type )` |  |  |
+| `SegmentHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid as fis_hryid_segment preserving type )` | `CHAR(40)` | Segment Hierarchy ID |
+| `ValidityEndDate` | ✓ | |  | `hryvalto` | `DATS(8)` | Valid To Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ValidityStartDate` |  | |  | `hryvalfrom` | `DATS(8)` | Valid-From Date |
+| `SegmentHierarchyName` |  | |  | `cast(hrytxt as fis_hryn_segment preserving type )` | `CHAR(50)` | Segment Hierarchy Description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

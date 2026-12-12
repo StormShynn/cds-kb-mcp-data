@@ -41,411 +41,411 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SourceLedger` | ✓ | |  | `rldnr` |  |  |
-| `CompanyCode` | ✓ | |  | `rbukrs` |  |  |
-| `FiscalYear` | ✓ | |  | `gjahr` |  |  |
-| `AccountingDocument` | ✓ | |  | `belnr` |  |  |
-| `LedgerGLLineItem` | ✓ | |  | `docln` |  |  |
-| `LedgerFiscalYear` |  | |  | `ryear` |  |  |
-| `GLRecordType` |  | |  | `rrcty` |  |  |
-| `JrnlEntrAltvFYConsecutiveID` |  | |  | `DOCNR_LD` |  |  |
-| `ChartOfAccounts` |  | |  | `ktopl` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `FinancialTransactionType` |  | |  | `rmvct` |  |  |
-| `GLBusinessTransactionType` |  | |  | `vorgn` |  |  |
-| `BusinessTransactionCategory` |  | |  | `bttype` |  |  |
-| `BusinessTransactionType` |  | |  | `cbttype` |  |  |
-| `FinancialClosingStep` |  | |  | `closingstep` |  |  |
-| `ControllingBusTransacType` |  | |  | `vrgng` |  |  |
-| `ReferenceDocumentType` |  | |  | `awtyp` |  |  |
-| `LogicalSystem` |  | |  | `awsys` |  |  |
-| `ReferenceDocumentContext` |  | |  | `aworg` |  |  |
-| `ReferenceDocument` |  | |  | `awref` |  |  |
-| `ReferenceDocumentItem` |  | |  | `cast( P_ACDOCA.awitem as fis_awitem preserving type )` |  |  |
-| `ReferenceDocumentItemGroup` |  | |  | `cast( P_ACDOCA.awitgrp as fis_awitgrp preserving type )` |  |  |
-| `TransactionSubitem` |  | |  | `subta` |  |  |
-| `AccountingNotificationUUID` |  | |  | `ACCTG_NOTIF_UUID` |  |  |
-| `OffsettingLedgerGLLineItem` |  | |  | `offstg_docln` |  |  |
-| `IsReversal` |  | |  | `xreversing` |  |  |
-| `IsReversed` |  | |  | `xreversed` |  |  |
-| `ReversalReferenceDocumentType` |  | |  | `awtyp_rev` |  |  |
-| `ReversalReferenceDocumentCntxt` |  | |  | `cast( P_ACDOCA.aworg_rev as fis_aworg_rev preserving type )` |  |  |
-| `ReversalReferenceDocument` |  | |  | `cast( P_ACDOCA.awref_rev as fis_awref_rev preserving type )` |  |  |
-| `ReversalTransactionSubitem` |  | |  | `subta_rev` |  |  |
-| `IsSettlement` |  | |  | `xsettling` |  |  |
-| `IsSettled` |  | |  | `xsettled` |  |  |
-| `PredecessorReferenceDocType` |  | |  | `cast( P_ACDOCA.prec_awtyp as fis_prec_awtyp preserving type )` |  |  |
-| `PredecessorReferenceDocCntxt` |  | |  | `cast( P_ACDOCA.prec_aworg as fis_prec_aworg preserving type )` |  |  |
-| `PredecessorReferenceDocument` |  | |  | `cast( P_ACDOCA.prec_awref as fis_prec_awref preserving type )` |  |  |
-| `PredecessorReferenceDocItem` |  | |  | `cast( P_ACDOCA.prec_awitem as fis_prec_awitem preserving type )` |  |  |
-| `PrdcssrJournalEntryCompanyCode` |  | |  | `cast( P_ACDOCA.prec_bukrs as fins_prec_bukrs_gfc preserving type )` |  |  |
-| `PrdcssrJournalEntryFiscalYear` |  | |  | `prec_gjahr` |  |  |
-| `PredecessorJournalEntry` |  | |  | `cast( P_ACDOCA.prec_belnr as fins_prec_belnr_gfc preserving type )` |  |  |
-| `PredecessorJournalEntryItem` |  | |  | `cast( P_ACDOCA.prec_docln as fins_prec_docln_gfc preserving type )` |  |  |
-| `SourceReferenceDocumentType` |  | |  | `cast( P_ACDOCA.src_awtyp as fis_src_awtyp preserving type )` |  |  |
-| `SourceLogicalSystem` |  | |  | `cast( P_ACDOCA.src_awsys as fis_src_awsys preserving type )` |  |  |
-| `SourceReferenceDocumentCntxt` |  | |  | `cast( P_ACDOCA.src_aworg as fis_src_aworg preserving type )` |  |  |
-| `SourceReferenceDocument` |  | |  | `cast( P_ACDOCA.src_awref as fis_src_awref preserving type )` |  |  |
-| `SourceReferenceDocumentItem` |  | |  | `cast( P_ACDOCA.src_awitem as fis_src_awitem preserving type )` |  |  |
-| `SourceReferenceDocSubitem` |  | |  | `cast( P_ACDOCA.src_awsubit as fis_src_awsubit preserving type )` |  |  |
-| `IsCommitment` |  | |  | `cast( P_ACDOCA.xcommitment as fis_xcommitment preserving type )` |  |  |
-| `JrnlEntryItemObsoleteReason` |  | |  | `obs_reason` |  |  |
-| `JournalEntryIsSecondaryEntry` |  | |  | `XSECONDARY` |  |  |
-| `JrnlPeriodEndClosingRunLogUUID` |  | |  | `closing_run_id` |  |  |
-| `OrganizationalChange` |  | |  | `orgl_change` |  |  |
-| `GLAccount` |  | |  | `racct` |  |  |
-| `CostCenter` |  | |  | `rcntr` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `FunctionalArea` |  | |  | `rfarea` |  |  |
-| `BusinessArea` |  | |  | `rbusa` |  |  |
-| `Segment` |  | |  | `segment` |  |  |
-| `PartnerCostCenter` |  | |  | `scntr` |  |  |
-| `PartnerProfitCenter` |  | |  | `pprctr` |  |  |
-| `PartnerFunctionalArea` |  | |  | `sfarea` |  |  |
-| `PartnerBusinessArea` |  | |  | `sbusa` |  |  |
-| `PartnerCompany` |  | |  | `rassc` |  |  |
-| `PartnerSegment` |  | |  | `psegment` |  |  |
-| `BalanceTransactionCurrency` |  | |  | `rtcur` |  |  |
-| `AmountInBalanceTransacCrcy` |  | |  | `tsl` |  |  |
-| `TransactionCurrency` |  | |  | `rwcur` |  |  |
-| `AmountInTransactionCurrency` |  | |  | `wsl` |  |  |
-| `CompanyCodeCurrency` |  | |  | `rhcur` |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `hsl` |  |  |
-| `GlobalCurrency` |  | |  | `rkcur` |  |  |
-| `AmountInGlobalCurrency` |  | |  | `ksl` |  |  |
-| `FunctionalCurrency` |  | |  | `rfccur` |  |  |
-| `AmountInFunctionalCurrency` |  | |  | `fcsl` |  |  |
-| `FreeDefinedCurrency1` |  | |  | `rocur` |  |  |
-| `AmountInFreeDefinedCurrency1` |  | |  | `osl` |  |  |
-| `FreeDefinedCurrency2` |  | |  | `rvcur` |  |  |
-| `AmountInFreeDefinedCurrency2` |  | |  | `vsl` |  |  |
-| `FreeDefinedCurrency3` |  | |  | `cast( P_ACDOCA.rbcur as fis_curr3 preserving type )` |  |  |
-| `AmountInFreeDefinedCurrency3` |  | |  | `bsl` |  |  |
-| `FreeDefinedCurrency4` |  | |  | `cast( P_ACDOCA.rccur as fis_curr4 preserving type )` |  |  |
-| `AmountInFreeDefinedCurrency4` |  | |  | `csl` |  |  |
-| `FreeDefinedCurrency5` |  | |  | `cast( P_ACDOCA.rdcur as fis_curr5 preserving type )` |  |  |
-| `AmountInFreeDefinedCurrency5` |  | |  | `dsl` |  |  |
-| `FreeDefinedCurrency6` |  | |  | `cast( P_ACDOCA.recur as fis_curr6 preserving type )` |  |  |
-| `AmountInFreeDefinedCurrency6` |  | |  | `esl` |  |  |
-| `FreeDefinedCurrency7` |  | |  | `rfcur` |  |  |
-| `AmountInFreeDefinedCurrency7` |  | |  | `fsl` |  |  |
-| `FreeDefinedCurrency8` |  | |  | `cast( P_ACDOCA.rgcur as fis_curr8 preserving type )` |  |  |
-| `AmountInFreeDefinedCurrency8` |  | |  | `gsl` |  |  |
-| `FixedAmountInGlobalCrcy` |  | |  | `kfsl` |  |  |
-| `GrpValnFixedAmtInGlobCrcy` |  | |  | `cast( P_ACDOCA.kfsl2 as fis_vgcur12_fix2 preserving type )` |  |  |
-| `PrftCtrValnFxdAmtInGlobCrcy` |  | |  | `cast( P_ACDOCA.kfsl3 as fis_vgcur12_fix3 preserving type )` |  |  |
-| `FixedAmountInCoCodeCrcy` |  | |  | `hfsl` |  |  |
-| `FixedAmountInTransCrcy` |  | |  | `wfsl` |  |  |
-| `TotalPriceVarcInGlobalCrcy` |  | |  | `psl` |  |  |
-| `GrpValnTotPrcVarcInGlobCrcy` |  | |  | `cast( P_ACDOCA.psl2 as fis_vpcur12_2 preserving type )` |  |  |
-| `PrftCtrValnTotPrcVarcInGlbCrcy` |  | |  | `cast( P_ACDOCA.psl3 as fis_vpcur12_3 preserving type )` |  |  |
-| `FixedPriceVarcInGlobalCrcy` |  | |  | `pfsl` |  |  |
-| `GrpValnFixedPrcVarcInGlobCrcy` |  | |  | `cast( P_ACDOCA.pfsl2 as fis_vpfcur12_2 preserving type )` |  |  |
-| `PrftCtrValnFxdPrcVarcInGlbCrcy` |  | |  | `cast( P_ACDOCA.pfsl3 as fis_vpfcur12_3 preserving type )` |  |  |
-| `ControllingObjectCurrency` |  | |  | `rco_ocur` |  |  |
-| `AmountInObjectCurrency` |  | |  | `cast( P_ACDOCA.co_osl as fis_vco_ocur12 preserving type )` |  |  |
-| `GrantCurrency` |  | |  | `rgm_ocur` |  |  |
-| `AmountInGrantCurrency` |  | |  | `gm_osl` |  |  |
-| `BaseUnit` |  | |  | `runit` |  |  |
-| `Quantity` |  | |  | `msl` |  |  |
-| `FixedQuantity` |  | |  | `cast( P_ACDOCA.mfsl as fis_quan1_12_fix preserving type )` |  |  |
-| `CostSourceUnit` |  | |  | `rvunit` |  |  |
-| `ValuationQuantity` |  | |  | `cast( P_ACDOCA.vmsl as fis_vquan1_12 preserving type )` |  |  |
-| `ValuationFixedQuantity` |  | |  | `cast( P_ACDOCA.vmfsl as fis_vquan1_12_fix preserving type )` |  |  |
-| `ReferenceQuantityUnit` |  | |  | `rrunit` |  |  |
-| `ReferenceQuantity` |  | |  | `rmsl` |  |  |
-| `AdditionalQuantity1Unit` |  | |  | `cast( P_ACDOCA.qunit1 as fis_qunit1 preserving type )` |  |  |
-| `AdditionalQuantity1` |  | |  | `cast( P_ACDOCA.quant1 as fis_quan1_l preserving type )` |  |  |
-| `AdditionalQuantity2Unit` |  | |  | `cast( P_ACDOCA.qunit2 as fis_qunit2 preserving type )` |  |  |
-| `AdditionalQuantity2` |  | |  | `cast( P_ACDOCA.quant2 as fis_quan2_l preserving type )` |  |  |
-| `AdditionalQuantity3Unit` |  | |  | `cast( P_ACDOCA.qunit3 as fis_qunit3 preserving type )` |  |  |
-| `AdditionalQuantity3` |  | |  | `cast( P_ACDOCA.quant3 as fis_quan3_l preserving type )` |  |  |
-| `IncmpltSummableValnQtyUnt` |  | |  | `CO_MEINH` |  |  |
-| `IncmpltSummableValnQty` |  | |  | `CO_MEGBTR` |  |  |
-| `IncmpltSummableValnFxdQty` |  | |  | `CO_MEFBTR` |  |  |
-| `DebitCreditCode` |  | |  | `drcrk` |  |  |
-| `FiscalPeriod` |  | |  | `poper` |  |  |
-| `FiscalYearVariant` |  | |  | `periv` |  |  |
-| `FiscalYearPeriod` |  | |  | `fiscyearper` |  |  |
-| `PostingDate` |  | |  | `budat` |  |  |
-| `DocumentDate` |  | |  | `bldat` |  |  |
-| `AccountingDocumentType` |  | |  | `blart` |  |  |
-| `AccountingDocumentItem` |  | |  | `buzei` |  |  |
-| `AssignmentReference` |  | |  | `zuonr` |  |  |
-| `AccountingDocumentCategory` |  | |  | `bstat` |  |  |
-| `JournalEntryItemCategory` |  | |  | `linetype` |  |  |
-| `PostingKey` |  | |  | `bschl` |  |  |
-| `TransactionTypeDetermination` |  | |  | `ktosl` |  |  |
-| `SubLedgerAcctLineItemType` |  | |  | `slalittype` |  |  |
-| `AccountingDocCreatedByUser` |  | |  | `usnam` |  |  |
-| `LastChangeDateTime` |  | |  | `cast( (case when P_ACDOCA.last_change_datetime <> 0 then P_ACDOCA.last_change_datetime when P_ACDOCA.last_change_datetime = 0 then P_ACDOCA.timestamp end) as fis_lastchange_datetime preserving type )` |  |  |
-| `CreationDateTime` |  | |  | `cast( P_ACDOCA.timestamp as fis_creation_datetime preserving type )` |  |  |
-| `CreationDate` |  | |  | `cast(substring( cast(P_ACDOCA.timestamp as abap.char(30)) , 1 , 8) as fis_cpdat)` |  |  |
-| `EliminationProfitCenter` |  | |  | `cast( P_ACDOCA.eprctr as fis_eprctr preserving type )` |  |  |
-| `OriginObjectType` |  | |  | `rhoart` |  |  |
-| `GLAccountType` |  | |  | `glaccount_type` |  |  |
-| `AlternativeGLAccount` |  | |  | `cast(P_ACDOCA.lokkt as fis_alternativeglaccount preserving type )` |  |  |
-| `CountryChartOfAccounts` |  | |  | `ktop2` |  |  |
-| `ItemIsSplit` |  | |  | `cast( P_ACDOCA.xsplitmod as xsplitmod_acd preserving type )` |  |  |
-| `ConsolidationUnit` |  | |  | `rbunit` |  |  |
-| `PartnerConsolidationUnit` |  | |  | `rbuptr` |  |  |
-| `Company` |  | |  | `rcomp` |  |  |
-| `ConsolidationChartOfAccounts` |  | |  | `ritclg` |  |  |
-| `CnsldtnFinancialStatementItem` |  | |  | `ritem` |  |  |
-| `CnsldtnSubitemCategory` |  | |  | `sityp` |  |  |
-| `CnsldtnSubitem` |  | |  | `subit` |  |  |
-| `InvoiceReference` |  | |  | `rebzg` |  |  |
-| `InvoiceReferenceFiscalYear` |  | |  | `rebzj` |  |  |
-| `FollowOnDocumentType` |  | |  | `cast( P_ACDOCA.rebzt as fis_rebzt preserving type )` |  |  |
-| `InvoiceItemReference` |  | |  | `rebzz` |  |  |
-| `ReferencePurchaseOrderCategory` |  | |  | `rbest` |  |  |
-| `PurchasingDocument` |  | |  | `ebeln` |  |  |
-| `PurchasingDocumentItem` |  | |  | `ebelp` |  |  |
-| `AccountAssignmentNumber` |  | |  | `cast( P_ACDOCA.zekkn as fis_dzekkn preserving type )` |  |  |
-| `DocumentItemText` |  | |  | `sgtxt` |  |  |
-| `SalesDocument` |  | |  | `cast(P_ACDOCA.kdauf as vbeln_va preserving type)` |  |  |
-| `SalesDocumentItem` |  | |  | `cast(P_ACDOCA.kdpos as posnr_va preserving type)` |  |  |
-| `Product` |  | |  | `cast (P_ACDOCA.matnr as productnumber)` |  |  |
-| `Plant` |  | |  | `werks` |  |  |
-| `Supplier` |  | |  | `lifnr` |  |  |
-| `Customer` |  | |  | `kunnr` |  |  |
-| `ServicesRenderedDate` |  | |  | `fbuda` |  |  |
-| `PerformancePeriodStartDate` |  | |  | `perop_beg` |  |  |
-| `PerformancePeriodEndDate` |  | |  | `perop_end` |  |  |
-| `ConditionContract` |  | |  | `coco_num` |  |  |
-| `ExchangeRateDate` |  | |  | `wwert` |  |  |
-| `ComponentBreakdown` |  | |  | `cast( P_ACDOCA.ucb_id as fis_fucb_id preserving type )` |  |  |
-| `CompBreakdownScaleNumerator` |  | |  | `cast( P_ACDOCA.ucb_scale_numerator as fin_fucb_scale_numerator preserving type )` |  |  |
-| `FinancialAccountType` |  | |  | `koart` |  |  |
-| `SpecialGLCode` |  | |  | `umskz` |  |  |
-| `TaxCode` |  | |  | `mwskz` |  |  |
-| `TaxCountry` |  | |  | `tax_country` |  |  |
-| `HouseBank` |  | |  | `hbkid` |  |  |
-| `HouseBankAccount` |  | |  | `hktid` |  |  |
-| `IsOpenItemManaged` |  | |  | `xopvw` |  |  |
-| `ClearingDate` |  | |  | `augdt` |  |  |
-| `ClearingDocFiscalYear` |  | |  | `cast( P_ACDOCA.auggj as fis_auggj_no_conv_depre preserving type )` |  |  |
-| `ClearingAccountingDocument` |  | |  | `cast( P_ACDOCA.augbl as fis_augbl_depre preserving type )` |  |  |
-| `ClearingJournalEntryFiscalYear` |  | |  | `auggj` |  |  |
-| `ClearingJournalEntry` |  | |  | `augbl` |  |  |
-| `ValueDate` |  | |  | `valut` |  |  |
-| `GeneralLedgerAgingScope` |  | |  | `AGING` |  |  |
-| `GeneralLedgerAgingIncrement` |  | |  | `AGING_INCRMNT` |  |  |
-| `AssetDepreciationArea` |  | |  | `afabe` |  |  |
-| `MasterFixedAsset` |  | |  | `anln1` |  |  |
-| `FixedAsset` |  | |  | `anln2` |  |  |
-| `AssetValueDate` |  | |  | `bzdat` |  |  |
-| `AssetTransactionType` |  | |  | `anbwa` |  |  |
-| `AssetAcctTransClassfctn` |  | |  | `movcat` |  |  |
-| `DepreciationFiscalPeriod` |  | |  | `depr_period` |  |  |
-| `GroupMasterFixedAsset` |  | |  | `anlgr` |  |  |
-| `GroupFixedAsset` |  | |  | `anlgr2` |  |  |
-| `AssetClass` |  | |  | `anlkl` |  |  |
-| `PartnerMasterFixedAsset` |  | |  | `panl1` |  |  |
-| `PartnerFixedAsset` |  | |  | `panl2` |  |  |
-| `CostEstimate` |  | |  | `kalnr` |  |  |
-| `InventorySpecialStockValnType` |  | |  | `cast( P_ACDOCA.kzbws as fis_inventoryspclstockvalntype preserving type )` |  |  |
-| `IsSupplierStockValuation` |  | |  | `cast( P_ACDOCA.xobew as fis_mlxobew preserving type )` |  |  |
-| `InventorySpecialStockType` |  | |  | `cast( P_ACDOCA.sobkz as fis_inventoryspecialstocktype preserving type )` |  |  |
-| `InventorySpclStkSalesDocument` |  | |  | `cast( P_ACDOCA.mat_kdauf as fis_mlmat_kdauf preserving type )` |  |  |
-| `InventorySpclStkSalesDocItm` |  | |  | `cast( P_ACDOCA.mat_kdpos as fis_mlmat_kdpos preserving type )` |  |  |
-| `InvtrySpclStockWBSElmntIntID` |  | |  | `cast( P_ACDOCA.mat_pspnr as fis_invspstock_wbsint_no_conv preserving type )` |  |  |
-| `InventorySpclStockWBSElement` |  | |  | `cast( P_ACDOCA.mat_ps_posid as fis_invspstock_wbs_no_conv preserving type )` |  |  |
-| `InventorySpecialStockSupplier` |  | |  | `mat_lifnr` |  |  |
-| `InventoryValuationType` |  | |  | `cast( P_ACDOCA.bwtar as fis_bwtar_d preserving type )` |  |  |
-| `ValuationArea` |  | |  | `bwkey` |  |  |
-| `MaterialLedgerProcessType` |  | |  | `cast(P_ACDOCA.mlptyp as fml_process_type preserving type )` |  |  |
-| `MaterialLedgerCategory` |  | |  | `cast(P_ACDOCA.mlcateg as fml_category preserving type )` |  |  |
-| `SlsPriceAmountInCoCodeCrcy` |  | |  | `cast(P_ACDOCA.hvkwrt as fis_lcrcy_sp_value preserving type )` |  |  |
-| `ProductPriceControl` |  | |  | `cast(P_ACDOCA.vprsv as fml_price_control preserving type )` |  |  |
-| `ProcurementAlternative` |  | |  | `cast( P_ACDOCA.qsbvalt as fis_ml_qsbvalt preserving type )` |  |  |
-| `ProductionProcess` |  | |  | `cast( P_ACDOCA.qsprocess as fis_ml_qsprocess preserving type )` |  |  |
-| `CurPlanProjSlsOrdValnStrategy` |  | |  | `lbwst` |  |  |
-| `SenderCompanyCode` |  | |  | `cast( P_ACDOCA.bukrs_sender as fis_bukrs_sender preserving type )` |  |  |
-| `SenderGLAccount` |  | |  | `racct_sender` |  |  |
-| `SenderAccountAssignment` |  | |  | `cast( P_ACDOCA.accas_sender as fis_accas_sender preserving type )` |  |  |
-| `SenderAccountAssignmentType` |  | |  | `cast( P_ACDOCA.accasty_sender as fis_accasty_sender preserving type )` |  |  |
-| `ControllingObject` |  | |  | `cast( P_ACDOCA.objnr as fis_objnr preserving type)` |  |  |
-| `ControllingKeySubNumber` |  | |  | `hrkft` |  |  |
-| `CostOriginGroup` |  | |  | `hkgrp` |  |  |
-| `OriginSenderObject` |  | |  | `uspob` |  |  |
-| `ControllingDebitCreditCode` |  | |  | `cast( P_ACDOCA.co_belkz as fis_co_belkz preserving type )` |  |  |
-| `OriginCtrlgDebitCreditCode` |  | |  | `co_beknz` |  |  |
-| `ControllingObjectDebitType` |  | |  | `cast( P_ACDOCA.beltp as fis_bp_inout preserving type )` |  |  |
-| `QuantityIsIncomplete` |  | |  | `muvflg` |  |  |
-| `SettlementDistributionRuleGrp` |  | |  | `bureg` |  |  |
-| `OffsettingAccount` |  | |  | `gkont` |  |  |
-| `OffsettingAccountType` |  | |  | `cast( P_ACDOCA.gkoar as fis_gkoar preserving type )` |  |  |
-| `OffsettingChartOfAccounts` |  | |  | `case P_ACDOCA.gkoar when 'D' then cast (' ' as fis_offsettingktopl preserving type ) when 'K' then cast (' ' as fis_offsettingktopl preserving type ) else cast( P_ACDOCA.ktopl as fis_offsettingktopl preserving type ) end` |  |  |
-| `LineItemIsCompleted` |  | |  | `erlkz` |  |  |
-| `PersonnelNumber` |  | |  | `pernr` |  |  |
-| `ProfitabilitySegment` |  | |  | `paobjnr` |  |  |
-| `ControllingObjectClass` |  | |  | `scope` |  |  |
-| `PartnerCompanyCode` |  | |  | `cast( P_ACDOCA.pbukrs as fis_pbukrs preserving type )` |  |  |
-| `PartnerControllingObjectClass` |  | |  | `pscope` |  |  |
-| `OriginProfitCenter` |  | |  | `uprctr` |  |  |
-| `OriginOrder` |  | |  | `aufnr_org` |  |  |
-| `OriginCostCtrActivityType` |  | |  | `ulstar` |  |  |
-| `OriginCostCenter` |  | |  | `ukostl` |  |  |
-| `OriginProduct` |  | |  | `UMATNR` |  |  |
-| `VarianceOriginGLAccount` |  | |  | `VARC_UACCT` |  |  |
-| `AccountAssignment` |  | |  | `accas` |  |  |
-| `AccountAssignmentType` |  | |  | `accasty` |  |  |
-| `CostCtrActivityType` |  | |  | `lstar` |  |  |
-| `OrderID` |  | |  | `aufnr` |  |  |
-| `OrderCategory` |  | |  | `autyp` |  |  |
-| `WBSElementInternalID` |  | |  | `cast( P_ACDOCA.ps_psp_pnr as fis_wbsint_no_conv preserving type )` |  |  |
-| `WBSElement` |  | |  | `cast( P_ACDOCA.ps_posid as fis_wbs_no_conv preserving type )` |  |  |
-| `PartnerWBSElementInternalID` |  | |  | `cast( P_ACDOCA.pps_psp_pnr as fis_partner_wbsint_no_conv preserving type )` |  |  |
-| `PartnerWBSElement` |  | |  | `cast( P_ACDOCA.pps_posid as fis_partner_wbs_no_conv preserving type )` |  |  |
-| `ProjectInternalID` |  | |  | `cast( P_ACDOCA.ps_prj_pnr as fis_projectint_no_conv preserving type )` |  |  |
-| `Project` |  | |  | `cast( P_ACDOCA.ps_pspid as fis_project_no_conv preserving type )` |  |  |
-| `PartnerProjectInternalID` |  | |  | `cast( P_ACDOCA.pps_prj_pnr as fis_part_projectint_no_conv preserving type )` |  |  |
-| `PartnerProject` |  | |  | `cast( P_ACDOCA.pps_pspid as fis_part_project_no_conv preserving type )` |  |  |
-| `OperatingConcern` |  | |  | `erkrs` |  |  |
-| `ProjectNetwork` |  | |  | `nplnr` |  |  |
-| `RelatedNetworkActivity` |  | |  | `nplnr_vorgn` |  |  |
-| `BusinessProcess` |  | |  | `prznr` |  |  |
-| `CostObject` |  | |  | `kstrg` |  |  |
-| `BillableControl` |  | |  | `bemot` |  |  |
-| `CostAnalysisResource` |  | |  | `rsrce` |  |  |
-| `CustomerServiceNotification` |  | |  | `cast( P_ACDOCA.qmnum as fis_qmnum preserving type )` |  |  |
-| `ServiceDocumentType` |  | |  | `service_doc_type` |  |  |
-| `ServiceDocument` |  | |  | `service_doc_id` |  |  |
-| `ServiceDocumentItem` |  | |  | `service_doc_item_id` |  |  |
-| `PartnerServiceDocumentType` |  | |  | `cast( P_ACDOCA.pservice_doc_type as fis_psrvdoc_type preserving type )` |  |  |
-| `PartnerServiceDocument` |  | |  | `cast( P_ACDOCA.pservice_doc_id as fis_psrvdoc_id preserving type )` |  |  |
-| `PartnerServiceDocumentItem` |  | |  | `cast( P_ACDOCA.pservice_doc_item_id as fis_psrvdoc_item_id preserving type )` |  |  |
-| `ServiceContractType` |  | |  | `service_contract_type` |  |  |
-| `ServiceContract` |  | |  | `service_contract_id` |  |  |
-| `ServiceContractItem` |  | |  | `service_contract_item_id` |  |  |
-| `BusinessSolutionOrder` |  | |  | `solution_order_id` |  |  |
-| `BusinessSolutionOrderItem` |  | |  | `solution_order_item_id` |  |  |
-| `ProviderContract` |  | |  | `vtkey` |  |  |
-| `ProviderContractItem` |  | |  | `vtpos` |  |  |
-| `RevenueAccountingContract` |  | |  | `ra_contract_id` |  |  |
-| `PerformanceObligation` |  | |  | `ra_pob_id` |  |  |
-| `TimeSheetOvertimeCategory` |  | |  | `overtimecat` |  |  |
-| `PartnerAccountAssignment` |  | |  | `paccas` |  |  |
-| `PartnerAccountAssignmentType` |  | |  | `paccasty` |  |  |
-| `StstclAccountAssignmentType1` |  | |  | `co_accasty_n1` |  |  |
-| `StstclAccountAssignmentType2` |  | |  | `co_accasty_n2` |  |  |
-| `StstclAccountAssignmentType3` |  | |  | `co_accasty_n3` |  |  |
-| `WorkPackage` |  | |  | `cast( P_ACDOCA.ps_posid as /cpd/plan_item_id )` |  |  |
-| `WorkItem` |  | |  | `work_item_id` |  |  |
-| `PartnerCostCtrActivityType` |  | |  | `plstar` |  |  |
-| `PartnerOrder` |  | |  | `paufnr` |  |  |
-| `PartnerOrderCategory` |  | |  | `pautyp` |  |  |
-| `PartnerSalesDocument` |  | |  | `pkdauf` |  |  |
-| `PartnerSalesDocumentItem` |  | |  | `pkdpos` |  |  |
-| `PartnerProjectNetwork` |  | |  | `cast( P_ACDOCA.pnplnr as fis_par_npln preserving type )` |  |  |
-| `PartnerProjectNetworkActivity` |  | |  | `pnplnr_vorgn` |  |  |
-| `PartnerBusinessProcess` |  | |  | `cast( P_ACDOCA.pprznr as fis_par_prznr preserving type )` |  |  |
-| `PartnerCostObject` |  | |  | `pkstrg` |  |  |
-| `ControllingDocumentItem` |  | |  | `cast( P_ACDOCA.co_buzei as co_buzei_acd preserving type )` |  |  |
-| `VarianceOriginGroup` |  | |  | `varc_hkgrp` |  |  |
-| `BillingDocumentType` |  | |  | `fkart` |  |  |
-| `SalesOrganization` |  | |  | `vkorg` |  |  |
-| `DistributionChannel` |  | |  | `vtweg` |  |  |
-| `OrganizationDivision` |  | |  | `spart` |  |  |
-| `SoldProduct` |  | |  | `matnr_copa` |  |  |
-| `SoldProductGroup` |  | |  | `matkl` |  |  |
-| `CustomerGroup` |  | |  | `kdgrp` |  |  |
-| `CustomerSupplierCountry` |  | |  | `cast( P_ACDOCA.land1 as fis_land1_gp preserving type )` |  |  |
-| `CustomerSupplierIndustry` |  | |  | `cast( P_ACDOCA.brsch as fis_brsch preserving type )` |  |  |
-| `SalesDistrict` |  | |  | `bzirk` |  |  |
-| `BillToParty` |  | |  | `kunre` |  |  |
-| `ShipToParty` |  | |  | `kunwe` |  |  |
-| `CustomerSupplierCorporateGroup` |  | |  | `cast( P_ACDOCA.konzs as fis_konzs preserving type )` |  |  |
-| `CashLedgerCompanyCode` |  | |  | `re_bukrs` |  |  |
-| `CashLedgerAccount` |  | |  | `re_account` |  |  |
-| `FinancialManagementArea` |  | |  | `fikrs` |  |  |
-| `CommitmentItem` |  | |  | `fipex` |  |  |
-| `FundsCenter` |  | |  | `fistl` |  |  |
-| `FundedProgram` |  | |  | `measure` |  |  |
-| `Fund` |  | |  | `rfund` |  |  |
-| `GrantID` |  | |  | `rgrant_nbr` |  |  |
-| `BudgetPeriod` |  | |  | `rbudget_pd` |  |  |
-| `PartnerFund` |  | |  | `sfund` |  |  |
-| `PartnerGrant` |  | |  | `sgrant_nbr` |  |  |
-| `PartnerBudgetPeriod` |  | |  | `cast( P_ACDOCA.sbudget_pd as fis_fm_pbudget_period preserving type )` |  |  |
-| `PubSecBudgetAccount` |  | |  | `bdgt_account` |  |  |
-| `PubSecBudgetAccountCoCode` |  | |  | `bdgt_account_cocode` |  |  |
-| `PubSecBudgetCnsmpnDate` |  | |  | `bdgt_cnsmpn_date` |  |  |
-| `PubSecBudgetCnsmpnFsclPeriod` |  | |  | `bdgt_cnsmpn_period` |  |  |
-| `PubSecBudgetCnsmpnFsclYear` |  | |  | `bdgt_cnsmpn_year` |  |  |
-| `PubSecBudgetIsRelevant` |  | |  | `bdgt_relevant` |  |  |
-| `PubSecBudgetCnsmpnType` |  | |  | `bdgt_cnsmpn_type` |  |  |
-| `PubSecBudgetCnsmpnAmtType` |  | |  | `bdgt_cnsmpn_amount_type` |  |  |
-| `SponsoredProgram` |  | |  | `rsponsored_prog` |  |  |
-| `SponsoredClass` |  | |  | `rsponsored_class` |  |  |
-| `GteeMBudgetValidityNumber` |  | |  | `rbdgt_vldty_nbr` |  |  |
-| `EarmarkedFundsDocument` |  | |  | `kblnr` |  |  |
-| `EarmarkedFundsDocumentItem` |  | |  | `kblpos` |  |  |
-| `FinancialServicesProductGroup` |  | |  | `FS_PRODUCT_GROUP` |  |  |
-| `FinancialServicesBranch` |  | |  | `BRANCH_ID` |  |  |
-| `FinancialDataSource` |  | |  | `DATASOURCE_ID` |  |  |
-| `JointVenture` |  | |  | `vname` |  |  |
-| `JointVentureEquityGroup` |  | |  | `cast( P_ACDOCA.egrup as jv_egroup_cds preserving type )` |  |  |
-| `JointVentureCostRecoveryCode` |  | |  | `cast( P_ACDOCA.recid as jv_recind_cds preserving type )` |  |  |
-| `JointVenturePartner` |  | |  | `cast( P_ACDOCA.vptnr as jv_part_cds preserving type )` |  |  |
-| `JointVentureBillingType` |  | |  | `cast( P_ACDOCA.btype as jv_bilind_cds preserving type )` |  |  |
-| `JointVentureEquityType` |  | |  | `cast( P_ACDOCA.etype as jv_etype_cds preserving type )` |  |  |
-| `JointVentureProductionDate` |  | |  | `cast( P_ACDOCA.prodper as jv_prodper_cds preserving type )` |  |  |
-| `JointVentureBillingDate` |  | |  | `cast( P_ACDOCA.billm as jv_billm_cds preserving type )` |  |  |
-| `JointVentureOperationalDate` |  | |  | `cast( P_ACDOCA.pom as jv_pom_cds preserving type )` |  |  |
-| `CutbackRun` |  | |  | `cast( P_ACDOCA.cbrunid as jv_cbrunid_cds preserving type )` |  |  |
-| `JointVentureAccountingActivity` |  | |  | `cast( P_ACDOCA.jvactivity as jv_activity_cds preserving type )` |  |  |
-| `PartnerVenture` |  | |  | `cast( P_ACDOCA.pvname as jv_pvname_cds preserving type )` |  |  |
-| `PartnerEquityGroup` |  | |  | `cast( P_ACDOCA.pegrup as jv_pegrup_cds preserving type )` |  |  |
-| `SenderCostRecoveryCode` |  | |  | `cast( P_ACDOCA.s_recind as jv_srecind_cds preserving type )` |  |  |
-| `CutbackAccount` |  | |  | `cast( P_ACDOCA.cbracct as jv_cbracct_cds preserving type )` |  |  |
-| `CutbackCostObject` |  | |  | `cast( P_ACDOCA.cbobjnr as jv_cbobjnr_cds preserving type )` |  |  |
-| `REBusinessEntity` |  | |  | `SWENR` |  |  |
-| `RealEstateBuilding` |  | |  | `SGENR` |  |  |
-| `RealEstateProperty` |  | |  | `SGRNR` |  |  |
-| `RERentalObject` |  | |  | `SMENR` |  |  |
-| `RealEstateContract` |  | |  | `RECNNR` |  |  |
-| `REServiceChargeKey` |  | |  | `snksl` |  |  |
-| `RESettlementUnitID` |  | |  | `sempsl` |  |  |
-| `SettlementReferenceDate` |  | |  | `cast( P_ACDOCA.dabrz as fis_dabrbez preserving type )` |  |  |
-| `REPartnerBusinessEntity` |  | |  | `pswenr` |  |  |
-| `RealEstatePartnerBuilding` |  | |  | `psgenr` |  |  |
-| `RealEstatePartnerProperty` |  | |  | `psgrnr` |  |  |
-| `REPartnerRentalObject` |  | |  | `psmenr` |  |  |
-| `RealEstatePartnerContract` |  | |  | `precnnr` |  |  |
-| `REPartnerServiceChargeKey` |  | |  | `psnksl` |  |  |
-| `REPartnerSettlementUnitID` |  | |  | `psempsl` |  |  |
-| `PartnerSettlementReferenceDate` |  | |  | `pdabrz` |  |  |
-| `AccrualObjectType` |  | |  | `acrobjtype` |  |  |
-| `AccrualObjectLogicalSystem` |  | |  | `acrlogsys` |  |  |
-| `AccrualObject` |  | |  | `acrobj_id` |  |  |
-| `AccrualSubobject` |  | |  | `acrsobj_id` |  |  |
-| `AccrualItemType` |  | |  | `acritmtype` |  |  |
-| `AccrualReferenceObject` |  | |  | `acrrefobj_id` |  |  |
-| `AccrualValueDate` |  | |  | `acrvaldat` |  |  |
-| `FinancialValuationObjectType` |  | |  | `cast( P_ACDOCA.valobjtype as fis_val_obj_type preserving type )` |  |  |
-| `FinancialValuationObject` |  | |  | `cast( P_ACDOCA.valobj_id as fis_val_obj_id preserving type )` |  |  |
-| `FinancialValuationSubobject` |  | |  | `cast( P_ACDOCA.valsobj_id as fis_val_subobj_id preserving type )` |  |  |
-| `NetDueDate` |  | |  | `netdt` |  |  |
-| `CreditRiskClass` |  | |  | `risk_class` |  |  |
-| `WorkCenterInternalID` |  | |  | `arbid` |  |  |
-| `OrderOperation` |  | |  | `vornr` |  |  |
-| `OrderItem` |  | |  | `aufps` |  |  |
-| `PartnerOrderItem` |  | |  | `paufps` |  |  |
-| `OrderSuboperation` |  | |  | `uvorn` |  |  |
-| `Equipment` |  | |  | `equnr` |  |  |
-| `FunctionalLocation` |  | |  | `tplnr` |  |  |
-| `Assembly` |  | |  | `istru` |  |  |
-| `MaintenanceActivityType` |  | |  | `ilart` |  |  |
-| `MaintenanceOrderPlanningCode` |  | |  | `plknz` |  |  |
-| `MaintPriorityType` |  | |  | `artpr` |  |  |
-| `MaintPriority` |  | |  | `priok` |  |  |
-| `SuperiorOrder` |  | |  | `maufnr` |  |  |
-| `ProductGroup` |  | |  | `cast( P_ACDOCA.matkl_mm as fis_matkl_mm preserving type )` |  |  |
-| `MaintenanceOrderIsPlanned` |  | |  | `planned_parts_work` |  |  |
-| `OriginOrderOperation` |  | |  | `vornr_org` |  |  |
-| `JrnlEntryItemMigrationSource` |  | |  | `mig_source` |  |  |
+| `SourceLedger` | ✓ | |  | `rldnr` | `CHAR(2)` | Source Ledger |
+| `CompanyCode` | ✓ | |  | `rbukrs` | `CHAR(4)` | Company Code |
+| `FiscalYear` | ✓ | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocument` | ✓ | |  | `belnr` | `CHAR(10)` | Journal Entry |
+| `LedgerGLLineItem` | ✓ | |  | `docln` | `CHAR(6)` | General Ledger Journal Entry Line Item |
+| `LedgerFiscalYear` |  | |  | `ryear` | `NUMC(4)` | Fiscal Year of Ledger |
+| `GLRecordType` |  | |  | `rrcty` | `CHAR(1)` | Record Type |
+| `JrnlEntrAltvFYConsecutiveID` |  | |  | `DOCNR_LD` | `CHAR(10)` | Shifted Fiscal Year Consecutive ID |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `FinancialTransactionType` |  | |  | `rmvct` | `CHAR(3)` | Financial Transaction Type |
+| `GLBusinessTransactionType` |  | |  | `vorgn` | `CHAR(4)` | Transaction Type for General Ledger |
+| `BusinessTransactionCategory` |  | |  | `bttype` | `CHAR(4)` | Business Transaction Category |
+| `BusinessTransactionType` |  | |  | `cbttype` | `CHAR(4)` | Business Transaction Type |
+| `FinancialClosingStep` |  | |  | `closingstep` | `NUMC(3)` | Financial Closing Step |
+| `ControllingBusTransacType` |  | |  | `vrgng` | `CHAR(4)` | CO Business Transaction |
+| `ReferenceDocumentType` |  | |  | `awtyp` | `CHAR(5)` | Reference Document Type |
+| `LogicalSystem` |  | |  | `awsys` | `CHAR(10)` | Logical System |
+| `ReferenceDocumentContext` |  | |  | `aworg` | `CHAR(10)` | Reference Document Context |
+| `ReferenceDocument` |  | |  | `awref` | `CHAR(10)` | Reference Doc. Number |
+| `ReferenceDocumentItem` |  | |  | `cast( P_ACDOCA.awitem as fis_awitem preserving type )` | `NUMC(6)` | Reference Document Item |
+| `ReferenceDocumentItemGroup` |  | |  | `cast( P_ACDOCA.awitgrp as fis_awitgrp preserving type )` | `NUMC(6)` | Reference Document Item Group |
+| `TransactionSubitem` |  | |  | `subta` | `NUMC(6)` | Partial Document to be balanced to zero |
+| `AccountingNotificationUUID` |  | |  | `ACCTG_NOTIF_UUID` | `RAW(16)` | Accounting Notification UUID |
+| `OffsettingLedgerGLLineItem` |  | |  | `offstg_docln` | `CHAR(6)` | General Ledger Offsetting Entry Line Item |
+| `IsReversal` |  | |  | `xreversing` | `CHAR(1)` | Indicator: Item is Reversing Another Item |
+| `IsReversed` |  | |  | `xreversed` | `CHAR(1)` | Indicator: Item is Reversed |
+| `ReversalReferenceDocumentType` |  | |  | `awtyp_rev` | `CHAR(5)` | Reversal Reference Document Type |
+| `ReversalReferenceDocumentCntxt` |  | |  | `cast( P_ACDOCA.aworg_rev as fis_aworg_rev preserving type )` | `CHAR(10)` | Reversal Reference Document Context |
+| `ReversalReferenceDocument` |  | |  | `cast( P_ACDOCA.awref_rev as fis_awref_rev preserving type )` | `CHAR(10)` | Reversal Reference Document |
+| `ReversalTransactionSubitem` |  | |  | `subta_rev` | `NUMC(6)` | Reversal Transaction Sub Item |
+| `IsSettlement` |  | |  | `xsettling` | `CHAR(1)` | Indicator: Item is Settling or Transferring Another Item |
+| `IsSettled` |  | |  | `xsettled` | `CHAR(1)` | Indicator: Line Item is Settled or Transferred |
+| `PredecessorReferenceDocType` |  | |  | `cast( P_ACDOCA.prec_awtyp as fis_prec_awtyp preserving type )` | `CHAR(5)` | Predecessor Reference Document Type |
+| `PredecessorReferenceDocCntxt` |  | |  | `cast( P_ACDOCA.prec_aworg as fis_prec_aworg preserving type )` | `CHAR(10)` | Predecessor Reference Document Context |
+| `PredecessorReferenceDocument` |  | |  | `cast( P_ACDOCA.prec_awref as fis_prec_awref preserving type )` | `CHAR(10)` | Predecessor Reference Document |
+| `PredecessorReferenceDocItem` |  | |  | `cast( P_ACDOCA.prec_awitem as fis_prec_awitem preserving type )` | `NUMC(6)` | Predecessor Reference Document Item |
+| `PrdcssrJournalEntryCompanyCode` |  | |  | `cast( P_ACDOCA.prec_bukrs as fins_prec_bukrs_gfc preserving type )` | `CHAR(4)` | Preceding Journal Entry Company Code |
+| `PrdcssrJournalEntryFiscalYear` |  | |  | `prec_gjahr` | `NUMC(4)` | Preceding Journal Entry Fiscal Year |
+| `PredecessorJournalEntry` |  | |  | `cast( P_ACDOCA.prec_belnr as fins_prec_belnr_gfc preserving type )` | `CHAR(10)` | Preceding Journal Entry Document Number |
+| `PredecessorJournalEntryItem` |  | |  | `cast( P_ACDOCA.prec_docln as fins_prec_docln_gfc preserving type )` | `CHAR(6)` | Preceding Journal Entry Line Item |
+| `SourceReferenceDocumentType` |  | |  | `cast( P_ACDOCA.src_awtyp as fis_src_awtyp preserving type )` | `CHAR(5)` | Source Reference Document Type |
+| `SourceLogicalSystem` |  | |  | `cast( P_ACDOCA.src_awsys as fis_src_awsys preserving type )` | `CHAR(10)` | Source Logical System |
+| `SourceReferenceDocumentCntxt` |  | |  | `cast( P_ACDOCA.src_aworg as fis_src_aworg preserving type )` | `CHAR(10)` | Source Reference Document Context |
+| `SourceReferenceDocument` |  | |  | `cast( P_ACDOCA.src_awref as fis_src_awref preserving type )` | `CHAR(10)` | Source Reference Document |
+| `SourceReferenceDocumentItem` |  | |  | `cast( P_ACDOCA.src_awitem as fis_src_awitem preserving type )` | `NUMC(6)` | Source Reference Document Item |
+| `SourceReferenceDocSubitem` |  | |  | `cast( P_ACDOCA.src_awsubit as fis_src_awsubit preserving type )` | `NUMC(6)` | Source Reference Document Subitem |
+| `IsCommitment` |  | |  | `cast( P_ACDOCA.xcommitment as fis_xcommitment preserving type )` | `CHAR(1)` | Indicator: Is Commitment |
+| `JrnlEntryItemObsoleteReason` |  | |  | `obs_reason` | `CHAR(1)` | Journal Entry Item Obsolete Reason |
+| `JournalEntryIsSecondaryEntry` |  | |  | `XSECONDARY` | `CHAR(1)` | Journal Entry Is Secondary Entry |
+| `JrnlPeriodEndClosingRunLogUUID` |  | |  | `closing_run_id` | `RAW(16)` | UUID of Financial Closing Run |
+| `OrganizationalChange` |  | |  | `orgl_change` | `CHAR(10)` | Orgl Change |
+| `GLAccount` |  | |  | `racct` | `CHAR(10)` | G/L Account |
+| `CostCenter` |  | |  | `rcntr` | `CHAR(10)` | Cost Center |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | Profit Center |
+| `FunctionalArea` |  | |  | `rfarea` | `CHAR(16)` | Functional Area |
+| `BusinessArea` |  | |  | `rbusa` | `CHAR(4)` | Business Area |
+| `Segment` |  | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `PartnerCostCenter` |  | |  | `scntr` | `CHAR(10)` | Partner Cost Center |
+| `PartnerProfitCenter` |  | |  | `pprctr` | `CHAR(10)` | Partner Profit Center |
+| `PartnerFunctionalArea` |  | |  | `sfarea` | `CHAR(16)` | Partner Functional Area |
+| `PartnerBusinessArea` |  | |  | `sbusa` | `CHAR(4)` | Partner Business Area |
+| `PartnerCompany` |  | |  | `rassc` | `CHAR(6)` | Company ID of Trading Partner |
+| `PartnerSegment` |  | |  | `psegment` | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `BalanceTransactionCurrency` |  | |  | `rtcur` | `CUKY(5)` | Balance Transaction Currency |
+| `AmountInBalanceTransacCrcy` |  | |  | `tsl` | `CURR(23)` | Amount in Balance Transaction Currency |
+| `TransactionCurrency` |  | |  | `rwcur` | `CUKY(5)` | Transaction Currency |
+| `AmountInTransactionCurrency` |  | |  | `wsl` | `CURR(23)` | Amount in Transaction Currency |
+| `CompanyCodeCurrency` |  | |  | `rhcur` | `CUKY(5)` | Company Code Currency |
+| `AmountInCompanyCodeCurrency` |  | |  | `hsl` | `CURR(23)` | Amount in Company Code Currency |
+| `GlobalCurrency` |  | |  | `rkcur` | `CUKY(5)` | Global Currency |
+| `AmountInGlobalCurrency` |  | |  | `ksl` | `CURR(23)` | Amount in Global Currency |
+| `FunctionalCurrency` |  | |  | `rfccur` | `CUKY(5)` | Functional Currency |
+| `AmountInFunctionalCurrency` |  | |  | `fcsl` | `CURR(23)` | Amount in Functional Currency |
+| `FreeDefinedCurrency1` |  | |  | `rocur` | `CUKY(5)` | Freely Defined Currency 1 |
+| `AmountInFreeDefinedCurrency1` |  | |  | `osl` | `CURR(23)` | Amount in Freely Defined Currency 1 |
+| `FreeDefinedCurrency2` |  | |  | `rvcur` | `CUKY(5)` | Freely Defined Currency 2 |
+| `AmountInFreeDefinedCurrency2` |  | |  | `vsl` | `CURR(23)` | Amount in Freely Defined Currency 2 |
+| `FreeDefinedCurrency3` |  | |  | `cast( P_ACDOCA.rbcur as fis_curr3 preserving type )` | `CUKY(5)` | Freely Defined Currency 3 |
+| `AmountInFreeDefinedCurrency3` |  | |  | `bsl` | `CURR(23)` | Amount in Freely Defined Currency 3 |
+| `FreeDefinedCurrency4` |  | |  | `cast( P_ACDOCA.rccur as fis_curr4 preserving type )` | `CUKY(5)` | Freely Defined Currency 4 |
+| `AmountInFreeDefinedCurrency4` |  | |  | `csl` | `CURR(23)` | Amount in Freely Defined Currency 4 |
+| `FreeDefinedCurrency5` |  | |  | `cast( P_ACDOCA.rdcur as fis_curr5 preserving type )` | `CUKY(5)` | Freely Defined Currency 5 |
+| `AmountInFreeDefinedCurrency5` |  | |  | `dsl` | `CURR(23)` | Amount in Freely Defined Currency 5 |
+| `FreeDefinedCurrency6` |  | |  | `cast( P_ACDOCA.recur as fis_curr6 preserving type )` | `CUKY(5)` | Freely Defined Currency 6 |
+| `AmountInFreeDefinedCurrency6` |  | |  | `esl` | `CURR(23)` | Amount in Freely Defined Currency 6 |
+| `FreeDefinedCurrency7` |  | |  | `rfcur` | `CUKY(5)` | Freely Defined Currency 7 |
+| `AmountInFreeDefinedCurrency7` |  | |  | `fsl` | `CURR(23)` | Amount in Freely Defined Currency 7 |
+| `FreeDefinedCurrency8` |  | |  | `cast( P_ACDOCA.rgcur as fis_curr8 preserving type )` | `CUKY(5)` | Freely Defined Currency 8 |
+| `AmountInFreeDefinedCurrency8` |  | |  | `gsl` | `CURR(23)` | Amount in Freely Defined Currency 8 |
+| `FixedAmountInGlobalCrcy` |  | |  | `kfsl` | `CURR(23)` | Fixed Amount in Global Currency |
+| `GrpValnFixedAmtInGlobCrcy` |  | |  | `cast( P_ACDOCA.kfsl2 as fis_vgcur12_fix2 preserving type )` | `CURR(23)` | Group Valuation Fixed Amount in Global Currency |
+| `PrftCtrValnFxdAmtInGlobCrcy` |  | |  | `cast( P_ACDOCA.kfsl3 as fis_vgcur12_fix3 preserving type )` | `CURR(23)` | Profit Center Valuation Fixed Amount in Global Currency |
+| `FixedAmountInCoCodeCrcy` |  | |  | `hfsl` | `CURR(23)` | Fixed Amount in Company Currency |
+| `FixedAmountInTransCrcy` |  | |  | `wfsl` | `CURR(23)` | Fixed Amount in Transaction Currency |
+| `TotalPriceVarcInGlobalCrcy` |  | |  | `psl` | `CURR(23)` | Total Price Variance in Global Currency |
+| `GrpValnTotPrcVarcInGlobCrcy` |  | |  | `cast( P_ACDOCA.psl2 as fis_vpcur12_2 preserving type )` | `CURR(23)` | Group Valuation Total Price Variance in Global Currency |
+| `PrftCtrValnTotPrcVarcInGlbCrcy` |  | |  | `cast( P_ACDOCA.psl3 as fis_vpcur12_3 preserving type )` | `CURR(23)` | Profit Center Valuation Total Price Variance in Global Cur. |
+| `FixedPriceVarcInGlobalCrcy` |  | |  | `pfsl` | `CURR(23)` | Fixed Price Variance in Global Currency |
+| `GrpValnFixedPrcVarcInGlobCrcy` |  | |  | `cast( P_ACDOCA.pfsl2 as fis_vpfcur12_2 preserving type )` | `CURR(23)` | Group Valuation Fixed Price Variance in Global Currency |
+| `PrftCtrValnFxdPrcVarcInGlbCrcy` |  | |  | `cast( P_ACDOCA.pfsl3 as fis_vpfcur12_3 preserving type )` | `CURR(23)` | Profit Center Valuation Fixed Price Variance in Global Cur. |
+| `ControllingObjectCurrency` |  | |  | `rco_ocur` | `CUKY(5)` | CO Object Currency |
+| `AmountInObjectCurrency` |  | |  | `cast( P_ACDOCA.co_osl as fis_vco_ocur12 preserving type )` | `CURR(23)` | Amount in Object Currency |
+| `GrantCurrency` |  | |  | `rgm_ocur` | `CUKY(5)` | Grant currency |
+| `AmountInGrantCurrency` |  | |  | `gm_osl` | `CURR(23)` | Grant Amount in Grant Currency |
+| `BaseUnit` |  | |  | `runit` | `UNIT(3)` | Base Unit of Measure |
+| `Quantity` |  | |  | `msl` | `QUAN(23)` | Quantity |
+| `FixedQuantity` |  | |  | `cast( P_ACDOCA.mfsl as fis_quan1_12_fix preserving type )` | `QUAN(23)` | Fixed Quantity |
+| `CostSourceUnit` |  | |  | `rvunit` | `UNIT(3)` | Cost Source Unit |
+| `ValuationQuantity` |  | |  | `cast( P_ACDOCA.vmsl as fis_vquan1_12 preserving type )` | `QUAN(23)` | Valuation Quantity |
+| `ValuationFixedQuantity` |  | |  | `cast( P_ACDOCA.vmfsl as fis_vquan1_12_fix preserving type )` | `QUAN(23)` | Valuation Fixed Quantity |
+| `ReferenceQuantityUnit` |  | |  | `rrunit` | `UNIT(3)` | Unit of Measure for Reference Quantity |
+| `ReferenceQuantity` |  | |  | `rmsl` | `QUAN(23)` | Reference quantity |
+| `AdditionalQuantity1Unit` |  | |  | `cast( P_ACDOCA.qunit1 as fis_qunit1 preserving type )` | `UNIT(3)` | Additional Quantity 1 Unit |
+| `AdditionalQuantity1` |  | |  | `cast( P_ACDOCA.quant1 as fis_quan1_l preserving type )` | `QUAN(23)` | Additional Quantity 1 |
+| `AdditionalQuantity2Unit` |  | |  | `cast( P_ACDOCA.qunit2 as fis_qunit2 preserving type )` | `UNIT(3)` | Additional Quantity 2 Unit |
+| `AdditionalQuantity2` |  | |  | `cast( P_ACDOCA.quant2 as fis_quan2_l preserving type )` | `QUAN(23)` | Additional Quantity 2 |
+| `AdditionalQuantity3Unit` |  | |  | `cast( P_ACDOCA.qunit3 as fis_qunit3 preserving type )` | `UNIT(3)` | Additional Quantity 3 Unit |
+| `AdditionalQuantity3` |  | |  | `cast( P_ACDOCA.quant3 as fis_quan3_l preserving type )` | `QUAN(23)` | Additional Quantity 3 |
+| `IncmpltSummableValnQtyUnt` |  | |  | `CO_MEINH` | `UNIT(3)` | Incomplete Summable Valuation Quantity Unit |
+| `IncmpltSummableValnQty` |  | |  | `CO_MEGBTR` | `QUAN(23)` | Incomplete Summable Valuation Quantity |
+| `IncmpltSummableValnFxdQty` |  | |  | `CO_MEFBTR` | `QUAN(23)` | Incomplete Summable Valuation Fix Quantity |
+| `DebitCreditCode` |  | |  | `drcrk` | `CHAR(1)` | Debit/Credit Code |
+| `FiscalPeriod` |  | |  | `poper` | `NUMC(3)` | Fiscal Period |
+| `FiscalYearVariant` |  | |  | `periv` | `CHAR(2)` | Fiscal Year Variant |
+| `FiscalYearPeriod` |  | |  | `fiscyearper` | `NUMC(7)` | Fiscal Year Period |
+| `PostingDate` |  | |  | `budat` | `DATS(8)` | Posting Date |
+| `DocumentDate` |  | |  | `bldat` | `DATS(8)` | Journal Entry Date |
+| `AccountingDocumentType` |  | |  | `blart` | `CHAR(2)` | Journal Entry Type |
+| `AccountingDocumentItem` |  | |  | `buzei` | `NUMC(3)` | Journal Entry Posting View Item |
+| `AssignmentReference` |  | |  | `zuonr` | `CHAR(18)` | Assignment Reference |
+| `AccountingDocumentCategory` |  | |  | `bstat` | `CHAR(1)` | Journal Entry Category |
+| `JournalEntryItemCategory` |  | |  | `linetype` | `CHAR(5)` | Journal Entry Item Category |
+| `PostingKey` |  | |  | `bschl` | `CHAR(2)` | Posting Key |
+| `TransactionTypeDetermination` |  | |  | `ktosl` | `CHAR(3)` | Transaction Key |
+| `SubLedgerAcctLineItemType` |  | |  | `slalittype` | `NUMC(5)` | Subledger-Specific Line Item Type |
+| `AccountingDocCreatedByUser` |  | |  | `usnam` | `CHAR(12)` | User that created the journal entry |
+| `LastChangeDateTime` |  | |  | `cast( (case when P_ACDOCA.last_change_datetime <> 0 then P_ACDOCA.last_change_datetime when P_ACDOCA.last_change_datetime = 0 then P_ACDOCA.timestamp end) as fis_lastchange_datetime preserving type )` | `DEC(15)` | Last Change Date Time |
+| `CreationDateTime` |  | |  | `cast( P_ACDOCA.timestamp as fis_creation_datetime preserving type )` | `DEC(15)` | Creation Date Time |
+| `CreationDate` |  | |  | `cast(substring( cast(P_ACDOCA.timestamp as abap.char(30)) , 1 , 8) as fis_cpdat)` | `DATS(8)` | Creation Date |
+| `EliminationProfitCenter` |  | |  | `cast( P_ACDOCA.eprctr as fis_eprctr preserving type )` | `CHAR(10)` | Elimination Profit Center |
+| `OriginObjectType` |  | |  | `rhoart` | `NUMC(2)` | Type of Origin Object |
+| `GLAccountType` |  | |  | `glaccount_type` | `CHAR(1)` | Type of a General Ledger Account |
+| `AlternativeGLAccount` |  | |  | `cast(P_ACDOCA.lokkt as fis_alternativeglaccount preserving type )` | `CHAR(10)` | Alternative G/L Account Number In Company Code |
+| `CountryChartOfAccounts` |  | |  | `ktop2` | `CHAR(4)` | Alternative Chart of Accounts for Country/Region |
+| `ItemIsSplit` |  | |  | `cast( P_ACDOCA.xsplitmod as xsplitmod_acd preserving type )` | `CHAR(1)` | Item changed by document splitting |
+| `ConsolidationUnit` |  | |  | `rbunit` | `CHAR(18)` | Consolidation Unit |
+| `PartnerConsolidationUnit` |  | |  | `rbuptr` | `CHAR(18)` | Partner Consolidation Unit |
+| `Company` |  | |  | `rcomp` | `CHAR(6)` | Company |
+| `ConsolidationChartOfAccounts` |  | |  | `ritclg` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFinancialStatementItem` |  | |  | `ritem` | `CHAR(10)` | Consolidation Financial Statement Item |
+| `CnsldtnSubitemCategory` |  | |  | `sityp` | `CHAR(3)` | Consolidation Subitem Category |
+| `CnsldtnSubitem` |  | |  | `subit` | `CHAR(10)` | Consolidation Subitem |
+| `InvoiceReference` |  | |  | `rebzg` | `CHAR(10)` | Invoice Reference |
+| `InvoiceReferenceFiscalYear` |  | |  | `rebzj` | `NUMC(4)` | Invoice Reference Fiscal Year |
+| `FollowOnDocumentType` |  | |  | `cast( P_ACDOCA.rebzt as fis_rebzt preserving type )` | `CHAR(1)` | Follow-On Document Type |
+| `InvoiceItemReference` |  | |  | `rebzz` | `NUMC(3)` | Invoice Item Reference |
+| `ReferencePurchaseOrderCategory` |  | |  | `rbest` | `NUMC(3)` | Category of Reference Purchase Order |
+| `PurchasingDocument` |  | |  | `ebeln` | `CHAR(10)` | Purchasing Document |
+| `PurchasingDocumentItem` |  | |  | `ebelp` | `NUMC(5)` | Purchasing Document Item |
+| `AccountAssignmentNumber` |  | |  | `cast( P_ACDOCA.zekkn as fis_dzekkn preserving type )` | `NUMC(2)` | Account Assignment Number |
+| `DocumentItemText` |  | |  | `sgtxt` | `CHAR(50)` | Item Text |
+| `SalesDocument` |  | |  | `cast(P_ACDOCA.kdauf as vbeln_va preserving type)` | `CHAR(10)` | Sales Document |
+| `SalesDocumentItem` |  | |  | `cast(P_ACDOCA.kdpos as posnr_va preserving type)` | `NUMC(6)` | Sales Document Item |
+| `Product` |  | |  | `cast (P_ACDOCA.matnr as productnumber)` | `CHAR(40)` | Product |
+| `Plant` |  | |  | `werks` | `CHAR(4)` | Plant |
+| `Supplier` |  | |  | `lifnr` | `CHAR(10)` | Supplier |
+| `Customer` |  | |  | `kunnr` | `CHAR(10)` | Customer Number |
+| `ServicesRenderedDate` |  | |  | `fbuda` | `DATS(8)` | Date on which services are rendered |
+| `PerformancePeriodStartDate` |  | |  | `perop_beg` | `DATS(8)` | Billing Period of Performance Start Date |
+| `PerformancePeriodEndDate` |  | |  | `perop_end` | `DATS(8)` | Billing Period of Performance End Date |
+| `ConditionContract` |  | |  | `coco_num` | `CHAR(10)` | Condition Contract |
+| `ExchangeRateDate` |  | |  | `wwert` | `DATS(8)` | Translation Date |
+| `ComponentBreakdown` |  | |  | `cast( P_ACDOCA.ucb_id as fis_fucb_id preserving type )` | `CHAR(16)` | Component Breakdown |
+| `CompBreakdownScaleNumerator` |  | |  | `cast( P_ACDOCA.ucb_scale_numerator as fin_fucb_scale_numerator preserving type )` | `DEC(23)` | Component Breakdown Scale Numerator |
+| `FinancialAccountType` |  | |  | `koart` | `CHAR(1)` | Account Type |
+| `SpecialGLCode` |  | |  | `umskz` | `CHAR(1)` | Special G/L Indicator |
+| `TaxCode` |  | |  | `mwskz` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `TaxCountry` |  | |  | `tax_country` | `CHAR(3)` | Tax Reporting Country/Region |
+| `HouseBank` |  | |  | `hbkid` | `CHAR(5)` | House Bank Key |
+| `HouseBankAccount` |  | |  | `hktid` | `CHAR(5)` | House Bank Account |
+| `IsOpenItemManaged` |  | |  | `xopvw` | `CHAR(1)` | Managed on an Open Item Basis |
+| `ClearingDate` |  | |  | `augdt` | `DATS(8)` | Clearing Date |
+| `ClearingDocFiscalYear` |  | |  | `cast( P_ACDOCA.auggj as fis_auggj_no_conv_depre preserving type )` | `NUMC(4)` | Fiscal Year of Clearing Journal Entry (Deprecated) |
+| `ClearingAccountingDocument` |  | |  | `cast( P_ACDOCA.augbl as fis_augbl_depre preserving type )` | `CHAR(10)` | Clearing Journal Entry (Deprecated) |
+| `ClearingJournalEntryFiscalYear` |  | |  | `auggj` | `NUMC(4)` | Fiscal Year of Clearing Journal Entry |
+| `ClearingJournalEntry` |  | |  | `augbl` | `CHAR(10)` | Clearing Journal Entry |
+| `ValueDate` |  | |  | `valut` | `DATS(8)` | Value Date |
+| `GeneralLedgerAgingScope` |  | |  | `AGING` | `CHAR(10)` | General Ledger Aging Scope |
+| `GeneralLedgerAgingIncrement` |  | |  | `AGING_INCRMNT` | `CHAR(15)` | General Ledger Aging Increment |
+| `AssetDepreciationArea` |  | |  | `afabe` | `NUMC(2)` | Asset Depreciation Area (Real or Derived) |
+| `MasterFixedAsset` |  | |  | `anln1` | `CHAR(12)` | Fixed Asset (Main Asset Number) |
+| `FixedAsset` |  | |  | `anln2` | `CHAR(4)` | Asset Subnumber |
+| `AssetValueDate` |  | |  | `bzdat` | `DATS(8)` | Asset Value Date |
+| `AssetTransactionType` |  | |  | `anbwa` | `CHAR(3)` | Asset Transaction Type |
+| `AssetAcctTransClassfctn` |  | |  | `movcat` | `CHAR(2)` | Transaction Type Category |
+| `DepreciationFiscalPeriod` |  | |  | `depr_period` | `NUMC(3)` | Fiscal Period of Depreciation |
+| `GroupMasterFixedAsset` |  | |  | `anlgr` | `CHAR(12)` | Group Asset |
+| `GroupFixedAsset` |  | |  | `anlgr2` | `CHAR(4)` | Group Asset Subnumber |
+| `AssetClass` |  | |  | `anlkl` | `CHAR(8)` | Asset Class |
+| `PartnerMasterFixedAsset` |  | |  | `panl1` | `CHAR(12)` | Partner Fixed Asset (Partner Main Asset Number) |
+| `PartnerFixedAsset` |  | |  | `panl2` | `CHAR(4)` | Partner Asset Subnumber |
+| `CostEstimate` |  | |  | `kalnr` | `NUMC(12)` | Cost Estimate |
+| `InventorySpecialStockValnType` |  | |  | `cast( P_ACDOCA.kzbws as fis_inventoryspclstockvalntype preserving type )` | `CHAR(1)` | Inventory Special Stock Valuation Type |
+| `IsSupplierStockValuation` |  | |  | `cast( P_ACDOCA.xobew as fis_mlxobew preserving type )` | `CHAR(1)` | Is Supplier Stock Valuation |
+| `InventorySpecialStockType` |  | |  | `cast( P_ACDOCA.sobkz as fis_inventoryspecialstocktype preserving type )` | `CHAR(1)` | Inventory Special Stock Type |
+| `InventorySpclStkSalesDocument` |  | |  | `cast( P_ACDOCA.mat_kdauf as fis_mlmat_kdauf preserving type )` | `CHAR(10)` | Inventory Special Stock Sales Document |
+| `InventorySpclStkSalesDocItm` |  | |  | `cast( P_ACDOCA.mat_kdpos as fis_mlmat_kdpos preserving type )` | `NUMC(6)` | Inventory Special Stock Sales Document Item |
+| `InvtrySpclStockWBSElmntIntID` |  | |  | `cast( P_ACDOCA.mat_pspnr as fis_invspstock_wbsint_no_conv preserving type )` | `NUMC(8)` | Inventory Special Stock WBS Element Internal ID |
+| `InventorySpclStockWBSElement` |  | |  | `cast( P_ACDOCA.mat_ps_posid as fis_invspstock_wbs_no_conv preserving type )` | `CHAR(24)` | Inventory Special Stock WBS Element |
+| `InventorySpecialStockSupplier` |  | |  | `mat_lifnr` | `CHAR(10)` | Supplier of Inventory Special Stock |
+| `InventoryValuationType` |  | |  | `cast( P_ACDOCA.bwtar as fis_bwtar_d preserving type )` | `CHAR(10)` | Inventory Valuation Type |
+| `ValuationArea` |  | |  | `bwkey` | `CHAR(4)` | Valuation Area |
+| `MaterialLedgerProcessType` |  | |  | `cast(P_ACDOCA.mlptyp as fml_process_type preserving type )` | `CHAR(4)` | Material Ledger Process Type (Procurement/Consumption) |
+| `MaterialLedgerCategory` |  | |  | `cast(P_ACDOCA.mlcateg as fml_category preserving type )` | `CHAR(2)` | Category in Material Ledger Update Structure |
+| `SlsPriceAmountInCoCodeCrcy` |  | |  | `cast(P_ACDOCA.hvkwrt as fis_lcrcy_sp_value preserving type )` | `CURR(23)` | Sales Price Amount in Company Code Currency |
+| `ProductPriceControl` |  | |  | `cast(P_ACDOCA.vprsv as fml_price_control preserving type )` | `CHAR(1)` | Product Price Control Indicator |
+| `ProcurementAlternative` |  | |  | `cast( P_ACDOCA.qsbvalt as fis_ml_qsbvalt preserving type )` | `NUMC(12)` | Procurement Alternative |
+| `ProductionProcess` |  | |  | `cast( P_ACDOCA.qsprocess as fis_ml_qsprocess preserving type )` | `NUMC(12)` | Production Process |
+| `CurPlanProjSlsOrdValnStrategy` |  | |  | `lbwst` | `CHAR(1)` | Current Plan Project Sales Order Valuation Strategy |
+| `SenderCompanyCode` |  | |  | `cast( P_ACDOCA.bukrs_sender as fis_bukrs_sender preserving type )` | `CHAR(4)` | Company Code in Sender System |
+| `SenderGLAccount` |  | |  | `racct_sender` | `CHAR(10)` | Sender G/L Account |
+| `SenderAccountAssignment` |  | |  | `cast( P_ACDOCA.accas_sender as fis_accas_sender preserving type )` | `CHAR(30)` | Sender Account Assignment |
+| `SenderAccountAssignmentType` |  | |  | `cast( P_ACDOCA.accasty_sender as fis_accasty_sender preserving type )` | `CHAR(2)` | Account Assignment Type in Sender System |
+| `ControllingObject` |  | |  | `cast( P_ACDOCA.objnr as fis_objnr preserving type)` | `CHAR(22)` | Controlling Object |
+| `ControllingKeySubNumber` |  | |  | `hrkft` | `CHAR(14)` | CO key subnumber |
+| `CostOriginGroup` |  | |  | `hkgrp` | `CHAR(4)` | Origin Group as Subdivision of Cost Element |
+| `OriginSenderObject` |  | |  | `uspob` | `CHAR(22)` | Origin Sender Object |
+| `ControllingDebitCreditCode` |  | |  | `cast( P_ACDOCA.co_belkz as fis_co_belkz preserving type )` | `CHAR(1)` | Controlling Debit Credit Code |
+| `OriginCtrlgDebitCreditCode` |  | |  | `co_beknz` | `CHAR(1)` | Debit/Credit Indicator (Origin) |
+| `ControllingObjectDebitType` |  | |  | `cast( P_ACDOCA.beltp as fis_bp_inout preserving type )` | `NUMC(1)` | Controlling Object Debit Type |
+| `QuantityIsIncomplete` |  | |  | `muvflg` | `NUMC(1)` | Indicator: Quantity is Incomplete |
+| `SettlementDistributionRuleGrp` |  | |  | `bureg` | `NUMC(10)` | Settlement Distribution Rule Group |
+| `OffsettingAccount` |  | |  | `gkont` | `CHAR(10)` | Offsetting Account |
+| `OffsettingAccountType` |  | |  | `cast( P_ACDOCA.gkoar as fis_gkoar preserving type )` | `CHAR(1)` | Offsetting Account Type |
+| `OffsettingChartOfAccounts` |  | |  | `case P_ACDOCA.gkoar when 'D' then cast (' ' as fis_offsettingktopl preserving type ) when 'K' then cast (' ' as fis_offsettingktopl preserving type ) else cast( P_ACDOCA.ktopl as fis_offsettingktopl preserving type ) end` | `CHAR(4)` | Offsetting Chart of Accounts |
+| `LineItemIsCompleted` |  | |  | `erlkz` | `CHAR(1)` | Indicator: Line Item is Completed |
+| `PersonnelNumber` |  | |  | `pernr` | `NUMC(8)` | Personnel Number |
+| `ProfitabilitySegment` |  | |  | `paobjnr` | `CHAR(10)` | Profitability Segment |
+| `ControllingObjectClass` |  | |  | `scope` | `CHAR(2)` | Controlling Object Class |
+| `PartnerCompanyCode` |  | |  | `cast( P_ACDOCA.pbukrs as fis_pbukrs preserving type )` | `CHAR(4)` | Partner Company Code |
+| `PartnerControllingObjectClass` |  | |  | `pscope` | `CHAR(2)` | Partner Controlling Object Class |
+| `OriginProfitCenter` |  | |  | `uprctr` | `CHAR(10)` | Origin Profit Center |
+| `OriginOrder` |  | |  | `aufnr_org` | `CHAR(12)` | Origin Order |
+| `OriginCostCtrActivityType` |  | |  | `ulstar` | `CHAR(6)` | Origin Cost Center Activity Type |
+| `OriginCostCenter` |  | |  | `ukostl` | `CHAR(10)` | Origin Cost Center |
+| `OriginProduct` |  | |  | `UMATNR` | `CHAR(40)` | Origin Product |
+| `VarianceOriginGLAccount` |  | |  | `VARC_UACCT` | `CHAR(10)` | Origin G/L Account of a Variance |
+| `AccountAssignment` |  | |  | `accas` | `CHAR(30)` | Account Assignment |
+| `AccountAssignmentType` |  | |  | `accasty` | `CHAR(2)` | Account Assignment Type |
+| `CostCtrActivityType` |  | |  | `lstar` | `CHAR(6)` | Activity Type |
+| `OrderID` |  | |  | `aufnr` | `CHAR(12)` | Order ID |
+| `OrderCategory` |  | |  | `autyp` | `NUMC(2)` | Order Category |
+| `WBSElementInternalID` |  | |  | `cast( P_ACDOCA.ps_psp_pnr as fis_wbsint_no_conv preserving type )` | `NUMC(8)` | WBS Element Internal ID |
+| `WBSElement` |  | |  | `cast( P_ACDOCA.ps_posid as fis_wbs_no_conv preserving type )` | `CHAR(24)` | WBS Element |
+| `PartnerWBSElementInternalID` |  | |  | `cast( P_ACDOCA.pps_psp_pnr as fis_partner_wbsint_no_conv preserving type )` | `NUMC(8)` | Partner WBS Element Internal ID |
+| `PartnerWBSElement` |  | |  | `cast( P_ACDOCA.pps_posid as fis_partner_wbs_no_conv preserving type )` | `CHAR(24)` | Partner WBS Element |
+| `ProjectInternalID` |  | |  | `cast( P_ACDOCA.ps_prj_pnr as fis_projectint_no_conv preserving type )` | `NUMC(8)` | Project Internal ID |
+| `Project` |  | |  | `cast( P_ACDOCA.ps_pspid as fis_project_no_conv preserving type )` | `CHAR(24)` | Project |
+| `PartnerProjectInternalID` |  | |  | `cast( P_ACDOCA.pps_prj_pnr as fis_part_projectint_no_conv preserving type )` | `NUMC(8)` | Partner Project Internal ID |
+| `PartnerProject` |  | |  | `cast( P_ACDOCA.pps_pspid as fis_part_project_no_conv preserving type )` | `CHAR(24)` | Partner Project |
+| `OperatingConcern` |  | |  | `erkrs` | `CHAR(4)` | Operating Concern |
+| `ProjectNetwork` |  | |  | `nplnr` | `CHAR(12)` | Network Number for Account Assignment |
+| `RelatedNetworkActivity` |  | |  | `nplnr_vorgn` | `CHAR(4)` | Related Network Activity |
+| `BusinessProcess` |  | |  | `prznr` | `CHAR(12)` | Business Process |
+| `CostObject` |  | |  | `kstrg` | `CHAR(12)` | Cost Object |
+| `BillableControl` |  | |  | `bemot` | `CHAR(2)` | Billable Control |
+| `CostAnalysisResource` |  | |  | `rsrce` | `CHAR(10)` | Cost Analysis Resource |
+| `CustomerServiceNotification` |  | |  | `cast( P_ACDOCA.qmnum as fis_qmnum preserving type )` | `CHAR(12)` | Customer Service Notification |
+| `ServiceDocumentType` |  | |  | `service_doc_type` | `CHAR(4)` | Service Document Type |
+| `ServiceDocument` |  | |  | `service_doc_id` | `CHAR(10)` | Service Document ID |
+| `ServiceDocumentItem` |  | |  | `service_doc_item_id` | `NUMC(6)` | Service Document Item ID |
+| `PartnerServiceDocumentType` |  | |  | `cast( P_ACDOCA.pservice_doc_type as fis_psrvdoc_type preserving type )` | `CHAR(4)` | Partner Service Document Type |
+| `PartnerServiceDocument` |  | |  | `cast( P_ACDOCA.pservice_doc_id as fis_psrvdoc_id preserving type )` | `CHAR(10)` | Partner Service Document |
+| `PartnerServiceDocumentItem` |  | |  | `cast( P_ACDOCA.pservice_doc_item_id as fis_psrvdoc_item_id preserving type )` | `NUMC(6)` | Partner Service Document Item |
+| `ServiceContractType` |  | |  | `service_contract_type` | `CHAR(4)` | Service Contract Type |
+| `ServiceContract` |  | |  | `service_contract_id` | `CHAR(10)` | Service Contract ID |
+| `ServiceContractItem` |  | |  | `service_contract_item_id` | `NUMC(6)` | Service Contract Item ID |
+| `BusinessSolutionOrder` |  | |  | `solution_order_id` | `CHAR(10)` | Solution Order |
+| `BusinessSolutionOrderItem` |  | |  | `solution_order_item_id` | `NUMC(6)` | Solution Order Item |
+| `ProviderContract` |  | |  | `vtkey` | `CHAR(20)` | Provider Contract |
+| `ProviderContractItem` |  | |  | `vtpos` | `NUMC(6)` | Provider Contract Item |
+| `RevenueAccountingContract` |  | |  | `ra_contract_id` | `CHAR(14)` | Revenue Accounting Contract |
+| `PerformanceObligation` |  | |  | `ra_pob_id` | `CHAR(16)` | Performance Obligation |
+| `TimeSheetOvertimeCategory` |  | |  | `overtimecat` | `CHAR(4)` | Overtime Category |
+| `PartnerAccountAssignment` |  | |  | `paccas` | `CHAR(30)` | Partner Account Assignment |
+| `PartnerAccountAssignmentType` |  | |  | `paccasty` | `CHAR(2)` | Partner Account Assignment Type |
+| `StstclAccountAssignmentType1` |  | |  | `co_accasty_n1` | `CHAR(2)` | Statistical Account Assignment Type 1 |
+| `StstclAccountAssignmentType2` |  | |  | `co_accasty_n2` | `CHAR(2)` | Statistical Account Assignment Type 2 |
+| `StstclAccountAssignmentType3` |  | |  | `co_accasty_n3` | `CHAR(2)` | Statistical Account Assignment Type 3 |
+| `WorkPackage` |  | |  | `cast( P_ACDOCA.ps_posid as /cpd/plan_item_id )` | `CHAR(50)` | Plan Item |
+| `WorkItem` |  | |  | `work_item_id` | `CHAR(10)` | Work Item ID |
+| `PartnerCostCtrActivityType` |  | |  | `plstar` | `CHAR(6)` | Partner Cost Center Activity Type |
+| `PartnerOrder` |  | |  | `paufnr` | `CHAR(12)` | Partner Order |
+| `PartnerOrderCategory` |  | |  | `pautyp` | `NUMC(2)` | Partner Order Category |
+| `PartnerSalesDocument` |  | |  | `pkdauf` | `CHAR(10)` | Partner Sales Document |
+| `PartnerSalesDocumentItem` |  | |  | `pkdpos` | `NUMC(6)` | Partner Sales Document Item |
+| `PartnerProjectNetwork` |  | |  | `cast( P_ACDOCA.pnplnr as fis_par_npln preserving type )` | `CHAR(12)` | Partner Project Network |
+| `PartnerProjectNetworkActivity` |  | |  | `pnplnr_vorgn` | `CHAR(4)` | Partner Project Network Activity |
+| `PartnerBusinessProcess` |  | |  | `cast( P_ACDOCA.pprznr as fis_par_prznr preserving type )` | `CHAR(12)` | Partner Business Process |
+| `PartnerCostObject` |  | |  | `pkstrg` | `CHAR(12)` | Partner Cost Object |
+| `ControllingDocumentItem` |  | |  | `cast( P_ACDOCA.co_buzei as co_buzei_acd preserving type )` | `NUMC(3)` | Controlling Document Item |
+| `VarianceOriginGroup` |  | |  | `varc_hkgrp` | `CHAR(4)` | Variance Origin Group |
+| `BillingDocumentType` |  | |  | `fkart` | `CHAR(4)` | Billing Type |
+| `SalesOrganization` |  | |  | `vkorg` | `CHAR(4)` | Sales Organization |
+| `DistributionChannel` |  | |  | `vtweg` | `CHAR(2)` | Distribution Channel |
+| `OrganizationDivision` |  | |  | `spart` | `CHAR(2)` | Division |
+| `SoldProduct` |  | |  | `matnr_copa` | `CHAR(40)` | Product Sold |
+| `SoldProductGroup` |  | |  | `matkl` | `CHAR(9)` | Product Sold Group |
+| `CustomerGroup` |  | |  | `kdgrp` | `CHAR(2)` | Customer Group |
+| `CustomerSupplierCountry` |  | |  | `cast( P_ACDOCA.land1 as fis_land1_gp preserving type )` | `CHAR(3)` | Customer or Supplier Country/Region |
+| `CustomerSupplierIndustry` |  | |  | `cast( P_ACDOCA.brsch as fis_brsch preserving type )` | `CHAR(4)` | Customer Supplier Industry |
+| `SalesDistrict` |  | |  | `bzirk` | `CHAR(6)` | Sales District |
+| `BillToParty` |  | |  | `kunre` | `CHAR(10)` | Bill-to Party |
+| `ShipToParty` |  | |  | `kunwe` | `CHAR(10)` | Ship-to Party |
+| `CustomerSupplierCorporateGroup` |  | |  | `cast( P_ACDOCA.konzs as fis_konzs preserving type )` | `CHAR(10)` | Customer Supplier Corporate Group |
+| `CashLedgerCompanyCode` |  | |  | `re_bukrs` | `CHAR(4)` | Cash Origin Company Code |
+| `CashLedgerAccount` |  | |  | `re_account` | `CHAR(10)` | Cash Origin Account |
+| `FinancialManagementArea` |  | |  | `fikrs` | `CHAR(4)` | Financial Management Area |
+| `CommitmentItem` |  | |  | `fipex` | `CHAR(24)` | Commitment Item |
+| `FundsCenter` |  | |  | `fistl` | `CHAR(16)` | Funds Management Center |
+| `FundedProgram` |  | |  | `measure` | `CHAR(24)` | Funded Program |
+| `Fund` |  | |  | `rfund` | `CHAR(10)` | Fund |
+| `GrantID` |  | |  | `rgrant_nbr` | `CHAR(20)` | Grant |
+| `BudgetPeriod` |  | |  | `rbudget_pd` | `CHAR(10)` | Budget Period |
+| `PartnerFund` |  | |  | `sfund` | `CHAR(10)` | Partner Fund |
+| `PartnerGrant` |  | |  | `sgrant_nbr` | `CHAR(20)` | Partner Grant |
+| `PartnerBudgetPeriod` |  | |  | `cast( P_ACDOCA.sbudget_pd as fis_fm_pbudget_period preserving type )` | `CHAR(10)` | FM: Partner Budget Period |
+| `PubSecBudgetAccount` |  | |  | `bdgt_account` | `CHAR(10)` | Budget Account |
+| `PubSecBudgetAccountCoCode` |  | |  | `bdgt_account_cocode` | `CHAR(4)` | Budget Account Company Code |
+| `PubSecBudgetCnsmpnDate` |  | |  | `bdgt_cnsmpn_date` | `DATS(8)` | Budget Consumption Date |
+| `PubSecBudgetCnsmpnFsclPeriod` |  | |  | `bdgt_cnsmpn_period` | `NUMC(3)` | CC Fiscal Period for Budget Consumption Date |
+| `PubSecBudgetCnsmpnFsclYear` |  | |  | `bdgt_cnsmpn_year` | `NUMC(4)` | CC Fiscal Year for Budget Consumption Date |
+| `PubSecBudgetIsRelevant` |  | |  | `bdgt_relevant` | `CHAR(1)` | Budget-Relevant Indicator |
+| `PubSecBudgetCnsmpnType` |  | |  | `bdgt_cnsmpn_type` | `CHAR(2)` | Budget Consumption Type |
+| `PubSecBudgetCnsmpnAmtType` |  | |  | `bdgt_cnsmpn_amount_type` | `CHAR(4)` | Budget Consumption Amount Type |
+| `SponsoredProgram` |  | |  | `rsponsored_prog` | `CHAR(20)` | Sponsored Program |
+| `SponsoredClass` |  | |  | `rsponsored_class` | `CHAR(20)` | Sponsored Class |
+| `GteeMBudgetValidityNumber` |  | |  | `rbdgt_vldty_nbr` | `CHAR(3)` | Budget Validity Number |
+| `EarmarkedFundsDocument` |  | |  | `kblnr` | `CHAR(10)` | Earmarked Funds Document |
+| `EarmarkedFundsDocumentItem` |  | |  | `kblpos` | `NUMC(3)` | Earmarked Funds Document Item |
+| `FinancialServicesProductGroup` |  | |  | `FS_PRODUCT_GROUP` | `CHAR(10)` | Financial Services Product Group |
+| `FinancialServicesBranch` |  | |  | `BRANCH_ID` | `CHAR(10)` | Financial Services Branch |
+| `FinancialDataSource` |  | |  | `DATASOURCE_ID` | `CHAR(10)` | Financial Data Source |
+| `JointVenture` |  | |  | `vname` | `CHAR(6)` | Joint Venture |
+| `JointVentureEquityGroup` |  | |  | `cast( P_ACDOCA.egrup as jv_egroup_cds preserving type )` | `CHAR(3)` | Joint Venture Equity Group |
+| `JointVentureCostRecoveryCode` |  | |  | `cast( P_ACDOCA.recid as jv_recind_cds preserving type )` | `CHAR(2)` | Joint Venture Cost Recovery Code |
+| `JointVenturePartner` |  | |  | `cast( P_ACDOCA.vptnr as jv_part_cds preserving type )` | `CHAR(10)` | Joint Venture Partner |
+| `JointVentureBillingType` |  | |  | `cast( P_ACDOCA.btype as jv_bilind_cds preserving type )` | `CHAR(2)` | Joint Venture Billing Type |
+| `JointVentureEquityType` |  | |  | `cast( P_ACDOCA.etype as jv_etype_cds preserving type )` | `CHAR(3)` | Joint Venture Equity Type |
+| `JointVentureProductionDate` |  | |  | `cast( P_ACDOCA.prodper as jv_prodper_cds preserving type )` | `DATS(8)` | Joint Venture Production Date |
+| `JointVentureBillingDate` |  | |  | `cast( P_ACDOCA.billm as jv_billm_cds preserving type )` | `DATS(8)` | Joint Venture Billing Date |
+| `JointVentureOperationalDate` |  | |  | `cast( P_ACDOCA.pom as jv_pom_cds preserving type )` | `DATS(8)` | Joint Venture Operational Date |
+| `CutbackRun` |  | |  | `cast( P_ACDOCA.cbrunid as jv_cbrunid_cds preserving type )` | `DEC(21)` | Cutback Run |
+| `JointVentureAccountingActivity` |  | |  | `cast( P_ACDOCA.jvactivity as jv_activity_cds preserving type )` | `CHAR(2)` | Joint Venture Accounting Activity |
+| `PartnerVenture` |  | |  | `cast( P_ACDOCA.pvname as jv_pvname_cds preserving type )` | `CHAR(6)` | Partner Venture |
+| `PartnerEquityGroup` |  | |  | `cast( P_ACDOCA.pegrup as jv_pegrup_cds preserving type )` | `CHAR(3)` | Partner Equity Group |
+| `SenderCostRecoveryCode` |  | |  | `cast( P_ACDOCA.s_recind as jv_srecind_cds preserving type )` | `CHAR(2)` | Sender Cost Recovery Code |
+| `CutbackAccount` |  | |  | `cast( P_ACDOCA.cbracct as jv_cbracct_cds preserving type )` | `CHAR(10)` | Cutback Account |
+| `CutbackCostObject` |  | |  | `cast( P_ACDOCA.cbobjnr as jv_cbobjnr_cds preserving type )` | `CHAR(22)` | Cutback Cost Object |
+| `REBusinessEntity` |  | |  | `SWENR` | `CHAR(8)` | RE Business Entity |
+| `RealEstateBuilding` |  | |  | `SGENR` | `CHAR(8)` | Real Estate Building |
+| `RealEstateProperty` |  | |  | `SGRNR` | `CHAR(8)` | Real Estate Property |
+| `RERentalObject` |  | |  | `SMENR` | `CHAR(8)` | RE Rental Object |
+| `RealEstateContract` |  | |  | `RECNNR` | `CHAR(13)` | Real Estate Contract Number |
+| `REServiceChargeKey` |  | |  | `snksl` | `CHAR(4)` | RE Service Charge Key |
+| `RESettlementUnitID` |  | |  | `sempsl` | `CHAR(5)` | RE Settlement Unit |
+| `SettlementReferenceDate` |  | |  | `cast( P_ACDOCA.dabrz as fis_dabrbez preserving type )` | `DATS(8)` | Settlement Reference Date |
+| `REPartnerBusinessEntity` |  | |  | `pswenr` | `CHAR(8)` | RE Partner Business Entity |
+| `RealEstatePartnerBuilding` |  | |  | `psgenr` | `CHAR(8)` | Real Estate Partner Building |
+| `RealEstatePartnerProperty` |  | |  | `psgrnr` | `CHAR(8)` | Real Estate Partner Property |
+| `REPartnerRentalObject` |  | |  | `psmenr` | `CHAR(8)` | RE Partner Rental Object |
+| `RealEstatePartnerContract` |  | |  | `precnnr` | `CHAR(13)` | Real Estate Partner Contract |
+| `REPartnerServiceChargeKey` |  | |  | `psnksl` | `CHAR(4)` | RE Partner Service Charge Key |
+| `REPartnerSettlementUnitID` |  | |  | `psempsl` | `CHAR(5)` | RE Partner Settlement Unit |
+| `PartnerSettlementReferenceDate` |  | |  | `pdabrz` | `DATS(8)` | Partner Reference Date for Settlement |
+| `AccrualObjectType` |  | |  | `acrobjtype` | `CHAR(4)` | Type of the Accrual Object |
+| `AccrualObjectLogicalSystem` |  | |  | `acrlogsys` | `CHAR(10)` | Logical System of the Accrual Object |
+| `AccrualObject` |  | |  | `acrobj_id` | `CHAR(32)` | Identifier of the Accrual Object |
+| `AccrualSubobject` |  | |  | `acrsobj_id` | `CHAR(32)` | Identifier of the Accrual Subobject |
+| `AccrualItemType` |  | |  | `acritmtype` | `CHAR(11)` | Type of the Item of the Accrual Subobject |
+| `AccrualReferenceObject` |  | |  | `acrrefobj_id` | `CHAR(32)` | Accrual Reference Object |
+| `AccrualValueDate` |  | |  | `acrvaldat` | `DATS(8)` | Accrual Value Date |
+| `FinancialValuationObjectType` |  | |  | `cast( P_ACDOCA.valobjtype as fis_val_obj_type preserving type )` | `CHAR(4)` | Financial Valuation Object Type |
+| `FinancialValuationObject` |  | |  | `cast( P_ACDOCA.valobj_id as fis_val_obj_id preserving type )` | `CHAR(32)` | Financial Valuation Object |
+| `FinancialValuationSubobject` |  | |  | `cast( P_ACDOCA.valsobj_id as fis_val_subobj_id preserving type )` | `CHAR(32)` | Financial Valuation Subobject |
+| `NetDueDate` |  | |  | `netdt` | `DATS(8)` | Net Due Date |
+| `CreditRiskClass` |  | |  | `risk_class` | `CHAR(3)` | Credit Risk Class |
+| `WorkCenterInternalID` |  | |  | `arbid` | `NUMC(8)` | Object ID of the resource |
+| `OrderOperation` |  | |  | `vornr` | `CHAR(4)` | Order Operation |
+| `OrderItem` |  | |  | `aufps` | `NUMC(4)` | Number of Order Item |
+| `PartnerOrderItem` |  | |  | `paufps` | `NUMC(4)` | Partner Order Item Number |
+| `OrderSuboperation` |  | |  | `uvorn` | `CHAR(4)` | Order Suboperation |
+| `Equipment` |  | |  | `equnr` | `CHAR(18)` | Equipment Number |
+| `FunctionalLocation` |  | |  | `tplnr` | `CHAR(30)` | Functional Location |
+| `Assembly` |  | |  | `istru` | `CHAR(40)` | Assembly |
+| `MaintenanceActivityType` |  | |  | `ilart` | `CHAR(3)` | Maintenance activity type |
+| `MaintenanceOrderPlanningCode` |  | |  | `plknz` | `CHAR(1)` | Maintenance order planning indicator |
+| `MaintPriorityType` |  | |  | `artpr` | `CHAR(2)` | Priority Type |
+| `MaintPriority` |  | |  | `priok` | `CHAR(1)` | Priority |
+| `SuperiorOrder` |  | |  | `maufnr` | `CHAR(12)` | Number of Superior Order |
+| `ProductGroup` |  | |  | `cast( P_ACDOCA.matkl_mm as fis_matkl_mm preserving type )` | `CHAR(9)` | Product Group for Maintenance Orders |
+| `MaintenanceOrderIsPlanned` |  | |  | `planned_parts_work` | `CHAR(1)` | Planned Parts/Work |
+| `OriginOrderOperation` |  | |  | `vornr_org` | `CHAR(4)` | Origin Order Operation |
+| `JrnlEntryItemMigrationSource` |  | |  | `mig_source` | `CHAR(1)` | Journal Entry Item Migration Source |
 | `_JournalEntry` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_FiscalYearVariant` | | ✓ | | | | |

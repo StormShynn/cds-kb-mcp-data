@@ -56,7 +56,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessTransactionType` | ✓ | |  |  |  |  |
+| `BusinessTransactionType` | ✓ | |  |  | `CHAR(4)` | Business Transaction Type |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

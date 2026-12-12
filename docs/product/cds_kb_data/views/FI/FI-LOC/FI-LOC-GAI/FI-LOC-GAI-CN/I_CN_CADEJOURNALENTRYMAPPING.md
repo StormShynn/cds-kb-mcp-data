@@ -41,16 +41,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` |  |  |
-| `AccountingDocumentType` | ✓ | |  | `blart` |  |  |
-| `CN_CADEJournalEntryType` |  | |  | `cade_jrnl_entr_type_code` |  |  |
-| `CN_CADETransactionType` |  | |  | `cade_trans_type_code` |  |  |
-| `CN_CADEOriginalPaymentDocument` |  | |  | `cade_doc_type_code` |  |  |
-| `AccountingDocumentTypeName` |  | |  |  |  |  |
-| `CN_CADEJournalEntryTypeName` |  | |  | `CN_CADEDocumentListTypeName` |  |  |
-| `CN_CADETransactionTypeName` |  | |  | `CN_CADEDocumentListTypeName` |  |  |
-| `CN_CADEOriginalPaymentDocType` |  | |  | `CN_CADEDocumentListTypeName` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` | `CHAR(10)` | National Standard Release Version for CADE |
+| `AccountingDocumentType` | ✓ | |  | `blart` | `CHAR(2)` | Document Type |
+| `CN_CADEJournalEntryType` |  | |  | `cade_jrnl_entr_type_code` | `CHAR(60)` | Journal Entry Type Code for CADE |
+| `CN_CADETransactionType` |  | |  | `cade_trans_type_code` | `CHAR(60)` | Transaction Type Code for CADE |
+| `CN_CADEOriginalPaymentDocument` |  | |  | `cade_doc_type_code` | `CHAR(60)` | Document Type Code for CADE |
+| `AccountingDocumentTypeName` |  | |  |  | `CHAR(20)` | Document Type Name |
+| `CN_CADEJournalEntryTypeName` |  | |  | `CN_CADEDocumentListTypeName` | `CHAR(60)` | Journal Entry Type Description for CADE |
+| `CN_CADETransactionTypeName` |  | |  | `CN_CADEDocumentListTypeName` | `CHAR(60)` | Journal Entry Type Description for CADE |
+| `CN_CADEOriginalPaymentDocType` |  | |  | `CN_CADEDocumentListTypeName` | `CHAR(60)` | Journal Entry Type Description for CADE |
 
 ## Associations
 

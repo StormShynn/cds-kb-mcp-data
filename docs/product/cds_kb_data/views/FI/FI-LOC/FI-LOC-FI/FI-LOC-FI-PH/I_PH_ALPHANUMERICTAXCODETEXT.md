@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `country` |  |  |
-| `AlphanumericTaxCode` | ✓ | |  | `fiph_atc` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `IndustryKeyText` |  | |  | `description` |  |  |
+| `Country` | ✓ | |  | `country` | `CHAR(3)` | Country/Region Key |
+| `AlphanumericTaxCode` | ✓ | |  | `fiph_atc` | `CHAR(10)` | ATC for Philippine VAT |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `IndustryKeyText` |  | |  | `description` | `CHAR(100)` | Industries Covered by VAT for Phlippines |
 | `_Country` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

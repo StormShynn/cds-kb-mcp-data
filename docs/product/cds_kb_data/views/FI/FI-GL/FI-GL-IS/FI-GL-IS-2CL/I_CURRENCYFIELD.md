@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CurrencyField` | ✓ | |  | `cast( dd07l.domvalue_l as fis_crcy_role_field )` |  |  |
+| `CurrencyField` | ✓ | |  | `cast( dd07l.domvalue_l as fis_crcy_role_field )` | `CHAR(4)` | Currency Role |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

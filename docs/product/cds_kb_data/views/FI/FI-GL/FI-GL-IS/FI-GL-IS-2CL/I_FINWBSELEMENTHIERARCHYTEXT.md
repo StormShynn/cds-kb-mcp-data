@@ -43,11 +43,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `WBSElementHierarchy` | ✓ | |  |  |  |  |
-| `Language` | ✓ | |  |  |  |  |
-| `ValidityEndDate` | ✓ | |  |  |  |  |
-| `ValidityStartDate` |  | |  |  |  |  |
-| `WBSElementHierarchyText` |  | |  |  |  |  |
+| `WBSElementHierarchy` | ✓ | |  |  | `CHAR(42)` | Hierarchy ID |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `ValidityEndDate` | ✓ | |  |  | `DATS(8)` | Valid To Date |
+| `ValidityStartDate` |  | |  |  | `DATS(8)` | Valid-From Date |
+| `WBSElementHierarchyText` |  | |  |  | `CHAR(50)` | Hierarchy description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

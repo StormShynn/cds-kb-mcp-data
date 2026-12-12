@@ -55,14 +55,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `CountryCode` | ✓ | |  | `land1` |  |  |
-| `ConsumptionTaxCtrlCode` | ✓ | |  | `steuc` |  |  |
-| `ConsumptionTaxCtrlCodeText1` |  | |  | `text1` |  |  |
-| `ConsumptionTaxCtrlCodeText2` |  | |  | `text2` |  |  |
-| `ConsumptionTaxCtrlCodeText3` |  | |  | `text3` |  |  |
-| `ConsumptionTaxCtrlCodeText4` |  | |  | `text4` |  |  |
-| `ConsumptionTaxCtrlCodeText5` |  | |  | `text5` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `CountryCode` | ✓ | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `ConsumptionTaxCtrlCode` | ✓ | |  | `steuc` | `CHAR(16)` | Control code for consumption taxes in foreign trade |
+| `ConsumptionTaxCtrlCodeText1` |  | |  | `text1` | `CHAR(60)` | Description of Rule |
+| `ConsumptionTaxCtrlCodeText2` |  | |  | `text2` | `CHAR(60)` | Description of Rule |
+| `ConsumptionTaxCtrlCodeText3` |  | |  | `text3` | `CHAR(60)` | Description of Rule |
+| `ConsumptionTaxCtrlCodeText4` |  | |  | `text4` | `CHAR(60)` | Description of Rule |
+| `ConsumptionTaxCtrlCodeText5` |  | |  | `text5` | `CHAR(60)` | Description of Rule |
 | `_Country` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 | `_ControlCode` | | ✓ | | | | |

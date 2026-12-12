@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CostCenterHierarchy` | ✓ | |  | `cast( hrrp_dir_n.hryid_42 as fis_cctr_hryid_42 preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `hryvalto` |  |  |
-| `ValidityStartDate` |  | |  | `hryvalfrom` |  |  |
-| `ControllingArea` |  | |  | `cast( hrrp_dir_n.hrycls as fis_hrycls_kokrs preserving type )` |  |  |
+| `CostCenterHierarchy` | ✓ | |  | `cast( hrrp_dir_n.hryid_42 as fis_cctr_hryid_42 preserving type )` | `CHAR(42)` | Cost Center Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `hryvalto` | `DATS(8)` | Valid To Date |
+| `ValidityStartDate` |  | |  | `hryvalfrom` | `DATS(8)` | Valid-From Date |
+| `ControllingArea` |  | |  | `cast( hrrp_dir_n.hrycls as fis_hrycls_kokrs preserving type )` | `CHAR(12)` | Controlling Area |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

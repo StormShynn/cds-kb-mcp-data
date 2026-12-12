@@ -37,14 +37,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccountHierarchy` | ✓ | |  | `hryid_42` |  |  |
-| `HierarchyNode` | ✓ | |  | `hrynode` |  |  |
-| `ValidityEndDate` | ✓ | |  | `hryvalto` |  |  |
-| `SemanticTag` | ✓ | |  | `fins_sem_tag` |  |  |
-| `ValidityStartDate` |  | |  | `hryvalfrom` |  |  |
-| `ChartOfAccounts` |  | |  | `ktopl` |  |  |
-| `GLAccount` |  | |  | `saknr` |  |  |
-| `FunctionalArea` |  | |  | `fkber` |  |  |
+| `GLAccountHierarchy` | ✓ | |  | `hryid_42` | `CHAR(42)` | Hierarchy ID |
+| `HierarchyNode` | ✓ | |  | `hrynode` | `CHAR(50)` | Hierarchy node |
+| `ValidityEndDate` | ✓ | |  | `hryvalto` | `DATS(8)` | Valid To Date |
+| `SemanticTag` | ✓ | |  | `fins_sem_tag` | `CHAR(10)` | Semantic Tag of a Hierarchy Node |
+| `ValidityStartDate` |  | |  | `hryvalfrom` | `DATS(8)` | Valid-From Date |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `GLAccount` |  | |  | `saknr` | `CHAR(10)` | G/L Account Number |
+| `FunctionalArea` |  | |  | `fkber` | `CHAR(16)` | Functional Area |
 | `_GLAccountHierarchyNode` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 | `_SemanticTag` | | ✓ | | | | |

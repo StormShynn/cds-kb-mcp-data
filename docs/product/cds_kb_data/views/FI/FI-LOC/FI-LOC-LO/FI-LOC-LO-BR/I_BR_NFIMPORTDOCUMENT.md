@@ -54,23 +54,23 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NFImportDocument` | ✓ | |  | `cast(NFImportDocument.ndi as logbr_nfimportdocument preserving type)` |  |  |
-| `BR_NFImportDocRegistrationDate` |  | |  | `cast(NFImportDocument.ddi as logbr_nfregistrationdate preserving type)` |  |  |
-| `BR_NFCustomsClearanceDesc` |  | |  | `cast(NFImportDocument.xlocdesemb as logbr_customsclearance preserving type)` |  |  |
-| `BR_NFCustomsClearanceTaxRegion` |  | |  | `cast(NFImportDocument.ufdesemb as logbr_impdoc_clearance_region preserving type)` |  |  |
-| `BR_NFCustomsClearanceDate` |  | |  | `cast(NFImportDocument.ddesemb as logbr_impdoc_clearance_date preserving type)` |  |  |
-| `BR_NFExporter` |  | |  | `cast(NFImportDocument.cexportador as logbr_nfe_exporter_code preserving type)` |  |  |
-| `BR_NFImportDeclarationType` |  | |  | `cast(NFImportDocument.cod_doc_imp as logbr_declarationtype preserving type)` |  |  |
-| `BR_NFImpDocMeansOfTransport` |  | |  | `transport_mode` |  |  |
-| `BR_NFMaritimeFreightAmount` |  | |  | `maritime_freight` |  |  |
-| `BR_NFIntermediateMode` |  | |  | `intermediate_mode` |  |  |
-| `BR_NFBuyerRequesterCNPJ` |  | |  | `cast(case when NFImportDocument.cnpj > '99999999999999' then '00000000000000' else NFImportDocument.cnpj end as logbr_cnpj_numc )` |  |  |
-| `BR_NFBuyerRequesterCNPJ_2` |  | |  | `cast(NFImportDocument.cnpj as logbr_imp_cnpj preserving type)` |  |  |
-| `BR_NFThirdPartyRegion` |  | |  | `regio` |  |  |
-| `BR_NFIsMaritimeFrtInTotalAmt` |  | |  | `cast(NFImportDocument.mfreight_nftotal as logbr_nfmaritimefreightnntotal preserving type)` |  |  |
-| `BR_CPFBuyer` |  | |  | `cast(NFImportDocument.cpf as logbr_imp_cpf preserving type)` |  |  |
-| `SalesDocumentCurrency` |  | | `_BR_NFDocumentCurrency` | `SalesDocumentCurrency` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NFImportDocument` | ✓ | |  | `cast(NFImportDocument.ndi as logbr_nfimportdocument preserving type)` | `CHAR(20)` | Import Document |
+| `BR_NFImportDocRegistrationDate` |  | |  | `cast(NFImportDocument.ddi as logbr_nfregistrationdate preserving type)` | `DATS(8)` | Registration Date |
+| `BR_NFCustomsClearanceDesc` |  | |  | `cast(NFImportDocument.xlocdesemb as logbr_customsclearance preserving type)` | `CHAR(60)` | Customs Clearance Place |
+| `BR_NFCustomsClearanceTaxRegion` |  | |  | `cast(NFImportDocument.ufdesemb as logbr_impdoc_clearance_region preserving type)` | `CHAR(3)` | Customs Clearance Region |
+| `BR_NFCustomsClearanceDate` |  | |  | `cast(NFImportDocument.ddesemb as logbr_impdoc_clearance_date preserving type)` | `DATS(8)` | Customs Clearance Date |
+| `BR_NFExporter` |  | |  | `cast(NFImportDocument.cexportador as logbr_nfe_exporter_code preserving type)` | `CHAR(60)` | Exporter code |
+| `BR_NFImportDeclarationType` |  | |  | `cast(NFImportDocument.cod_doc_imp as logbr_declarationtype preserving type)` | `CHAR(1)` | Import Document Declaration Type |
+| `BR_NFImpDocMeansOfTransport` |  | |  | `transport_mode` | `NUMC(2)` | Means of Transport |
+| `BR_NFMaritimeFreightAmount` |  | |  | `maritime_freight` | `DEC(13)` | Maritime Freight |
+| `BR_NFIntermediateMode` |  | |  | `intermediate_mode` | `CHAR(1)` | Intermediate mode |
+| `BR_NFBuyerRequesterCNPJ` |  | |  | `cast(case when NFImportDocument.cnpj > '99999999999999' then '00000000000000' else NFImportDocument.cnpj end as logbr_cnpj_numc )` | `NUMC(14)` | [DEPRECATED] CNPJ Numeric |
+| `BR_NFBuyerRequesterCNPJ_2` |  | |  | `cast(NFImportDocument.cnpj as logbr_imp_cnpj preserving type)` | `CHAR(14)` | CNPJ of the Buyer or Requester |
+| `BR_NFThirdPartyRegion` |  | |  | `regio` | `CHAR(2)` | Region of Third Party |
+| `BR_NFIsMaritimeFrtInTotalAmt` |  | |  | `cast(NFImportDocument.mfreight_nftotal as logbr_nfmaritimefreightnntotal preserving type)` | `CHAR(1)` | Maritime Freight in Total |
+| `BR_CPFBuyer` |  | |  | `cast(NFImportDocument.cpf as logbr_imp_cpf preserving type)` | `NUMC(11)` | CPF number |
+| `SalesDocumentCurrency` |  | | `_BR_NFDocumentCurrency` | `SalesDocumentCurrency` | `CUKY(5)` | SD Document Currency |
 | `_SalesDocumentCurrency` | | ✓ | | | | |
 | `_BR_NotaFiscal` | | ✓ | | | | |
 

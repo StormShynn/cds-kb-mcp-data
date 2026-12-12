@@ -40,210 +40,210 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialPlanningReqTransSqnc` | ✓ | |  | `reqtsn` |  |  |
-| `FinancialPlanningDataPacket` | ✓ | |  | `datapakid` |  |  |
-| `FinancialPlanningEntryItem` | ✓ | |  | `record` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `CompanyCode` |  | |  | `rbukrs` |  |  |
-| `Ledger` |  | |  | `rldnr` |  |  |
-| `GLAccount` |  | |  | `racct` |  |  |
-| `ChartOfAccounts` |  | |  | `ktopl` |  |  |
-| `FiscalYear` |  | |  | `gjahr` |  |  |
-| `LedgerFiscalYear` |  | |  | `ryear` |  |  |
-| `BusinessTransactionCategory` |  | |  | `bttype` |  |  |
-| `BusinessTransactionType` |  | |  | `cast(bttype as fins_custbttype preserving type )` |  |  |
-| `FinancialTransactionType` |  | |  | `rmvct` |  |  |
-| `FinPlngEntryItemCreatedByUser` |  | |  | `usnam` |  |  |
-| `FinPlngEntryItemCrtnDateTime` |  | |  | `cast(cast(substring(reqtsn,1,14) as abap.numc( 14 )) as fis_plan_item_creation_tstmp)` |  |  |
-| `BusinessArea` |  | |  | `rbusa` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `CostCenter` |  | |  | `rcntr` |  |  |
-| `Project` |  | |  | `cast(ps_pspid as fis_project preserving type )` |  |  |
-| `ProjectInternalID` |  | |  | `ps_prj_pnr` |  |  |
-| `PartnerProjectInternalID` |  | |  | `pps_prj_pnr` |  |  |
-| `WBSElement` |  | |  | `ps_posid` |  |  |
-| `WBSElementInternalID` |  | |  | `ps_psp_pnr` |  |  |
-| `PartnerWBSElementInternalID` |  | |  | `pps_psp_pnr` |  |  |
-| `FunctionalArea` |  | |  | `rfarea` |  |  |
-| `Segment` |  | |  | `segment` |  |  |
-| `CostCtrActivityType` |  | |  | `lstar` |  |  |
-| `CostAnalysisResource` |  | |  | `rsrce` |  |  |
-| `WorkPackage` |  | |  | `cast( ps_posid as /cpd/plan_item_id )` |  |  |
-| `WorkItem` |  | |  | `work_item_id` |  |  |
-| `BillableControl` |  | |  | `bemot` |  |  |
-| `IsLotSizeIndependent` |  | |  | `psknz` |  |  |
-| `CostingLotSize` |  | |  | `losgr` |  |  |
-| `LotSizeUnit` |  | |  | `lsunit` |  |  |
-| `PartnerCompanyCode` |  | |  | `cast(pbukrs as fis_partner_company_code preserving type)` |  |  |
-| `OriginCostCenter` |  | |  | `ukostl` |  |  |
-| `OriginCostCtrActivityType` |  | |  | `ulstar` |  |  |
-| `OriginProfitCenter` |  | |  | `uprctr` |  |  |
-| `PartnerBusinessArea` |  | |  | `sbusa` |  |  |
-| `PartnerSegment` |  | |  | `psegment` |  |  |
-| `PartnerProfitCenter` |  | |  | `pprctr` |  |  |
-| `PartnerCostCenter` |  | |  | `scntr` |  |  |
-| `PartnerProject` |  | |  | `pps_pspid` |  |  |
-| `PartnerWBSElement` |  | |  | `pps_posid` |  |  |
-| `PartnerFunctionalArea` |  | |  | `sfarea` |  |  |
-| `PartnerCostCtrActivityType` |  | |  | `plstar` |  |  |
-| `OrderID` |  | |  | `aufnr` |  |  |
-| `PartnerOrder` |  | |  | `cast(paufnr as fis_par_aufnr_depre preserving type )` |  |  |
-| `PartnerOrder_2` |  | |  | `cast(paufnr as fis_par_aufnr preserving type )` |  |  |
-| `PartnerCompany` |  | |  | `rassc` |  |  |
-| `ReferenceDocumentType` |  | |  | `awtyp` |  |  |
-| `ReferenceDocumentContext` |  | |  | `aworg` |  |  |
-| `ReferenceDocument` |  | |  | `awref` |  |  |
-| `TransactionCurrency` |  | |  | `rwcur` |  |  |
-| `AmountInTransactionCurrency` |  | |  | `wsl` |  |  |
-| `CompanyCodeCurrency` |  | |  | `rhcur` |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `hsl` |  |  |
-| `GlobalCurrency` |  | |  | `rkcur` |  |  |
-| `AmountInGlobalCurrency` |  | |  | `ksl` |  |  |
-| `FunctionalCurrency` |  | |  | `rfccur` |  |  |
-| `AmountInFunctionalCurrency` |  | |  | `fcsl` |  |  |
-| `FreeDefinedCurrency1` |  | |  | `rocur` |  |  |
-| `AmountInFreeDefinedCurrency1` |  | |  | `osl` |  |  |
-| `FreeDefinedCurrency2` |  | |  | `rvcur` |  |  |
-| `AmountInFreeDefinedCurrency2` |  | |  | `vsl` |  |  |
-| `FreeDefinedCurrency3` |  | |  | `rbcur` |  |  |
-| `AmountInFreeDefinedCurrency3` |  | |  | `bsl` |  |  |
-| `FreeDefinedCurrency4` |  | |  | `rccur` |  |  |
-| `AmountInFreeDefinedCurrency4` |  | |  | `csl` |  |  |
-| `FreeDefinedCurrency5` |  | |  | `rdcur` |  |  |
-| `AmountInFreeDefinedCurrency5` |  | |  | `dsl` |  |  |
-| `FreeDefinedCurrency6` |  | |  | `recur` |  |  |
-| `AmountInFreeDefinedCurrency6` |  | |  | `esl` |  |  |
-| `FreeDefinedCurrency7` |  | |  | `rfcur` |  |  |
-| `AmountInFreeDefinedCurrency7` |  | |  | `fsl` |  |  |
-| `FreeDefinedCurrency8` |  | |  | `rgcur` |  |  |
-| `AmountInFreeDefinedCurrency8` |  | |  | `gsl` |  |  |
-| `ControllingObjectCurrency` |  | |  | `rco_ocur` |  |  |
-| `AmountInObjectCurrency` |  | |  | `co_osl` |  |  |
-| `FixedAmountInGlobalCrcy` |  | |  | `kfsl` |  |  |
-| `FixedAmountInCoCodeCrcy` |  | |  | `hfsl` |  |  |
-| `FixedAmountInTransCrcy` |  | |  | `wfsl` |  |  |
-| `CostSourceUnit` |  | |  | `rvunit` |  |  |
-| `ValuationQuantity` |  | |  | `vmsl` |  |  |
-| `ValuationFixedQuantity` |  | |  | `vmfsl` |  |  |
-| `ReferenceQuantityUnit` |  | |  | `rrunit` |  |  |
-| `ReferenceQuantity` |  | |  | `rmsl` |  |  |
-| `FiscalYearVariant` |  | |  | `periv` |  |  |
-| `FiscalPeriod` |  | |  | `poper` |  |  |
-| `FiscalYearPeriod` |  | |  | `fiscyearper` |  |  |
-| `PostingDate` |  | |  | `cast( budat as fis_budat preserving type )` |  |  |
-| `AssignmentReference` |  | |  | `zuonr` |  |  |
-| `SubLedgerAcctLineItemType` |  | |  | `slalittype` |  |  |
-| `SalesOrder` |  | |  | `kdauf` |  |  |
-| `SalesOrderItem` |  | |  | `kdpos` |  |  |
-| `SalesDocument` |  | |  | `cast(kdauf as vbeln_va preserving type)` |  |  |
-| `SalesDocumentItem` |  | |  | `cast(kdpos as posnr_va preserving type)` |  |  |
-| `Plant` |  | |  | `werks` |  |  |
-| `Material` |  | |  | `matnr` |  |  |
-| `Product` |  | |  | `cast (matnr as productnumber preserving type )` |  |  |
-| `Customer` |  | |  | `kunnr` |  |  |
-| `DocumentItemText` |  | |  | `sgtxt` |  |  |
-| `ControllingObject` |  | |  | `cast( objnr as fis_objnr preserving type)` |  |  |
-| `PlanningCategory` |  | |  | `category` |  |  |
-| `AccountAssignmentType` |  | |  | `accasty` |  |  |
-| `PartnerAccountAssignmentType` |  | |  | `paccasty` |  |  |
-| `ControllingDebitCreditCode` |  | |  | `co_belkz` |  |  |
-| `PersonnelNumber` |  | |  | `pernr` |  |  |
-| `ServiceDocumentType` |  | |  | `service_doc_type` |  |  |
-| `ServiceDocument` |  | |  | `service_doc_id` |  |  |
-| `ServiceDocumentItem` |  | |  | `service_doc_item_id` |  |  |
-| `ServiceContractType` |  | |  | `service_contract_type` |  |  |
-| `ServiceContract` |  | |  | `service_contract_id` |  |  |
-| `ServiceContractItem` |  | |  | `service_contract_item_id` |  |  |
-| `ProjectNetwork` |  | |  | `nplnr` |  |  |
-| `OffsettingAccount` |  | |  | `gkont` |  |  |
-| `OffsettingAccountType` |  | |  | `cast( gkoar as fis_gkoar preserving type )` |  |  |
-| `OffsettingChartOfAccounts` |  | |  | `case gkoar when 'D' then cast (' ' as fis_offsettingktopl preserving type ) when 'K' then cast (' ' as fis_offsettingktopl preserving type ) else cast( ktopl as fis_offsettingktopl preserving type ) end` |  |  |
-| `IsStatisticalOrder` |  | |  | `cast( ( case when ( P_ACDOCP_COM.accasty != 'OR' and P_ACDOCP_COM.accasty != 'OP' and P_ACDOCP_COM.accasty != 'OV' ) and P_ACDOCP_COM.aufnr != '' then 'X' else ' ' end ) as fins_xaufnr_stat preserving type )` |  |  |
-| `IsStatisticalCostCenter` |  | |  | `cast( ( case when ( P_ACDOCP_COM.accasty != 'KL' and P_ACDOCP_COM.accasty != 'KS' ) and P_ACDOCP_COM.rcntr != '' then 'X' else ' ' end ) as fins_xkostl_stat preserving type )` |  |  |
-| `IsStatisticalSalesDocument` |  | |  | `cast( ( case when P_ACDOCP_COM.accasty != 'VB' and P_ACDOCP_COM.kdauf != '' then 'X' else ' ' end ) as fins_xkdpos_stat preserving type )` |  |  |
-| `WBSIsStatisticalWBSElement` |  | |  | `cast( ( case when ( P_ACDOCP_COM.accasty != 'PR' ) and ( P_ACDOCP_COM.ps_psp_pnr != '00000000' ) then 'X' else ' ' end ) as fins_xps_posid_stat preserving type )` |  |  |
-| `OriginOrder` |  | |  | `aufnr_org` |  |  |
-| `BillingDocumentType` |  | |  | `fkart` |  |  |
-| `SalesOrganization` |  | |  | `vkorg` |  |  |
-| `DistributionChannel` |  | |  | `vtweg` |  |  |
-| `Division` |  | |  | `spart` |  |  |
-| `OrganizationDivision` |  | |  | `cast( spart as fis_spart preserving type )` |  |  |
-| `SoldMaterial` |  | |  | `cast(matnr_copa as fis_sold_material preserving type )` |  |  |
-| `SoldProduct` |  | |  | `cast (matnr_copa as fins_matnr_pa preserving type)` |  |  |
-| `MaterialGroup` |  | |  | `matkl` |  |  |
-| `SoldProductGroup` |  | |  | `cast (matkl as productgroup preserving type)` |  |  |
-| `ProductGroup` |  | |  | `matkl_mm` |  |  |
-| `CustomerGroup` |  | |  | `kdgrp` |  |  |
-| `CustomerSupplierCountry` |  | |  | `land1` |  |  |
-| `CustomerSupplierIndustry` |  | |  | `cast(brsch as fis_brsch preserving type )` |  |  |
-| `SalesDistrict` |  | |  | `bzirk` |  |  |
-| `BillToParty` |  | |  | `kunre` |  |  |
-| `ShipToParty` |  | |  | `kunwe` |  |  |
-| `CustomerSupplierCorporateGroup` |  | |  | `cast(konzs as fis_konzs preserving type )` |  |  |
-| `FinancialManagementArea` |  | |  | `fikrs` |  |  |
-| `Fund` |  | |  | `rfund` |  |  |
-| `GrantID` |  | |  | `rgrant_nbr` |  |  |
-| `BudgetPeriod` |  | |  | `rbudget_pd` |  |  |
-| `SponsoredProgram` |  | |  | `rsponsored_prog` |  |  |
-| `SponsoredClass` |  | |  | `rsponsored_class` |  |  |
-| `GteeMBudgetValidityNumber` |  | |  | `rbdgt_vldty_nbr` |  |  |
-| `BudgetProcess` |  | |  | `budget_process` |  |  |
-| `BudgetingType` |  | |  | `budget_subcategory` |  |  |
-| `BudgetDocWorkFlowStatus` |  | |  | `bdgt_doc_workflow_status` |  |  |
-| `WorkCenterInternalID` |  | |  | `arbid` |  |  |
-| `OrderOperation` |  | |  | `vornr` |  |  |
-| `OrderItem` |  | |  | `aufps` |  |  |
-| `PartnerOrderItem` |  | |  | `paufps` |  |  |
-| `OrderSuboperation` |  | |  | `uvorn` |  |  |
-| `Equipment` |  | |  | `equnr` |  |  |
-| `FunctionalLocation` |  | |  | `tplnr` |  |  |
-| `Assembly` |  | |  | `istru` |  |  |
-| `MaintenanceActivityType` |  | |  | `cast(ilart as rsh_eam_maint_activity_type preserving type )` |  |  |
-| `MaintenanceOrderPlanningCode` |  | |  | `plknz` |  |  |
-| `MaintPriorityType` |  | |  | `artpr` |  |  |
-| `MaintPriority` |  | |  | `priok` |  |  |
-| `SuperiorOrder` |  | |  | `maufnr` |  |  |
-| `OriginOrderOperation` |  | |  | `vornr_org` |  |  |
-| `AssetDepreciationArea` |  | |  | `afabe` |  |  |
-| `MasterFixedAsset` |  | |  | `anln1` |  |  |
-| `FixedAsset` |  | |  | `anln2` |  |  |
-| `AssetAcctTransClassfctn` |  | |  | `movcat` |  |  |
-| `AssetClass` |  | |  | `anlkl` |  |  |
-| `JointVenture` |  | |  | `vname` |  |  |
-| `JointVentureEquityGroup` |  | |  | `cast( egrup as jv_egroup_cds preserving type )` |  |  |
-| `JointVentureCostRecoveryCode` |  | |  | `cast( recid as jv_recind_cds preserving type )` |  |  |
-| `JointVentureProductionDate` |  | |  | `cast( prodper as jv_prodper_cds preserving type )` |  |  |
-| `Reservation` |  | |  | `rsnum` |  |  |
-| `ReservationItem` |  | |  | `rspos` |  |  |
-| `ReservationType` |  | |  | `rsart` |  |  |
-| `MMServicePackage` |  | |  | `packno` |  |  |
-| `MMServicePackageLine` |  | |  | `introw` |  |  |
-| `REBusinessEntity` |  | |  | `SWENR` |  |  |
-| `RealEstateBuilding` |  | |  | `SGENR` |  |  |
-| `RealEstateProperty` |  | |  | `SGRNR` |  |  |
-| `RERentalObject` |  | |  | `SMENR` |  |  |
-| `RealEstateContract` |  | |  | `RECNNR` |  |  |
-| `REServiceChargeKey` |  | |  | `snksl` |  |  |
-| `RESettlementUnitID` |  | |  | `sempsl` |  |  |
-| `SettlementReferenceDate` |  | |  | `dabrz` |  |  |
-| `ProducedProduct` |  | |  | `pmatnr` |  |  |
-| `CostEstimateValidityStartDate` |  | |  | `costg_from_date` |  |  |
-| `CostEstimateValidityEndDate` |  | |  | `costg_to_date` |  |  |
-| `CostOriginGroup` |  | |  | `hkgrp` |  |  |
-| `AccrualObjectType` |  | |  | `acrobjtype` |  |  |
-| `AccrualObjectLogicalSystem` |  | |  | `acrlogsys` |  |  |
-| `AccrualObject` |  | |  | `acrobj_id` |  |  |
-| `AccrualSubobject` |  | |  | `acrsobj_id` |  |  |
-| `AccrualItemType` |  | |  | `acritmtype` |  |  |
-| `AccrualReferenceObject` |  | |  | `acrrefobj_id` |  |  |
-| `AccrualValueDate` |  | |  | `acrvaldat` |  |  |
-| `PlanPriceInGlobalCurrency` |  | |  | `kprice` |  |  |
-| `PlanPriceInCompanyCodeCurrency` |  | |  | `hprice` |  |  |
-| `PlanPriceInTransactionCurrency` |  | |  | `wprice` |  |  |
-| `GLAccountAuthorizationGroup` |  | |  | `cast( '' as brgru)` |  |  |
-| `CustomerBasicAuthorizationGrp` |  | |  | `cast( '' as brgru)` |  |  |
-| `OrderType` |  | |  | `cast( '' as aufart)` |  |  |
-| `SalesOrderType` |  | |  | `cast( '' as auart)` |  |  |
+| `FinancialPlanningReqTransSqnc` | ✓ | |  | `reqtsn` | `NUMC(23)` | Financial Planning Request Transaction Sequence Number |
+| `FinancialPlanningDataPacket` | ✓ | |  | `datapakid` | `NUMC(6)` | Financial Planning Data Packet Number |
+| `FinancialPlanningEntryItem` | ✓ | |  | `record` | `INT4(10)` | Financial Planning Entry Item |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `CompanyCode` |  | |  | `rbukrs` | `CHAR(4)` | Company Code |
+| `Ledger` |  | |  | `rldnr` | `CHAR(2)` | Ledger |
+| `GLAccount` |  | |  | `racct` | `CHAR(10)` | G/L Account |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `FiscalYear` |  | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `LedgerFiscalYear` |  | |  | `ryear` | `NUMC(4)` | Fiscal Year of Ledger |
+| `BusinessTransactionCategory` |  | |  | `bttype` | `CHAR(4)` | Business Transaction Category |
+| `BusinessTransactionType` |  | |  | `cast(bttype as fins_custbttype preserving type )` | `CHAR(4)` | Business Transaction Type |
+| `FinancialTransactionType` |  | |  | `rmvct` | `CHAR(3)` | Transaction Type |
+| `FinPlngEntryItemCreatedByUser` |  | |  | `usnam` | `CHAR(12)` | User Name |
+| `FinPlngEntryItemCrtnDateTime` |  | |  | `cast(cast(substring(reqtsn,1,14) as abap.numc( 14 )) as fis_plan_item_creation_tstmp)` | `DEC(15)` | Created On |
+| `BusinessArea` |  | |  | `rbusa` | `CHAR(4)` | Business Area |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | Profit Center |
+| `CostCenter` |  | |  | `rcntr` | `CHAR(10)` | Cost Center |
+| `Project` |  | |  | `cast(ps_pspid as fis_project preserving type )` | `CHAR(24)` | Project |
+| `ProjectInternalID` |  | |  | `ps_prj_pnr` | `NUMC(8)` | Project Internal ID |
+| `PartnerProjectInternalID` |  | |  | `pps_prj_pnr` | `NUMC(8)` | Partner Project Internal ID |
+| `WBSElement` |  | |  | `ps_posid` | `CHAR(24)` | Work Breakdown Structure Element (WBS Element) |
+| `WBSElementInternalID` |  | |  | `ps_psp_pnr` | `NUMC(8)` | WBS Element Internal ID |
+| `PartnerWBSElementInternalID` |  | |  | `pps_psp_pnr` | `NUMC(8)` | Partner WBS Element Internal ID |
+| `FunctionalArea` |  | |  | `rfarea` | `CHAR(16)` | Functional Area |
+| `Segment` |  | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `CostCtrActivityType` |  | |  | `lstar` | `CHAR(6)` | Activity Type |
+| `CostAnalysisResource` |  | |  | `rsrce` | `CHAR(10)` | Cost Analysis Resource |
+| `WorkPackage` |  | |  | `cast( ps_posid as /cpd/plan_item_id )` | `CHAR(50)` | Plan Item |
+| `WorkItem` |  | |  | `work_item_id` | `CHAR(10)` | Work Item ID |
+| `BillableControl` |  | |  | `bemot` | `CHAR(2)` | Billable Control |
+| `IsLotSizeIndependent` |  | |  | `psknz` | `CHAR(1)` | Is Lot Size Independent |
+| `CostingLotSize` |  | |  | `losgr` | `QUAN(13)` | Lot Size for Product Costing |
+| `LotSizeUnit` |  | |  | `lsunit` | `UNIT(3)` | Lot Size Unit of Measure |
+| `PartnerCompanyCode` |  | |  | `cast(pbukrs as fis_partner_company_code preserving type)` | `CHAR(4)` | Company Code of Partner |
+| `OriginCostCenter` |  | |  | `ukostl` | `CHAR(10)` | Origin Cost Center |
+| `OriginCostCtrActivityType` |  | |  | `ulstar` | `CHAR(6)` | Activity Type of the Origin Cost Center |
+| `OriginProfitCenter` |  | |  | `uprctr` | `CHAR(10)` | Origin Profit Center |
+| `PartnerBusinessArea` |  | |  | `sbusa` | `CHAR(4)` | Partner Business Area |
+| `PartnerSegment` |  | |  | `psegment` | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `PartnerProfitCenter` |  | |  | `pprctr` | `CHAR(10)` | Partner Profit Center |
+| `PartnerCostCenter` |  | |  | `scntr` | `CHAR(10)` | Partner Cost Center |
+| `PartnerProject` |  | |  | `pps_pspid` | `CHAR(24)` | Partner Project |
+| `PartnerWBSElement` |  | |  | `pps_posid` | `CHAR(24)` | Partner WBS Element |
+| `PartnerFunctionalArea` |  | |  | `sfarea` | `CHAR(16)` | Partner Functional Area |
+| `PartnerCostCtrActivityType` |  | |  | `plstar` | `CHAR(6)` | Partner Cost Center Activity Type |
+| `OrderID` |  | |  | `aufnr` | `CHAR(12)` | Order ID |
+| `PartnerOrder` |  | |  | `cast(paufnr as fis_par_aufnr_depre preserving type )` | `CHAR(12)` | Partner Order (Deprecated) |
+| `PartnerOrder_2` |  | |  | `cast(paufnr as fis_par_aufnr preserving type )` | `CHAR(12)` | Partner Order |
+| `PartnerCompany` |  | |  | `rassc` | `CHAR(6)` | Company ID of Trading Partner |
+| `ReferenceDocumentType` |  | |  | `awtyp` | `CHAR(5)` | Reference Document Type |
+| `ReferenceDocumentContext` |  | |  | `aworg` | `CHAR(10)` | Reference Document Context |
+| `ReferenceDocument` |  | |  | `awref` | `CHAR(10)` | Reference Doc. Number |
+| `TransactionCurrency` |  | |  | `rwcur` | `CUKY(5)` | Transaction Currency |
+| `AmountInTransactionCurrency` |  | |  | `wsl` | `CURR(23)` | Amount in Transaction Currency |
+| `CompanyCodeCurrency` |  | |  | `rhcur` | `CUKY(5)` | Company Code Currency |
+| `AmountInCompanyCodeCurrency` |  | |  | `hsl` | `CURR(23)` | Amount in Company Code Currency |
+| `GlobalCurrency` |  | |  | `rkcur` | `CUKY(5)` | Global Currency |
+| `AmountInGlobalCurrency` |  | |  | `ksl` | `CURR(23)` | Amount in Global Currency |
+| `FunctionalCurrency` |  | |  | `rfccur` | `CUKY(5)` | Functional Currency |
+| `AmountInFunctionalCurrency` |  | |  | `fcsl` | `CURR(23)` | Amount in Functional Currency |
+| `FreeDefinedCurrency1` |  | |  | `rocur` | `CUKY(5)` | Freely Defined Currency 1 |
+| `AmountInFreeDefinedCurrency1` |  | |  | `osl` | `CURR(23)` | Amount in Freely Defined Currency 1 |
+| `FreeDefinedCurrency2` |  | |  | `rvcur` | `CUKY(5)` | Freely Defined Currency 2 |
+| `AmountInFreeDefinedCurrency2` |  | |  | `vsl` | `CURR(23)` | Amount in Freely Defined Currency 2 |
+| `FreeDefinedCurrency3` |  | |  | `rbcur` | `CUKY(5)` | Freely Defined Currency 3 |
+| `AmountInFreeDefinedCurrency3` |  | |  | `bsl` | `CURR(23)` | Amount in Freely Defined Currency 3 |
+| `FreeDefinedCurrency4` |  | |  | `rccur` | `CUKY(5)` | Freely Defined Currency 4 |
+| `AmountInFreeDefinedCurrency4` |  | |  | `csl` | `CURR(23)` | Amount in Freely Defined Currency 4 |
+| `FreeDefinedCurrency5` |  | |  | `rdcur` | `CUKY(5)` | Freely Defined Currency 5 |
+| `AmountInFreeDefinedCurrency5` |  | |  | `dsl` | `CURR(23)` | Amount in Freely Defined Currency 5 |
+| `FreeDefinedCurrency6` |  | |  | `recur` | `CUKY(5)` | Freely Defined Currency 6 |
+| `AmountInFreeDefinedCurrency6` |  | |  | `esl` | `CURR(23)` | Amount in Freely Defined Currency 6 |
+| `FreeDefinedCurrency7` |  | |  | `rfcur` | `CUKY(5)` | Freely Defined Currency 7 |
+| `AmountInFreeDefinedCurrency7` |  | |  | `fsl` | `CURR(23)` | Amount in Freely Defined Currency 7 |
+| `FreeDefinedCurrency8` |  | |  | `rgcur` | `CUKY(5)` | Freely Defined Currency 8 |
+| `AmountInFreeDefinedCurrency8` |  | |  | `gsl` | `CURR(23)` | Amount in Freely Defined Currency 8 |
+| `ControllingObjectCurrency` |  | |  | `rco_ocur` | `CUKY(5)` | CO Object Currency |
+| `AmountInObjectCurrency` |  | |  | `co_osl` | `CURR(23)` | Amount in CO Object Currency |
+| `FixedAmountInGlobalCrcy` |  | |  | `kfsl` | `CURR(23)` | Fixed Amount in Global Currency |
+| `FixedAmountInCoCodeCrcy` |  | |  | `hfsl` | `CURR(23)` | Fixed Amount in Company Currency |
+| `FixedAmountInTransCrcy` |  | |  | `wfsl` | `CURR(23)` | Fixed Amount in Transaction Currency |
+| `CostSourceUnit` |  | |  | `rvunit` | `UNIT(3)` | Unit of Measure |
+| `ValuationQuantity` |  | |  | `vmsl` | `QUAN(23)` | Valuation Quantity |
+| `ValuationFixedQuantity` |  | |  | `vmfsl` | `QUAN(23)` | Valuation Fixed Quantity |
+| `ReferenceQuantityUnit` |  | |  | `rrunit` | `UNIT(3)` | Unit of Measure for Reference Quantity |
+| `ReferenceQuantity` |  | |  | `rmsl` | `QUAN(23)` | Reference quantity |
+| `FiscalYearVariant` |  | |  | `periv` | `CHAR(2)` | Fiscal Year Variant |
+| `FiscalPeriod` |  | |  | `poper` | `NUMC(3)` | Fiscal Period |
+| `FiscalYearPeriod` |  | |  | `fiscyearper` | `NUMC(7)` | Fiscal Year Period |
+| `PostingDate` |  | |  | `cast( budat as fis_budat preserving type )` | `DATS(8)` | Posting Date |
+| `AssignmentReference` |  | |  | `zuonr` | `CHAR(18)` | Assignment Number |
+| `SubLedgerAcctLineItemType` |  | |  | `slalittype` | `NUMC(5)` | Subledger-Specific Line Item Type |
+| `SalesOrder` |  | |  | `kdauf` | `CHAR(10)` | Sales Order |
+| `SalesOrderItem` |  | |  | `kdpos` | `NUMC(6)` | Sales Order Item |
+| `SalesDocument` |  | |  | `cast(kdauf as vbeln_va preserving type)` | `CHAR(10)` | Sales Document |
+| `SalesDocumentItem` |  | |  | `cast(kdpos as posnr_va preserving type)` | `NUMC(6)` | Sales Document Item |
+| `Plant` |  | |  | `werks` | `CHAR(4)` | Plant |
+| `Material` |  | |  | `matnr` | `CHAR(40)` | Material Number |
+| `Product` |  | |  | `cast (matnr as productnumber preserving type )` | `CHAR(40)` | Product |
+| `Customer` |  | |  | `kunnr` | `CHAR(10)` | Customer Number |
+| `DocumentItemText` |  | |  | `sgtxt` | `CHAR(50)` | Item Text |
+| `ControllingObject` |  | |  | `cast( objnr as fis_objnr preserving type)` | `CHAR(22)` | Controlling Object |
+| `PlanningCategory` |  | |  | `category` | `CHAR(10)` | Plan Category |
+| `AccountAssignmentType` |  | |  | `accasty` | `CHAR(2)` | Account Assignment Type |
+| `PartnerAccountAssignmentType` |  | |  | `paccasty` | `CHAR(2)` | Partner object type |
+| `ControllingDebitCreditCode` |  | |  | `co_belkz` | `CHAR(1)` | CO Debit/Credit Indicator |
+| `PersonnelNumber` |  | |  | `pernr` | `NUMC(8)` | Personnel Number |
+| `ServiceDocumentType` |  | |  | `service_doc_type` | `CHAR(4)` | Service Document Type |
+| `ServiceDocument` |  | |  | `service_doc_id` | `CHAR(10)` | Service Document ID |
+| `ServiceDocumentItem` |  | |  | `service_doc_item_id` | `NUMC(6)` | Service Document Item ID |
+| `ServiceContractType` |  | |  | `service_contract_type` | `CHAR(4)` | Service Contract Type |
+| `ServiceContract` |  | |  | `service_contract_id` | `CHAR(10)` | Service Contract ID |
+| `ServiceContractItem` |  | |  | `service_contract_item_id` | `NUMC(6)` | Service Contract Item ID |
+| `ProjectNetwork` |  | |  | `nplnr` | `CHAR(12)` | Network Number for Account Assignment |
+| `OffsettingAccount` |  | |  | `gkont` | `CHAR(10)` | Offsetting Account |
+| `OffsettingAccountType` |  | |  | `cast( gkoar as fis_gkoar preserving type )` | `CHAR(1)` | Offsetting Account Type |
+| `OffsettingChartOfAccounts` |  | |  | `case gkoar when 'D' then cast (' ' as fis_offsettingktopl preserving type ) when 'K' then cast (' ' as fis_offsettingktopl preserving type ) else cast( ktopl as fis_offsettingktopl preserving type ) end` | `CHAR(4)` | Offsetting Chart of Accounts |
+| `IsStatisticalOrder` |  | |  | `cast( ( case when ( P_ACDOCP_COM.accasty != 'OR' and P_ACDOCP_COM.accasty != 'OP' and P_ACDOCP_COM.accasty != 'OV' ) and P_ACDOCP_COM.aufnr != '' then 'X' else ' ' end ) as fins_xaufnr_stat preserving type )` | `CHAR(1)` | Indicator: Internal Order is Statistical Account Assignment |
+| `IsStatisticalCostCenter` |  | |  | `cast( ( case when ( P_ACDOCP_COM.accasty != 'KL' and P_ACDOCP_COM.accasty != 'KS' ) and P_ACDOCP_COM.rcntr != '' then 'X' else ' ' end ) as fins_xkostl_stat preserving type )` | `CHAR(1)` | Indicator: Cost Center is Statistical Account Assignment |
+| `IsStatisticalSalesDocument` |  | |  | `cast( ( case when P_ACDOCP_COM.accasty != 'VB' and P_ACDOCP_COM.kdauf != '' then 'X' else ' ' end ) as fins_xkdpos_stat preserving type )` | `CHAR(1)` | Indicator: Sales Order Item is Statisticl Account Assignment |
+| `WBSIsStatisticalWBSElement` |  | |  | `cast( ( case when ( P_ACDOCP_COM.accasty != 'PR' ) and ( P_ACDOCP_COM.ps_psp_pnr != '00000000' ) then 'X' else ' ' end ) as fins_xps_posid_stat preserving type )` | `CHAR(1)` | Indicator: WBS Element is Statistical Account Assignment |
+| `OriginOrder` |  | |  | `aufnr_org` | `CHAR(12)` | Origin Order |
+| `BillingDocumentType` |  | |  | `fkart` | `CHAR(4)` | Billing Type |
+| `SalesOrganization` |  | |  | `vkorg` | `CHAR(4)` | Sales Organization |
+| `DistributionChannel` |  | |  | `vtweg` | `CHAR(2)` | Distribution Channel |
+| `Division` |  | |  | `spart` | `CHAR(2)` | Division |
+| `OrganizationDivision` |  | |  | `cast( spart as fis_spart preserving type )` | `CHAR(2)` | Organization Division |
+| `SoldMaterial` |  | |  | `cast(matnr_copa as fis_sold_material preserving type )` | `CHAR(40)` | Sold Material |
+| `SoldProduct` |  | |  | `cast (matnr_copa as fins_matnr_pa preserving type)` | `CHAR(40)` | Product Sold |
+| `MaterialGroup` |  | |  | `matkl` | `CHAR(9)` | Product Sold Group |
+| `SoldProductGroup` |  | |  | `cast (matkl as productgroup preserving type)` | `CHAR(9)` | Product Group |
+| `ProductGroup` |  | |  | `matkl_mm` | `CHAR(9)` | Material Group |
+| `CustomerGroup` |  | |  | `kdgrp` | `CHAR(2)` | Customer Group |
+| `CustomerSupplierCountry` |  | |  | `land1` | `CHAR(3)` | Country/Region of Customer or Supplier |
+| `CustomerSupplierIndustry` |  | |  | `cast(brsch as fis_brsch preserving type )` | `CHAR(4)` | Customer Supplier Industry |
+| `SalesDistrict` |  | |  | `bzirk` | `CHAR(6)` | Sales District |
+| `BillToParty` |  | |  | `kunre` | `CHAR(10)` | Bill-to Party |
+| `ShipToParty` |  | |  | `kunwe` | `CHAR(10)` | Ship-to Party |
+| `CustomerSupplierCorporateGroup` |  | |  | `cast(konzs as fis_konzs preserving type )` | `CHAR(10)` | Customer Supplier Corporate Group |
+| `FinancialManagementArea` |  | |  | `fikrs` | `CHAR(4)` | Financial Management Area |
+| `Fund` |  | |  | `rfund` | `CHAR(10)` | Fund |
+| `GrantID` |  | |  | `rgrant_nbr` | `CHAR(20)` | Grant |
+| `BudgetPeriod` |  | |  | `rbudget_pd` | `CHAR(10)` | Budget Period |
+| `SponsoredProgram` |  | |  | `rsponsored_prog` | `CHAR(20)` | Sponsored Program |
+| `SponsoredClass` |  | |  | `rsponsored_class` | `CHAR(20)` | Sponsored Class |
+| `GteeMBudgetValidityNumber` |  | |  | `rbdgt_vldty_nbr` | `CHAR(3)` | Budget Validity Number |
+| `BudgetProcess` |  | |  | `budget_process` | `CHAR(4)` | Budget Process Type |
+| `BudgetingType` |  | |  | `budget_subcategory` | `CHAR(8)` | Budget Type (Subcategory) |
+| `BudgetDocWorkFlowStatus` |  | |  | `bdgt_doc_workflow_status` | `CHAR(1)` | Workflow Status for a Budget Document |
+| `WorkCenterInternalID` |  | |  | `arbid` | `NUMC(8)` | Object ID of the resource |
+| `OrderOperation` |  | |  | `vornr` | `CHAR(4)` | Order Operation |
+| `OrderItem` |  | |  | `aufps` | `NUMC(4)` | Number of Order Item |
+| `PartnerOrderItem` |  | |  | `paufps` | `NUMC(4)` | Partner Order Item Number |
+| `OrderSuboperation` |  | |  | `uvorn` | `CHAR(4)` | Order Suboperation |
+| `Equipment` |  | |  | `equnr` | `CHAR(18)` | Equipment Number |
+| `FunctionalLocation` |  | |  | `tplnr` | `CHAR(30)` | Functional Location |
+| `Assembly` |  | |  | `istru` | `CHAR(40)` | Assembly |
+| `MaintenanceActivityType` |  | |  | `cast(ilart as rsh_eam_maint_activity_type preserving type )` | `CHAR(3)` | Maintenance Activity Type |
+| `MaintenanceOrderPlanningCode` |  | |  | `plknz` | `CHAR(1)` | Maintenance order planning indicator |
+| `MaintPriorityType` |  | |  | `artpr` | `CHAR(2)` | Priority Type |
+| `MaintPriority` |  | |  | `priok` | `CHAR(1)` | Priority |
+| `SuperiorOrder` |  | |  | `maufnr` | `CHAR(12)` | Number of Superior Order |
+| `OriginOrderOperation` |  | |  | `vornr_org` | `CHAR(4)` | Origin Order Operation |
+| `AssetDepreciationArea` |  | |  | `afabe` | `NUMC(2)` | Depreciation Area Real or Derived |
+| `MasterFixedAsset` |  | |  | `anln1` | `CHAR(12)` | Main Asset Number |
+| `FixedAsset` |  | |  | `anln2` | `CHAR(4)` | Asset Subnumber |
+| `AssetAcctTransClassfctn` |  | |  | `movcat` | `CHAR(2)` | Transaction Type Category |
+| `AssetClass` |  | |  | `anlkl` | `CHAR(8)` | Asset Class |
+| `JointVenture` |  | |  | `vname` | `CHAR(6)` | Joint Venture |
+| `JointVentureEquityGroup` |  | |  | `cast( egrup as jv_egroup_cds preserving type )` | `CHAR(3)` | Joint Venture Equity Group |
+| `JointVentureCostRecoveryCode` |  | |  | `cast( recid as jv_recind_cds preserving type )` | `CHAR(2)` | Joint Venture Cost Recovery Code |
+| `JointVentureProductionDate` |  | |  | `cast( prodper as jv_prodper_cds preserving type )` | `DATS(8)` | Joint Venture Production Date |
+| `Reservation` |  | |  | `rsnum` | `NUMC(10)` | Number of reservation/dependent requirements |
+| `ReservationItem` |  | |  | `rspos` | `NUMC(4)` | Item Number of Reservation |
+| `ReservationType` |  | |  | `rsart` | `CHAR(1)` | Type of Reservation |
+| `MMServicePackage` |  | |  | `packno` | `NUMC(10)` | Service Package |
+| `MMServicePackageLine` |  | |  | `introw` | `NUMC(10)` | Service Package Item |
+| `REBusinessEntity` |  | |  | `SWENR` | `CHAR(8)` | RE Business Entity |
+| `RealEstateBuilding` |  | |  | `SGENR` | `CHAR(8)` | Real Estate Building |
+| `RealEstateProperty` |  | |  | `SGRNR` | `CHAR(8)` | Real Estate Property |
+| `RERentalObject` |  | |  | `SMENR` | `CHAR(8)` | RE Rental Object |
+| `RealEstateContract` |  | |  | `RECNNR` | `CHAR(13)` | Real Estate Contract Number |
+| `REServiceChargeKey` |  | |  | `snksl` | `CHAR(4)` | RE Service Charge Key |
+| `RESettlementUnitID` |  | |  | `sempsl` | `CHAR(5)` | RE Settlement Unit |
+| `SettlementReferenceDate` |  | |  | `dabrz` | `DATS(8)` | Reference Date for Settlement |
+| `ProducedProduct` |  | |  | `pmatnr` | `CHAR(40)` | Produced Product |
+| `CostEstimateValidityStartDate` |  | |  | `costg_from_date` | `DATS(8)` | Validity Start Date of the Cost Estimate |
+| `CostEstimateValidityEndDate` |  | |  | `costg_to_date` | `DATS(8)` | Validity End Date of the Cost Estimate |
+| `CostOriginGroup` |  | |  | `hkgrp` | `CHAR(4)` | Origin Group as Subdivision of Cost Element |
+| `AccrualObjectType` |  | |  | `acrobjtype` | `CHAR(4)` | Type of the Accrual Object |
+| `AccrualObjectLogicalSystem` |  | |  | `acrlogsys` | `CHAR(10)` | Logical System of the Accrual Object |
+| `AccrualObject` |  | |  | `acrobj_id` | `CHAR(32)` | Identifier of the Accrual Object |
+| `AccrualSubobject` |  | |  | `acrsobj_id` | `CHAR(32)` | Identifier of the Accrual Subobject |
+| `AccrualItemType` |  | |  | `acritmtype` | `CHAR(11)` | Type of the Item of the Accrual Subobject |
+| `AccrualReferenceObject` |  | |  | `acrrefobj_id` | `CHAR(32)` | Accrual Reference Object |
+| `AccrualValueDate` |  | |  | `acrvaldat` | `DATS(8)` | Accrual Value Date |
+| `PlanPriceInGlobalCurrency` |  | |  | `kprice` | `CURR(23)` | Price in Global Currency |
+| `PlanPriceInCompanyCodeCurrency` |  | |  | `hprice` | `CURR(23)` | Price in Company Code Currency |
+| `PlanPriceInTransactionCurrency` |  | |  | `wprice` | `CURR(23)` | Price in Transaction Currency |
+| `GLAccountAuthorizationGroup` |  | |  | `cast( '' as brgru)` | `CHAR(4)` | Authorization Group |
+| `CustomerBasicAuthorizationGrp` |  | |  | `cast( '' as brgru)` | `CHAR(4)` | Authorization Group |
+| `OrderType` |  | |  | `cast( '' as aufart)` | `CHAR(4)` | Order Type |
+| `SalesOrderType` |  | |  | `cast( '' as auart)` | `CHAR(4)` | Sales Document Type |
 | `_CompanyCode` | | ✓ | | | | |
 | `_FiscalYear` | | ✓ | | | | |
 | `_LedgerFiscalYear` | | ✓ | | | | |

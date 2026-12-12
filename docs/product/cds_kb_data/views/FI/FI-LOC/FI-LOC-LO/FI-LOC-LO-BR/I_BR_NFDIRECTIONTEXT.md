@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` |  |  |
-| `BR_NFDirection` | ✓ | |  | `cast( substring(domvalue_l, 1, 1) as logbr_nfdirection preserving type )` |  |  |
-| `BR_NFDirectionDesc` |  | |  | `cast(ddtext as logbr_direction preserving type)` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `BR_NFDirection` | ✓ | |  | `cast( substring(domvalue_l, 1, 1) as logbr_nfdirection preserving type )` | `CHAR(1)` | Movement Direction |
+| `BR_NFDirectionDesc` |  | |  | `cast(ddtext as logbr_direction preserving type)` | `CHAR(60)` | Nota Fiscal Direction Description |
 | `_BR_NFDirection` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PlanningCategory` | ✓ | |  | `cast (fcomc_cat_assgmt.virtual_category as fcom_category preserving type)` |  |  |
-| `SourcePlanningCategory` | ✓ | |  | `source_category` |  |  |
+| `PlanningCategory` | ✓ | |  | `cast (fcomc_cat_assgmt.virtual_category as fcom_category preserving type)` | `CHAR(10)` | Plan Category |
+| `SourcePlanningCategory` | ✓ | |  | `source_category` | `CHAR(10)` | Source Plan Category |
 | `_Text` | | ✓ | | | | |
 | `_SourcePlanningCategory` | | ✓ | | | | |
 

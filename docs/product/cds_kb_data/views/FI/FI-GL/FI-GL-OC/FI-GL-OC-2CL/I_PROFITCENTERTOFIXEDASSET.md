@@ -43,22 +43,22 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `MasterFixedAsset` | ✓ | |  | `anln1` |  |  |
-| `FixedAsset` | ✓ | |  | `anln2` |  |  |
-| `ValidityStartDate` | ✓ | |  | `valid_from` |  |  |
-| `ValidityEndDate` |  | |  | `valid_to` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `ProfitCenterBeforeOrglChange` |  | |  | `prctr_old` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `OrganizationalChange` |  | |  | `orgl_change` |  |  |
-| `OrglChangeReassignmentStatus` |  | |  | `reassgmt_status` |  |  |
-| `ProfitCenterDerivationSrceType` |  | |  | `prctr_drvtn_source_type` |  |  |
-| `SourceCostCenter` |  | |  | `srce_kostl` |  |  |
-| `SourceWBSElementInternalID` |  | |  | `cast( srce_ps_psp_pnr as ps_s4_pspnr preserving type)` |  |  |
-| `SourceProjectInternalID` |  | |  | `cast (srce_ps_prj_pnr as ps_s4_proj_pspnr preserving type)` |  |  |
-| `SourceOrder` |  | |  | `srce_aufnr` |  |  |
-| `OrglChangeEffectiveDate` |  | | `_OrglChange` | `OrglChangeEffectiveDate` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `MasterFixedAsset` | ✓ | |  | `anln1` | `CHAR(12)` | Main Asset Number |
+| `FixedAsset` | ✓ | |  | `anln2` | `CHAR(4)` | Asset Subnumber |
+| `ValidityStartDate` | ✓ | |  | `valid_from` | `DATS(8)` | Valid from |
+| `ValidityEndDate` |  | |  | `valid_to` | `DATS(8)` | Valid to |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `ProfitCenterBeforeOrglChange` |  | |  | `prctr_old` | `CHAR(10)` | Old Profit Center |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | New Profit Center |
+| `OrganizationalChange` |  | |  | `orgl_change` | `CHAR(10)` | Orgl Change |
+| `OrglChangeReassignmentStatus` |  | |  | `reassgmt_status` | `CHAR(4)` | Reassgmt Status |
+| `ProfitCenterDerivationSrceType` |  | |  | `prctr_drvtn_source_type` | `CHAR(2)` | Profit Center Derivation Source |
+| `SourceCostCenter` |  | |  | `srce_kostl` | `CHAR(10)` | Source Cost Center |
+| `SourceWBSElementInternalID` |  | |  | `cast( srce_ps_psp_pnr as ps_s4_pspnr preserving type)` | `NUMC(8)` | WBS Element |
+| `SourceProjectInternalID` |  | |  | `cast (srce_ps_prj_pnr as ps_s4_proj_pspnr preserving type)` | `NUMC(8)` | Project (internal) |
+| `SourceOrder` |  | |  | `srce_aufnr` | `CHAR(12)` | Source Order |
+| `OrglChangeEffectiveDate` |  | | `_OrglChange` | `OrglChangeEffectiveDate` | `DATS(8)` | Effective Date |
 | `_OrglChange` | | ✓ | | | | |
 | `_OrglChgReassignmentStatus` | | ✓ | | | | |
 | `_ProfitCtrDerivationSrceType` | | ✓ | | | | |

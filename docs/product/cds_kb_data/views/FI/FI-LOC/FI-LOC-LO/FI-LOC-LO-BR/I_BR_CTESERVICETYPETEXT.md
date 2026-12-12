@@ -57,9 +57,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` |  |  |
-| `BR_CTeServiceType` | ✓ | |  | `cast( substring(domvalue_l, 1, 1) as logbr_srv_typ_cte preserving type )` |  |  |
-| `BR_CTeServiceTypeDesc` |  | |  | `ddtext` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `BR_CTeServiceType` | ✓ | |  | `cast( substring(domvalue_l, 1, 1) as logbr_srv_typ_cte preserving type )` | `CHAR(1)` | Service Type |
+| `BR_CTeServiceTypeDesc` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_BR_CTeServiceType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

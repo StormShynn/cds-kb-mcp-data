@@ -52,10 +52,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AvailabilityControlProfile` | ✓ | |  | `profile` |  |  |
-| `AvailabilityControlProfileType` |  | |  | `profile_type` |  |  |
-| `AvailyCtrlTimeRangeType` |  | |  | `time_range` |  |  |
-| `BudgetCurrencyRole` |  | |  | `budget_currency_type` |  |  |
+| `AvailabilityControlProfile` | ✓ | |  | `profile` | `CHAR(6)` | Budget Availability Control: Profile |
+| `AvailabilityControlProfileType` |  | |  | `profile_type` | `CHAR(2)` | Budget Availability Control: Profile Type |
+| `AvailyCtrlTimeRangeType` |  | |  | `time_range` | `CHAR(1)` | Budget Availability Control: Time Range |
+| `BudgetCurrencyRole` |  | |  | `budget_currency_type` | `CHAR(2)` | Budget Availability Control: Budget Currency Type |
 | `_Text` | | ✓ | | | | |
 | `_SemanticTag` | | ✓ | | | | |
 

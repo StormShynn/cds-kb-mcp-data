@@ -38,12 +38,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Correspondence` | ✓ | |  | `event` |  |  |
-| `IsAccountSpecificationRequired` |  | |  | `xkont` |  |  |
-| `IsDocSpecificationNecessary` |  | |  | `xbelg` |  |  |
-| `NmbrOfDateSpecificationsRqd` |  | |  | `anzdt` |  |  |
-| `IsIndividualTextRequired` |  | |  | `xspra` |  |  |
-| `CorrespncIsCrossCompanyCode` |  | |  | `xbukr` |  |  |
+| `Correspondence` | ✓ | |  | `event` | `CHAR(5)` | Identification for Correspondence |
+| `IsAccountSpecificationRequired` |  | |  | `xkont` | `CHAR(1)` | Indicator: Account Specification Required |
+| `IsDocSpecificationNecessary` |  | |  | `xbelg` | `CHAR(1)` | Indicator: Specification of a Document Necessary |
+| `NmbrOfDateSpecificationsRqd` |  | |  | `anzdt` | `NUMC(1)` | Number of Date Specifications Required |
+| `IsIndividualTextRequired` |  | |  | `xspra` | `CHAR(1)` | Individual Text Required |
+| `CorrespncIsCrossCompanyCode` |  | |  | `xbukr` | `CHAR(1)` | Cross-Company Code Correspondence |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

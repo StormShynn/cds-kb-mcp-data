@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessTransactionType` | ✓ | |  | `cast(domvalue_l as transaction_type)` |  |  |
+| `BusinessTransactionType` | ✓ | |  | `cast(domvalue_l as transaction_type)` | `NUMC(2)` | Transaction Type |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -57,9 +57,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `CreditCardBrand` | ✓ | |  | `cast (t_band as logbr_tband preserving type)` |  |  |
-| `CreditCardBrandDesc` |  | |  | `cast(t_bandt as logbr_tbanddesc preserving type )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `CreditCardBrand` | ✓ | |  | `cast (t_band as logbr_tband preserving type)` | `CHAR(2)` | Credit Card Company |
+| `CreditCardBrandDesc` |  | |  | `cast(t_bandt as logbr_tbanddesc preserving type )` | `CHAR(60)` | Credit Card Company |
 | `_BR_CreditCardCompany` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

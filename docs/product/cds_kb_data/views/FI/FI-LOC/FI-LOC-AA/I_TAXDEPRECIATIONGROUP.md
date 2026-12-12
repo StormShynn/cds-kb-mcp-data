@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `land` |  |  |
-| `TaxDepreciationGroup` | ✓ | |  | `glo_tax_depr_grp` |  |  |
+| `Country` | ✓ | |  | `land` | `CHAR(3)` | Country/Region Key |
+| `TaxDepreciationGroup` | ✓ | |  | `glo_tax_depr_grp` | `CHAR(4)` | Tax Depreciation Group |
 | `_Country` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 
