@@ -56,24 +56,24 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Supplier` | ✓ | |  | `supplier` |  |  |
-| `FiscalYear` | ✓ | |  | `fiscal_year` |  |  |
-| `FiscalMonth` | ✓ | |  | `fiscal_month` |  |  |
-| `BR_SIMPLESClassCode` | ✓ | |  | `class` |  |  |
-| `BR_SIMPLESTaxRate` |  | |  | `rate` |  |  |
-| `AuthorizationGroup` |  | | `_Supplier` | `AuthorizationGroup` |  |  |
-| `SupplierAccountGroup` |  | | `_Supplier` | `SupplierAccountGroup` |  |  |
-| `DataControllerSet` |  | | `_Supplier` | `DataControllerSet` |  |  |
-| `DataController1` |  | | `_Supplier` | `DataController1` |  |  |
-| `DataController2` |  | | `_Supplier` | `DataController2` |  |  |
-| `DataController3` |  | | `_Supplier` | `DataController3` |  |  |
-| `DataController4` |  | | `_Supplier` | `DataController4` |  |  |
-| `DataController5` |  | | `_Supplier` | `DataController5` |  |  |
-| `DataController6` |  | | `_Supplier` | `DataController6` |  |  |
-| `DataController7` |  | | `_Supplier` | `DataController7` |  |  |
-| `DataController8` |  | | `_Supplier` | `DataController8` |  |  |
-| `DataController9` |  | | `_Supplier` | `DataController9` |  |  |
-| `DataController10` |  | | `_Supplier` | `DataController10` |  |  |
+| `Supplier` | ✓ | |  | `supplier` | `CHAR(10)` | Account Number of Supplier |
+| `FiscalYear` | ✓ | |  | `fiscal_year` | `NUMC(4)` | Fiscal year |
+| `FiscalMonth` | ✓ | |  | `fiscal_month` | `NUMC(2)` | Fiscal period |
+| `BR_SIMPLESClassCode` | ✓ | |  | `class` | `CHAR(1)` | Simples Nacional Classes Table |
+| `BR_SIMPLESTaxRate` |  | |  | `rate` | `DEC(6)` | Tax Rate |
+| `AuthorizationGroup` |  | | `_Supplier` | `AuthorizationGroup` | `CHAR(4)` | Authorization Group |
+| `SupplierAccountGroup` |  | | `_Supplier` | `SupplierAccountGroup` | `CHAR(4)` | Supplier Account Group |
+| `DataControllerSet` |  | | `_Supplier` | `DataControllerSet` | `CHAR(1)` | BP: Data Controller Set Flag |
+| `DataController1` |  | | `_Supplier` | `DataController1` | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController2` |  | | `_Supplier` | `DataController2` | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController3` |  | | `_Supplier` | `DataController3` | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController4` |  | | `_Supplier` | `DataController4` | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController5` |  | | `_Supplier` | `DataController5` | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController6` |  | | `_Supplier` | `DataController6` | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController7` |  | | `_Supplier` | `DataController7` | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController8` |  | | `_Supplier` | `DataController8` | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController9` |  | | `_Supplier` | `DataController9` | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController10` |  | | `_Supplier` | `DataController10` | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
 
 ## Associations
 

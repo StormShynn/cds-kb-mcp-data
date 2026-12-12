@@ -16213,5 +16213,240 @@
     "attemptedAt": "2026-12-12T01:12:40.744Z",
     "found": true,
     "matched": 17
+  },
+  "I_BR_NFIMPRTINDFUELORIGIN": {
+    "attemptedAt": "2026-12-12T23:43:55.577Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFIMPRTINDFUELORIGINTEXT": {
+    "attemptedAt": "2026-12-12T23:43:56.069Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFISCREATEDMANUALLY": {
+    "attemptedAt": "2026-12-12T23:43:56.667Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFISCREATEDMANUALLYTEXT": {
+    "attemptedAt": "2026-12-12T23:43:57.183Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFISSUER": {
+    "attemptedAt": "2026-12-12T23:43:57.658Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFISSUERTEXT": {
+    "attemptedAt": "2026-12-12T23:43:58.126Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFITEM": {
+    "attemptedAt": "2026-12-12T23:43:58.852Z",
+    "found": true,
+    "matched": 203
+  },
+  "I_BR_NFITEMADDITIONALINFO": {
+    "attemptedAt": "2026-12-12T23:43:59.333Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_BR_NFITEMBASEUNIT": {
+    "attemptedAt": "2026-12-12T23:43:59.856Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFITEMVINCONDITION": {
+    "attemptedAt": "2026-12-12T23:44:00.349Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFITEMVINCONDITIONTEXT": {
+    "attemptedAt": "2026-12-12T23:44:00.910Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFMESSAGE": {
+    "attemptedAt": "2026-12-12T23:44:01.406Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_BR_NFMODEL": {
+    "attemptedAt": "2026-12-12T23:44:01.902Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFMODELTEXT": {
+    "attemptedAt": "2026-12-12T23:44:02.407Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFPARTNER": {
+    "attemptedAt": "2026-12-12T23:44:02.901Z",
+    "found": true,
+    "matched": 28
+  },
+  "I_BR_NFPARTNERTYPE": {
+    "attemptedAt": "2026-12-12T23:44:03.457Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFPARTNERTYPETEXT": {
+    "attemptedAt": "2026-12-12T23:44:03.920Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFPHARMACEUTICAL": {
+    "attemptedAt": "2026-12-12T23:44:04.396Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_BR_NFPRESUMEDCREDIT": {
+    "attemptedAt": "2026-12-12T23:44:04.876Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_BR_NFREFERENCEDPROCESS": {
+    "attemptedAt": "2026-12-12T23:44:05.335Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_BR_NFREFERENCEDPROCORIGN": {
+    "attemptedAt": "2026-12-12T23:44:05.796Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFREFERENCEDPROCORIGNTEXT": {
+    "attemptedAt": "2026-12-12T23:44:06.294Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFTAX": {
+    "attemptedAt": "2026-12-12T23:44:06.765Z",
+    "found": true,
+    "matched": 28
+  },
+  "I_BR_NFTEXTS": {
+    "attemptedAt": "2026-12-12T23:44:07.228Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_BR_NFTEXTTYPE": {
+    "attemptedAt": "2026-12-12T23:44:07.723Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFTEXTTYPEDESCRIPTION": {
+    "attemptedAt": "2026-12-12T23:44:08.203Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFTRANSPORTEDVOLUME": {
+    "attemptedAt": "2026-12-12T23:44:08.660Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_BR_NFVEHICLE": {
+    "attemptedAt": "2026-12-12T23:44:09.171Z",
+    "found": true,
+    "matched": 28
+  },
+  "I_BR_NFVEHICLETYPETEXT_2": {
+    "attemptedAt": "2026-12-12T23:44:09.679Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFVEHICLETYPE_2": {
+    "attemptedAt": "2026-12-12T23:44:10.202Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_ONETIMEPARTNER": {
+    "attemptedAt": "2026-12-12T23:44:10.704Z",
+    "found": true,
+    "matched": 13
+  },
+  "I_BR_PARTNERPLACETYPEDETN": {
+    "attemptedAt": "2026-12-12T23:44:11.153Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_PAYMENTFORM": {
+    "attemptedAt": "2026-12-12T23:44:11.636Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_PAYMENTFORMTEXT": {
+    "attemptedAt": "2026-12-12T23:44:12.133Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_PAYMENTINTEGRATIONTYPE": {
+    "attemptedAt": "2026-12-12T23:44:12.617Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_PAYMENTMETHOD": {
+    "attemptedAt": "2026-12-12T23:44:13.097Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_PAYMENTMETHODTEXT": {
+    "attemptedAt": "2026-12-12T23:44:13.583Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_PAYTINTEGRATIONTYPETEXT": {
+    "attemptedAt": "2026-12-12T23:44:14.086Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_REINFBYMATERIAL": {
+    "attemptedAt": "2026-12-12T23:44:14.573Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BR_REINFSERVICECODE": {
+    "attemptedAt": "2026-12-12T23:44:15.030Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_REINFSERVICECODETEXT": {
+    "attemptedAt": "2026-12-12T23:44:15.595Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_SIMPLESCLASSCODE": {
+    "attemptedAt": "2026-12-12T23:44:16.057Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BR_SIMPLESCLASSCODETEXT": {
+    "attemptedAt": "2026-12-12T23:44:16.508Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_BR_SIMPLESSUPPLIERTAXRATE": {
+    "attemptedAt": "2026-12-12T23:44:17.042Z",
+    "found": true,
+    "matched": 18
+  },
+  "I_BR_SITACCOUNTDETERMINATION": {
+    "attemptedAt": "2026-12-12T23:44:17.500Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_TAXJURISDICTIONVALUEHELP": {
+    "attemptedAt": "2026-12-12T23:44:18.066Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_VEHICLECONDITION": {
+    "attemptedAt": "2026-12-12T23:44:18.567Z",
+    "found": true,
+    "matched": 1
   }
 }

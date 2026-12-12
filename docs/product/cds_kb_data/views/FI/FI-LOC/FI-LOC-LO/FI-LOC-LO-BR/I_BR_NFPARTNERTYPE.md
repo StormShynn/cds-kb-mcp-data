@@ -53,7 +53,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NFPartnerType` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_nfpartnertype )` |  |  |
+| `BR_NFPartnerType` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_nfpartnertype )` | `CHAR(1)` | Type |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

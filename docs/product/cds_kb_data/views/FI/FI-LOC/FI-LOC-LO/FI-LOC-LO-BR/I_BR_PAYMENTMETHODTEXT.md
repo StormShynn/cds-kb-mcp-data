@@ -55,9 +55,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `PaymentMethod` | ✓ | |  | `cast (t_pag as logbr_tpag preserving type)` |  |  |
-| `PaymentMethodDescription` |  | |  | `cast(t_pagt as logbr_tpagdesc preserving type)` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `PaymentMethod` | ✓ | |  | `cast (t_pag as logbr_tpag preserving type)` | `CHAR(2)` | Method |
+| `PaymentMethodDescription` |  | |  | `cast(t_pagt as logbr_tpagdesc preserving type)` | `CHAR(60)` | Payment Method |
 | `_BR_PaymentMethod` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 
