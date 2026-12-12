@@ -55,15 +55,15 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` |  |  |
-| `BR_NFItemExprtSqncNumber` | ✓ | |  | `cast(j_1bnfe_export.exp_seq as logbr_nfe_expseq preserving type)` |  |  |
-| `BaseUnit` |  | | `_BR_NFItemBaseUnit` | `BaseUnit` |  |  |
-| `BR_NFItemExprtRegNumber` |  | |  | `cast(j_1bnfe_export.nre as logbr_nfe_nre preserving type)` |  |  |
-| `BR_NFItemExprtNFeAccessKey` |  | |  | `cast(j_1bnfe_export.chnfe as logbr_nfe_chnfe preserving type)` |  |  |
-| `BR_NFItemExportRealQty` |  | |  | `cast(j_1bnfe_export.qexport as logbr_nfe_qexport preserving type)` |  |  |
-| `BR_NFItmExprtDrwbkConcession` |  | |  | `cast('' as j_1bnfe_exp_draw_back)` |  |  |
-| `BR_NFExportDrawbackConcession` |  | |  | `cast(j_1bnfe_export.ndraw as logbr_nfe_exp_draw_back preserving type)` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` | `NUMC(6)` | Document Item Number |
+| `BR_NFItemExprtSqncNumber` | ✓ | |  | `cast(j_1bnfe_export.exp_seq as logbr_nfe_expseq preserving type)` | `NUMC(3)` | Export Sequence Nmbr |
+| `BaseUnit` |  | | `_BR_NFItemBaseUnit` | `BaseUnit` | `UNIT(3)` | Base unit of measure |
+| `BR_NFItemExprtRegNumber` |  | |  | `cast(j_1bnfe_export.nre as logbr_nfe_nre preserving type)` | `NUMC(12)` | Export Register Number |
+| `BR_NFItemExprtNFeAccessKey` |  | |  | `cast(j_1bnfe_export.chnfe as logbr_nfe_chnfe preserving type)` | `NUMC(44)` | [DEPRECATED] Export NF-e Key NUMC |
+| `BR_NFItemExportRealQty` |  | |  | `cast(j_1bnfe_export.qexport as logbr_nfe_qexport preserving type)` | `DEC(15)` | Quantity of Export Item |
+| `BR_NFItmExprtDrwbkConcession` |  | |  | `cast('' as j_1bnfe_exp_draw_back)` | `NUMC(11)` | OBSOLETE: Number of drawback concession |
+| `BR_NFExportDrawbackConcession` |  | |  | `cast(j_1bnfe_export.ndraw as logbr_nfe_exp_draw_back preserving type)` | `CHAR(20)` | Drawback Concession |
 | `_BR_NotaFiscalItem` | | ✓ | | | | |
 | `_BaseUnit` | | ✓ | | | | |
 

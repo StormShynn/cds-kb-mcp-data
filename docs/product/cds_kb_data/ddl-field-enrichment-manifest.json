@@ -15978,5 +15978,240 @@
     "attemptedAt": "2026-12-11T01:10:26.486Z",
     "found": true,
     "matched": 3
+  },
+  "I_BR_ICMSSTBASEDETN": {
+    "attemptedAt": "2026-12-12T01:12:18.220Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_ICMSSTBASEDETNTEXT": {
+    "attemptedAt": "2026-12-12T01:12:18.724Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_ICMSTAXSITUATION": {
+    "attemptedAt": "2026-12-12T01:12:19.289Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_ICMSTAXSITUATIONTEXT": {
+    "attemptedAt": "2026-12-12T01:12:19.786Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_LC116BYMATERIAL": {
+    "attemptedAt": "2026-12-12T01:12:20.307Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BR_LC116SERVICECODE": {
+    "attemptedAt": "2026-12-12T01:12:20.796Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_LC116SERVICECODETEXT": {
+    "attemptedAt": "2026-12-12T01:12:21.263Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_MATERIALORIGIN": {
+    "attemptedAt": "2026-12-12T01:12:21.758Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BR_MATERIALORIGINTEXT": {
+    "attemptedAt": "2026-12-12T01:12:22.231Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_MATERIALUSAGE": {
+    "attemptedAt": "2026-12-12T01:12:22.787Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BR_MATERIALUSAGETEXT": {
+    "attemptedAt": "2026-12-12T01:12:23.268Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFADEFINITIONS": {
+    "attemptedAt": "2026-12-12T01:12:23.727Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_BR_NFADREMICMSREDUCNREASON": {
+    "attemptedAt": "2026-12-12T01:12:24.181Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFADREMICMSREDUCNRSNTEXT": {
+    "attemptedAt": "2026-12-12T01:12:24.642Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFAGRICULTUREDEFENSIVE": {
+    "attemptedAt": "2026-12-12T01:12:25.136Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_BR_NFASERIES": {
+    "attemptedAt": "2026-12-12T01:12:25.592Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFDIRECTION": {
+    "attemptedAt": "2026-12-12T01:12:26.086Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFDIRECTIONTEXT": {
+    "attemptedAt": "2026-12-12T01:12:26.612Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFDOCREFERENCETYPETEXT": {
+    "attemptedAt": "2026-12-12T01:12:27.136Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFDOCUMENT": {
+    "attemptedAt": "2026-12-12T01:12:27.619Z",
+    "found": true,
+    "matched": 172
+  },
+  "I_BR_NFDOCUMENTCURRENCY": {
+    "attemptedAt": "2026-12-12T01:12:28.071Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BR_NFDOCUMENTINVOICERELATION": {
+    "attemptedAt": "2026-12-12T01:12:28.609Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_BR_NFDOCUMENTREFERENCE": {
+    "attemptedAt": "2026-12-12T01:12:29.094Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_BR_NFDOCUMENTREFERENCETYPE": {
+    "attemptedAt": "2026-12-12T01:12:29.586Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFDOCUMENTTYPE": {
+    "attemptedAt": "2026-12-12T01:12:30.091Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFDOCUMENTTYPETEXT": {
+    "attemptedAt": "2026-12-12T01:12:30.594Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFEACTIVE": {
+    "attemptedAt": "2026-12-12T01:12:31.107Z",
+    "found": true,
+    "matched": 19
+  },
+  "I_BR_NFECUSTOMERPRESENCE": {
+    "attemptedAt": "2026-12-12T01:12:31.583Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFECUSTOMERPRESENCETEXT": {
+    "attemptedAt": "2026-12-12T01:12:32.061Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFEDESTINATION": {
+    "attemptedAt": "2026-12-12T01:12:32.575Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFEDESTINATIONTEXT": {
+    "attemptedAt": "2026-12-12T01:12:33.081Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFEDOCUMENTSTATUS": {
+    "attemptedAt": "2026-12-12T01:12:33.547Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFEDOCUMENTSTATUSTEXT": {
+    "attemptedAt": "2026-12-12T01:12:34.064Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFEITEMRULE": {
+    "attemptedAt": "2026-12-12T01:12:34.518Z",
+    "found": true,
+    "matched": 34
+  },
+  "I_BR_NFEMODTEXT": {
+    "attemptedAt": "2026-12-12T01:12:35.025Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFEPAYMENT": {
+    "attemptedAt": "2026-12-12T01:12:35.498Z",
+    "found": true,
+    "matched": 17
+  },
+  "I_BR_NFEPHARMACEUTICAL": {
+    "attemptedAt": "2026-12-12T01:12:36.003Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_BR_NFEPRODUCTTRACEABILITY": {
+    "attemptedAt": "2026-12-12T01:12:36.475Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_BR_NFEVEHDENATRANCOLOR": {
+    "attemptedAt": "2026-12-12T01:12:36.930Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_NFEVEHDENATRANCOLORTEXT": {
+    "attemptedAt": "2026-12-12T01:12:37.391Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_NFEXPORTDECLARATION": {
+    "attemptedAt": "2026-12-12T01:12:37.896Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_BR_NFEXPORTDOCUMENT": {
+    "attemptedAt": "2026-12-12T01:12:38.360Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_BR_NFFREIGHTNATURE": {
+    "attemptedAt": "2026-12-12T01:12:38.806Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BR_NFFREIGHTNATURETEXT": {
+    "attemptedAt": "2026-12-12T01:12:39.324Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_BR_NFFUEL": {
+    "attemptedAt": "2026-12-12T01:12:39.778Z",
+    "found": true,
+    "matched": 26
+  },
+  "I_BR_NFFUELORIGININDICATOR": {
+    "attemptedAt": "2026-12-12T01:12:40.226Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_BR_NFIMPORTDOCUMENT": {
+    "attemptedAt": "2026-12-12T01:12:40.744Z",
+    "found": true,
+    "matched": 17
   }
 }
