@@ -59,11 +59,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `TaxCalculationProcedure` | ✓ | |  | `kalsm` |  |  |
-| `TaxCode` | ✓ | |  | `mwskz` |  |  |
-| `BillingDocumentType` | ✓ | |  | `fkart` |  |  |
-| `TaxCodeDescription` |  | |  | `reason_text` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `TaxCalculationProcedure` | ✓ | |  | `kalsm` | `CHAR(6)` | Procedure (Pricing, Output Control, Acct. Det., Costing,...) |
+| `TaxCode` | ✓ | |  | `mwskz` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `BillingDocumentType` | ✓ | |  | `fkart` | `CHAR(4)` | Billing Type |
+| `TaxCodeDescription` |  | |  | `reason_text` | `CHAR(255)` | Legal text for billing document |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

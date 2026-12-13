@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CN_TaxInvcType` | ✓ | |  |  |  |  |
+| `CN_TaxInvcType` | ✓ | |  |  | `CHAR(1)` | China Tax Invoice Type |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

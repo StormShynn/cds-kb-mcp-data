@@ -41,16 +41,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AFDFUniqueKeyUUID` | ✓ | |  |  |  |  |
-| `SupplierInvoice` | ✓ | |  | `cast( AFDFDocumentKey1 as re_belnr )` |  |  |
-| `FiscalYear` | ✓ | |  | `cast( AFDFDocumentKey2 as gjahr )` |  |  |
-| `OfficialDocumentNumberCountry` |  | |  |  |  |  |
-| `OfficialDocumentNumberType` |  | |  |  |  |  |
-| `OfficialDocumentNumber` |  | |  |  |  |  |
-| `OfficialDocumentNumberDateTime` |  | |  |  |  |  |
-| `ODNLegalDateTimeText` |  | |  |  |  |  |
-| `OfficialDocumentNumberIntType` |  | |  |  |  |  |
-| `OfficialDocumentNumberTypeText` |  | |  |  |  |  |
+| `AFDFUniqueKeyUUID` | ✓ | |  |  | `RAW(16)` | Globally Unique Identifier |
+| `SupplierInvoice` | ✓ | |  | `cast( AFDFDocumentKey1 as re_belnr )` | `CHAR(10)` | Document Number of an Invoice Document |
+| `FiscalYear` | ✓ | |  | `cast( AFDFDocumentKey2 as gjahr )` | `NUMC(4)` | Fiscal Year |
+| `OfficialDocumentNumberCountry` |  | |  |  | `CHAR(3)` | Official Document Number Country/Region |
+| `OfficialDocumentNumberType` |  | |  |  | `CHAR(6)` | Official Document Number Type |
+| `OfficialDocumentNumber` |  | |  |  | `CHAR(200)` | DEPRECATED: ODN Value (200 Characters) |
+| `OfficialDocumentNumberDateTime` |  | |  |  | `DEC(21)` | Official Document Number Timestamp |
+| `ODNLegalDateTimeText` |  | |  |  | `CHAR(30)` | ODN Legal Timestamp |
+| `OfficialDocumentNumberIntType` |  | |  |  | `CHAR(6)` | Official Document Number Internal Type |
+| `OfficialDocumentNumberTypeText` |  | |  |  | `CHAR(40)` | Official Document Number Type Description |
 | `_Country` | | ✓ | | | | |
 
 ## Associations

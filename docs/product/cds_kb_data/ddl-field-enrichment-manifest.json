@@ -16448,5 +16448,240 @@
     "attemptedAt": "2026-12-12T23:44:18.567Z",
     "found": true,
     "matched": 1
+  },
+  "I_BR_VEHICLECONDITIONTEXT": {
+    "attemptedAt": "2026-12-13T23:31:11.204Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_VEHICLEFUELTYPETEXT_2": {
+    "attemptedAt": "2026-12-13T23:31:11.917Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_VEHICLEFUELTYPE_2": {
+    "attemptedAt": "2026-12-13T23:31:12.547Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_VEHICLEOPERATIONTYPE": {
+    "attemptedAt": "2026-12-13T23:31:13.090Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_VEHICLEOPERATIONTYPETEXT": {
+    "attemptedAt": "2026-12-13T23:31:13.612Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_VEHICLERESTRICTION": {
+    "attemptedAt": "2026-12-13T23:31:14.118Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BR_VEHICLERESTRICTIONTEXT": {
+    "attemptedAt": "2026-12-13T23:31:14.659Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_VEHICLEUSAGETEXT_2": {
+    "attemptedAt": "2026-12-13T23:31:15.176Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BR_VEHICLEUSAGE_2": {
+    "attemptedAt": "2026-12-13T23:31:15.787Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_HR_FISCALDOCUMENT": {
+    "attemptedAt": "2026-12-13T23:31:16.324Z",
+    "found": true,
+    "matched": 22
+  },
+  "I_IN_ACCUMULATIONHEADER": {
+    "attemptedAt": "2026-12-13T23:31:16.847Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_IN_ACCUMULATIONITEM": {
+    "attemptedAt": "2026-12-13T23:31:17.361Z",
+    "found": true,
+    "matched": 29
+  },
+  "I_IN_BUSINESSPLACETAXDETAIL": {
+    "attemptedAt": "2026-12-13T23:31:17.927Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_IN_EWBILLDOCDET": {
+    "attemptedAt": "2026-12-13T23:31:18.422Z",
+    "found": true,
+    "matched": 16
+  },
+  "I_IN_INPUTSRVCDISTRBASIC": {
+    "attemptedAt": "2026-12-13T23:31:18.938Z",
+    "found": true,
+    "matched": 26
+  },
+  "I_IN_INVCREFNMBRDET": {
+    "attemptedAt": "2026-12-13T23:31:19.506Z",
+    "found": true,
+    "matched": 16
+  },
+  "I_IN_OUTGINVCADDLFSCLDTA": {
+    "attemptedAt": "2026-12-13T23:31:20.100Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_IN_PLANTBUSINESSPLACEDETAIL": {
+    "attemptedAt": "2026-12-13T23:31:20.643Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_IN_SUBCONTRGDOCDET": {
+    "attemptedAt": "2026-12-13T23:31:21.131Z",
+    "found": true,
+    "matched": 22
+  },
+  "I_IN_SUBCONTRGDOCDET_2": {
+    "attemptedAt": "2026-12-13T23:31:21.620Z",
+    "found": true,
+    "matched": 23
+  },
+  "I_IN_SUPPLIERCERTIFICATEDETAIL": {
+    "attemptedAt": "2026-12-13T23:31:22.113Z",
+    "found": true,
+    "matched": 19
+  },
+  "I_TH_CUSTOMERBRANCHCODETEXT_2": {
+    "attemptedAt": "2026-12-13T23:31:22.741Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_TH_CUSTOMERBRANCHCODE_2": {
+    "attemptedAt": "2026-12-13T23:31:23.271Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_BILLINGDOCUMENTTAXCODETEXT": {
+    "attemptedAt": "2026-12-13T23:31:23.775Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_BILLINGDOCUMENTODN": {
+    "attemptedAt": "2026-12-13T23:31:24.325Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_SUPPLIERINVOICEODN": {
+    "attemptedAt": "2026-12-13T23:31:24.820Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_PL_SAFTGENERALSETTINGS": {
+    "attemptedAt": "2026-12-13T23:31:25.309Z",
+    "found": true,
+    "matched": 15
+  },
+  "D_STRPTASKSTATUSCHANGED": {
+    "attemptedAt": "2026-12-13T23:31:25.509Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"D_STRPTASKSTATUSCHANGED\" (404)"
+  },
+  "I_CN_TAXINPTVATCAT": {
+    "attemptedAt": "2026-12-13T23:31:26.237Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CN_TAXINPTVATCATT": {
+    "attemptedAt": "2026-12-13T23:31:26.720Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CN_TAXINVCDEDUCTIONTYPE": {
+    "attemptedAt": "2026-12-13T23:31:27.228Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CN_TAXINVCDEDUCTIONTYPET": {
+    "attemptedAt": "2026-12-13T23:31:27.805Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CN_TAXINVCGLDNTXSYSTSTS": {
+    "attemptedAt": "2026-12-13T23:31:28.327Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CN_TAXINVCINPTPROCGSTS": {
+    "attemptedAt": "2026-12-13T23:31:28.839Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CN_TAXINVCTYPE": {
+    "attemptedAt": "2026-12-13T23:31:29.330Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CN_TAXINVCTYPET": {
+    "attemptedAt": "2026-12-13T23:31:29.886Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CN_TAXINVOICEBINDING": {
+    "attemptedAt": "2026-12-13T23:31:30.438Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CN_TAXINVOICEHEADER": {
+    "attemptedAt": "2026-12-13T23:31:30.965Z",
+    "found": true,
+    "matched": 48
+  },
+  "I_BR_SDBUSINESSTRANSACTIONVH": {
+    "attemptedAt": "2026-12-13T23:31:31.545Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BR_SDEXTTXCALCMATLUSAGEVH": {
+    "attemptedAt": "2026-12-13T23:31:32.055Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BR_SDUSAGEPURPOSEVALUEHELP": {
+    "attemptedAt": "2026-12-13T23:31:32.593Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_EXTTAXCALCULATIONTRACE": {
+    "attemptedAt": "2026-12-13T23:31:33.077Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_OPERATIONALACCTGDOCTAXITEM": {
+    "attemptedAt": "2026-12-13T23:31:33.552Z",
+    "found": true,
+    "matched": 19
+  },
+  "I_TAXBALANCESGRP": {
+    "attemptedAt": "2026-12-13T23:31:34.045Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_TAXBASEBALANCESGROUP": {
+    "attemptedAt": "2026-12-13T23:31:34.566Z",
+    "found": true,
+    "matched": 8
+  },
+  "C_GLINCGSALESORDPRDTVQUERY": {
+    "attemptedAt": "2026-12-13T23:31:35.067Z",
+    "found": true,
+    "matched": 110
+  },
+  "I_GLINCGSALESORDPRDTVCUBE": {
+    "attemptedAt": "2026-12-13T23:31:35.593Z",
+    "found": true,
+    "matched": 114
   }
 }

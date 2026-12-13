@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `TaxCategory` | ✓ | |  |  |  |  |
-| `TaxRate` |  | |  |  |  |  |
-| `IsDeleted` |  | |  |  |  |  |
+| `TaxCategory` | ✓ | |  |  | `CHAR(2)` | China Tax Input VAT Category |
+| `TaxRate` |  | |  |  | `DEC(9)` | VAT Tax Rate |
+| `IsDeleted` |  | |  |  | `CHAR(1)` | China Tax Input VAT Category Is Obsolete |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

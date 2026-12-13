@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `VehicleOperationType` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_vehicleoperationtype preserving type )` |  |  |
-| `VehicleOperationTypeDesc` |  | |  | `cast ( substring ( ddtext, 1, 60 ) as logbr_vehicleoperationtypedesc preserving type)` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `VehicleOperationType` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_vehicleoperationtype preserving type )` | `CHAR(1)` | Vehicle Operation |
+| `VehicleOperationTypeDesc` |  | |  | `cast ( substring ( ddtext, 1, 60 ) as logbr_vehicleoperationtypedesc preserving type)` | `CHAR(60)` | Vehicle Operation Description |
 | `_VehicleOperationType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 
