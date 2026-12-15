@@ -38,9 +38,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_DeferralMethodText` | `langu` |  |  |
-| `PerfObligationDeferralMethod` | ✓ | | `_BADIFilterCondition` | `value1` |  |  |
-| `PerfOblgnDeferralMethodText` |  | | `_DeferralMethodText` | `text` |  |  |
+| `Language` | ✓ | | `_DeferralMethodText` | `langu` | `LANG(1)` | Language Key |
+| `PerfObligationDeferralMethod` | ✓ | | `_BADIFilterCondition` | `value1` | `CHAR(255)` | Uppercase and Lowercase Character Field of the Length 255 |
+| `PerfOblgnDeferralMethodText` |  | | `_DeferralMethodText` | `text` | `CHAR(255)` | Text Field in OTR |
 | `_DeferralMethod` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

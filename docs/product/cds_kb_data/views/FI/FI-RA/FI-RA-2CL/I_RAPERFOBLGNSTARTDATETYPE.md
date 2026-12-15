@@ -38,8 +38,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PerfOblgnStartDateType` | ✓ | |  | `cast(dd07l.domvalue_l as farr_start_date_type)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `PerfOblgnStartDateType` | ✓ | |  | `cast(dd07l.domvalue_l as farr_start_date_type)` | `CHAR(1)` | Start Date Type |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

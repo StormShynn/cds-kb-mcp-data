@@ -16683,5 +16683,240 @@
     "attemptedAt": "2026-12-13T23:31:35.593Z",
     "found": true,
     "matched": 114
+  },
+  "C_RAFISCALYEARPERIODVH": {
+    "attemptedAt": "2026-12-15T04:33:41.367Z",
+    "found": true,
+    "matched": 13
+  },
+  "C_RAOPENREVENUEPERPERIODQRY_4": {
+    "attemptedAt": "2026-12-15T04:33:41.915Z",
+    "found": true,
+    "matched": 28
+  },
+  "C_RAPOSTINGITEMQUERY_2": {
+    "attemptedAt": "2026-12-15T04:33:42.444Z",
+    "found": true,
+    "matched": 36
+  },
+  "C_RATOTALOPENREVENUEQUERY_2": {
+    "attemptedAt": "2026-12-15T04:33:42.946Z",
+    "found": true,
+    "matched": 37
+  },
+  "C_RAYRTODTERECGDREVNQUERY_2": {
+    "attemptedAt": "2026-12-15T04:33:43.519Z",
+    "found": true,
+    "matched": 30
+  },
+  "ISIZINGLISTCUBE": {
+    "attemptedAt": "2026-12-15T04:33:43.732Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"ISIZINGLISTCUBE\" (404)"
+  },
+  "I_PERFORMANCEOBLIGATIONROLE": {
+    "attemptedAt": "2026-12-15T04:33:44.481Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_PERFORMANCEOBLIGATIONROLETXT": {
+    "attemptedAt": "2026-12-15T04:33:44.993Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RACONDITIONCATEGORY": {
+    "attemptedAt": "2026-12-15T04:33:45.466Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RACONDITIONCATEGORYTEXT": {
+    "attemptedAt": "2026-12-15T04:33:45.965Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RACONTRACTCATEGORY": {
+    "attemptedAt": "2026-12-15T04:33:46.403Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_RACONTRACTCATEGORYTEXT": {
+    "attemptedAt": "2026-12-15T04:33:46.859Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_RACONTRACTPOSTINGMODE": {
+    "attemptedAt": "2026-12-15T04:33:47.398Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RACONTRACTPOSTINGMODETEXT": {
+    "attemptedAt": "2026-12-15T04:33:47.899Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RACONTRACTSTATUS": {
+    "attemptedAt": "2026-12-15T04:33:48.372Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RACONTRACTSTATUSTEXT": {
+    "attemptedAt": "2026-12-15T04:33:48.875Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RACONTRBALANCEDERIVATIONRULE": {
+    "attemptedAt": "2026-12-15T04:33:49.354Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RACONTRBALANCEDRVTNRULETEXT": {
+    "attemptedAt": "2026-12-15T04:33:49.833Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RACONTRMNGREVNCONTRTP": {
+    "attemptedAt": "2026-12-15T04:33:50.001Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_RACONTRMNGREVNCONTRTP\" (404)"
+  },
+  "I_RACURRENTACCOUNTINGPERIOD": {
+    "attemptedAt": "2026-12-15T04:33:50.719Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_RADEFERRALITEMCATPERCNDNTYPE": {
+    "attemptedAt": "2026-12-15T04:33:51.200Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RADEFRLITEMFORDSPCRCYCUBE_2": {
+    "attemptedAt": "2026-12-15T04:33:51.648Z",
+    "found": true,
+    "matched": 30
+  },
+  "I_RADEFRLITMCATPERCNDNTYPETEXT": {
+    "attemptedAt": "2026-12-15T04:33:52.124Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RAOPENREVENUEPERPERIODCUBE_4": {
+    "attemptedAt": "2026-12-15T04:33:52.581Z",
+    "found": true,
+    "matched": 29
+  },
+  "I_RAPERFOBLGNCATEGORY": {
+    "attemptedAt": "2026-12-15T04:33:53.123Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RAPERFOBLGNCATEGORYTEXT": {
+    "attemptedAt": "2026-12-15T04:33:53.581Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RAPERFOBLGNCHANGETYPEITEM": {
+    "attemptedAt": "2026-12-15T04:33:54.033Z",
+    "found": true,
+    "matched": 38
+  },
+  "I_RAPERFOBLGNDEFERRALMETHOD": {
+    "attemptedAt": "2026-12-15T04:33:54.508Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_RAPERFOBLGNDEFERRALMETHODTXT": {
+    "attemptedAt": "2026-12-15T04:33:54.963Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_RAPERFOBLGNDISTINCTTYPE": {
+    "attemptedAt": "2026-12-15T04:33:55.472Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RAPERFOBLGNDISTINCTTYPETEXT": {
+    "attemptedAt": "2026-12-15T04:33:55.936Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RAPERFOBLGNEVENTTYPETEXT": {
+    "attemptedAt": "2026-12-15T04:33:56.434Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_RAPERFOBLGNFLFMTTYPE": {
+    "attemptedAt": "2026-12-15T04:33:56.888Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RAPERFOBLGNFLFMTTYPETEXT": {
+    "attemptedAt": "2026-12-15T04:33:57.437Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RAPERFOBLGNINVCEFFCTTYPE": {
+    "attemptedAt": "2026-12-15T04:33:57.885Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RAPERFOBLGNINVCEFFCTTYPETEXT": {
+    "attemptedAt": "2026-12-15T04:33:58.330Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RAPERFOBLGNMNGREVNCONTRTP": {
+    "attemptedAt": "2026-12-15T04:33:58.498Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_RAPERFOBLGNMNGREVNCONTRTP\" (404)"
+  },
+  "I_RAPERFOBLGNSTARTDATETYPE": {
+    "attemptedAt": "2026-12-15T04:33:59.240Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RAPERFOBLGNSTARTDATETYPETEXT": {
+    "attemptedAt": "2026-12-15T04:33:59.669Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RAPERFOBLGNSTATUS": {
+    "attemptedAt": "2026-12-15T04:34:00.094Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RAPERFOBLGNSTATUSTEXT": {
+    "attemptedAt": "2026-12-15T04:34:00.583Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RAPERFOBLGNWITHOUTACCTASSGMT": {
+    "attemptedAt": "2026-12-15T04:34:01.138Z",
+    "found": true,
+    "matched": 58
+  },
+  "I_RAPERFOBLIGATIONEVENTTYPE": {
+    "attemptedAt": "2026-12-15T04:34:01.608Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_RAPERFORMANCEOBLIGATION": {
+    "attemptedAt": "2026-12-15T04:34:02.100Z",
+    "found": true,
+    "matched": 88
+  },
+  "I_RAPOSTINGCATEGORY": {
+    "attemptedAt": "2026-12-15T04:34:02.595Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RAPOSTINGCATEGORYTEXT": {
+    "attemptedAt": "2026-12-15T04:34:03.053Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RAPOSTINGITEMCUBE_2": {
+    "attemptedAt": "2026-12-15T04:34:03.544Z",
+    "found": true,
+    "matched": 43
   }
 }

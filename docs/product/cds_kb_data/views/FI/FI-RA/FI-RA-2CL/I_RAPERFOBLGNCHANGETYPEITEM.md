@@ -39,44 +39,44 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PerformanceObligation` | ✓ | |  | `cast(pob_id as farr_cds_pob_id preserving type)` |  |  |
-| `RevenueAccountingContract` | ✓ | |  | `cast(contract_id as farr_cds_contract_id preserving type)` |  |  |
-| `RevnAcctgContrChangeEffctvDate` | ✓ | |  | `effective_date` |  |  |
-| `PerformanceObligationClass` |  | |  | `cast(pob_name as farr_cds_pob_name preserving type)` |  |  |
-| `RAPerfOblgnChangeType` |  | |  | `change_type` |  |  |
-| `RevnAcctgReconciliationKey` |  | |  | `recon_key` |  |  |
-| `FiscalYear` |  | |  | `cast(fiscal_year as fis_gjahr preserving type)` |  |  |
-| `FiscalPeriod` |  | |  | `cast(period as fins_fiscalperiod preserving type)` |  |  |
-| `FiscalYearPeriod` |  | |  | `cast(concat(fiscal_year, period) as fis_jahrper_conv)` |  |  |
-| `RAPerformanceObligationType` |  | |  | `cast(pob_type as farr_cds_pob_type preserving type)` |  |  |
-| `SSPriceInSalesDocCrcy` |  | |  | `cast(ssp as farr_cds_standalone_price preserving type)` |  |  |
-| `AllocatedPriceInSalesDocCrcy` |  | |  | `alloc_amt` |  |  |
-| `ContractualPrcInSlsDocCrcy` |  | |  | `cast(trx_price as farr_cds_contractual_price preserving type)` |  |  |
-| `OplContractualPrcInSlsDocCrcy` |  | |  | `cast(trx_price_org as farr_cds_transaction_price_org preserving type)` |  |  |
-| `RATotalInterestAmtInSlsDocCrcy` |  | |  | `cast(total_interest_amount as farr_cds_total_interest_amount preserving type)` |  |  |
-| `PerfOblgnFaceAmtInSlsDocCrcy` |  | |  | `face_value` |  |  |
-| `SalesDocumentCurrency` |  | |  | `cast(trx_price_curk as waerk preserving type)` |  |  |
-| `PerformanceObligationStartDate` |  | |  | `start_date` |  |  |
-| `PerformanceObligationEndDate` |  | |  | `end_date` |  |  |
-| `PerfOblgnFulfillmentType` |  | |  | `fulfill_type` |  |  |
-| `PerfObligationDeferralMethod` |  | |  | `deferral_method` |  |  |
-| `RAPerfOblgnIsResidual` |  | |  | `cast(residual_pob as farr_cds_residual_pob preserving type)` |  |  |
-| `PerfOblgnIsExclFromPriceAlloc` |  | |  | `cast(prevent_alloc as farr_cds_exclude_allocation preserving type)` |  |  |
-| `SSPriceTolerancePercent` |  | |  | `cast(ssp_range_perc as farr_cds_ssp_range_percentage preserving type)` |  |  |
-| `SSPriceToleranceAmount` |  | |  | `ssp_range_amount` |  |  |
-| `PerfOblgnContractualQuantity` |  | |  | `cast(quantity as farr_cds_contractual_quantity)` |  |  |
-| `PerfOblgnContractualQtyUnit` |  | |  | `quantity_unit` |  |  |
-| `PerfOblgnEffectiveQuantity` |  | |  | `cast(effective_qty as farr_cds_effective_quantity)` |  |  |
-| `PerfOblgnEffectiveQuantityUnit` |  | |  | `effective_qty_unit` |  |  |
-| `RAPerfOblgnDistinctType` |  | |  | `distinct_type` |  |  |
-| `RAHigherLevelPerfOblgn` |  | |  | `hi_level_pob_id` |  |  |
-| `PerfOblgnIsFinallyInvoiced` |  | |  | `final_invoice` |  |  |
-| `PerfOblgnIsSoftDeleted` |  | |  | `soft_deleted` |  |  |
-| `RAPerfOblgnFinalizationDate` |  | |  | `final_date` |  |  |
-| `RAContractIsManuallyAllocated` |  | |  | `cast(manual_allocated as farr_cds_manual_price_alloc preserving type)` |  |  |
-| `RABusinessChangeReason` |  | |  | `cast(business_change_reason as farr_cds_business_chg_reason preserving type)` |  |  |
-| `RAChangeTypeCreationDateTime` |  | |  | `cast(created_on as creation_date_time preserving type)` |  |  |
-| `RAChangeTypeChangeDateTime` |  | |  | `cast(changed_on as last_changed_date_time preserving type)` |  |  |
+| `PerformanceObligation` | ✓ | |  | `cast(pob_id as farr_cds_pob_id preserving type)` | `CHAR(16)` | Performance Obligation |
+| `RevenueAccountingContract` | ✓ | |  | `cast(contract_id as farr_cds_contract_id preserving type)` | `CHAR(14)` | Revenue Contract |
+| `RevnAcctgContrChangeEffctvDate` | ✓ | |  | `effective_date` | `DATS(8)` | When the Contract Change became Effective |
+| `PerformanceObligationClass` |  | |  | `cast(pob_name as farr_cds_pob_name preserving type)` | `CHAR(30)` | Performance Obligation Name |
+| `RAPerfOblgnChangeType` |  | |  | `change_type` | `CHAR(1)` | Change Type |
+| `RevnAcctgReconciliationKey` |  | |  | `recon_key` | `CHAR(14)` | Reconciliation Key for a Contract in a Revenue Acctg. Period |
+| `FiscalYear` |  | |  | `cast(fiscal_year as fis_gjahr preserving type)` | `NUMC(4)` | Fiscal Year |
+| `FiscalPeriod` |  | |  | `cast(period as fins_fiscalperiod preserving type)` | `NUMC(3)` | Fiscal Period |
+| `FiscalYearPeriod` |  | |  | `cast(concat(fiscal_year, period) as fis_jahrper_conv)` | `NUMC(7)` | Fiscal Year Period |
+| `RAPerformanceObligationType` |  | |  | `cast(pob_type as farr_cds_pob_type preserving type)` | `CHAR(10)` | Revenue Accounting Performance Obligation Type |
+| `SSPriceInSalesDocCrcy` |  | |  | `cast(ssp as farr_cds_standalone_price preserving type)` | `CURR(23)` | Standalone Selling Price |
+| `AllocatedPriceInSalesDocCrcy` |  | |  | `alloc_amt` | `CURR(23)` | Allocated Amount |
+| `ContractualPrcInSlsDocCrcy` |  | |  | `cast(trx_price as farr_cds_contractual_price preserving type)` | `CURR(25)` | Contractual Price |
+| `OplContractualPrcInSlsDocCrcy` |  | |  | `cast(trx_price_org as farr_cds_transaction_price_org preserving type)` | `CURR(25)` | Contractual Price from operational document |
+| `RATotalInterestAmtInSlsDocCrcy` |  | |  | `cast(total_interest_amount as farr_cds_total_interest_amount preserving type)` | `CURR(25)` | Total Interest Amount |
+| `PerfOblgnFaceAmtInSlsDocCrcy` |  | |  | `face_value` | `CURR(23)` | Face Value |
+| `SalesDocumentCurrency` |  | |  | `cast(trx_price_curk as waerk preserving type)` | `CUKY(5)` | SD Document Currency |
+| `PerformanceObligationStartDate` |  | |  | `start_date` | `DATS(8)` | Start Date |
+| `PerformanceObligationEndDate` |  | |  | `end_date` | `DATS(8)` | End Date |
+| `PerfOblgnFulfillmentType` |  | |  | `fulfill_type` | `CHAR(1)` | Fulfillment Type |
+| `PerfObligationDeferralMethod` |  | |  | `deferral_method` | `CHAR(1)` | Deferral Method |
+| `RAPerfOblgnIsResidual` |  | |  | `cast(residual_pob as farr_cds_residual_pob preserving type)` | `CHAR(1)` | Residual Allocation |
+| `PerfOblgnIsExclFromPriceAlloc` |  | |  | `cast(prevent_alloc as farr_cds_exclude_allocation preserving type)` | `CHAR(1)` | Excluded from Allocation |
+| `SSPriceTolerancePercent` |  | |  | `cast(ssp_range_perc as farr_cds_ssp_range_percentage preserving type)` | `DEC(11)` | Standalone Selling Price Tolerance Percentage |
+| `SSPriceToleranceAmount` |  | |  | `ssp_range_amount` | `CURR(23)` | Standalone Selling Price Tolerance |
+| `PerfOblgnContractualQuantity` |  | |  | `cast(quantity as farr_cds_contractual_quantity)` | `QUAN(18)` | Quantity |
+| `PerfOblgnContractualQtyUnit` |  | |  | `quantity_unit` | `UNIT(3)` | Unit of Measure |
+| `PerfOblgnEffectiveQuantity` |  | |  | `cast(effective_qty as farr_cds_effective_quantity)` | `QUAN(18)` | Effective Quantity |
+| `PerfOblgnEffectiveQuantityUnit` |  | |  | `effective_qty_unit` | `UNIT(3)` | Unit of Measure |
+| `RAPerfOblgnDistinctType` |  | |  | `distinct_type` | `CHAR(1)` | Performance Obligation Composition |
+| `RAHigherLevelPerfOblgn` |  | |  | `hi_level_pob_id` | `CHAR(16)` | Higher-Level Performance Obligation ID |
+| `PerfOblgnIsFinallyInvoiced` |  | |  | `final_invoice` | `CHAR(1)` | Is Final Invoice |
+| `PerfOblgnIsSoftDeleted` |  | |  | `soft_deleted` | `CHAR(1)` | Soft Deleted |
+| `RAPerfOblgnFinalizationDate` |  | |  | `final_date` | `DATS(8)` | Finalization Date |
+| `RAContractIsManuallyAllocated` |  | |  | `cast(manual_allocated as farr_cds_manual_price_alloc preserving type)` | `CHAR(1)` | Price was allocated manually on the Contract |
+| `RABusinessChangeReason` |  | |  | `cast(business_change_reason as farr_cds_business_chg_reason preserving type)` | `CHAR(2)` | Business Change Reason |
+| `RAChangeTypeCreationDateTime` |  | |  | `cast(created_on as creation_date_time preserving type)` | `DEC(21)` | Date and Time of Creation |
+| `RAChangeTypeChangeDateTime` |  | |  | `cast(changed_on as last_changed_date_time preserving type)` | `DEC(21)` | Date and Time of Last Change |
 | `_PerfOblgn` | | ✓ | | | | |
 | `_RevenueAccountingContract` | | ✓ | | | | |
 | `_RevnAcctgChangeType` | | ✓ | | | | |
