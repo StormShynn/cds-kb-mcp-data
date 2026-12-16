@@ -16918,5 +16918,240 @@
     "attemptedAt": "2026-12-15T04:34:03.544Z",
     "found": true,
     "matched": 43
+  },
+  "I_RAPOSTLEVELOFCONTRACTBALANCE": {
+    "attemptedAt": "2026-12-16T03:30:06.924Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RAPOSTLEVELOFCONTRACTBALTEXT": {
+    "attemptedAt": "2026-12-16T03:30:07.487Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RARECNCLNKEYSTATUSTEXT": {
+    "attemptedAt": "2026-12-16T03:30:08.055Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RARECONCILIATIONKEYSTATUS": {
+    "attemptedAt": "2026-12-16T03:30:08.604Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RASUSPENSIONREASON": {
+    "attemptedAt": "2026-12-16T03:30:09.104Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RASUSPENSIONREASONTEXT": {
+    "attemptedAt": "2026-12-16T03:30:09.580Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RATOTALOPENREVENUECUBE_2": {
+    "attemptedAt": "2026-12-16T03:30:10.112Z",
+    "found": true,
+    "matched": 34
+  },
+  "I_RAUNIVREVNRECGNCONTRTEXT": {
+    "attemptedAt": "2026-12-16T03:30:10.789Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_RAUNIVREVNRECGNCONTRVH": {
+    "attemptedAt": "2026-12-16T03:30:11.409Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RAUNIVREVNRECGNINTEGTYPE": {
+    "attemptedAt": "2026-12-16T03:30:11.991Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_RAUNIVREVNRECGNINTEGTYPETEXT": {
+    "attemptedAt": "2026-12-16T03:30:12.578Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_REVENUEACCOUNTINGCONTRACT": {
+    "attemptedAt": "2026-12-16T03:30:13.224Z",
+    "found": true,
+    "matched": 40
+  },
+  "I_REVENUEACCOUNTINGMAPPING": {
+    "attemptedAt": "2026-12-16T03:30:13.735Z",
+    "found": true,
+    "matched": 15
+  },
+  "I_REVNACCTGCHANGETYPE": {
+    "attemptedAt": "2026-12-16T03:30:14.315Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_REVNACCTGCHANGETYPETEXT": {
+    "attemptedAt": "2026-12-16T03:30:14.875Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_REVNACCTGRECONCILIATIONKEY": {
+    "attemptedAt": "2026-12-16T03:30:15.334Z",
+    "found": true,
+    "matched": 21
+  },
+  "C_US_TAXPARTNERTAXDOCITEMQUERY": {
+    "attemptedAt": "2026-12-16T03:30:15.878Z",
+    "found": true,
+    "matched": 80
+  },
+  "I_US_TAXPARTNERTAXDOCITEMCUBE": {
+    "attemptedAt": "2026-12-16T03:30:16.398Z",
+    "found": true,
+    "matched": 80
+  },
+  "I_UNITEDSTATESTAXCATEGORY": {
+    "attemptedAt": "2026-12-16T03:30:16.925Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_UNITEDSTATESTAXCATEGORYTEXT": {
+    "attemptedAt": "2026-12-16T03:30:17.397Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_UNITEDSTATESTAXSOURCING": {
+    "attemptedAt": "2026-12-16T03:30:17.894Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_UNITEDSTATESTAXSOURCINGTEXT": {
+    "attemptedAt": "2026-12-16T03:30:18.397Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_US_TAXPARTNERTAXDOCUMENT": {
+    "attemptedAt": "2026-12-16T03:30:18.956Z",
+    "found": true,
+    "matched": 18
+  },
+  "I_US_TAXPARTNERTAXDOCUMENTITEM": {
+    "attemptedAt": "2026-12-16T03:30:19.418Z",
+    "found": true,
+    "matched": 88
+  },
+  "I_US_TAXSTATE": {
+    "attemptedAt": "2026-12-16T03:30:19.937Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_US_TAXSTATETEXT": {
+    "attemptedAt": "2026-12-16T03:30:20.514Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_US_TXPARTTXJURISDICTIONLEVEL": {
+    "attemptedAt": "2026-12-16T03:30:21.082Z",
+    "found": true,
+    "matched": 20
+  },
+  "I_CSGNMTANDSTOTAXPRPSL": {
+    "attemptedAt": "2026-12-16T03:30:21.568Z",
+    "found": true,
+    "matched": 41
+  },
+  "I_CSGNMTANDSTOTAXPRPSLITEM": {
+    "attemptedAt": "2026-12-16T03:30:22.087Z",
+    "found": true,
+    "matched": 39
+  },
+  "I_CSGNMTANDSTOTXPRPSLTAXITEM": {
+    "attemptedAt": "2026-12-16T03:30:22.753Z",
+    "found": true,
+    "matched": 14
+  },
+  "I_CNSLDTNPRFTCTRHIERELIM": {
+    "attemptedAt": "2026-12-16T03:30:23.356Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_CNSLDTNSGMTHIERELIM": {
+    "attemptedAt": "2026-12-16T03:30:23.842Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNUNITHIERELIM": {
+    "attemptedAt": "2026-12-16T03:30:24.385Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_FINCS_HOME_FSITEM_MAPPING": {
+    "attemptedAt": "2026-12-16T03:30:24.668Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_FINCS_HOME_FSITEM_MAPPING\" (404)"
+  },
+  "I_FINCS_HOME_MAP_RLDNR": {
+    "attemptedAt": "2026-12-16T03:30:25.096Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_FINCS_HOME_MAP_RLDNR\" (404)"
+  },
+  "I_CNSLDTNBUDGETVERSIONDRVTN": {
+    "attemptedAt": "2026-12-16T03:30:25.859Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNCNSTNTCRCYVERSDRVTN": {
+    "attemptedAt": "2026-12-16T03:30:26.432Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNSYSTEMMESSAGETYPE": {
+    "attemptedAt": "2026-12-16T03:30:27.013Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNSYSTEMMESSAGETYPET": {
+    "attemptedAt": "2026-12-16T03:30:27.486Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNTASKLOGITEMDATAENTRY": {
+    "attemptedAt": "2026-12-16T03:30:27.965Z",
+    "found": true,
+    "matched": 107
+  },
+  "I_CNSLDTNTASKLOGITEMDATAINPUT": {
+    "attemptedAt": "2026-12-16T03:30:28.582Z",
+    "found": true,
+    "matched": 109
+  },
+  "I_CNSLDTNTASKLOGITEMTYPE": {
+    "attemptedAt": "2026-12-16T03:30:29.133Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNTASKLOGITEMTYPET": {
+    "attemptedAt": "2026-12-16T03:30:29.664Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNTSKLGITMCRCYTRNSLTN": {
+    "attemptedAt": "2026-12-16T03:30:30.175Z",
+    "found": true,
+    "matched": 37
+  },
+  "I_CNSLDTNTSKLGITMLINEVALDTN": {
+    "attemptedAt": "2026-12-16T03:30:30.777Z",
+    "found": true,
+    "matched": 51
+  },
+  "I_CNSLDTNTSKLGITMMANUALPOSTING": {
+    "attemptedAt": "2026-12-16T03:30:31.352Z",
+    "found": true,
+    "matched": 17
+  },
+  "I_CNSLDTNTSKLGITMRCLASSFCTN": {
+    "attemptedAt": "2026-12-16T03:30:31.905Z",
+    "found": true,
+    "matched": 56
   }
 }

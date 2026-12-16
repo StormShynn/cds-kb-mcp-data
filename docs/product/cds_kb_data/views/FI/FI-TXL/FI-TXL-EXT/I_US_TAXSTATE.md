@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `US_TaxState` | ✓ | |  | `cast ( Region as fis_etxdc_region )` |  |  |
+| `US_TaxState` | ✓ | |  | `cast ( Region as fis_etxdc_region )` | `CHAR(2)` | Tax State |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

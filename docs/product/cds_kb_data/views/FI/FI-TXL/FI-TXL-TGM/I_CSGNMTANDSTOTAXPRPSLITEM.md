@@ -41,45 +41,45 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ProposalTaxPostingIdentifier` | ✓ | |  | `ptxnr` |  |  |
-| `ProposalTaxPostingItem` | ✓ | |  | `ptxit` |  |  |
-| `DeliveringPlant` |  | |  | `werks` |  |  |
-| `ReceivingPlant` |  | |  | `umwrk` |  |  |
-| `MaterialDocumentItem` |  | |  | `zeile` |  |  |
-| `OutboundDeliveryItem` |  | |  | `posnr` |  |  |
-| `Batch` |  | |  | `charg` |  |  |
-| `HigherLvlItmOfBatSpltItm` |  | |  | `uecha` |  |  |
-| `MaterialIsIntBatchManaged` |  | |  | `xchar` |  |  |
-| `ReversedMaterialDocumentItem` |  | |  | `smblp` |  |  |
-| `Material` |  | |  | `matnr` |  |  |
-| `TransactionCurrency` |  | | `_TaxProposalHeader` | `TransactionCurrency` |  |  |
-| `ForeignTradeStstclCurrency` |  | | `_TaxProposalHeader` | `ForeignTradeStstclCurrency` |  |  |
-| `QuantityInEntryUnit` |  | |  | `fkimg` |  |  |
-| `SalesUnit` |  | |  | `vrkme` |  |  |
-| `QuantityInEntryUnitBaseUnit` |  | |  | `fklmg` |  |  |
-| `BaseUnit` |  | |  | `meins` |  |  |
-| `MaterialNetWeight` |  | |  | `ntgew` |  |  |
-| `WeightUnit` |  | |  | `gewei` |  |  |
-| `ServicesRenderedDate` |  | |  | `fbuda` |  |  |
-| `PriceDetnExchangeRate` |  | |  | `cast( TaxPropslItem.kursk as kursk_not_converted preserving type )` |  |  |
-| `ItemNetAmountOfBillingDoc` |  | |  | `netwr` |  |  |
-| `PrecdgSDDocCategory` |  | |  | `vgtyp` |  |  |
-| `SalesDocument` |  | |  | `aubel` |  |  |
-| `SalesDocumentItem` |  | |  | `aupos` |  |  |
-| `SalesDocumentItemText` |  | |  | `arktx` |  |  |
-| `SalesDocumentItemCategory` |  | |  | `pstyv` |  |  |
-| `SDDocumentCategory` |  | |  | `autyp` |  |  |
-| `ItemGrossAmountOfBillingDoc` |  | |  | `brtwr` |  |  |
-| `ForeignTradeStstclAmt` |  | |  | `grwrt` |  |  |
-| `CountryOfOrigin` |  | |  | `spe_herkl` |  |  |
-| `RegionOfOrigin` |  | |  | `spe_herkr` |  |  |
-| `CommodityCode` |  | |  | `itm_comco` |  |  |
-| `SpecialStockIdfgCustomer` |  | |  | `nsdm_kunnr` |  |  |
-| `SoldToParty` |  | |  | `kunag` |  |  |
-| `SoldToPartyAddressID` |  | |  | `kunag_adr` |  |  |
-| `ShipToParty` |  | |  | `kunwe` |  |  |
-| `ShipToPartyAddressID` |  | |  | `kunwe_adr` |  |  |
-| `CompanyCode` |  | | `_TaxProposalHeader` | `CompanyCode` |  |  |
+| `ProposalTaxPostingIdentifier` | ✓ | |  | `ptxnr` | `CHAR(32)` | Proposal Tax Posting UUID |
+| `ProposalTaxPostingItem` | ✓ | |  | `ptxit` | `NUMC(6)` | Proposal Tax Posting Item Number |
+| `DeliveringPlant` |  | |  | `werks` | `CHAR(4)` | Plant |
+| `ReceivingPlant` |  | |  | `umwrk` | `CHAR(4)` | Receiving plant/issuing plant |
+| `MaterialDocumentItem` |  | |  | `zeile` | `NUMC(4)` | Item in Material Document |
+| `OutboundDeliveryItem` |  | |  | `posnr` | `NUMC(6)` | Delivery Item |
+| `Batch` |  | |  | `charg` | `CHAR(10)` | Batch Number |
+| `HigherLvlItmOfBatSpltItm` |  | |  | `uecha` | `NUMC(6)` | Higher-Level Item of Batch Split Item |
+| `MaterialIsIntBatchManaged` |  | |  | `xchar` | `CHAR(1)` | Batch management indicator (internal) |
+| `ReversedMaterialDocumentItem` |  | |  | `smblp` | `NUMC(4)` | Reversed Material Document Item |
+| `Material` |  | |  | `matnr` | `CHAR(40)` | Material Number |
+| `TransactionCurrency` |  | | `_TaxProposalHeader` | `TransactionCurrency` | `CUKY(5)` | SD Document Currency |
+| `ForeignTradeStstclCurrency` |  | | `_TaxProposalHeader` | `ForeignTradeStstclCurrency` | `CUKY(5)` | Currency of statistical values for foreign trade |
+| `QuantityInEntryUnit` |  | |  | `fkimg` | `QUAN(13)` | Actual Invoiced Quantity |
+| `SalesUnit` |  | |  | `vrkme` | `UNIT(3)` | Sales Unit |
+| `QuantityInEntryUnitBaseUnit` |  | |  | `fklmg` | `QUAN(13)` | Billing quantity in stock keeping unit |
+| `BaseUnit` |  | |  | `meins` | `UNIT(3)` | Base Unit of Measure |
+| `MaterialNetWeight` |  | |  | `ntgew` | `QUAN(15)` | Net Weight |
+| `WeightUnit` |  | |  | `gewei` | `UNIT(3)` | Unit of Weight |
+| `ServicesRenderedDate` |  | |  | `fbuda` | `DATS(8)` | Date on which services are rendered |
+| `PriceDetnExchangeRate` |  | |  | `cast( TaxPropslItem.kursk as kursk_not_converted preserving type )` | `DEC(9)` | Exchange Rate for Price Determination |
+| `ItemNetAmountOfBillingDoc` |  | |  | `netwr` | `CURR(15)` | Net Value of Billing item in Document Currency |
+| `PrecdgSDDocCategory` |  | |  | `vgtyp` | `CHAR(4)` | SD Document Category of Reference SD Document |
+| `SalesDocument` |  | |  | `aubel` | `CHAR(10)` | Sales Document |
+| `SalesDocumentItem` |  | |  | `aupos` | `NUMC(6)` | Sales Document Item |
+| `SalesDocumentItemText` |  | |  | `arktx` | `CHAR(40)` | Short Text for Sales Order Item |
+| `SalesDocumentItemCategory` |  | |  | `pstyv` | `CHAR(4)` | Sales Document Item Category |
+| `SDDocumentCategory` |  | |  | `autyp` | `CHAR(4)` | SD Document Category |
+| `ItemGrossAmountOfBillingDoc` |  | |  | `brtwr` | `CURR(15)` | Gross Value of the Billing Item in Document Currency |
+| `ForeignTradeStstclAmt` |  | |  | `grwrt` | `CURR(13)` | Statistical value for foreign trade |
+| `CountryOfOrigin` |  | |  | `spe_herkl` | `CHAR(3)` | Country/Region of Origin of Material (Non-Preferential Ori.) |
+| `RegionOfOrigin` |  | |  | `spe_herkr` | `CHAR(3)` | Region of Origin of Material (Non-Preferential Origin) |
+| `CommodityCode` |  | |  | `itm_comco` | `CHAR(30)` | Commodity Code |
+| `SpecialStockIdfgCustomer` |  | |  | `nsdm_kunnr` | `CHAR(10)` | Customer for Special Stock |
+| `SoldToParty` |  | |  | `kunag` | `CHAR(10)` | Sold-to Party |
+| `SoldToPartyAddressID` |  | |  | `kunag_adr` | `CHAR(10)` | Address number of the sold-to party |
+| `ShipToParty` |  | |  | `kunwe` | `CHAR(10)` | Ship-to Party |
+| `ShipToPartyAddressID` |  | |  | `kunwe_adr` | `CHAR(10)` | Address number of the ship-to party |
+| `CompanyCode` |  | | `_TaxProposalHeader` | `CompanyCode` | `CHAR(4)` | Company Code |
 | `_TaxProposalHeader` | | ✓ | | | | |
 
 ## Associations

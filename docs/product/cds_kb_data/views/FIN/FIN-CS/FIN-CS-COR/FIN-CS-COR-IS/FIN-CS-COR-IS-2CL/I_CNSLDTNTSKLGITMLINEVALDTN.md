@@ -39,57 +39,57 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnTaskLogUUID` | ✓ | |  |  |  |  |
-| `CnsldtnTaskLogItemUUID` | ✓ | |  |  |  |  |
-| `CnsldtnTaskLogItemType` |  | |  |  |  |  |
-| `AssignmentReference` |  | |  |  |  |  |
-| `ConsolidationLedger` |  | |  |  |  |  |
-| `PostingFiscalYear` |  | |  |  |  |  |
-| `ConsolidationVersion` |  | |  |  |  |  |
-| `ConsolidationUnit` |  | |  |  |  |  |
-| `ConsolidationChartOfAccounts` |  | |  |  |  |  |
-| `CnsldtnFinancialStatementItem` |  | |  |  |  |  |
-| `PartnerConsolidationUnit` |  | |  |  |  |  |
-| `ConsolidationGroup` |  | |  |  |  |  |
-| `CompanyCode` |  | |  |  |  |  |
-| `SubItemCategory` |  | |  |  |  |  |
-| `SubItem` |  | |  |  |  |  |
-| `PostingLevel` |  | |  |  |  |  |
-| `ConsolidationApportionment` |  | |  |  |  |  |
-| `CurrencyConversionsDiffType` |  | |  |  |  |  |
-| `InvesteeConsolidationUnit` |  | |  |  |  |  |
-| `InvestmentActivityType` |  | |  |  |  |  |
-| `InvestmentActivity` |  | |  |  |  |  |
-| `PostingDate` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtTransCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInTransCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryQtyBaseUnit` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryQtyInBsUnt` |  | |  |  |  |  |
-| `PartnerCostCenter` |  | |  |  |  |  |
-| `FinancialTransactionType` |  | |  |  |  |  |
-| `CustomerGroup` |  | |  |  |  |  |
-| `CustomerSupplierCountry` |  | |  |  |  |  |
-| `CnsldtnTskLgItmRowNmbr` |  | |  |  |  |  |
-| `FiscalPeriod` |  | |  |  |  |  |
-| `FinancialServicesBranch` |  | |  |  |  |  |
-| `GHGScope2CalculationMethod` |  | |  |  |  |  |
-| `CashLedgerAccount` |  | |  |  |  |  |
-| `CnsldtnCashLedgerChartOfAccts` |  | |  |  |  |  |
-| `GHGScope2ContractualInstrument` |  | |  |  |  |  |
-| `FinancialDataSource` |  | |  |  |  |  |
-| `CnsldtnLogHeaderDateTime` |  | |  |  |  |  |
-| `Fund` |  | |  |  |  |  |
-| `GHGCategory` |  | |  |  |  |  |
-| `GHGScope` |  | |  |  |  |  |
-| `GrantID` |  | |  |  |  |  |
-| `SustainabilityModeOfTransport` |  | |  |  |  |  |
-| `FinancialServicesProductGroup` |  | |  |  |  |  |
-| `SoldProduct` |  | |  |  |  |  |
-| `SoldProductGroup` |  | |  |  |  |  |
+| `CnsldtnTaskLogUUID` | ✓ | |  |  | `CHAR(32)` | Consolidation Log GUID |
+| `CnsldtnTaskLogItemUUID` | ✓ | |  |  | `CHAR(32)` | Consolidation Log Item GUID |
+| `CnsldtnTaskLogItemType` |  | |  |  | `CHAR(2)` | Log Line Item Type |
+| `AssignmentReference` |  | |  |  | `CHAR(18)` | Assignment Number |
+| `ConsolidationLedger` |  | |  |  | `CHAR(2)` | Ledger |
+| `PostingFiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year |
+| `ConsolidationVersion` |  | |  |  | `CHAR(3)` | Version |
+| `ConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationChartOfAccounts` |  | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFinancialStatementItem` |  | |  |  | `CHAR(10)` | Consolidation Financial Statement Item |
+| `PartnerConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationGroup` |  | |  |  | `CHAR(18)` | Consolidation Group |
+| `CompanyCode` |  | |  |  | `CHAR(4)` | Original company code |
+| `SubItemCategory` |  | |  |  | `CHAR(3)` | Subitem Category |
+| `SubItem` |  | |  |  | `CHAR(10)` | Subitem |
+| `PostingLevel` |  | |  |  | `CHAR(2)` | Posting Level |
+| `ConsolidationApportionment` |  | |  |  | `NUMC(1)` | Apportionment |
+| `CurrencyConversionsDiffType` |  | |  |  | `NUMC(1)` | Currency Translation Indicator |
+| `InvesteeConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `InvestmentActivityType` |  | |  |  | `CHAR(2)` | Consolidation of Investments Activity |
+| `InvestmentActivity` |  | |  |  | `CHAR(10)` | Consolidation of Investments Activity Number |
+| `PostingDate` |  | |  |  | `DATS(8)` | Posting Date in the Document |
+| `CnsldtnJrnlEntryAmtLoclCrcy` |  | |  |  | `CUKY(5)` | Local Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInLoclCrcy` |  | |  |  | `CURR(23)` | Journal Entry Amount in LC |
+| `CnsldtnJrnlEntryAmtGrpCrcy` |  | |  |  | `CUKY(5)` | Group Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInGrpCrcy` |  | |  |  | `CURR(23)` | Journal Entry Amount in GC |
+| `CnsldtnJrnlEntryAmtTransCrcy` |  | |  |  | `CUKY(5)` | Transaction Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInTransCrcy` |  | |  |  | `CURR(23)` | Journal Entry Amount in TC |
+| `CnsldtnJrnlEntryQtyBaseUnit` |  | |  |  | `UNIT(3)` | Base Unit of Measure on Journal Entry |
+| `CnsldtnJrnlEntryQtyInBsUnt` |  | |  |  | `QUAN(29)` | Quantity on Journal Entry |
+| `PartnerCostCenter` |  | |  |  | `CHAR(10)` | Partner Cost Center |
+| `FinancialTransactionType` |  | |  |  | `CHAR(3)` | Financial Transaction Type |
+| `CustomerGroup` |  | |  |  | `CHAR(2)` | Customer Group |
+| `CustomerSupplierCountry` |  | |  |  | `CHAR(3)` | Country/Region Key |
+| `CnsldtnTskLgItmRowNmbr` |  | |  |  | `NUMC(6)` | Row Number |
+| `FiscalPeriod` |  | |  |  | `NUMC(3)` | Posting Period |
+| `FinancialServicesBranch` |  | |  |  | `CHAR(10)` | Financial Services Branch |
+| `GHGScope2CalculationMethod` |  | |  |  | `CHAR(2)` | Greenhouse Gas Scope 2 Calculation Method |
+| `CashLedgerAccount` |  | |  |  | `CHAR(10)` | Cash Origin Account |
+| `CnsldtnCashLedgerChartOfAccts` |  | |  |  | `CHAR(4)` | Cash Origin Chart of Accounts |
+| `GHGScope2ContractualInstrument` |  | |  |  | `CHAR(5)` | Greenhouse Gas Scope 2 Contractual Instrument |
+| `FinancialDataSource` |  | |  |  | `CHAR(10)` | Financial Data Source |
+| `CnsldtnLogHeaderDateTime` |  | |  |  | `DEC(21)` | Date |
+| `Fund` |  | |  |  | `CHAR(10)` | Fund |
+| `GHGCategory` |  | |  |  | `CHAR(10)` | Greenhouse Gas Category |
+| `GHGScope` |  | |  |  | `CHAR(1)` | Greenhouse Gas Scope |
+| `GrantID` |  | |  |  | `CHAR(20)` | Grant |
+| `SustainabilityModeOfTransport` |  | |  |  | `CHAR(3)` | Sustainability Mode of Transport |
+| `FinancialServicesProductGroup` |  | |  |  | `CHAR(10)` | Product Group (Financial Services) |
+| `SoldProduct` |  | |  |  | `CHAR(40)` | Product Sold |
+| `SoldProductGroup` |  | |  |  | `CHAR(9)` | Product Sold Group |
 | `_ConsolidationTaskLog` | | ✓ | | | | |
 | `_CnsldtnVersion` | | ✓ | | | | |
 | `_CnsldtnUnit` | | ✓ | | | | |

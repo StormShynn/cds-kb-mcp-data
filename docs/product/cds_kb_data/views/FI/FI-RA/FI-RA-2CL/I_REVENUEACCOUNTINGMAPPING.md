@@ -38,21 +38,21 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RevnAcctgSenderComponent` | ✓ | |  | `cast(srcdoc_comp as farr_cds_rai_srcco preserving type)` |  |  |
-| `RASndgCompLogicalSystem` | ✓ | |  | `srcdoc_logsys` |  |  |
-| `RASndgCompDocumentItemType` | ✓ | |  | `srcdoc_type` |  |  |
-| `RASndgCompDocumentItem` | ✓ | |  | `srcdoc_id` |  |  |
-| `PerformanceObligation` | ✓ | |  | `cast(pob_id as farr_cds_pob_id preserving type)` |  |  |
-| `RevenueAccountingContract` |  | |  | `cast(contract_id as farr_cds_contract_id preserving type)` |  |  |
-| `AccountingPrinciple` |  | |  | `acct_principle` |  |  |
-| `RevnAcctgOperationalDocument` |  | |  | `cast(header_id as farr_operational_doc preserving type)` |  |  |
-| `RAContractIsCreatedByContrMgr` |  | |  | `rar_version` |  |  |
-| `PerfOblgnIsSoftDeleted` |  | |  | `soft_deleted` |  |  |
-| `RevnAcctgContractArchivingDate` |  | |  | `archiving_date` |  |  |
-| `RevnAcctgItemArchivingDate` |  | |  | `archiving_date_rai` |  |  |
-| `RASenderComponentReferenceID` |  | |  | `reference_id` |  |  |
-| `RASenderComponentReferenceType` |  | |  | `reference_type` |  |  |
-| `CompanyCode` |  | | `_RAPerformanceObligation` | `CompanyCode` |  |  |
+| `RevnAcctgSenderComponent` | ✓ | |  | `cast(srcdoc_comp as farr_cds_rai_srcco preserving type)` | `CHAR(3)` | Sender Component of Source Item |
+| `RASndgCompLogicalSystem` | ✓ | |  | `srcdoc_logsys` | `CHAR(10)` | Logical System of the Source Item |
+| `RASndgCompDocumentItemType` | ✓ | |  | `srcdoc_type` | `CHAR(4)` | Source Document Item Type |
+| `RASndgCompDocumentItem` | ✓ | |  | `srcdoc_id` | `CHAR(35)` | Source Item ID |
+| `PerformanceObligation` | ✓ | |  | `cast(pob_id as farr_cds_pob_id preserving type)` | `CHAR(16)` | Performance Obligation |
+| `RevenueAccountingContract` |  | |  | `cast(contract_id as farr_cds_contract_id preserving type)` | `CHAR(14)` | Revenue Contract |
+| `AccountingPrinciple` |  | |  | `acct_principle` | `CHAR(4)` | Accounting Principle |
+| `RevnAcctgOperationalDocument` |  | |  | `cast(header_id as farr_operational_doc preserving type)` | `CHAR(20)` | Operational Document |
+| `RAContractIsCreatedByContrMgr` |  | |  | `rar_version` | `CHAR(1)` | Create Contracts With CM Instead of CM Classic |
+| `PerfOblgnIsSoftDeleted` |  | |  | `soft_deleted` | `CHAR(1)` | Soft Deleted |
+| `RevnAcctgContractArchivingDate` |  | |  | `archiving_date` | `DATS(8)` | Archiving Date of Revenue Accounting Contract |
+| `RevnAcctgItemArchivingDate` |  | |  | `archiving_date_rai` | `DATS(8)` | Archiving Date of Revenue Accounting Item |
+| `RASenderComponentReferenceID` |  | |  | `reference_id` | `CHAR(30)` | Reference ID |
+| `RASenderComponentReferenceType` |  | |  | `reference_type` | `CHAR(3)` | Reference Type |
+| `CompanyCode` |  | | `_RAPerformanceObligation` | `CompanyCode` | `CHAR(4)` | Company Code |
 | `_RevenueAccountingContract` | | ✓ | | | | |
 | `_RAPerformanceObligation` | | ✓ | | | | |
 

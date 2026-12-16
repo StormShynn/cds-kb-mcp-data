@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnTaskLogItemType` | ✓ | |  | `cast(left(_Domain.DomainValue, 2) as fincs_lineitemtype preserving type )` |  |  |
-| `DomainValue` |  | | `_Domain` | `DomainValue` |  |  |
+| `CnsldtnTaskLogItemType` | ✓ | |  | `cast(left(_Domain.DomainValue, 2) as fincs_lineitemtype preserving type )` | `CHAR(2)` | Log Line Item Type |
+| `DomainValue` |  | | `_Domain` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations
