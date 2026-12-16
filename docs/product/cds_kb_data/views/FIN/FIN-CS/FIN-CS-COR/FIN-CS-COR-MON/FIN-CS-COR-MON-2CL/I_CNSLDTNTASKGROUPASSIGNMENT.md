@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationVersion` | ✓ | |  | `cast( rvers as fincs_consolidationversion preserving type )` |  |  |
-| `CnsldtnTskGrpAssgmtFrmFsclYear` | ✓ | |  | `cast( ryear as fincs_taskgroup_fromyear preserving type )` |  |  |
-| `CnsldtnTskGrpAssgmtFrmFsclPerd` | ✓ | |  | `cast( perid as fincs_taskgroup_fromperiod preserving type )` |  |  |
-| `ConsolidationPeriodCategory` | ✓ | |  | `cast( pertp as fincs_periodcategory preserving type )` |  |  |
-| `CnsldtnTaskGroupDataMonitor` |  | |  | `cast( cacgr1 as fincs_taskgroup_datamon preserving type )` |  |  |
-| `CnsldtnTskGrpCnsldtnMonitor` |  | |  | `cast( cacgr2 as fincs_taskgroup_consmon preserving type )` |  |  |
+| `ConsolidationVersion` | ✓ | |  | `cast( rvers as fincs_consolidationversion preserving type )` | `CHAR(3)` | Consolidation Version |
+| `CnsldtnTskGrpAssgmtFrmFsclYear` | ✓ | |  | `cast( ryear as fincs_taskgroup_fromyear preserving type )` | `NUMC(4)` | Consolidation Task Group Assignment From Year |
+| `CnsldtnTskGrpAssgmtFrmFsclPerd` | ✓ | |  | `cast( perid as fincs_taskgroup_fromperiod preserving type )` | `NUMC(3)` | Consolidation Task Group Assignment From Period |
+| `ConsolidationPeriodCategory` | ✓ | |  | `cast( pertp as fincs_periodcategory preserving type )` | `CHAR(4)` | Consolidation Period Category |
+| `CnsldtnTaskGroupDataMonitor` |  | |  | `cast( cacgr1 as fincs_taskgroup_datamon preserving type )` | `CHAR(5)` | Consolidation Task Group for Data Monitor |
+| `CnsldtnTskGrpCnsldtnMonitor` |  | |  | `cast( cacgr2 as fincs_taskgroup_consmon preserving type )` | `CHAR(5)` | Consolidation Task Group for Cons. Monitor |
 | `_CnsldtnPeriodCategory` | | ✓ | | | | |
 | `_CnsldtnVersion` | | ✓ | | | | |
 | `_CnsldtnTaskGroupDataMonitor` | | ✓ | | | | |

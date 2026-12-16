@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationPeriodCategory` | ✓ | |  | `cast( pertp as fincs_periodcategory preserving type )` |  |  |
-| `CnsldtnPerdCatFormulaValue` |  | |  | `cast( forml as fincs_periodcategory_forml preserving type )` |  |  |
+| `ConsolidationPeriodCategory` | ✓ | |  | `cast( pertp as fincs_periodcategory preserving type )` | `CHAR(4)` | Consolidation Period Category |
+| `CnsldtnPerdCatFormulaValue` |  | |  | `cast( forml as fincs_periodcategory_forml preserving type )` | `CHAR(60)` | Consolidation Period Category Formula |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

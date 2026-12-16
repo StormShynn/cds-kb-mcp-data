@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationTask` | ✓ | |  | `cast( ConsolidationTask as fincs_tsk preserving type )` |  |  |
-| `ConsolidationVersion` | ✓ | |  | `cast( ConsolidationVersion as fincs_consolidationversion preserving type )` |  |  |
-| `CnsldtnDocTypeValdFrmFsclYear` | ✓ | |  | `cast( CnsldtnDocTypeValdFrmFsclYear as fincs_doctype_fromyear preserving type )` |  |  |
-| `CnsldtnDocTypeValdFrmFsclPerd` | ✓ | |  | `cast( CnsldtnDocTypeValdFrmFsclPerd as fincs_doctype_fromperiod preserving type )` |  |  |
-| `CnsldtnDocTypeSequenceValue` | ✓ | |  | `cast( CnsldtnDocTypeSequenceValue as fincs_doctype_sequence preserving type )` |  |  |
-| `ConsolidationDocumentType` |  | |  | `cast( ConsolidationDocumentType as fincs_documenttype preserving type )` |  |  |
+| `ConsolidationTask` | ✓ | |  | `cast( ConsolidationTask as fincs_tsk preserving type )` | `CHAR(10)` | Consolidation Task |
+| `ConsolidationVersion` | ✓ | |  | `cast( ConsolidationVersion as fincs_consolidationversion preserving type )` | `CHAR(3)` | Consolidation Version |
+| `CnsldtnDocTypeValdFrmFsclYear` | ✓ | |  | `cast( CnsldtnDocTypeValdFrmFsclYear as fincs_doctype_fromyear preserving type )` | `NUMC(4)` | Consolidation Document Type Assigned From Year |
+| `CnsldtnDocTypeValdFrmFsclPerd` | ✓ | |  | `cast( CnsldtnDocTypeValdFrmFsclPerd as fincs_doctype_fromperiod preserving type )` | `NUMC(3)` | Consolidation Document Type Assigned From Period |
+| `CnsldtnDocTypeSequenceValue` | ✓ | |  | `cast( CnsldtnDocTypeSequenceValue as fincs_doctype_sequence preserving type )` | `NUMC(2)` | Consolidation Document Type Sequence |
+| `ConsolidationDocumentType` |  | |  | `cast( ConsolidationDocumentType as fincs_documenttype preserving type )` | `CHAR(2)` | Document Type |
 | `_CnsldtnTask` | | ✓ | | | | |
 | `_CnsldtnVersion` | | ✓ | | | | |
 | `_CnsldtnDocumentType` | | ✓ | | | | |

@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( DomainText.ddlanguage as spras preserving type )` |  |  |
-| `ConsolidationTaskRunStatus` | ✓ | |  | `cast( left( DomainText.domvalue_l,2 ) as fincs_taskrun_status preserving type )` |  |  |
-| `ConsolidationTaskRunStatusText` |  | |  | `cast( DomainText.ddtext as fincs_taskrun_status_txt preserving type )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `Language` | ✓ | |  | `cast( DomainText.ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `ConsolidationTaskRunStatus` | ✓ | |  | `cast( left( DomainText.domvalue_l,2 ) as fincs_taskrun_status preserving type )` | `CHAR(2)` | Consolidation Task Run Status |
+| `ConsolidationTaskRunStatusText` |  | |  | `cast( DomainText.ddtext as fincs_taskrun_status_txt preserving type )` | `CHAR(60)` | Consolidation Task Run Status Text |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_CnsldtnTaskRunStatus` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

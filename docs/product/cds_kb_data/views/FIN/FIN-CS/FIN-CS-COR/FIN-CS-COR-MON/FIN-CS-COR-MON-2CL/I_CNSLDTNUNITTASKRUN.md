@@ -39,18 +39,18 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( tf261.itclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `ConsolidationVersion` | ✓ | |  | `cast( tf261.rvers as fincs_consolidationversion preserving type )` |  |  |
-| `FiscalYear` | ✓ | |  | `cast( tf261.ryear as fincs_fiscalyear preserving type )` |  |  |
-| `FiscalPeriod` | ✓ | |  | `cast( tf261.perid as fincs_period preserving type )` |  |  |
-| `ConsolidationTask` | ✓ | |  | `cast( tf261.cacti as fincs_tsk preserving type )` |  |  |
-| `ConsolidationUnit` | ✓ | |  | `cast( tf261.bunit as fincs_consolidationunit preserving type )` |  |  |
-| `CnsldtnTskRunNmbrOfErrMessages` |  | |  | `cast( tf261.error as fincs_taskrun_err_no preserving type )` |  |  |
-| `CnsldtnTskRunNmbrOfWrngMsgs` |  | |  | `cast( tf261.warng as fincs_taskrun_warn_no preserving type )` |  |  |
-| `CnsldtnTaskRunChangedByUser` |  | |  | `cast( tf261.usr as fincs_taskrun_changeby preserving type )` |  |  |
-| `CnsldtnTaskRunChangedDate` |  | |  | `cast( tf261.datum as fincs_taskrun_changedat preserving type )` |  |  |
-| `CnsldtnTaskRunChangedTime` |  | |  | `cast( tf261.time as fincs_taskrun_changetime preserving type )` |  |  |
-| `ConsolidationTaskRunStatus` |  | |  | `cast( tf261.status as fincs_taskrun_status preserving type )` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( tf261.itclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationVersion` | ✓ | |  | `cast( tf261.rvers as fincs_consolidationversion preserving type )` | `CHAR(3)` | Consolidation Version |
+| `FiscalYear` | ✓ | |  | `cast( tf261.ryear as fincs_fiscalyear preserving type )` | `NUMC(4)` | Fiscal Year |
+| `FiscalPeriod` | ✓ | |  | `cast( tf261.perid as fincs_period preserving type )` | `NUMC(3)` | Consolidation Fiscal Period |
+| `ConsolidationTask` | ✓ | |  | `cast( tf261.cacti as fincs_tsk preserving type )` | `CHAR(10)` | Consolidation Task |
+| `ConsolidationUnit` | ✓ | |  | `cast( tf261.bunit as fincs_consolidationunit preserving type )` | `CHAR(18)` | Consolidation Unit |
+| `CnsldtnTskRunNmbrOfErrMessages` |  | |  | `cast( tf261.error as fincs_taskrun_err_no preserving type )` | `NUMC(4)` | Consolidation Task Run Number Of Errors |
+| `CnsldtnTskRunNmbrOfWrngMsgs` |  | |  | `cast( tf261.warng as fincs_taskrun_warn_no preserving type )` | `NUMC(4)` | Consolidation Task Run Number Of Warnings |
+| `CnsldtnTaskRunChangedByUser` |  | |  | `cast( tf261.usr as fincs_taskrun_changeby preserving type )` | `CHAR(12)` | Consolidation Task Run Changed By User |
+| `CnsldtnTaskRunChangedDate` |  | |  | `cast( tf261.datum as fincs_taskrun_changedat preserving type )` | `DATS(8)` | Consolidation Task Run Date Of Change |
+| `CnsldtnTaskRunChangedTime` |  | |  | `cast( tf261.time as fincs_taskrun_changetime preserving type )` | `TIMS(6)` | Consolidation Task Run Change Time |
+| `ConsolidationTaskRunStatus` |  | |  | `cast( tf261.status as fincs_taskrun_status preserving type )` | `CHAR(2)` | Consolidation Task Run Status |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_CnsldtnVersion` | | ✓ | | | | |
 | `_CnsldtnTask` | | ✓ | | | | |
