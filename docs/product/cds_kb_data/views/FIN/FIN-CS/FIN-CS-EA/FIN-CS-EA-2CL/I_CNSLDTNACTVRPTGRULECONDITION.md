@@ -69,7 +69,7 @@ tags:
 | `ConsolidationCharacteristic` | ✓ | | `_Source` | `characteristic` | `CHAR(30)` | Characteristic |
 | `CnsldtnActiveRptgRuleSequence` | ✓ | | `_Source` | `posnr` | `NUMC(9)` | Active Reporting Rule Sequence |
 | `CnsldtnFSItemAttributeVersion` |  | | `_Source` | `iatvs` | `CHAR(3)` | FS Item Attributes Version |
-| `CnsldtnUnitAttributeVersion` |  | | `_Source` | `cuavs` | `CHAR(3)` | Consolidation Unit Attributes |
+| `CnsldtnUnitAttributeVersion` |  | | `_Source` | `cuavs` | `CHAR(3)` | Consolidation Unit Attribute Version |
 | `FiscalYearVariant` |  | | `_Source` | `periv` | `CHAR(2)` | Fiscal Year Variant |
 | `CnsldtnCharacteristicValue` |  | | `_Source` | `characteristic_value` | `CHAR(100)` | Characteristic Value |
 | `SignIsInverted` |  | | `_Source` | `revsign` | `CHAR(1)` | Sign is Inverted |

@@ -17388,5 +17388,240 @@
     "attemptedAt": "2026-12-16T18:41:11.501Z",
     "found": true,
     "matched": 19
+  },
+  "C_CONSOLIDATIONGROUPRPT20Q": {
+    "attemptedAt": "2026-12-17T14:54:23.776Z",
+    "found": true,
+    "matched": 26
+  },
+  "C_CONSOLIDATIONGROUPRPT90Q": {
+    "attemptedAt": "2026-12-17T14:54:24.359Z",
+    "found": true,
+    "matched": 89
+  },
+  "C_CONSOLIDATIONMATRIXRPT01Q": {
+    "attemptedAt": "2026-12-17T14:54:24.917Z",
+    "found": true,
+    "matched": 94
+  },
+  "C_CONSOLIDATIONMATRIXRPT10Q": {
+    "attemptedAt": "2026-12-17T14:54:25.410Z",
+    "found": true,
+    "matched": 120
+  },
+  "C_CONSOLIDATIONMATRIXRPT30Q": {
+    "attemptedAt": "2026-12-17T14:54:25.914Z",
+    "found": true,
+    "matched": 114
+  },
+  "C_GVOABALANCESHEETQ": {
+    "attemptedAt": "2026-12-17T14:54:26.398Z",
+    "found": true,
+    "matched": 150
+  },
+  "C_GVOACASHFLOWQ": {
+    "attemptedAt": "2026-12-17T14:54:26.944Z",
+    "found": true,
+    "matched": 149
+  },
+  "C_GVOAINCSTMNTFUNCOFEXPNQ": {
+    "attemptedAt": "2026-12-17T14:54:27.432Z",
+    "found": true,
+    "matched": 153
+  },
+  "C_GVOAINCSTMNTNATROFEXPNQ": {
+    "attemptedAt": "2026-12-17T14:54:27.933Z",
+    "found": true,
+    "matched": 151
+  },
+  "I_CNSLDTNACTVRPTGRULECONDITION": {
+    "attemptedAt": "2026-12-17T14:54:28.428Z",
+    "found": true,
+    "matched": 15
+  },
+  "I_CNSLDTNFREETEXTANSWER": {
+    "attemptedAt": "2026-12-17T14:54:28.930Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNGROUPJRNLENTRITMDEX": {
+    "attemptedAt": "2026-12-17T14:54:29.466Z",
+    "found": true,
+    "matched": 124
+  },
+  "I_CNSLDTNGRPJRNLITEMC": {
+    "attemptedAt": "2026-12-17T14:54:29.942Z",
+    "found": true,
+    "matched": 134
+  },
+  "I_CNSLDTNNODEFORELIMRPTGDEX": {
+    "attemptedAt": "2026-12-17T14:54:30.459Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_CNSLDTNRPTGRULE": {
+    "attemptedAt": "2026-12-17T14:54:30.940Z",
+    "found": true,
+    "matched": 15
+  },
+  "I_CNSLDTNRPTGRULEIDINDEX": {
+    "attemptedAt": "2026-12-17T14:54:31.406Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNRPTGRULEVAR": {
+    "attemptedAt": "2026-12-17T14:54:31.889Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNRPTGRULEVARASSGMT": {
+    "attemptedAt": "2026-12-17T14:54:32.442Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNRPTGRULEVARASSGMT_2": {
+    "attemptedAt": "2026-12-17T14:54:33.018Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNRPTGRULEVART": {
+    "attemptedAt": "2026-12-17T14:54:33.551Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNRPTGRULEVARVH": {
+    "attemptedAt": "2026-12-17T14:54:34.058Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNRPTGRULEVARVH_2": {
+    "attemptedAt": "2026-12-17T14:54:34.568Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNRULEBSDGRPJRNLITEMC": {
+    "attemptedAt": "2026-12-17T14:54:35.194Z",
+    "found": true,
+    "matched": 130
+  },
+  "I_CONSOLIDATIONGROUPREPORTC": {
+    "attemptedAt": "2026-12-17T14:54:35.713Z",
+    "found": true,
+    "matched": 91
+  },
+  "I_CONSOLIDATIONGROUPRPTENHCDC": {
+    "attemptedAt": "2026-12-17T14:54:36.277Z",
+    "found": true,
+    "matched": 92
+  },
+  "I_CONSOLIDATIONYEARCALCULATOR": {
+    "attemptedAt": "2026-12-17T14:54:36.808Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_GVOAGRPJRNLITEMC": {
+    "attemptedAt": "2026-12-17T14:54:37.355Z",
+    "found": true,
+    "matched": 156
+  },
+  "I_GVOARULEBSDGRPJRNLITEMC": {
+    "attemptedAt": "2026-12-17T14:54:37.887Z",
+    "found": true,
+    "matched": 153
+  },
+  "I_MATRIXCNSLDTNFOUNDATION_9": {
+    "attemptedAt": "2026-12-17T14:54:38.134Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_MATRIXCNSLDTNFOUNDATION_9\" (404)"
+  },
+  "I_MATRIXCNSLDTNREPORT01C": {
+    "attemptedAt": "2026-12-17T14:54:38.906Z",
+    "found": true,
+    "matched": 93
+  },
+  "I_MATRIXCNSLDTNREPORTC_2": {
+    "attemptedAt": "2026-12-17T14:54:39.443Z",
+    "found": true,
+    "matched": 105
+  },
+  "I_MATRIXCNSLDTNREPORTENHCDC_2": {
+    "attemptedAt": "2026-12-17T14:54:40.001Z",
+    "found": true,
+    "matched": 106
+  },
+  "I_MATRIXCONSOLIDATIONREPORTC": {
+    "attemptedAt": "2026-12-17T14:54:40.507Z",
+    "found": true,
+    "matched": 115
+  },
+  "I_MATRIXCONSOLIDATIONRPTENHCDC": {
+    "attemptedAt": "2026-12-17T14:54:41.054Z",
+    "found": true,
+    "matched": 114
+  },
+  "ICA_FISCALCALENDARDATE": {
+    "attemptedAt": "2026-12-17T14:54:41.304Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"ICA_FISCALCALENDARDATE\" (404)"
+  },
+  "ICA_FISCALYEARVARIANT": {
+    "attemptedAt": "2026-12-17T14:54:41.755Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"ICA_FISCALYEARVARIANT\" (404)"
+  },
+  "ICA_GL_ACCOUNT_HIER_NODE": {
+    "attemptedAt": "2026-12-17T14:54:42.206Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"ICA_GL_ACCOUNT_HIER_NODE\" (404)"
+  },
+  "ICA_MATCHINGJOURNALENTRYITEM": {
+    "attemptedAt": "2026-12-17T14:54:42.652Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"ICA_MATCHINGJOURNALENTRYITEM\" (404)"
+  },
+  "ICA_MATCHINGOPLACCTGDOCITEM": {
+    "attemptedAt": "2026-12-17T14:54:43.150Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"ICA_MATCHINGOPLACCTGDOCITEM\" (404)"
+  },
+  "I_INTERCOMPANYEMAILTMPL": {
+    "attemptedAt": "2026-12-17T14:54:43.886Z",
+    "found": true,
+    "matched": 16
+  },
+  "I_MATCHINGREASONCODE": {
+    "attemptedAt": "2026-12-17T14:54:44.413Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_MATCHINGREASONCODETEXT": {
+    "attemptedAt": "2026-12-17T14:54:44.925Z",
+    "found": true,
+    "matched": 3
+  },
+  "D_CNSLDTNGRPJRNLENTRPOSTITEMP": {
+    "attemptedAt": "2026-12-17T14:54:45.120Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"D_CNSLDTNGRPJRNLENTRPOSTITEMP\" (404)"
+  },
+  "D_CNSLDTNGRPJRNLENTRPOSTP": {
+    "attemptedAt": "2026-12-17T14:54:45.603Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"D_CNSLDTNGRPJRNLENTRPOSTP\" (404)"
+  },
+  "I_CNSLDTNGROUPJRNLENTRYTP": {
+    "attemptedAt": "2026-12-17T14:54:46.036Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNGROUPJRNLENTRYTP\" (404)"
+  },
+  "I_CONSOLIDATIONJOURNALENTRYC": {
+    "attemptedAt": "2026-12-17T14:54:46.750Z",
+    "found": true,
+    "matched": 91
+  },
+  "I_CNSLDTNADHOCITEM": {
+    "attemptedAt": "2026-12-17T14:54:47.325Z",
+    "found": true,
+    "matched": 4
   }
 }
