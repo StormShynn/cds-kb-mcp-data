@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  |  |  |  |
-| `ConsolidationBreakdownCategory` | ✓ | |  |  |  |  |
-| `CnsldtnBreakdownCategoryText` |  | |  | `cast(_BreakdownCategory._Text[1: Language=$session.system_language].CnsldtnBreakdownCategoryText as fincs_description_text_30 preserving type )` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationBreakdownCategory` | ✓ | |  |  | `CHAR(4)` | Consolidation Breakdown Category |
+| `CnsldtnBreakdownCategoryText` |  | |  | `cast(_BreakdownCategory._Text[1: Language=$session.system_language].CnsldtnBreakdownCategoryText as fincs_description_text_30 preserving type )` | `CHAR(30)` | Description |
 
 ## Source Code
 

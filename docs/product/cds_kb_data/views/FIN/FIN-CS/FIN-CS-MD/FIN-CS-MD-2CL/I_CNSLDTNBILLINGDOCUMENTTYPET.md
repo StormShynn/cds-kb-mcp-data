@@ -43,11 +43,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `BillingDocumentType` | ✓ | |  | `cast ( _Source.BillingDocumentType as fincs_billingdocumenttype preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast ( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `BillingDocumentTypeName` |  | |  | `cast ( _Source.BillingDocumentTypeName as fincs_billingdocumenttypename preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `BillingDocumentType` | ✓ | |  | `cast ( _Source.BillingDocumentType as fincs_billingdocumenttype preserving type )` | `CHAR(4)` | Billing Document Type |
+| `AdditionalMasterDataSource` |  | |  | `cast ( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `BillingDocumentTypeName` |  | |  | `cast ( _Source.BillingDocumentTypeName as fincs_billingdocumenttypename preserving type )` | `CHAR(40)` | Billing Document Type Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_BillingDocumentType` | | ✓ | | | | |
 

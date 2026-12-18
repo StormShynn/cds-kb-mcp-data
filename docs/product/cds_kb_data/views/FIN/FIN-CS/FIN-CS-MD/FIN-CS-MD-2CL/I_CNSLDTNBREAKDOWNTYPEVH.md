@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationBreakdownType` | ✓ | |  |  |  |  |
-| `ConsolidationBreakdownTypeText` |  | |  | `cast(_BreakdownType._Text[1: Language=$session.system_language].ConsolidationBreakdownTypeText as fincs_description_text_60 preserving type )` |  |  |
-| `DomainValue` |  | | `_BreakdownType` | `DomainValue` |  |  |
+| `ConsolidationBreakdownType` | ✓ | |  |  | `NUMC(1)` | Consolidation Breakdown Type |
+| `ConsolidationBreakdownTypeText` |  | |  | `cast(_BreakdownType._Text[1: Language=$session.system_language].ConsolidationBreakdownTypeText as fincs_description_text_60 preserving type )` | `CHAR(60)` | Description |
+| `DomainValue` |  | | `_BreakdownType` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 
 ## Source Code
 
