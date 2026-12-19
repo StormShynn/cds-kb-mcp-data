@@ -39,33 +39,33 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Branch` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `TaxNumber1` |  | |  |  |  |  |
-| `VATRegistration` |  | |  | `TaxNumber2` |  |  |
-| `CompanyName` |  | |  |  |  |  |
-| `ReportingCompany` |  | |  | `CorporationNumber` |  |  |
-| `TaxInvoiceRepresentativeName` |  | |  |  |  |  |
-| `IndustryType` |  | |  |  |  |  |
-| `BusinessType` |  | |  |  |  |  |
-| `DistrictTaxOffice` |  | |  |  |  |  |
-| `BusinessPlaceName` |  | |  |  |  |  |
-| `PostalCode` |  | |  |  |  |  |
-| `AddressName` |  | |  | `cast( AddressName as idkr_addressname)` |  |  |
-| `PhoneNumber` |  | |  |  |  |  |
-| `CityName` |  | |  |  |  |  |
-| `StreetName` |  | |  |  |  |  |
-| `HouseNumber` |  | |  |  |  |  |
-| `HouseNumberSupplementText` |  | |  |  |  |  |
-| `ResponsibleDepartmentName` |  | |  |  |  |  |
-| `ResponsiblePersonName` |  | |  |  |  |  |
-| `ResponsiblePersonEmailAddress` |  | |  |  |  |  |
-| `NatlTaxServiceRegnNumber` |  | |  |  |  |  |
-| `TaxInvoiceRepresentativeName1` |  | |  |  |  |  |
-| `IndustryTypeList` |  | |  |  |  |  |
-| `BusinessTypeList` |  | |  |  |  |  |
-| `MobilePhoneNumber` |  | |  |  |  |  |
-| `KR_TaxBusinessCode` |  | |  |  |  |  |
+| `Branch` | ✓ | |  |  | `CHAR(4)` | Business Place |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `TaxNumber1` |  | |  |  | `CHAR(16)` | Tax Number 1 |
+| `VATRegistration` |  | |  | `TaxNumber2` | `CHAR(11)` | Tax Number 2 |
+| `CompanyName` |  | |  |  | `CHAR(40)` | Name 1 |
+| `ReportingCompany` |  | |  | `CorporationNumber` | `CHAR(48)` | Parameter value |
+| `TaxInvoiceRepresentativeName` |  | |  |  | `CHAR(10)` | Name of Representative |
+| `IndustryType` |  | |  |  | `CHAR(30)` | Type of Industry |
+| `BusinessType` |  | |  |  | `CHAR(30)` | Type of Business |
+| `DistrictTaxOffice` |  | |  |  | `CHAR(3)` | District Tax Office |
+| `BusinessPlaceName` |  | |  |  | `CHAR(30)` | Name |
+| `PostalCode` |  | |  |  | `CHAR(10)` | City Postal Code |
+| `AddressName` |  | |  | `cast( AddressName as idkr_addressname)` | `CHAR(142)` | Business Place Address for South Korea |
+| `PhoneNumber` |  | |  |  | `CHAR(30)` | Telephone No.: Dialing Code and Number |
+| `CityName` |  | |  |  | `CHAR(40)` | City |
+| `StreetName` |  | |  |  | `CHAR(60)` | Street |
+| `HouseNumber` |  | |  |  | `CHAR(10)` | House Number |
+| `HouseNumberSupplementText` |  | |  |  | `CHAR(10)` | House number supplement |
+| `ResponsibleDepartmentName` |  | |  |  | `CHAR(100)` | Department of Person Responsible |
+| `ResponsiblePersonName` |  | |  |  | `CHAR(100)` | Name of Person Responsible |
+| `ResponsiblePersonEmailAddress` |  | |  |  | `CHAR(100)` | Email Address of Person Responsible |
+| `NatlTaxServiceRegnNumber` |  | |  |  | `NUMC(8)` | National Tax Service Registration Number |
+| `TaxInvoiceRepresentativeName1` |  | |  |  | `CHAR(100)` | Name of Representative |
+| `IndustryTypeList` |  | |  |  | `CHAR(100)` | Type of Industry |
+| `BusinessTypeList` |  | |  |  | `CHAR(100)` | Type of Business |
+| `MobilePhoneNumber` |  | |  |  | `CHAR(30)` | Telephone No.: Dialing Code and Number |
+| `KR_TaxBusinessCode` |  | |  |  | `CHAR(30)` | General Taxable VAT Declaration Business Code |
 
 ## Source Code
 

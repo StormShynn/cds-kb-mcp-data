@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  |  |  |  |
-| `CnsldtnAdhocItem` | ✓ | |  |  |  |  |
-| `CnsldtnAdhocItemText` |  | |  | `cast(_AdhocItem._Text[1: Language=$session.system_language].CnsldtnAdhocItemText as fincs_description_text_60 preserving type)` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnAdhocItem` | ✓ | |  |  | `CHAR(30)` | Ad Hoc Item |
+| `CnsldtnAdhocItemText` |  | |  | `cast(_AdhocItem._Text[1: Language=$session.system_language].CnsldtnAdhocItemText as fincs_description_text_60 preserving type)` | `CHAR(60)` | Description |
 
 ## Source Code
 

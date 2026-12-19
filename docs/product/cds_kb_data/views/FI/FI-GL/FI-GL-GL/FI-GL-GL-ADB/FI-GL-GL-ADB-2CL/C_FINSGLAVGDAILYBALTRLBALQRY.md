@@ -52,98 +52,98 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Ledger` |  | |  |  |  |  |
-| `CompanyCode` |  | |  |  |  |  |
-| `CompanyCodeName` |  | | `_CompanyCode` | `CompanyCodeName` |  |  |
-| `GLAccount` |  | |  |  |  |  |
+| `Ledger` |  | |  |  | `CHAR(2)` | Source Ledger |
+| `CompanyCode` |  | |  |  | `CHAR(4)` | Company Code |
+| `CompanyCodeName` |  | | `_CompanyCode` | `CompanyCodeName` | `CHAR(25)` | Name of Company Code or Company |
+| `GLAccount` |  | |  |  | `CHAR(10)` | G/L Account |
 | `localized` |  | |  | `_GLAccountInChartOfAccounts._Text.GLAccountName : localized` |  |  |
-| `PostingDate` |  | |  |  |  |  |
-| `FiscalYear` |  | |  |  |  |  |
-| `LedgerFiscalYear` |  | |  |  |  |  |
-| `ProfitCenter` |  | |  |  |  |  |
-| `ControllingArea` |  | |  |  |  |  |
-| `ControllingAreaName` |  | | `_ControllingArea` | `ControllingAreaName` |  |  |
-| `Segment` |  | |  |  |  |  |
-| `CostCenter` |  | |  |  |  |  |
-| `PartnerProfitCenter` |  | |  |  |  |  |
-| `PartnerFunctionalArea` |  | |  |  |  |  |
-| `PartnerCompany` |  | |  |  |  |  |
-| `PartnerSegment` |  | |  |  |  |  |
-| `FiscalYearVariant` |  | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `FinancialServicesProductGroup` |  | |  |  |  |  |
-| `FinancialServicesBranch` |  | |  |  |  |  |
-| `FinancialDataSource` |  | |  |  |  |  |
-| `CustomerGroup` |  | |  |  |  |  |
-| `CustomerSupplierCountry` |  | |  |  |  |  |
-| `CustomerSupplierIndustry` |  | |  |  |  |  |
+| `PostingDate` |  | |  |  | `DATS(8)` | Posting Date in the Document |
+| `FiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year |
+| `LedgerFiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year of Ledger |
+| `ProfitCenter` |  | |  |  | `CHAR(10)` | Profit Center |
+| `ControllingArea` |  | |  |  | `CHAR(4)` | Controlling Area |
+| `ControllingAreaName` |  | | `_ControllingArea` | `ControllingAreaName` | `CHAR(25)` | Controlling Area Name |
+| `Segment` |  | |  |  | `CHAR(10)` | Segment for Segmental Reporting |
+| `CostCenter` |  | |  |  | `CHAR(10)` | Cost Center |
+| `PartnerProfitCenter` |  | |  |  | `CHAR(10)` | Partner Profit Center |
+| `PartnerFunctionalArea` |  | |  |  | `CHAR(16)` | Partner Functional Area |
+| `PartnerCompany` |  | |  |  | `CHAR(6)` | Company ID of Trading Partner |
+| `PartnerSegment` |  | |  |  | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `FiscalYearVariant` |  | |  |  | `CHAR(2)` | Fiscal Year Variant |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `FinancialServicesProductGroup` |  | |  |  | `CHAR(10)` | Product Group (Financial Services) |
+| `FinancialServicesBranch` |  | |  |  | `CHAR(10)` | Branch (Financial Services) |
+| `FinancialDataSource` |  | |  |  | `CHAR(10)` | Data Source |
+| `CustomerGroup` |  | |  |  | `CHAR(2)` | Customer Group |
+| `CustomerSupplierCountry` |  | |  |  | `CHAR(3)` | Customer or Supplier Country/Region |
+| `CustomerSupplierIndustry` |  | |  |  | `CHAR(4)` | Customer Supplier Industry |
 | `cuky` |  | |  | `virtual BalanceTransactionCurrency : abap.cuky` |  |  |
-| `AmountInBalanceTransacCrcy` |  | |  | `curr_to_decfloat_amount( AmountInBalanceTransacCrcy )` |  |  |
-| `PriorDayBalInBalTransCrcy` |  | |  |  |  |  |
-| `CurDayActyAmtInBalTransCrcy` |  | |  |  |  |  |
-| `PriorMonthBalInBalTransCrcy` |  | |  |  |  |  |
-| `CurMonthActyAmtInBalTransCrcy` |  | |  |  |  |  |
-| `YTDBalInBalTransCrcy` |  | |  |  |  |  |
-| `MTDAvgDailyBalInBalTransCrcy` |  | |  |  |  |  |
-| `QTDAvgDailyBalInBalTransCrcy` |  | |  |  |  |  |
-| `YTDAvgDailyBalInBalTransCrcy` |  | |  |  |  |  |
-| `MTDAvgActyAmtInBalTransCrcy` |  | |  |  |  |  |
-| `QTDActyAmtInBalTransCrcy` |  | |  |  |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `curr_to_decfloat_amount( AmountInCompanyCodeCurrency )` |  |  |
-| `PriorDayBalInCCCrcy` |  | |  |  |  |  |
-| `CurDayActyAmtInCCCrcy` |  | |  |  |  |  |
-| `PriorMonthBalInCCCrcy` |  | |  |  |  |  |
-| `CurMonthActyAmtInCCCrcy` |  | |  |  |  |  |
-| `YTDBalInCCCrcy` |  | |  |  |  |  |
-| `MTDAvgDailyBalInCCCrcy` |  | |  |  |  |  |
-| `QTDAvgDailyBalInCCCrcy` |  | |  |  |  |  |
-| `YTDAvgDailyBalInCCCrcy` |  | |  |  |  |  |
-| `MTDAvgActyAmtInCCCrcy` |  | |  |  |  |  |
-| `QTDActyAmtInCCCrcy` |  | |  |  |  |  |
-| `AmountInGlobalCurrency` |  | |  | `curr_to_decfloat_amount( AmountInGlobalCurrency )` |  |  |
-| `PriorDayBalInGlobCrcy` |  | |  |  |  |  |
-| `CurDayActyAmtInGlobCrcy` |  | |  |  |  |  |
-| `PriorMonthBalInGlobCrcy` |  | |  |  |  |  |
-| `CurMonthActyAmtInGlobCrcy` |  | |  |  |  |  |
-| `YTDBalInGlobCrcy` |  | |  |  |  |  |
-| `MTDAvgDailyBalInGlobCrcy` |  | |  |  |  |  |
-| `QTDAvgDailyBalInGlobCrcy` |  | |  |  |  |  |
-| `YTDAvgDailyBalInGlobCrcy` |  | |  |  |  |  |
-| `MTDAvgActyAmtInGlobCrcy` |  | |  |  |  |  |
-| `QTDActyAmtInGlobCrcy` |  | |  |  |  |  |
-| `AmountInFunctionalCurrency` |  | |  | `curr_to_decfloat_amount( AmountInFunctionalCurrency )` |  |  |
-| `PriorDayBalInFuncnlCrcy` |  | |  |  |  |  |
-| `CurDayActyAmtInFuncnlCrcy` |  | |  |  |  |  |
-| `PriorMonthBalInFuncnlCrcy` |  | |  |  |  |  |
-| `CurMonthActyAmtInFuncnlCrcy` |  | |  |  |  |  |
-| `YTDBalInFuncnlCrcy` |  | |  |  |  |  |
-| `MTDAvgDailyBalInFuncnlCrcy` |  | |  |  |  |  |
-| `QTDAvgDailyBalInFuncnlCrcy` |  | |  |  |  |  |
-| `YTDAvgDailyBalInFuncnlCrcy` |  | |  |  |  |  |
-| `MTDAvgActyAmtInFuncnlCrcy` |  | |  |  |  |  |
-| `QTDActyAmtInFuncnlCrcy` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency1` |  | |  | `curr_to_decfloat_amount( AmountInFreeDefinedCurrency1 )` |  |  |
-| `PriorDayBalInFDCrcy1` |  | |  |  |  |  |
-| `CurDayActyAmtInFDCrcy1` |  | |  |  |  |  |
-| `PriorMonthBalInFDCrcy1` |  | |  |  |  |  |
-| `CurMonthActyAmtInFDCrcy1` |  | |  |  |  |  |
-| `YTDBalInFDCrcy1` |  | |  |  |  |  |
-| `MTDAvgDailyBalInFDCrcy1` |  | |  |  |  |  |
-| `QTDAvgDailyBalInFDCrcy1` |  | |  |  |  |  |
-| `YTDAvgDailyBalInFDCrcy1` |  | |  |  |  |  |
-| `MTDAvgActyAmtInFDCrcy1` |  | |  |  |  |  |
-| `QTDActyAmtInFDCrcy1` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency2` |  | |  | `curr_to_decfloat_amount( AmountInFreeDefinedCurrency2 )` |  |  |
-| `PriorDayBalInFDCrcy2` |  | |  |  |  |  |
-| `CurDayActyAmtInFDCrcy2` |  | |  |  |  |  |
-| `PriorMonthBalInFDCrcy2` |  | |  |  |  |  |
-| `CurMonthActyAmtInFDCrcy2` |  | |  |  |  |  |
-| `YTDBalInFDCrcy2` |  | |  |  |  |  |
-| `MTDAvgDailyBalInFDCrcy2` |  | |  |  |  |  |
-| `QTDAvgDailyBalInFDCrcy2` |  | |  |  |  |  |
-| `YTDAvgDailyBalInFDCrcy2` |  | |  |  |  |  |
-| `MTDAvgActyAmtInFDCrcy2` |  | |  |  |  |  |
-| `QTDActyAmtInFDCrcy2` |  | |  |  |  |  |
+| `AmountInBalanceTransacCrcy` |  | |  | `curr_to_decfloat_amount( AmountInBalanceTransacCrcy )` | `DECF(34)` |  |
+| `PriorDayBalInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInBalTransCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInBalTransCrcy` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInBalTransCrcy` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInBalTransCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInBalTransCrcy` |  | |  |  | `DEC(23)` |  |
+| `AmountInCompanyCodeCurrency` |  | |  | `curr_to_decfloat_amount( AmountInCompanyCodeCurrency )` | `DECF(34)` |  |
+| `PriorDayBalInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInCCCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInCCCrcy` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInCCCrcy` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInCCCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInCCCrcy` |  | |  |  | `DEC(23)` |  |
+| `AmountInGlobalCurrency` |  | |  | `curr_to_decfloat_amount( AmountInGlobalCurrency )` | `DECF(34)` |  |
+| `PriorDayBalInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInGlobCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInGlobCrcy` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInGlobCrcy` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInGlobCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInGlobCrcy` |  | |  |  | `DEC(23)` |  |
+| `AmountInFunctionalCurrency` |  | |  | `curr_to_decfloat_amount( AmountInFunctionalCurrency )` | `DECF(34)` |  |
+| `PriorDayBalInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInFuncnlCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInFuncnlCrcy` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInFuncnlCrcy` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInFuncnlCrcy` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInFuncnlCrcy` |  | |  |  | `DEC(23)` |  |
+| `AmountInFreeDefinedCurrency1` |  | |  | `curr_to_decfloat_amount( AmountInFreeDefinedCurrency1 )` | `DECF(34)` |  |
+| `PriorDayBalInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInFDCrcy1` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInFDCrcy1` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInFDCrcy1` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInFDCrcy1` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInFDCrcy1` |  | |  |  | `DEC(23)` |  |
+| `AmountInFreeDefinedCurrency2` |  | |  | `curr_to_decfloat_amount( AmountInFreeDefinedCurrency2 )` | `DECF(34)` |  |
+| `PriorDayBalInFDCrcy2` |  | |  |  | `DEC(23)` |  |
+| `CurDayActyAmtInFDCrcy2` |  | |  |  | `DEC(23)` |  |
+| `PriorMonthBalInFDCrcy2` |  | |  |  | `DEC(23)` |  |
+| `CurMonthActyAmtInFDCrcy2` |  | |  |  | `DEC(23)` |  |
+| `YTDBalInFDCrcy2` |  | |  |  | `DEC(23)` |  |
+| `MTDAvgDailyBalInFDCrcy2` |  | |  |  | `DEC(31)` |  |
+| `QTDAvgDailyBalInFDCrcy2` |  | |  |  | `DEC(31)` |  |
+| `YTDAvgDailyBalInFDCrcy2` |  | |  |  | `DEC(31)` |  |
+| `MTDAvgActyAmtInFDCrcy2` |  | |  |  | `DEC(31)` |  |
+| `QTDActyAmtInFDCrcy2` |  | |  |  | `DEC(23)` |  |
 
 ## Source Code
 

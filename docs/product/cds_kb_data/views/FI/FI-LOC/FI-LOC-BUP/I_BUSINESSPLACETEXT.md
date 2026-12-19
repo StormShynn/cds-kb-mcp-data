@@ -55,10 +55,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `BusinessPlace` | ✓ | |  | `branch` |  |  |
-| `Language` | ✓ | |  | `language` |  |  |
-| `BusinessPlaceDescription` |  | |  | `name` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `BusinessPlace` | ✓ | |  | `branch` | `CHAR(4)` | Business Place |
+| `Language` | ✓ | |  | `language` | `LANG(1)` | Language Key |
+| `BusinessPlaceDescription` |  | |  | `name` | `CHAR(30)` | Name |
 | `_Language` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 

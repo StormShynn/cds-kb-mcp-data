@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BillableControl` | ✓ | |  | `cast( bemot as fis_bemot preserving type )` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `BillableControlName` |  | |  | `cast( bemot_txt as fis_bemot_name preserving type )` |  |  |
+| `BillableControl` | ✓ | |  | `cast( bemot as fis_bemot preserving type )` | `CHAR(2)` | Billable Control |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `BillableControlName` |  | |  | `cast( bemot_txt as fis_bemot_name preserving type )` | `CHAR(25)` | Billable Control Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

@@ -55,9 +55,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `PaymentSystemIntegrationType` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_tpintegra preserving type )` |  |  |
-| `PaytSystemIntegrationTypeDesc` |  | |  | `cast ( substring ( ddtext, 1, 60 ) as logbr_tpintegradesc preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `PaymentSystemIntegrationType` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_tpintegra preserving type )` | `CHAR(1)` | Payment Integration Type |
+| `PaytSystemIntegrationTypeDesc` |  | |  | `cast ( substring ( ddtext, 1, 60 ) as logbr_tpintegradesc preserving type )` | `CHAR(60)` | Integration Type |
 | `_BR_PaymentIntegrationType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

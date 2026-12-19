@@ -39,9 +39,27 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `}` |  | |  | `recurse: { parent: ['ParentNode'], child: ['HierarchyNode'] }` |  |  |
-| `}]` |  | |  | `siblingsOrder: [{ by: 'HierarchyNodeSequence' }]` |  |  |
-| `'_Hierarchy'` |  | |  | `directory: '_Hierarchy'` |  |  |
+| `IndustryHierarchy` | ✓ | |  | `cast(hrrp_node_n.hryid as fis_hryid_industry preserving type )` | `CHAR(40)` | Industry Hierarchy ID |
+| `HierarchyNode` | ✓ | |  | `hrynode` | `CHAR(50)` | Hierarchy node |
+| `ValidityEndDate` | ✓ | |  | `cast(hrrp_node_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `cast(hrrp_node_n.hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | |  | `parnode` | `CHAR(50)` | Hierarchy parent node |
+| `Industry` |  | |  | `brsch` | `CHAR(4)` | Industry Key |
+| `HierarchyNodeSequence` |  | |  | `hryseqnbr` | `NUMC(6)` | Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | |  | `hrylevel` | `NUMC(6)` | Hierarchy Level |
+| `NodeType` |  | |  | `nodetype` | `CHAR(1)` | Hierarchy node type |
+| `HierarchyNodeVal` |  | |  | `nodevalue` | `CHAR(40)` | Node value |
+| `_Hierarchy` | | ✓ | | | | |
+| `_Industry` | | ✓ | | | | |
+| `_Text` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_Hierarchy` | `I_IndustryHierarchy` | [1..1] |
+| `_Industry` | `I_CustomerSupplierIndustry` | [0..1] |
+| `_Text` | `I_IndustryHierarchyNodeText` | [0..*] |
 
 ## Source Code
 

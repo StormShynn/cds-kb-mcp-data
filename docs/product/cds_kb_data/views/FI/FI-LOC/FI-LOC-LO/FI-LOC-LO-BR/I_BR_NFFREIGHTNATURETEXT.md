@@ -57,10 +57,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` |  |  |
-| `BR_NFFreightNature` | ✓ | |  | `cast ( domvalue_l as logbr_ind_nat_frt )` |  |  |
-| `BR_NFFreightNatureDesc` |  | |  | `cast ( ddtext as logbr_ind_nat_frt_desc preserving type)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `BR_NFFreightNature` | ✓ | |  | `cast ( domvalue_l as logbr_ind_nat_frt )` | `CHAR(1)` | Freight Nature Indicator |
+| `BR_NFFreightNatureDesc` |  | |  | `cast ( ddtext as logbr_ind_nat_frt_desc preserving type)` | `CHAR(60)` | Freight Nature Indicator Description |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_BR_NFFreightNature` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

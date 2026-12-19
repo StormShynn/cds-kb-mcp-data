@@ -39,23 +39,23 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnTaskLogUUID` | ✓ | |  |  |  |  |
-| `CnsldtnTaskLogItemUUID` | ✓ | |  |  |  |  |
-| `CnsldtnTaskLogItemType` |  | |  |  |  |  |
-| `CnsldtnGroupJrnlEntry` |  | |  |  |  |  |
-| `FiscalPeriod` |  | |  |  |  |  |
-| `PostingFiscalYear` |  | |  |  |  |  |
-| `ConsolidationDocumentNumber` |  | |  |  |  |  |
-| `ConsolidationPostingItem` |  | |  |  |  |  |
-| `ConsolidationGroup` |  | |  |  |  |  |
-| `SubItemCategory` |  | |  |  |  |  |
-| `SubItem` |  | |  |  |  |  |
-| `ConsolidationUnit` |  | |  |  |  |  |
-| `CnsldtnTskLgItmRowNmbr` |  | |  |  |  |  |
-| `CnsldtnFinancialStatementItem` |  | |  |  |  |  |
-| `PartnerConsolidationUnit` |  | |  |  |  |  |
-| `ConsolidationChartOfAccounts` |  | |  |  |  |  |
-| `ConsolidationVersion` |  | |  |  |  |  |
+| `CnsldtnTaskLogUUID` | ✓ | |  |  | `CHAR(32)` | Consolidation Log GUID |
+| `CnsldtnTaskLogItemUUID` | ✓ | |  |  | `CHAR(32)` | Consolidation Log Item GUID |
+| `CnsldtnTaskLogItemType` |  | |  |  | `CHAR(2)` | Log Line Item Type |
+| `CnsldtnGroupJrnlEntry` |  | |  |  | `CHAR(10)` | Group Journal Entry |
+| `FiscalPeriod` |  | |  |  | `NUMC(3)` | Posting Period |
+| `PostingFiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year |
+| `ConsolidationDocumentNumber` |  | |  |  | `CHAR(10)` | Consolidation Document Number |
+| `ConsolidationPostingItem` |  | |  |  | `CHAR(6)` | Six-Character General Ledger Line Item |
+| `ConsolidationGroup` |  | |  |  | `CHAR(18)` | Consolidation Group |
+| `SubItemCategory` |  | |  |  | `CHAR(3)` | Subitem Category |
+| `SubItem` |  | |  |  | `CHAR(10)` | Subitem |
+| `ConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `CnsldtnTskLgItmRowNmbr` |  | |  |  | `NUMC(6)` | Row Number |
+| `CnsldtnFinancialStatementItem` |  | |  |  | `CHAR(10)` | Consolidation Financial Statement Item |
+| `PartnerConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationChartOfAccounts` |  | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationVersion` |  | |  |  | `CHAR(3)` | Version |
 | `_ConsolidationTaskLog` | | ✓ | | | | |
 | `_CnsldtnGroup` | | ✓ | | | | |
 | `_CnsldtnSubitemCategory` | | ✓ | | | | |

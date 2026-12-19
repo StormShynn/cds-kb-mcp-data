@@ -41,20 +41,20 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ProposalTaxPostingIdentifier` | ✓ | |  | `ptxnr` |  |  |
-| `ProposalTaxPostingItem` | ✓ | |  | `ptxit` |  |  |
-| `ProposalTaxPostingTaxItem` | ✓ | |  | `subno` |  |  |
-| `TransactionCurrency` |  | | `_TaxProposalHeader` | `TransactionCurrency` |  |  |
-| `TaxBaseAmountInTransCrcy` |  | |  | `taxbas` |  |  |
-| `TaxCode` |  | |  | `taxcode` |  |  |
-| `ConditionType` |  | |  | `conditiontype` |  |  |
-| `AccountKeyForGLAccount` |  | |  | `accountkey` |  |  |
-| `TaxProposalTaxationDate` |  | |  | `taxdate` |  |  |
-| `TaxRate` |  | |  | `taxrate` |  |  |
-| `TaxAmountInTransCrcy` |  | |  | `taxamt` |  |  |
-| `TaxCountry` |  | |  | `taxcountry` |  |  |
-| `TaxRateValidityStartDate` |  | |  | `txdat_from` |  |  |
-| `CompanyCode` |  | | `_TaxProposalHeader` | `CompanyCode` |  |  |
+| `ProposalTaxPostingIdentifier` | ✓ | |  | `ptxnr` | `CHAR(32)` | Proposal Tax Posting UUID |
+| `ProposalTaxPostingItem` | ✓ | |  | `ptxit` | `NUMC(6)` | Proposal Tax Posting Item Number |
+| `ProposalTaxPostingTaxItem` | ✓ | |  | `subno` | `NUMC(3)` | Sequence number |
+| `TransactionCurrency` |  | | `_TaxProposalHeader` | `TransactionCurrency` | `CUKY(5)` | SD Document Currency |
+| `TaxBaseAmountInTransCrcy` |  | |  | `taxbas` | `CURR(15)` | Tax Base Amount (Net Value) |
+| `TaxCode` |  | |  | `taxcode` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `ConditionType` |  | |  | `conditiontype` | `CHAR(4)` | Condition Type |
+| `AccountKeyForGLAccount` |  | |  | `accountkey` | `CHAR(3)` | Account Key |
+| `TaxProposalTaxationDate` |  | |  | `taxdate` | `DATS(8)` | Taxation Date |
+| `TaxRate` |  | |  | `taxrate` | `CURR(11)` | Tax Rate |
+| `TaxAmountInTransCrcy` |  | |  | `taxamt` | `CURR(13)` | Tax Amount |
+| `TaxCountry` |  | |  | `taxcountry` | `CHAR(3)` | Tax Reporting Country/Region |
+| `TaxRateValidityStartDate` |  | |  | `txdat_from` | `DATS(8)` | Valid-From Date of the Tax Rate |
+| `CompanyCode` |  | | `_TaxProposalHeader` | `CompanyCode` | `CHAR(4)` | Company Code |
 | `_TaxProposalHeader` | | ✓ | | | | |
 
 ## Associations

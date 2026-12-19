@@ -40,162 +40,162 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SourceCompanyCode` | ✓ | |  |  |  |  |
-| `SourceFiscalYear` | ✓ | |  |  |  |  |
-| `SourceAccountingDocument` | ✓ | |  |  |  |  |
-| `SourceAccountingDocumentItem` | ✓ | |  |  |  |  |
-| `AccountAssignmentNumber` |  | |  |  |  |  |
-| `AssetContract` |  | |  |  |  |  |
-| `AssetTransactionType` |  | |  |  |  |  |
-| `AssetValueDate` |  | |  |  |  |  |
-| `AssignmentReference` |  | |  |  |  |  |
-| `BaseUnit` |  | |  |  |  |  |
-| `BPBankAccountInternalID` |  | |  |  |  |  |
-| `BranchAccount` |  | |  |  |  |  |
-| `BudgetPeriod` |  | |  |  |  |  |
-| `BusinessArea` |  | |  |  |  |  |
-| `BusinessPlace` |  | |  |  |  |  |
-| `BusinessProcess` |  | |  |  |  |  |
-| `CashDiscount1Days` |  | |  |  |  |  |
-| `CashDiscount1DueDate` |  | |  |  |  |  |
-| `CashDiscount1Percent` |  | |  |  |  |  |
-| `CashDiscount2Days` |  | |  |  |  |  |
-| `CashDiscount2DueDate` |  | |  |  |  |  |
-| `CashDiscount2Percent` |  | |  |  |  |  |
-| `CashFlowType` |  | |  |  |  |  |
-| `CommitmentItemShortID` |  | |  |  |  |  |
-| `CompanyCode` |  | |  |  |  |  |
-| `CompanyCodeCurrencyDetnMethod` |  | |  |  |  |  |
-| `CostCenter` |  | |  |  |  |  |
-| `CostCtrActivityType` |  | |  |  |  |  |
-| `CostObject` |  | |  |  |  |  |
-| `CostOriginGroup` |  | |  |  |  |  |
-| `CreditControlArea` |  | |  |  |  |  |
-| `Customer` |  | |  |  |  |  |
-| `DataExchangeInstruction1` |  | |  |  |  |  |
-| `DataExchangeInstruction2` |  | |  |  |  |  |
-| `DataExchangeInstruction3` |  | |  |  |  |  |
-| `DataExchangeInstruction4` |  | |  |  |  |  |
-| `DebitCreditCode` |  | |  |  |  |  |
-| `DocumentItemText` |  | |  |  |  |  |
-| `DueCalculationBaseDate` |  | |  |  |  |  |
-| `DunningArea` |  | |  |  |  |  |
-| `DunningBlockingReason` |  | |  |  |  |  |
-| `DunningKey` |  | |  |  |  |  |
-| `DunningLevel` |  | |  |  |  |  |
-| `FinancialAccountType` |  | |  |  |  |  |
-| `FinancialTransactionType` |  | |  |  |  |  |
-| `FixedAsset` |  | |  |  |  |  |
-| `FixedCashDiscount` |  | |  |  |  |  |
-| `FollowOnDocumentType` |  | |  |  |  |  |
-| `Fund` |  | |  |  |  |  |
-| `FunctionalArea` |  | |  |  |  |  |
-| `FundedProgram` |  | |  |  |  |  |
-| `FundsCenter` |  | |  |  |  |  |
-| `GLAccount` |  | |  |  |  |  |
-| `GrantID` |  | |  |  |  |  |
-| `HouseBank` |  | |  |  |  |  |
-| `HouseBankAccount` |  | |  |  |  |  |
-| `InventoryValuationType` |  | |  |  |  |  |
-| `InvoiceItemReference` |  | |  |  |  |  |
-| `InvoiceList` |  | |  |  |  |  |
-| `InvoiceReference` |  | |  |  |  |  |
-| `InvoiceReferenceFiscalYear` |  | |  |  |  |  |
-| `IsEUTriangularDeal` |  | |  |  |  |  |
-| `IsNotCashDiscountLiable` |  | |  |  |  |  |
-| `IsSalesRelated` |  | |  |  |  |  |
-| `JointVenture` |  | |  |  |  |  |
-| `JointVentureCostRecoveryCode` |  | |  |  |  |  |
-| `JointVentureEquityGroup` |  | |  |  |  |  |
-| `JointVentureEquityType` |  | |  |  |  |  |
-| `LastDunningDate` |  | |  |  |  |  |
-| `MasterFixedAsset` |  | |  |  |  |  |
-| `MaterialPriceControl` |  | |  |  |  |  |
-| `MaterialPriceUnitQty` |  | |  |  |  |  |
-| `Product` |  | |  |  |  |  |
-| `NetDueDate` |  | |  |  |  |  |
-| `NetPaymentDays` |  | |  |  |  |  |
-| `OrderID` |  | |  |  |  |  |
-| `OrderInternalBillOfOperations` |  | |  |  |  |  |
-| `PartnerBudgetPeriod` |  | |  |  |  |  |
-| `PartnerBusinessArea` |  | |  |  |  |  |
-| `PartnerFund` |  | |  |  |  |  |
-| `PartnerGrant` |  | |  |  |  |  |
-| `PartnerSegment` |  | |  |  |  |  |
-| `PaymentBlockingReason` |  | |  |  |  |  |
-| `PaymentCardPaymentSettlement` |  | |  |  |  |  |
-| `PaymentDifferenceReason` |  | |  |  |  |  |
-| `PaymentMethod` |  | |  |  |  |  |
-| `PaymentMethodSupplement` |  | |  |  |  |  |
-| `PaymentReference` |  | |  |  |  |  |
-| `PaymentTerms` |  | |  |  |  |  |
-| `PersonnelNumber` |  | |  |  |  |  |
-| `PlanningLevel` |  | |  |  |  |  |
-| `Plant` |  | |  |  |  |  |
-| `PostingKey` |  | |  |  |  |  |
-| `ProfitCenter` |  | |  |  |  |  |
-| `ProfitabilitySegment` |  | |  |  |  |  |
-| `ProjectNetwork` |  | |  |  |  |  |
-| `PurchasingDocument` |  | |  |  |  |  |
-| `PurchasingDocumentItem` |  | |  |  |  |  |
-| `REInternalFinNumber` |  | |  |  |  |  |
-| `Reference1IDByBusinessPartner` |  | |  |  |  |  |
-| `Reference2IDByBusinessPartner` |  | |  |  |  |  |
-| `Reference3IDByBusinessPartner` |  | |  |  |  |  |
-| `Region` |  | |  |  |  |  |
-| `Segment` |  | |  |  |  |  |
-| `SettlementReferenceDate` |  | |  |  |  |  |
-| `SpecialGLAccountAssignment` |  | |  |  |  |  |
-| `SpecialGLCode` |  | |  |  |  |  |
-| `SpecialGLTransactionType` |  | |  |  |  |  |
-| `StateCentralBankPaymentReason` |  | |  |  |  |  |
-| `Supplier` |  | |  |  |  |  |
-| `SupplyingCountry` |  | |  |  |  |  |
-| `TaxCode` |  | |  |  |  |  |
-| `TaxJurisdiction` |  | |  |  |  |  |
-| `TaxSection` |  | |  |  |  |  |
-| `TaxType` |  | |  |  |  |  |
-| `TreasuryContractType` |  | |  |  |  |  |
-| `VATRegistration` |  | |  |  |  |  |
-| `ValuationArea` |  | |  |  |  |  |
-| `ValueDate` |  | |  |  |  |  |
-| `WBSElementInternalID` |  | |  |  |  |  |
-| `WithholdingTaxCode` |  | |  |  |  |  |
-| `AccountingDocumentCategory` |  | | `_ParkedOplAcctgDocument` | `AccountingDocumentCategory` |  |  |
-| `AccountingDocumentType` |  | | `_ParkedOplAcctgDocument` | `AccountingDocumentType` |  |  |
-| `PartnerCompany` |  | | `_ParkedOplAcctgDocument` | `PartnerCompany` |  |  |
-| `FiscalPeriod` |  | | `_ParkedOplAcctgDocument` | `FiscalPeriod` |  |  |
-| `DocumentDate` |  | | `_ParkedOplAcctgDocument` | `DocumentDate` |  |  |
-| `PostingDate` |  | | `_ParkedOplAcctgDocument` | `PostingDate` |  |  |
-| `LedgerGroup` |  | | `_ParkedOplAcctgDocument` | `LedgerGroup` |  |  |
-| `ChartOfAccounts` |  | | `_CompanyCode` | `ChartOfAccounts` |  |  |
-| `ControllingArea` |  | | `_CompanyCode` | `ControllingArea` |  |  |
-| `FiscalYearVariant` |  | | `_CompanyCode` | `FiscalYearVariant` |  |  |
-| `FinancialManagementArea` |  | | `_CompanyCode` | `FinancialManagementArea` |  |  |
-| `AdditionalCurrency1` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency1` |  |  |
-| `AdditionalCurrency2` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency2` |  |  |
-| `CompanyCodeCurrency` |  | | `_ParkedOplAcctgDocument` | `CompanyCodeCurrency` |  |  |
-| `PaymentCurrency` |  | |  |  |  |  |
-| `TransactionCurrency` |  | | `_ParkedOplAcctgDocument` | `TransactionCurrency` |  |  |
-| `AmountInAdditionalCurrency1` |  | |  |  |  |  |
-| `AmountInAdditionalCurrency2` |  | |  |  |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  |  |  |  |
-| `AmountInPaymentCurrency` |  | |  |  |  |  |
-| `AmountInTransactionCurrency` |  | |  |  |  |  |
-| `CashDiscountAmount` |  | |  |  |  |  |
-| `CashDiscountAmtInCoCodeCrcy` |  | |  |  |  |  |
-| `CashDiscountBaseAmount` |  | |  |  |  |  |
-| `InvoiceAmountInFrgnCurrency` |  | |  |  |  |  |
-| `InvoiceAmtInCoCodeCrcy` |  | |  |  |  |  |
-| `PlannedAmtInTransactionCrcy` |  | |  |  |  |  |
-| `TaxAmount` |  | |  |  |  |  |
-| `TaxAmountInCoCodeCrcy` |  | |  |  |  |  |
-| `TaxBaseAmountInCoCodeCrcy` |  | |  |  |  |  |
-| `TaxBaseAmountInTransCrcy` |  | |  |  |  |  |
-| `WithholdingTaxAmount` |  | |  |  |  |  |
-| `WithholdingTaxBaseAmount` |  | |  |  |  |  |
-| `WithholdingTaxExemptionAmt` |  | |  |  |  |  |
-| `Quantity` |  | |  |  |  |  |
+| `SourceCompanyCode` | ✓ | |  |  | `CHAR(4)` | Source Company Code |
+| `SourceFiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `SourceAccountingDocument` | ✓ | |  |  | `CHAR(10)` | Journal Entry |
+| `SourceAccountingDocumentItem` | ✓ | |  |  | `NUMC(3)` | Journal Entry Posting View Item |
+| `AccountAssignmentNumber` |  | |  |  | `NUMC(2)` | Sequential Number of Account Assignment |
+| `AssetContract` |  | |  |  | `CHAR(13)` | Asset Contract |
+| `AssetTransactionType` |  | |  |  | `CHAR(3)` | Asset Transaction Type |
+| `AssetValueDate` |  | |  |  | `DATS(8)` | Asset Value Date |
+| `AssignmentReference` |  | |  |  | `CHAR(18)` | Assignment Reference |
+| `BaseUnit` |  | |  |  | `UNIT(3)` | Base Unit of Measure |
+| `BPBankAccountInternalID` |  | |  |  | `CHAR(4)` | Business Partner Bank Account Internal ID |
+| `BranchAccount` |  | |  |  | `CHAR(10)` | Account Number of the Branch |
+| `BudgetPeriod` |  | |  |  | `CHAR(10)` | Budget Period |
+| `BusinessArea` |  | |  |  | `CHAR(4)` | Business Area |
+| `BusinessPlace` |  | |  |  | `CHAR(4)` | Business Place |
+| `BusinessProcess` |  | |  |  | `CHAR(12)` | Business Process |
+| `CashDiscount1Days` |  | |  |  | `DEC(3)` | Cash Discount Days 1 |
+| `CashDiscount1DueDate` |  | |  |  | `DATS(8)` | Due Date for Cash Discount 1 |
+| `CashDiscount1Percent` |  | |  |  | `DEC(5)` | Cash Discount Percentage 1 |
+| `CashDiscount2Days` |  | |  |  | `DEC(3)` | Cash Discount Days 2 |
+| `CashDiscount2DueDate` |  | |  |  | `DATS(8)` | Cash Discount 2 Due Date |
+| `CashDiscount2Percent` |  | |  |  | `DEC(5)` | Cash Discount Percentage 2 |
+| `CashFlowType` |  | |  |  | `CHAR(4)` | Flow Type |
+| `CommitmentItemShortID` |  | |  |  | `CHAR(14)` | Commitment Item ShortID |
+| `CompanyCode` |  | |  |  | `CHAR(4)` | Company Code |
+| `CompanyCodeCurrencyDetnMethod` |  | |  |  | `CHAR(1)` | Method with Which the Local Currency Amount Was Determined |
+| `CostCenter` |  | |  |  | `CHAR(10)` | Cost Center |
+| `CostCtrActivityType` |  | |  |  | `CHAR(6)` | Activity Type |
+| `CostObject` |  | |  |  | `CHAR(12)` | Cost Object |
+| `CostOriginGroup` |  | |  |  | `CHAR(4)` | Origin Group as Subdivision of Cost Element |
+| `CreditControlArea` |  | |  |  | `CHAR(4)` | Credit Control Area |
+| `Customer` |  | |  |  | `CHAR(10)` | Customer |
+| `DataExchangeInstruction1` |  | |  |  | `NUMC(2)` | Instruction Key 1 |
+| `DataExchangeInstruction2` |  | |  |  | `NUMC(2)` | Instruction Key 2 |
+| `DataExchangeInstruction3` |  | |  |  | `NUMC(2)` | Instruction Key 3 |
+| `DataExchangeInstruction4` |  | |  |  | `NUMC(2)` | Instruction Key 4 |
+| `DebitCreditCode` |  | |  |  | `CHAR(1)` | Debit/Credit Code |
+| `DocumentItemText` |  | |  |  | `CHAR(50)` | Item Text |
+| `DueCalculationBaseDate` |  | |  |  | `DATS(8)` | Baseline Date for Due Date Calculation |
+| `DunningArea` |  | |  |  | `CHAR(2)` | Dunning Area |
+| `DunningBlockingReason` |  | |  |  | `CHAR(1)` | Dunning Block |
+| `DunningKey` |  | |  |  | `CHAR(1)` | Dunning Key |
+| `DunningLevel` |  | |  |  | `NUMC(1)` | Dunning Level |
+| `FinancialAccountType` |  | |  |  | `CHAR(1)` | Account Type |
+| `FinancialTransactionType` |  | |  |  | `CHAR(3)` | Financial Transaction Type |
+| `FixedAsset` |  | |  |  | `CHAR(4)` | Asset Subnumber |
+| `FixedCashDiscount` |  | |  |  | `CHAR(1)` | Fixed Payment Terms |
+| `FollowOnDocumentType` |  | |  |  | `CHAR(1)` | Follow-On Document Type |
+| `Fund` |  | |  |  | `CHAR(10)` | Fund |
+| `FunctionalArea` |  | |  |  | `CHAR(16)` | Functional Area |
+| `FundedProgram` |  | |  |  | `CHAR(24)` | Funded Program |
+| `FundsCenter` |  | |  |  | `CHAR(16)` | Funds Management Center |
+| `GLAccount` |  | |  |  | `CHAR(10)` | G/L Account |
+| `GrantID` |  | |  |  | `CHAR(20)` | Grant |
+| `HouseBank` |  | |  |  | `CHAR(5)` | House Bank Key |
+| `HouseBankAccount` |  | |  |  | `CHAR(5)` | House Bank Account |
+| `InventoryValuationType` |  | |  |  | `CHAR(10)` | Valuation Type |
+| `InvoiceItemReference` |  | |  |  | `NUMC(3)` | Invoice Item Reference |
+| `InvoiceList` |  | |  |  | `NUMC(8)` | Collective Invoice List Number |
+| `InvoiceReference` |  | |  |  | `CHAR(10)` | Document No. of the Invoice to Which the Transaction Belongs |
+| `InvoiceReferenceFiscalYear` |  | |  |  | `NUMC(4)` | Invoice Reference Fiscal Year |
+| `IsEUTriangularDeal` |  | |  |  | `CHAR(1)` | Is EU Triangular Deal |
+| `IsNotCashDiscountLiable` |  | |  |  | `CHAR(1)` | Is Not Cash Discount Liable |
+| `IsSalesRelated` |  | |  |  | `CHAR(1)` | Indicator: Sales-Related Item |
+| `JointVenture` |  | |  |  | `CHAR(6)` | Joint Venture |
+| `JointVentureCostRecoveryCode` |  | |  |  | `CHAR(2)` | Recovery Indicator |
+| `JointVentureEquityGroup` |  | |  |  | `CHAR(3)` | Joint Venture Equity Group |
+| `JointVentureEquityType` |  | |  |  | `CHAR(3)` | Equity Type |
+| `LastDunningDate` |  | |  |  | `DATS(8)` | Date of Last Dunning Notice |
+| `MasterFixedAsset` |  | |  |  | `CHAR(12)` | Fixed Asset (Main Asset Number) |
+| `MaterialPriceControl` |  | |  |  | `CHAR(1)` | Material Price Control Indicator |
+| `MaterialPriceUnitQty` |  | |  |  | `DEC(5)` | Material Price Unit Quantity |
+| `Product` |  | |  |  | `CHAR(40)` | Product |
+| `NetDueDate` |  | |  |  | `DATS(8)` | Due Date for Net Payment |
+| `NetPaymentDays` |  | |  |  | `DEC(3)` | Net Payment Terms Period |
+| `OrderID` |  | |  |  | `CHAR(12)` | Order Number |
+| `OrderInternalBillOfOperations` |  | |  |  | `NUMC(10)` | Order Internal Bill of Operations ID |
+| `PartnerBudgetPeriod` |  | |  |  | `CHAR(10)` | FM: Partner Budget Period |
+| `PartnerBusinessArea` |  | |  |  | `CHAR(4)` | Partner Business Area |
+| `PartnerFund` |  | |  |  | `CHAR(10)` | Partner Fund |
+| `PartnerGrant` |  | |  |  | `CHAR(20)` | Partner Grant |
+| `PartnerSegment` |  | |  |  | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `PaymentBlockingReason` |  | |  |  | `CHAR(1)` | Payment Block on Item |
+| `PaymentCardPaymentSettlement` |  | |  |  | `CHAR(10)` | Payment Cards: Settlement Run |
+| `PaymentDifferenceReason` |  | |  |  | `CHAR(3)` | Reason Code for Payment Differences |
+| `PaymentMethod` |  | |  |  | `CHAR(1)` | Payment Method |
+| `PaymentMethodSupplement` |  | |  |  | `CHAR(2)` | Payment Method Supplement |
+| `PaymentReference` |  | |  |  | `CHAR(30)` | Payment Reference |
+| `PaymentTerms` |  | |  |  | `CHAR(4)` | Terms of Payment Key |
+| `PersonnelNumber` |  | |  |  | `NUMC(8)` | Personnel Number |
+| `PlanningLevel` |  | |  |  | `CHAR(2)` | Planning Level |
+| `Plant` |  | |  |  | `CHAR(4)` | Plant |
+| `PostingKey` |  | |  |  | `CHAR(2)` | Posting Key |
+| `ProfitCenter` |  | |  |  | `CHAR(10)` | Profit Center |
+| `ProfitabilitySegment` |  | |  |  | `CHAR(10)` | Profitability Segment |
+| `ProjectNetwork` |  | |  |  | `CHAR(12)` | Network Number for Account Assignment |
+| `PurchasingDocument` |  | |  |  | `CHAR(10)` | Purchasing Document |
+| `PurchasingDocumentItem` |  | |  |  | `NUMC(5)` | Purchasing Document Item |
+| `REInternalFinNumber` |  | |  |  | `CHAR(8)` | Internal Key of Real Estate Object (FI) |
+| `Reference1IDByBusinessPartner` |  | |  |  | `CHAR(12)` | Business Partner Reference Key 1 |
+| `Reference2IDByBusinessPartner` |  | |  |  | `CHAR(12)` | Business Partner Reference Key 2 |
+| `Reference3IDByBusinessPartner` |  | |  |  | `CHAR(20)` | Reference Key for Line Item |
+| `Region` |  | |  |  | `CHAR(3)` | Region (State, Province, County) |
+| `Segment` |  | |  |  | `CHAR(10)` | Segment for Segmental Reporting |
+| `SettlementReferenceDate` |  | |  |  | `DATS(8)` | Reference Date for Settlement |
+| `SpecialGLAccountAssignment` |  | |  |  | `CHAR(18)` | Assignment Number for Special G/L Accounts |
+| `SpecialGLCode` |  | |  |  | `CHAR(1)` | Special G/L Indicator |
+| `SpecialGLTransactionType` |  | |  |  | `CHAR(1)` | Special G/L Transaction Type |
+| `StateCentralBankPaymentReason` |  | |  |  | `CHAR(3)` | State Central Bank Indicator |
+| `Supplier` |  | |  |  | `CHAR(10)` | Supplier |
+| `SupplyingCountry` |  | |  |  | `CHAR(3)` | Supplying Country/Region |
+| `TaxCode` |  | |  |  | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `TaxJurisdiction` |  | |  |  | `CHAR(15)` | Tax Jurisdiction |
+| `TaxSection` |  | |  |  | `CHAR(4)` | Tax Section |
+| `TaxType` |  | |  |  | `CHAR(1)` | Tax Type |
+| `TreasuryContractType` |  | |  |  | `CHAR(1)` | Treasury Contract Type |
+| `VATRegistration` |  | |  |  | `CHAR(20)` | VAT Registration Number |
+| `ValuationArea` |  | |  |  | `CHAR(4)` | Valuation Area |
+| `ValueDate` |  | |  |  | `DATS(8)` | Value Date |
+| `WBSElementInternalID` |  | |  |  | `NUMC(8)` | WBS Element Internal ID |
+| `WithholdingTaxCode` |  | |  |  | `CHAR(2)` | Withholding Tax Code |
+| `AccountingDocumentCategory` |  | | `_ParkedOplAcctgDocument` | `AccountingDocumentCategory` | `CHAR(1)` | Document Status |
+| `AccountingDocumentType` |  | | `_ParkedOplAcctgDocument` | `AccountingDocumentType` | `CHAR(2)` | Journal Entry Type |
+| `PartnerCompany` |  | | `_ParkedOplAcctgDocument` | `PartnerCompany` | `CHAR(6)` | Company ID of Trading Partner |
+| `FiscalPeriod` |  | | `_ParkedOplAcctgDocument` | `FiscalPeriod` | `NUMC(3)` | Fiscal Period |
+| `DocumentDate` |  | | `_ParkedOplAcctgDocument` | `DocumentDate` | `DATS(8)` | Journal Entry Date |
+| `PostingDate` |  | | `_ParkedOplAcctgDocument` | `PostingDate` | `DATS(8)` | Posting Date |
+| `LedgerGroup` |  | | `_ParkedOplAcctgDocument` | `LedgerGroup` | `CHAR(4)` | Ledger Group |
+| `ChartOfAccounts` |  | | `_CompanyCode` | `ChartOfAccounts` | `CHAR(4)` | Chart of Accounts |
+| `ControllingArea` |  | | `_CompanyCode` | `ControllingArea` | `CHAR(4)` | Controlling Area |
+| `FiscalYearVariant` |  | | `_CompanyCode` | `FiscalYearVariant` | `CHAR(2)` | Fiscal Year Variant |
+| `FinancialManagementArea` |  | | `_CompanyCode` | `FinancialManagementArea` | `CHAR(4)` | Financial Management Area |
+| `AdditionalCurrency1` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency1` | `CUKY(5)` | Additional Currency 1 |
+| `AdditionalCurrency2` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency2` | `CUKY(5)` | Additional Currency 2 |
+| `CompanyCodeCurrency` |  | | `_ParkedOplAcctgDocument` | `CompanyCodeCurrency` | `CUKY(5)` | Company Code Currency |
+| `PaymentCurrency` |  | |  |  | `CUKY(5)` | Currency for Automatic Payment |
+| `TransactionCurrency` |  | | `_ParkedOplAcctgDocument` | `TransactionCurrency` | `CUKY(5)` | Currency Key |
+| `AmountInAdditionalCurrency1` |  | |  |  | `CURR(23)` | Amount in Additional Currency 1 |
+| `AmountInAdditionalCurrency2` |  | |  |  | `CURR(23)` | Amount in Additional Currency 2 |
+| `AmountInCompanyCodeCurrency` |  | |  |  | `CURR(23)` | Amount in Company Code Currency |
+| `AmountInPaymentCurrency` |  | |  |  | `CURR(23)` | Amount in Payment Currency |
+| `AmountInTransactionCurrency` |  | |  |  | `CURR(23)` | Amount in Transaction Currency |
+| `CashDiscountAmount` |  | |  |  | `CURR(23)` | Cash Discount Amount |
+| `CashDiscountAmtInCoCodeCrcy` |  | |  |  | `CURR(23)` | Cash Discount Amount in Company Code Currency |
+| `CashDiscountBaseAmount` |  | |  |  | `CURR(23)` | Cash Discount Base Amount |
+| `InvoiceAmountInFrgnCurrency` |  | |  |  | `CURR(23)` | Invoice Amount in Foreign Currency |
+| `InvoiceAmtInCoCodeCrcy` |  | |  |  | `CURR(23)` | Invoice Amount in Company Code Currency |
+| `PlannedAmtInTransactionCrcy` |  | |  |  | `CURR(23)` | Planned Amount in Transaction Currency |
+| `TaxAmount` |  | |  |  | `CURR(23)` | Tax Amount in Transaction Currency |
+| `TaxAmountInCoCodeCrcy` |  | |  |  | `CURR(23)` | Signed Tax Amount in Company Code Currency |
+| `TaxBaseAmountInCoCodeCrcy` |  | |  |  | `CURR(23)` | Tax Base Amount in Company Code Currency |
+| `TaxBaseAmountInTransCrcy` |  | |  |  | `CURR(23)` | Tax Base Amount in Transaction Currency |
+| `WithholdingTaxAmount` |  | |  |  | `CURR(23)` | Withholding Tax Amount |
+| `WithholdingTaxBaseAmount` |  | |  |  | `CURR(23)` | Withholding Tax Base Amount |
+| `WithholdingTaxExemptionAmt` |  | |  |  | `CURR(23)` | Withholding Tax-Exemption Amount |
+| `Quantity` |  | |  |  | `QUAN(23)` | Quantity |
 | `_CompanyCode` | | ✓ | | | | |
 | `_SourceCompanyCode` | | ✓ | | | | |
 | `_SourceFiscalYear` | | ✓ | | | | |

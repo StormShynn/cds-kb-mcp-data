@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `IndustryType` | ✓ | |  | `indtype` |  |  |
+| `IndustryType` | ✓ | |  | `indtype` | `CHAR(30)` | Type of Industry |
 
 ## Source Code
 

@@ -43,12 +43,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `ControllingArea` | ✓ | |  |  |  |  |
-| `CnsldtnCostCenterHierarchy` | ✓ | |  | `cast(_HierarchyText.CnsldtnUniversalHierarchy as fincs_costcenterhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnCostCenterHierarchyText` |  | | `_HierarchyText` | `UniversalHierarchyText` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `ControllingArea` | ✓ | |  |  | `CHAR(4)` | Controlling Area |
+| `CnsldtnCostCenterHierarchy` | ✓ | |  | `cast(_HierarchyText.CnsldtnUniversalHierarchy as fincs_costcenterhierarchy preserving type )` | `CHAR(42)` | Consolidation Cost Center Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnCostCenterHierarchyText` |  | | `_HierarchyText` | `UniversalHierarchyText` | `CHAR(50)` | Consolidation Hierarchy Description |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |

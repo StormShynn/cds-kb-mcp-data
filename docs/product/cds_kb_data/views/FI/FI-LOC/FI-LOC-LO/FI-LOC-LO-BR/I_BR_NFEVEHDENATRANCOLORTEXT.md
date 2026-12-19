@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_NFeVehicleDENATRANColor` | ✓ | |  | `cast( substring(domvalue_l, 1 , 2 ) as logbr_vehiclecolorcode preserving type )` |  |  |
-| `BR_NFeVehDENATRANColorDesc` |  | |  | `cast(ddtext as logbr_vehiclecolordescription preserving type)` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_NFeVehicleDENATRANColor` | ✓ | |  | `cast( substring(domvalue_l, 1 , 2 ) as logbr_vehiclecolorcode preserving type )` | `CHAR(2)` | Vehicle Color Code |
+| `BR_NFeVehDENATRANColorDesc` |  | |  | `cast(ddtext as logbr_vehiclecolordescription preserving type)` | `CHAR(60)` | Vehicle Color Description |
 | `_BR_NFeVehicleDENATRANColor` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

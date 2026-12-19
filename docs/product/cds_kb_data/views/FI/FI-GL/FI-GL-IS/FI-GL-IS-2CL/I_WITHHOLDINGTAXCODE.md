@@ -40,16 +40,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `land1` |  |  |
-| `WithholdingTaxCode` | ✓ | |  | `qsskz` |  |  |
-| `OfficialWhldgTaxCode` |  | |  | `qscod` |  |  |
-| `WhldgTaxCodeName` |  | |  | `qsbez` |  |  |
-| `WhldgTaxRelevantPercent` |  | |  | `qproz` |  |  |
-| `WithholdingTaxPercent` |  | |  | `qsatz` |  |  |
-| `Region` |  | |  | `bland` |  |  |
-| `ProvincialTaxCode` |  | |  | `fprcd` |  |  |
-| `WithholdingTaxIncomeType` |  | |  | `qekar` |  |  |
-| `GermanReunificationTaxPercent` |  | |  | `qsats` |  |  |
+| `Country` | ✓ | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `WithholdingTaxCode` | ✓ | |  | `qsskz` | `CHAR(2)` | Withholding Tax Code |
+| `OfficialWhldgTaxCode` |  | |  | `qscod` | `CHAR(4)` | Official Withholding Tax Code |
+| `WhldgTaxCodeName` |  | |  | `qsbez` | `CHAR(40)` | Description of Withholding Tax Code |
+| `WhldgTaxRelevantPercent` |  | |  | `qproz` | `DEC(5)` | Percentage Subject to Withholding Tax |
+| `WithholdingTaxPercent` |  | |  | `qsatz` | `DEC(4)` | Withholding Tax Rate |
+| `Region` |  | |  | `bland` | `CHAR(3)` | Region (State, Province, County) |
+| `ProvincialTaxCode` |  | |  | `fprcd` | `CHAR(3)` | Provincial Tax Code |
+| `WithholdingTaxIncomeType` |  | |  | `qekar` | `CHAR(4)` | Income Type |
+| `GermanReunificationTaxPercent` |  | |  | `qsats` | `DEC(4)` | German Reunification Tax for the Withholding Tax |
 | `_Country` | | ✓ | | | | |
 
 ## Associations

@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `TaxCalculationProcedure` | ✓ | |  |  |  |  |
-| `Language` |  | |  |  |  |  |
-| `PricingProcedureName` |  | |  |  |  |  |
+| `TaxCalculationProcedure` | ✓ | |  |  | `CHAR(6)` | Procedure (Pricing, Output Control, Acct. Det., Costing,...) |
+| `Language` |  | |  |  | `LANG(1)` | Language Key |
+| `PricingProcedureName` |  | |  |  | `CHAR(30)` | Description |
 
 ## Source Code
 

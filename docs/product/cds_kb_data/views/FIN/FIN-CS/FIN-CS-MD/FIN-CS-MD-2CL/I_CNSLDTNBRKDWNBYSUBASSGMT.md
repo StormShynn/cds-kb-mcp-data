@@ -39,13 +39,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `itclg` |  |  |
-| `ConsolidationBreakdownCategory` | ✓ | |  | `cast(tf103a.itgrp as fincs_breakdowncategory preserving type )` |  |  |
-| `CnsldtnSubassignment` | ✓ | |  | `cast( case tf103a.fieldname when 'RTCUR' then 'TransactionCurrency' when 'RBUPTR' then 'PartnerConsolidationUnit' when 'SITYP' then 'SubItemCategory' when 'SUBIT' then 'SubItem' when 'RUNIT' then 'BaseUnit' else '' end as fincs_md_subassignment )` |  |  |
-| `ConsolidationBreakdownType` |  | |  | `cast(tf103a.breakdown as fincs_breakdowntype preserving type )` |  |  |
-| `CnsldtnFixedValueOfSubassgmt` |  | |  | `cast(tf103a.value as fincs_fixedvalueofsubassgmt preserving type )` |  |  |
-| `CnsldtnFixedValOfSubassgmtExt` |  | |  | `cast(case when tf103a.fieldname = 'RUNIT' and tf103a.value <> '' then _UnitOfMeasure.UnitOfMeasure_E else tf103a.value end as fincs_fxdvalofsubssgm_ext preserving type )` |  |  |
-| `ConsolidationSelection` |  | |  | `cast(tf103a.selnm_max as fincs_consolidationselection preserving type )` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `itclg` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationBreakdownCategory` | ✓ | |  | `cast(tf103a.itgrp as fincs_breakdowncategory preserving type )` | `CHAR(4)` | Consolidation Breakdown Category |
+| `CnsldtnSubassignment` | ✓ | |  | `cast( case tf103a.fieldname when 'RTCUR' then 'TransactionCurrency' when 'RBUPTR' then 'PartnerConsolidationUnit' when 'SITYP' then 'SubItemCategory' when 'SUBIT' then 'SubItem' when 'RUNIT' then 'BaseUnit' else '' end as fincs_md_subassignment )` | `CHAR(30)` | Subassignment |
+| `ConsolidationBreakdownType` |  | |  | `cast(tf103a.breakdown as fincs_breakdowntype preserving type )` | `NUMC(1)` | Consolidation Breakdown Type |
+| `CnsldtnFixedValueOfSubassgmt` |  | |  | `cast(tf103a.value as fincs_fixedvalueofsubassgmt preserving type )` | `CHAR(10)` | Consolidation Fixed Value of Subassignment |
+| `CnsldtnFixedValOfSubassgmtExt` |  | |  | `cast(case when tf103a.fieldname = 'RUNIT' and tf103a.value <> '' then _UnitOfMeasure.UnitOfMeasure_E else tf103a.value end as fincs_fxdvalofsubssgm_ext preserving type )` | `CHAR(10)` | Consolidation External Fixed Value of Subassignment |
+| `ConsolidationSelection` |  | |  | `cast(tf103a.selnm_max as fincs_consolidationselection preserving type )` | `CHAR(20)` | Consolidation Selection |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_Subassignment` | | ✓ | | | | |
 | `_BreakdownType` | | ✓ | | | | |

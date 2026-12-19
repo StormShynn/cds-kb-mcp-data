@@ -54,7 +54,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_CTeFiscalDocumentPartner` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as j_1bcte_tomali preserving type )` |  |  |
+| `BR_CTeFiscalDocumentPartner` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as j_1bcte_tomali preserving type )` | `CHAR(1)` | CT-e Partner in Fiscal Document |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

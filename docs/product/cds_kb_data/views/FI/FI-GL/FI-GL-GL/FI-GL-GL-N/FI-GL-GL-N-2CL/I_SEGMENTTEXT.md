@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `langu` |  |  |
-| `Segment` | ✓ | |  | `segment` |  |  |
-| `SegmentName` |  | |  | `cast (name as fis_segment_name preserving type )as SegmentName` |  |  |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `Segment` | ✓ | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `SegmentName` |  | |  | `cast (name as fis_segment_name preserving type )as SegmentName` | `CHAR(50)` | Segment Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

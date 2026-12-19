@@ -54,9 +54,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessArea` | ✓ | |  | `gsber` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `BusinessAreaName` |  | |  | `cast( gtext as fis_gtext_vdm preserving type)` |  |  |
+| `BusinessArea` | ✓ | |  | `gsber` | `CHAR(4)` | Business Area |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `BusinessAreaName` |  | |  | `cast( gtext as fis_gtext_vdm preserving type)` | `CHAR(30)` | Business Area Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

@@ -39,22 +39,22 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `IN_DocumentType` | ✓ | |  | `doctyp` |  |  |
-| `IN_DocumentNumber` | ✓ | |  | `docno` |  |  |
-| `FiscalYear` | ✓ | |  | `gjahr` |  |  |
-| `IN_ElectronicWaybillNumber` | ✓ | |  | `ebillno` |  |  |
-| `IN_EWbillGnrtdDate` |  | |  | `egen_dat` |  |  |
-| `IN_EWbillGnrtdTime` |  | |  | `egen_time` |  |  |
-| `IN_ValidFromDate` |  | |  | `vdfmdate` |  |  |
-| `IN_ValidFromTime` |  | |  | `vdfmtime` |  |  |
-| `IN_ValidToDate` |  | |  | `vdtodate` |  |  |
-| `IN_ValidToTime` |  | |  | `vdtotime` |  |  |
-| `IN_EWbillDocStatus` |  | |  | `status` |  |  |
-| `CreatedByUser` |  | |  | `ernam` |  |  |
-| `CreatedAtDate` |  | |  | `erdat` |  |  |
-| `LastChangeByUser` |  | |  | `aenam` |  |  |
-| `LastChangedDate` |  | |  | `aedat` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `IN_DocumentType` | ✓ | |  | `doctyp` | `CHAR(4)` | Document Type |
+| `IN_DocumentNumber` | ✓ | |  | `docno` | `CHAR(10)` | Document Number |
+| `FiscalYear` | ✓ | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `IN_ElectronicWaybillNumber` | ✓ | |  | `ebillno` | `NUMC(12)` | E-way Bill Number |
+| `IN_EWbillGnrtdDate` |  | |  | `egen_dat` | `DATS(8)` | E-way Bill Generation Date |
+| `IN_EWbillGnrtdTime` |  | |  | `egen_time` | `TIMS(6)` | E-Way Bill Generation Time |
+| `IN_ValidFromDate` |  | |  | `vdfmdate` | `DATS(8)` | Valid From Date |
+| `IN_ValidFromTime` |  | |  | `vdfmtime` | `TIMS(6)` | Valid From Time |
+| `IN_ValidToDate` |  | |  | `vdtodate` | `DATS(8)` | Valid To Date |
+| `IN_ValidToTime` |  | |  | `vdtotime` | `TIMS(6)` | Valid To Time |
+| `IN_EWbillDocStatus` |  | |  | `status` | `CHAR(1)` | E-Way Bill Status |
+| `CreatedByUser` |  | |  | `ernam` | `CHAR(12)` | Name of Person Responsible for Creating the Object |
+| `CreatedAtDate` |  | |  | `erdat` | `DATS(8)` | Record Creation Date |
+| `LastChangeByUser` |  | |  | `aenam` | `CHAR(12)` | Name of Person Who Changed Object |
+| `LastChangedDate` |  | |  | `aedat` | `DATS(8)` | Last Changed On |
 
 ## Source Code
 

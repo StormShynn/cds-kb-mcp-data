@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CN_TaxInvcGldnTxSystSts` | ✓ | |  | `gts_status` |  |  |
-| `StatusDescription` |  | |  | `gts_status_txt` |  |  |
+| `CN_TaxInvcGldnTxSystSts` | ✓ | |  | `gts_status` | `CHAR(2)` | China Tax Invoice Status in Golden Tax System |
+| `StatusDescription` |  | |  | `gts_status_txt` | `CHAR(20)` | China Tax Invoice Status Description in Golden Tax System |
 
 ## Source Code
 

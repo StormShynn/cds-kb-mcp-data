@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationTaskGroup` | ✓ | |  | `cast( acgr as fincs_taskgroup preserving type )` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `ConsolidationTaskGroupText` |  | |  | `cast(txt as fincs_taskgroup_txt preserving type )` |  |  |
+| `ConsolidationTaskGroup` | ✓ | |  | `cast( acgr as fincs_taskgroup preserving type )` | `CHAR(5)` | Consolidation Task Group |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationTaskGroupText` |  | |  | `cast(txt as fincs_taskgroup_txt preserving type )` | `CHAR(30)` | Consolidation Task Group Text |
 | `_CnsldtnTaskGroup` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

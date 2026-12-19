@@ -54,10 +54,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccountingDocumentCategory` | ✓ | |  | `cast( domvalue_l as farp_bstat_d )` |  |  |
-| `Language` | ✓ | |  | `cast( ddlanguage as spras )` |  |  |
-| `AccountingDocumentCategoryName` |  | |  | `cast(ddtext as fis_val_text preserving type)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `AccountingDocumentCategory` | ✓ | |  | `cast( domvalue_l as farp_bstat_d )` | `CHAR(1)` | Document Status |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras )` | `LANG(1)` | Language Key |
+| `AccountingDocumentCategoryName` |  | |  | `cast(ddtext as fis_val_text preserving type)` | `CHAR(60)` | Short Text for Fixed Values |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

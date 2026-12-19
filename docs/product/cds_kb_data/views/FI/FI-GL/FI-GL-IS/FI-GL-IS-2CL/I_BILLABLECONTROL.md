@@ -50,7 +50,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BillableControl` | ✓ | |  | `cast( bemot as fis_bemot preserving type )` |  |  |
+| `BillableControl` | ✓ | |  | `cast( bemot as fis_bemot preserving type )` | `CHAR(2)` | Billable Control |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_ICMSBaseDetn` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_icms_base_det preserving type )` |  |  |
-| `BR_ICMSBaseDetnDesc` |  | |  | `cast( ddtext as logbr_icmsbasedetermination preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_ICMSBaseDetn` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_icms_base_det preserving type )` | `CHAR(1)` | ICMS Base Determination |
+| `BR_ICMSBaseDetnDesc` |  | |  | `cast( ddtext as logbr_icmsbasedetermination preserving type )` | `CHAR(60)` | Base Determination |
 | `_BR_ICMSBaseDetn` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

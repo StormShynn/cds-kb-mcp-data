@@ -41,18 +41,18 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Supplier` | ✓ | |  | `lifnr` |  |  |
-| `TaxInvcNmbrValidityStartDate` | ✓ | |  | `datab` |  |  |
-| `TaxNumber1` |  | |  | `stcd1` |  |  |
-| `TaxNumber2` |  | |  | `stcd2` |  |  |
-| `BusinessType` |  | |  | `gestyp` |  |  |
-| `IndustryType` |  | |  | `indtyp` |  |  |
-| `TaxInvoiceRepresentativeName` |  | |  | `repres` |  |  |
-| `BusinessPlace` |  | |  | `business_place` |  |  |
-| `ResponsibleDepartmentName` |  | |  | `department_name` |  |  |
-| `ResponsiblePersonName` |  | |  | `person_name` |  |  |
-| `ResponsiblePersonEmailAddress1` |  | |  | `person_email1` |  |  |
-| `ResponsiblePersonEmailAddress2` |  | |  | `person_email2` |  |  |
+| `Supplier` | ✓ | |  | `lifnr` | `CHAR(10)` | Account Number of Supplier |
+| `TaxInvcNmbrValidityStartDate` | ✓ | |  | `datab` | `DATS(8)` | Valid-From Date |
+| `TaxNumber1` |  | |  | `stcd1` | `CHAR(16)` | Tax Number 1 |
+| `TaxNumber2` |  | |  | `stcd2` | `CHAR(11)` | Tax Number 2 |
+| `BusinessType` |  | |  | `gestyp` | `CHAR(100)` | Type of Business |
+| `IndustryType` |  | |  | `indtyp` | `CHAR(100)` | Type of Industry |
+| `TaxInvoiceRepresentativeName` |  | |  | `repres` | `CHAR(100)` | Name of Representative |
+| `BusinessPlace` |  | |  | `business_place` | `CHAR(4)` | Business Place in VAT for South Korean Vendors |
+| `ResponsibleDepartmentName` |  | |  | `department_name` | `CHAR(100)` | Department of Person Responsible |
+| `ResponsiblePersonName` |  | |  | `person_name` | `CHAR(100)` | Name of Person Responsible |
+| `ResponsiblePersonEmailAddress1` |  | |  | `person_email1` | `CHAR(100)` | Email Address of Person Responsible |
+| `ResponsiblePersonEmailAddress2` |  | |  | `person_email2` | `CHAR(100)` | Email Address of Person Responsible 2 |
 | `_I_Supplier` | | ✓ | | | | |
 
 ## Associations

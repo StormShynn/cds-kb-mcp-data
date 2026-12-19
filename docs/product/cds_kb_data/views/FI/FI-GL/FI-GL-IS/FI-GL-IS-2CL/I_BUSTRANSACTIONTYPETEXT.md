@@ -52,9 +52,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `langu` |  |  |
-| `BusinessTransactionType` | ✓ | |  | `cast(cbttype as fis_custbttype preserving type )` |  |  |
-| `BusinessTransactionTypeName` |  | |  | `cast(txt as fins_custbttype_text preserving type)` |  |  |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `BusinessTransactionType` | ✓ | |  | `cast(cbttype as fis_custbttype preserving type )` | `CHAR(4)` | Business Transaction Type |
+| `BusinessTransactionTypeName` |  | |  | `cast(txt as fins_custbttype_text preserving type)` | `CHAR(30)` | Business Transaction Type Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

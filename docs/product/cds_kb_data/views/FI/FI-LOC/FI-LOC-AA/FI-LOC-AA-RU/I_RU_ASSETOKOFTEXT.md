@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `land1` |  |  |
-| `Language` | ✓ | |  | `sprsl` |  |  |
-| `RU_AssetOKOF` | ✓ | |  | `okof` |  |  |
-| `RU_AssetOKOFDesc` |  | |  | `okof_text` |  |  |
+| `Country` | ✓ | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `Language` | ✓ | |  | `sprsl` | `LANG(1)` | Language Key |
+| `RU_AssetOKOF` | ✓ | |  | `okof` | `CHAR(16)` | OKOF Code |
+| `RU_AssetOKOFDesc` |  | |  | `okof_text` | `CHAR(255)` | OKOF Code Description |
 | `_Country` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

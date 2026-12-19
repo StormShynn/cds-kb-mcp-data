@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Plant` | ✓ | |  |  |  |  |
-| `PlantName` |  | |  |  |  |  |
-| `CompanyCode` |  | | `_ValuationArea` | `CompanyCode` |  |  |
-| `BusinessPlace` |  | |  |  |  |  |
+| `Plant` | ✓ | |  |  | `CHAR(4)` | Plant |
+| `PlantName` |  | |  |  | `CHAR(30)` | Plant Name |
+| `CompanyCode` |  | | `_ValuationArea` | `CompanyCode` | `CHAR(4)` | Company Code |
+| `BusinessPlace` |  | |  |  | `CHAR(4)` | Business Place |
 | `_CompanyCode` | | ✓ | | | | |
 | `_BusinessPlace` | | ✓ | | | | |
 

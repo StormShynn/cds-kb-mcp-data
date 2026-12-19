@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PlanningCategory` | ✓ | |  | `category` |  |  |
-| `PlanningCatIsForAvailyCtrl` |  | |  | `availability_control` |  |  |
+| `PlanningCategory` | ✓ | |  | `category` | `CHAR(10)` | Plan Category |
+| `PlanningCatIsForAvailyCtrl` |  | |  | `availability_control` | `CHAR(1)` | Plan Data Used for Availability Control |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

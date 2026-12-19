@@ -54,9 +54,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BOPRptgCntry` | ✓ | |  | `country` |  |  |
-| `BOPForm` | ✓ | |  | `form` |  |  |
-| `Country` | ✓ | |  | `cast(subdiv as land1_gp)` |  |  |
+| `BOPRptgCntry` | ✓ | |  | `country` | `CHAR(3)` | Reporting Country/Region |
+| `BOPForm` | ✓ | |  | `form` | `CHAR(6)` | Form |
+| `Country` | ✓ | |  | `cast(subdiv as land1_gp)` | `CHAR(3)` | Country/Region Key |
 | `_BOPRptgCntry` | | ✓ | | | | |
 | `_BOPForm` | | ✓ | | | | |
 

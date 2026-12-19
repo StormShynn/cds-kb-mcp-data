@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `land` |  |  |
-| `NationalClassification` | ✓ | |  | `glo_natl_clfn_code` |  |  |
+| `Country` | ✓ | |  | `land` | `CHAR(3)` | Country/Region Key |
+| `NationalClassification` | ✓ | |  | `glo_natl_clfn_code` | `CHAR(12)` | National Classification Code |
 | `_Country` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

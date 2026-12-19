@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnAdhocSetBrkdwnType` | ✓ | |  |  |  |  |
-| `CnsldtnAdhocSetBrkdwnTypeText` |  | |  | `cast(_Text[1: Language=$session.system_language].CnsldtnAdhocSetBrkdwnTypeText as fincs_description_text_60 preserving type )` |  |  |
-| `DomainValue` |  | | `_AdhocSetBrkdwnType` | `DomainValue` |  |  |
+| `CnsldtnAdhocSetBrkdwnType` | ✓ | |  |  | `CHAR(1)` | Ad Hoc Set Breakdown Type |
+| `CnsldtnAdhocSetBrkdwnTypeText` |  | |  | `cast(_Text[1: Language=$session.system_language].CnsldtnAdhocSetBrkdwnTypeText as fincs_description_text_60 preserving type )` | `CHAR(60)` | Description |
+| `DomainValue` |  | | `_AdhocSetBrkdwnType` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 
 ## Source Code
 

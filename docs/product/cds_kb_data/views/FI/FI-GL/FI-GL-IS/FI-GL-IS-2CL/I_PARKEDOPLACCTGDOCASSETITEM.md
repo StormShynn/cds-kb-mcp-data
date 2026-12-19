@@ -41,75 +41,75 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SourceCompanyCode` | ✓ | |  | `ausbk` |  |  |
-| `SourceAccountingDocument` | ✓ | |  | `cast( belnr as fis_belnr preserving type )` |  |  |
-| `SourceFiscalYear` | ✓ | |  | `cast( gjahr as fis_gjahr_no_conv preserving type )` |  |  |
-| `ParkedAcctgDocAssetItem` | ✓ | |  | `cast( bzkey as fis_parked_gl_item preserving type )` |  |  |
-| `SourceAccountingDocumentItem` |  | |  | `cast(buzei as fis_buzei preserving type )` |  |  |
-| `CompanyCode` |  | |  | `cast( bukrs as fis_bukrs preserving type )` |  |  |
-| `AccountingDocumentType` |  | | `_ParkedOplAcctgDocument` | `AccountingDocumentType` |  |  |
-| `ControllingArea` |  | | `_SourceCompanyCode` | `ControllingArea` |  |  |
-| `PostingKey` |  | |  | `cast( bschl as fis_bschl preserving type )` |  |  |
-| `FinancialAccountType` |  | |  | `cast( 'A' as farp_koart preserving type )` |  |  |
-| `DebitCreditCode` |  | |  | `cast( case xnegp when 'X' then case shkzg when 'S' then 'H' when 'H' then 'S' end when '' then shkzg end as fis_shkzg preserving type )` |  |  |
-| `BusinessArea` |  | |  | `cast( gsber as fis_rbusa preserving type )` |  |  |
-| `PartnerBusinessArea` |  | |  | `cast(pargb as fis_pargb preserving type )` |  |  |
-| `TaxCode` |  | |  | `cast( mwskz as fis_mwskz preserving type )` |  |  |
-| `TaxType` |  | |  | `mwart` |  |  |
-| `AssignmentReference` |  | |  | `cast( zuonr as fis_zuonr preserving type )` |  |  |
-| `DocumentItemText` |  | |  | `cast( sgtxt as farp_sgtxt preserving type )` |  |  |
-| `CostCenter` |  | |  | `cast( kostl as fis_kostl preserving type )` |  |  |
-| `OrderID` |  | |  | `aufnr` |  |  |
-| `MasterFixedAsset` |  | |  | `cast( anln1 as fis_anln1 preserving type )` |  |  |
-| `FixedAsset` |  | |  | `cast( anln2 as fis_anln2 preserving type )` |  |  |
-| `AssetTransactionType` |  | |  | `anbwa` |  |  |
-| `PersonnelNumber` |  | |  | `pernr` |  |  |
-| `GLAccount` |  | |  | `cast( hkont as fis_racct preserving type )` |  |  |
-| `SpecialGLAccountAssignment` |  | |  | `cast( hzuon as fins_hzuon preserving type )` |  |  |
-| `Product` |  | |  | `cast (matnr as productnumber preserving type )` |  |  |
-| `Plant` |  | |  | `werks` |  |  |
-| `ProfitCenter` |  | |  | `cast( prctr as fis_prctr preserving type )` |  |  |
-| `JointVenture` |  | |  | `vname` |  |  |
-| `JointVentureEquityGroup` |  | |  | `egrup` |  |  |
-| `TaxJurisdiction` |  | |  | `cast( txjcd as fis_txjcd preserving type )` |  |  |
-| `REInternalFinNumber` |  | |  | `cast( imkey as recaimkeyfi preserving type )` |  |  |
-| `CommitmentItemShortID` |  | |  | `cast( fipos as fis_fipos_shortid preserving type )` |  |  |
-| `CostObject` |  | |  | `kstrg` |  |  |
-| `ProjectNetwork` |  | |  | `nplnr` |  |  |
-| `ProfitabilitySegment` |  | |  | `cast( paobjnr as rkeobjnr_char )` |  |  |
-| `FundsCenter` |  | |  | `cast( fistl as farp_fistl preserving type )` |  |  |
-| `Fund` |  | |  | `geber` |  |  |
-| `Reference2IDByBusinessPartner` |  | |  | `cast( xref2 as farp_xref2 preserving type )` |  |  |
-| `IsNegativePosting` |  | |  | `cast( xnegp as farp_xnegp preserving type )` |  |  |
-| `Reference3IDByBusinessPartner` |  | |  | `cast( xref3 as farp_xref3 preserving type )` |  |  |
-| `Region` |  | |  | `grirg` |  |  |
-| `BusinessPlace` |  | |  | `cast( bupla as farp_bupla preserving type )` |  |  |
-| `CostCtrActivityType` |  | |  | `lstar` |  |  |
-| `WBSElementInternalID` |  | |  | `cast( ps_psp_pnr as fis_wbsint_no_conv preserving type )` |  |  |
-| `GrantID` |  | |  | `grant_nbr` |  |  |
-| `Segment` |  | |  | `segment` |  |  |
-| `PartnerSegment` |  | |  | `psegment` |  |  |
-| `PartnerFund` |  | |  | `cast( pgeber as bp_p_geber preserving type )` |  |  |
-| `PartnerGrant` |  | |  | `pgrant_nbr` |  |  |
-| `BudgetPeriod` |  | |  | `budget_pd` |  |  |
-| `PartnerBudgetPeriod` |  | |  | `pbudget_pd` |  |  |
-| `TransactionCurrency` |  | | `_ParkedOplAcctgDocument` | `TransactionCurrency` |  |  |
-| `CompanyCodeCurrency` |  | | `_ParkedOplAcctgDocument` | `CompanyCodeCurrency` |  |  |
-| `AdditionalCurrency1` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency1` |  |  |
-| `AdditionalCurrency2` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency2` |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `case shkzg when 'H' then cast( cast(-dmbtr as abap.curr( 23,2)) as fis_hsl preserving type ) when 'S' then cast(dmbtr as fis_hsl preserving type ) end` |  |  |
-| `AmountInTransactionCurrency` |  | |  | `case shkzg when 'H' then cast( cast(-wrbtr as abap.curr( 23,2)) as fis_wsl preserving type ) when 'S' then cast(wrbtr as fis_wsl preserving type ) end` |  |  |
-| `AmountInAdditionalCurrency1` |  | |  | `case shkzg when 'H' then cast( cast(-dmbe2 as abap.curr( 23,2)) as fis_dmbe2 preserving type ) when 'S' then cast(dmbe2 as fis_dmbe2 preserving type ) end` |  |  |
-| `AmountInAdditionalCurrency2` |  | |  | `case shkzg when 'H' then cast( cast(-dmbe3 as abap.curr( 23,2)) as fis_dmbe3 preserving type ) when 'S' then cast(dmbe3 as fis_dmbe3 preserving type ) end` |  |  |
-| `TaxBaseAmountInCoCodeCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-hwbas as abap.curr( 23,2)) as hwbas_shl preserving type ) when 'S' then cast(hwbas as hwbas_shl preserving type ) end` |  |  |
-| `TaxBaseAmountInTransCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-fwbas as abap.curr( 23,2)) as fwbas_shl preserving type ) when 'S' then cast(fwbas as fwbas_shl preserving type ) end` |  |  |
-| `BaseUnit` |  | |  | `meins` |  |  |
-| `Quantity` |  | |  | `menge` |  |  |
-| `AssetValueDate` |  | |  | `bzdat` |  |  |
-| `CompanyCodeCurrencyDetnMethod` |  | |  | `hwmet` |  |  |
-| `FunctionalArea` |  | |  | `fkber` |  |  |
-| `FundedProgram` |  | |  | `measure` |  |  |
-| `IsNotCashDiscountLiable` |  | |  | `xskrl` |  |  |
+| `SourceCompanyCode` | ✓ | |  | `ausbk` | `CHAR(4)` | Source Company Code |
+| `SourceAccountingDocument` | ✓ | |  | `cast( belnr as fis_belnr preserving type )` | `CHAR(10)` | Journal Entry |
+| `SourceFiscalYear` | ✓ | |  | `cast( gjahr as fis_gjahr_no_conv preserving type )` | `NUMC(4)` | Fiscal Year |
+| `ParkedAcctgDocAssetItem` | ✓ | |  | `cast( bzkey as fis_parked_gl_item preserving type )` | `NUMC(3)` | Id of a GL account item of a parked accounting document |
+| `SourceAccountingDocumentItem` |  | |  | `cast(buzei as fis_buzei preserving type )` | `NUMC(3)` | Journal Entry Posting View Item |
+| `CompanyCode` |  | |  | `cast( bukrs as fis_bukrs preserving type )` | `CHAR(4)` | Company Code |
+| `AccountingDocumentType` |  | | `_ParkedOplAcctgDocument` | `AccountingDocumentType` | `CHAR(2)` | Journal Entry Type |
+| `ControllingArea` |  | | `_SourceCompanyCode` | `ControllingArea` | `CHAR(4)` | Controlling Area |
+| `PostingKey` |  | |  | `cast( bschl as fis_bschl preserving type )` | `CHAR(2)` | Posting Key |
+| `FinancialAccountType` |  | |  | `cast( 'A' as farp_koart preserving type )` | `CHAR(1)` | Account Type |
+| `DebitCreditCode` |  | |  | `cast( case xnegp when 'X' then case shkzg when 'S' then 'H' when 'H' then 'S' end when '' then shkzg end as fis_shkzg preserving type )` | `CHAR(1)` | Debit/Credit Code |
+| `BusinessArea` |  | |  | `cast( gsber as fis_rbusa preserving type )` | `CHAR(4)` | Business Area |
+| `PartnerBusinessArea` |  | |  | `cast(pargb as fis_pargb preserving type )` | `CHAR(4)` | Partner Business Area |
+| `TaxCode` |  | |  | `cast( mwskz as fis_mwskz preserving type )` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `TaxType` |  | |  | `mwart` | `CHAR(1)` | Tax Type |
+| `AssignmentReference` |  | |  | `cast( zuonr as fis_zuonr preserving type )` | `CHAR(18)` | Assignment Reference |
+| `DocumentItemText` |  | |  | `cast( sgtxt as farp_sgtxt preserving type )` | `CHAR(50)` | Item Text |
+| `CostCenter` |  | |  | `cast( kostl as fis_kostl preserving type )` | `CHAR(10)` | Cost Center |
+| `OrderID` |  | |  | `aufnr` | `CHAR(12)` | Order Number |
+| `MasterFixedAsset` |  | |  | `cast( anln1 as fis_anln1 preserving type )` | `CHAR(12)` | Fixed Asset (Main Asset Number) |
+| `FixedAsset` |  | |  | `cast( anln2 as fis_anln2 preserving type )` | `CHAR(4)` | Asset Subnumber |
+| `AssetTransactionType` |  | |  | `anbwa` | `CHAR(3)` | Asset Transaction Type |
+| `PersonnelNumber` |  | |  | `pernr` | `NUMC(8)` | Personnel Number |
+| `GLAccount` |  | |  | `cast( hkont as fis_racct preserving type )` | `CHAR(10)` | G/L Account |
+| `SpecialGLAccountAssignment` |  | |  | `cast( hzuon as fins_hzuon preserving type )` | `CHAR(18)` | Assignment Number for Special G/L Accounts |
+| `Product` |  | |  | `cast (matnr as productnumber preserving type )` | `CHAR(40)` | Product |
+| `Plant` |  | |  | `werks` | `CHAR(4)` | Plant |
+| `ProfitCenter` |  | |  | `cast( prctr as fis_prctr preserving type )` | `CHAR(10)` | Profit Center |
+| `JointVenture` |  | |  | `vname` | `CHAR(6)` | Joint Venture |
+| `JointVentureEquityGroup` |  | |  | `egrup` | `CHAR(3)` | Equity Group |
+| `TaxJurisdiction` |  | |  | `cast( txjcd as fis_txjcd preserving type )` | `CHAR(15)` | Tax Jurisdiction |
+| `REInternalFinNumber` |  | |  | `cast( imkey as recaimkeyfi preserving type )` | `CHAR(8)` | Internal Key of Real Estate Object (FI) |
+| `CommitmentItemShortID` |  | |  | `cast( fipos as fis_fipos_shortid preserving type )` | `CHAR(14)` | Commitment Item ShortID |
+| `CostObject` |  | |  | `kstrg` | `CHAR(12)` | Cost Object |
+| `ProjectNetwork` |  | |  | `nplnr` | `CHAR(12)` | Network Number for Account Assignment |
+| `ProfitabilitySegment` |  | |  | `cast( paobjnr as rkeobjnr_char )` | `CHAR(10)` | Profitability Segment |
+| `FundsCenter` |  | |  | `cast( fistl as farp_fistl preserving type )` | `CHAR(16)` | Funds Management Center |
+| `Fund` |  | |  | `geber` | `CHAR(10)` | Fund |
+| `Reference2IDByBusinessPartner` |  | |  | `cast( xref2 as farp_xref2 preserving type )` | `CHAR(12)` | Business Partner Reference Key 2 |
+| `IsNegativePosting` |  | |  | `cast( xnegp as farp_xnegp preserving type )` | `CHAR(1)` | Indicator: Negative Posting |
+| `Reference3IDByBusinessPartner` |  | |  | `cast( xref3 as farp_xref3 preserving type )` | `CHAR(20)` | Reference Key for Line Item |
+| `Region` |  | |  | `grirg` | `CHAR(3)` | Region (State, Province, County) |
+| `BusinessPlace` |  | |  | `cast( bupla as farp_bupla preserving type )` | `CHAR(4)` | Business Place |
+| `CostCtrActivityType` |  | |  | `lstar` | `CHAR(6)` | Activity Type |
+| `WBSElementInternalID` |  | |  | `cast( ps_psp_pnr as fis_wbsint_no_conv preserving type )` | `NUMC(8)` | WBS Element Internal ID |
+| `GrantID` |  | |  | `grant_nbr` | `CHAR(20)` | Grant |
+| `Segment` |  | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `PartnerSegment` |  | |  | `psegment` | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `PartnerFund` |  | |  | `cast( pgeber as bp_p_geber preserving type )` | `CHAR(10)` | Partner Fund |
+| `PartnerGrant` |  | |  | `pgrant_nbr` | `CHAR(20)` | Partner Grant |
+| `BudgetPeriod` |  | |  | `budget_pd` | `CHAR(10)` | Budget Period |
+| `PartnerBudgetPeriod` |  | |  | `pbudget_pd` | `CHAR(10)` | FM: Partner Budget Period |
+| `TransactionCurrency` |  | | `_ParkedOplAcctgDocument` | `TransactionCurrency` | `CUKY(5)` | Currency Key |
+| `CompanyCodeCurrency` |  | | `_ParkedOplAcctgDocument` | `CompanyCodeCurrency` | `CUKY(5)` | Company Code Currency |
+| `AdditionalCurrency1` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency1` | `CUKY(5)` | Additional Currency 1 |
+| `AdditionalCurrency2` |  | | `_ParkedOplAcctgDocument` | `AdditionalCurrency2` | `CUKY(5)` | Additional Currency 2 |
+| `AmountInCompanyCodeCurrency` |  | |  | `case shkzg when 'H' then cast( cast(-dmbtr as abap.curr( 23,2)) as fis_hsl preserving type ) when 'S' then cast(dmbtr as fis_hsl preserving type ) end` | `CURR(23)` | Amount in Company Code Currency |
+| `AmountInTransactionCurrency` |  | |  | `case shkzg when 'H' then cast( cast(-wrbtr as abap.curr( 23,2)) as fis_wsl preserving type ) when 'S' then cast(wrbtr as fis_wsl preserving type ) end` | `CURR(23)` | Amount in Transaction Currency |
+| `AmountInAdditionalCurrency1` |  | |  | `case shkzg when 'H' then cast( cast(-dmbe2 as abap.curr( 23,2)) as fis_dmbe2 preserving type ) when 'S' then cast(dmbe2 as fis_dmbe2 preserving type ) end` | `CURR(23)` | Amount in Additional Currency 1 |
+| `AmountInAdditionalCurrency2` |  | |  | `case shkzg when 'H' then cast( cast(-dmbe3 as abap.curr( 23,2)) as fis_dmbe3 preserving type ) when 'S' then cast(dmbe3 as fis_dmbe3 preserving type ) end` | `CURR(23)` | Amount in Additional Currency 2 |
+| `TaxBaseAmountInCoCodeCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-hwbas as abap.curr( 23,2)) as hwbas_shl preserving type ) when 'S' then cast(hwbas as hwbas_shl preserving type ) end` | `CURR(23)` | Tax Base Amount in Company Code Currency |
+| `TaxBaseAmountInTransCrcy` |  | |  | `case shkzg when 'H' then cast( cast(-fwbas as abap.curr( 23,2)) as fwbas_shl preserving type ) when 'S' then cast(fwbas as fwbas_shl preserving type ) end` | `CURR(23)` | Tax Base Amount in Transaction Currency |
+| `BaseUnit` |  | |  | `meins` | `UNIT(3)` | Base Unit of Measure |
+| `Quantity` |  | |  | `menge` | `QUAN(13)` | Quantity |
+| `AssetValueDate` |  | |  | `bzdat` | `DATS(8)` | Asset Value Date |
+| `CompanyCodeCurrencyDetnMethod` |  | |  | `hwmet` | `CHAR(1)` | Method with Which the Local Currency Amount Was Determined |
+| `FunctionalArea` |  | |  | `fkber` | `CHAR(16)` | Functional Area |
+| `FundedProgram` |  | |  | `measure` | `CHAR(24)` | Funded Program |
+| `IsNotCashDiscountLiable` |  | |  | `xskrl` | `CHAR(1)` | Indicator: Line Item Not Liable to Cash Discount? |
 | `_ControllingArea` |  | | `_SourceCompanyCode` | `_ControllingArea` |  |  |
 | `_CompanyCode` | | ✓ | | | | |
 | `_SourceCompanyCode` | | ✓ | | | | |

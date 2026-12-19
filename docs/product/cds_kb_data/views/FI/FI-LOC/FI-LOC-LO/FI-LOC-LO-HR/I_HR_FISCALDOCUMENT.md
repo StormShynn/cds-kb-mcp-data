@@ -40,28 +40,28 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `BusinessSpaceCode` | ✓ | |  | `bus_space_code` |  |  |
-| `ChargingDeviceCode` | ✓ | |  | `chg_dev_code` |  |  |
-| `FiscalDocument` | ✓ | |  | `fisc_document` |  |  |
-| `PostingFiscalYear` | ✓ | |  | `fiscal_year` |  |  |
-| `HR_FiscalDocumentType` | ✓ | |  | `appli` |  |  |
-| `PostingDate` |  | |  | `budat` |  |  |
-| `HR_CompanyOIB` |  | |  | `comp_oib` |  |  |
-| `FiscalPaymentMethod` |  | |  | `fisc_pay_meth` |  |  |
-| `HR_FiscalInvoiceStatus` |  | |  | `status` |  |  |
-| `RecordCreatedDate` |  | |  | `erdat` |  |  |
-| `ObjectCreatedByUser` |  | |  | `ernam` |  |  |
-| `InvoiceIssueTime` |  | |  | `erzet` |  |  |
-| `HR_UserOIB` |  | |  | `usr_oib` |  |  |
-| `DocumentReferenceID` |  | |  | `fisc_number` |  |  |
-| `SuplrBillgDocTotalGrossAmount` |  | |  | `amount` |  |  |
-| `SalesDocumentCurrency` |  | |  | `fisck` |  |  |
-| `DeliveryIsChanged` |  | |  | `later_del` |  |  |
-| `HR_InvoiceIsParagonInvoice` |  | |  | `paragon_inv` |  |  |
-| `HR_ParagonInvoice` |  | |  | `paragon_num` |  |  |
-| `IssuerProtectionCode` |  | |  | `prot_code` |  |  |
-| `InvoiceUniqueIdentifier` |  | |  | `jir` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `BusinessSpaceCode` | ✓ | |  | `bus_space_code` | `CHAR(4)` | Business Space Code |
+| `ChargingDeviceCode` | ✓ | |  | `chg_dev_code` | `CHAR(4)` | Charging Device Code |
+| `FiscalDocument` | ✓ | |  | `fisc_document` | `CHAR(10)` | Fiscalized Document |
+| `PostingFiscalYear` | ✓ | |  | `fiscal_year` | `NUMC(4)` | Fiscal Year |
+| `HR_FiscalDocumentType` | ✓ | |  | `appli` | `CHAR(1)` | Application |
+| `PostingDate` |  | |  | `budat` | `DATS(8)` | Posting Date in the Document |
+| `HR_CompanyOIB` |  | |  | `comp_oib` | `CHAR(11)` | OIB of the Company |
+| `FiscalPaymentMethod` |  | |  | `fisc_pay_meth` | `CHAR(1)` | Fiscal Payment Method |
+| `HR_FiscalInvoiceStatus` |  | |  | `status` | `CHAR(1)` | Fiscal Invoice Status |
+| `RecordCreatedDate` |  | |  | `erdat` | `DATS(8)` | Record Creation Date |
+| `ObjectCreatedByUser` |  | |  | `ernam` | `CHAR(12)` | Name of Person Responsible for Creating the Object |
+| `InvoiceIssueTime` |  | |  | `erzet` | `TIMS(6)` | Entry time |
+| `HR_UserOIB` |  | |  | `usr_oib` | `CHAR(11)` | OIB of the User |
+| `DocumentReferenceID` |  | |  | `fisc_number` | `CHAR(16)` | Reference Document Number |
+| `SuplrBillgDocTotalGrossAmount` |  | |  | `amount` | `CURR(15)` | Gross Value of Billing Document in Document Currency |
+| `SalesDocumentCurrency` |  | |  | `fisck` | `CUKY(5)` | SD Document Currency |
+| `DeliveryIsChanged` |  | |  | `later_del` | `CHAR(1)` | Later delivery of data |
+| `HR_InvoiceIsParagonInvoice` |  | |  | `paragon_inv` | `CHAR(1)` | Paragon Indicator |
+| `HR_ParagonInvoice` |  | |  | `paragon_num` | `CHAR(100)` | Paragon Invoice Number |
+| `IssuerProtectionCode` |  | |  | `prot_code` | `CHAR(32)` | Issuer Protection Code |
+| `InvoiceUniqueIdentifier` |  | |  | `jir` | `CHAR(36)` | JIR |
 
 ## Source Code
 

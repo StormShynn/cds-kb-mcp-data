@@ -39,22 +39,22 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `OrganizationalChange` | ✓ | |  | `orgl_change` |  |  |
-| `OrganizationalChangeActivity` |  | |  | `last_activity` |  |  |
-| `OrglChangeEffectiveDate` |  | |  | `effective_date` |  |  |
-| `OrglChangeCreationDateTime` |  | |  | `creation_timestamp` |  |  |
-| `OrglChangeCreatedByUser` |  | |  | `created_by_user` |  |  |
-| `OrglChangeLastChangeDateTime` |  | |  | `last_change_timestamp` |  |  |
-| `OrglChangeLastChangedByUser` |  | |  | `last_changed_by_user` |  |  |
-| `OrglChangeProcessingStatus` |  | |  | `processing_status` |  |  |
-| `OrglChangeApplicationVersion` |  | |  | `appl_version` |  |  |
-| `OrganizationalChangeJobType` |  | | `_LastActivity` | `OrganizationalChangeJobType` |  |  |
-| `ApplicationLog` |  | | `_LastActivity` | `ApplicationLog` |  |  |
-| `StatusCode` |  | | `_LastActivity` | `JobStatusValue` |  |  |
-| `NumberOfUniqueWarnings` |  | | `_LastActivity` | `NumberOfUniqueWarnings` |  |  |
-| `NumberOfUniqueErrors` |  | | `_LastActivity` | `NumberOfUniqueErrors` |  |  |
-| `ApplicationJob` |  | | `_LastActivity` | `ApplicationJob` |  |  |
-| `ApplicationJobName` |  | | `_LastActivity` | `ApplicationJobName` |  |  |
+| `OrganizationalChange` | ✓ | |  | `orgl_change` | `CHAR(10)` | Orgl Change |
+| `OrganizationalChangeActivity` |  | |  | `last_activity` | `NUMC(5)` | Activity ID |
+| `OrglChangeEffectiveDate` |  | |  | `effective_date` | `DATS(8)` | Effective Date |
+| `OrglChangeCreationDateTime` |  | |  | `creation_timestamp` | `DEC(15)` | Creation Timestamp |
+| `OrglChangeCreatedByUser` |  | |  | `created_by_user` | `CHAR(12)` | Created by |
+| `OrglChangeLastChangeDateTime` |  | |  | `last_change_timestamp` | `DEC(15)` | Last Chg Timestamp |
+| `OrglChangeLastChangedByUser` |  | |  | `last_changed_by_user` | `CHAR(12)` | Last Changed by |
+| `OrglChangeProcessingStatus` |  | |  | `processing_status` | `CHAR(3)` | Processing Status |
+| `OrglChangeApplicationVersion` |  | |  | `appl_version` | `CHAR(1)` | Application Version |
+| `OrganizationalChangeJobType` |  | | `_LastActivity` | `OrganizationalChangeJobType` | `CHAR(1)` | Job Type |
+| `ApplicationLog` |  | | `_LastActivity` | `ApplicationLog` | `CHAR(20)` | Application Log: Log Number |
+| `StatusCode` |  | | `_LastActivity` | `JobStatusValue` | `CHAR(1)` | State of Background Job |
+| `NumberOfUniqueWarnings` |  | | `_LastActivity` | `NumberOfUniqueWarnings` | `INT4(10)` | Number of Warnings |
+| `NumberOfUniqueErrors` |  | | `_LastActivity` | `NumberOfUniqueErrors` | `INT4(10)` | Numbers of Errors |
+| `ApplicationJob` |  | | `_LastActivity` | `ApplicationJob` | `CHAR(8)` | Job ID Number |
+| `ApplicationJobName` |  | | `_LastActivity` | `ApplicationJobName` | `CHAR(32)` | Background Job Name |
 | `_LastActivity` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 | `_WBSElement` | | ✓ | | | | |

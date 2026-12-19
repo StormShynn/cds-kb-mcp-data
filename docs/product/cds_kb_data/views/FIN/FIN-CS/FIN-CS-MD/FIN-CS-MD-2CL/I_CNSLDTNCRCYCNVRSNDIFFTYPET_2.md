@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainText.Language as spras preserving type )` |  |  |
-| `CurrencyConversionsDiffType` | ✓ | |  | `cast(left(_DomainText.DomainValue, 1) as fincs_currencycnvrsnsdifftype)` |  |  |
-| `CurrencyConversionsDiffTypeTxt` |  | | `_DomainText` | `DomainValueText` |  |  |
-| `DomainValue` |  | | `_DomainText` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainText.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `CurrencyConversionsDiffType` | ✓ | |  | `cast(left(_DomainText.DomainValue, 1) as fincs_currencycnvrsnsdifftype)` | `NUMC(1)` | Currency Translation Indicator |
+| `CurrencyConversionsDiffTypeTxt` |  | | `_DomainText` | `DomainValueText` | `CHAR(60)` | Description |
+| `DomainValue` |  | | `_DomainText` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_CrcyCnvrsnDiffType` | | ✓ | | | | |
 
 ## Associations

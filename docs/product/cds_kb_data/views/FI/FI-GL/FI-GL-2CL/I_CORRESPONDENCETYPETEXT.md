@@ -40,11 +40,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `Correspondence` | ✓ | |  | `event` |  |  |
-| `CorrespondenceName` |  | |  | `ltext` |  |  |
-| `CorrespondenceFirstDateName` |  | |  | `dtex1` |  |  |
-| `CorrespondenceSecondDateName` |  | |  | `dtex2` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `Correspondence` | ✓ | |  | `event` | `CHAR(5)` | Identification for Correspondence |
+| `CorrespondenceName` |  | |  | `ltext` | `CHAR(40)` | Correspondence Type |
+| `CorrespondenceFirstDateName` |  | |  | `dtex1` | `CHAR(20)` | Name of First Date Specification |
+| `CorrespondenceSecondDateName` |  | |  | `dtex2` | `CHAR(20)` | Name of Second Date Specification |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

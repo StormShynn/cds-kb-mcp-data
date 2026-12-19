@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CurrencyRole` | ✓ | |  | `curtype` |  |  |
-| `Currency` |  | |  | `waers` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CurrencyRole` | ✓ | |  | `curtype` | `CHAR(2)` | Currency Type |
+| `Currency` |  | |  | `waers` | `CUKY(5)` | Currency Key |
 | `_Currency` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_CurrencyRole` | | ✓ | | | | |

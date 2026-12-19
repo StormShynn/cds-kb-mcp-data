@@ -40,17 +40,17 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ExtTaxCalculationTraceUUID` | ✓ | |  | `guid` |  |  |
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `ConditionApplication` | ✓ | |  | `kappl` |  |  |
-| `ExtTaxCalcDocumentCategory` | ✓ | |  | `doc_category` |  |  |
-| `ExtTaxCalcDocumentNumber` | ✓ | |  | `doc_number` |  |  |
-| `ExtTaxCalculationFiscalYear` | ✓ | |  | `doc_fiscal_year` |  |  |
-| `ExtTaxCalculationItemNumber` | ✓ | |  | `doc_item` |  |  |
-| `ExtTaxCalculationDateTime` |  | |  | `cast(timestamp as tzntstmps preserving type)` |  |  |
-| `ConditionTaxCode` |  | |  | `tax_type_code` |  |  |
-| `ExtTaxCalcTaxJurisdiction` |  | |  | `tax_jurisdiction_code` |  |  |
-| `PricingDate` |  | |  | `tax_date` |  |  |
+| `ExtTaxCalculationTraceUUID` | ✓ | |  | `guid` | `RAW(16)` | Trace GUID |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `ConditionApplication` | ✓ | |  | `kappl` | `CHAR(2)` | Application |
+| `ExtTaxCalcDocumentCategory` | ✓ | |  | `doc_category` | `CHAR(4)` | Document Category |
+| `ExtTaxCalcDocumentNumber` | ✓ | |  | `doc_number` | `CHAR(10)` | Document Number |
+| `ExtTaxCalculationFiscalYear` | ✓ | |  | `doc_fiscal_year` | `NUMC(4)` | Fiscal Year |
+| `ExtTaxCalculationItemNumber` | ✓ | |  | `doc_item` | `NUMC(6)` | Item Number |
+| `ExtTaxCalculationDateTime` |  | |  | `cast(timestamp as tzntstmps preserving type)` | `DEC(15)` | UTC Time Stamp in Short Form (YYYYMMDDhhmmss) |
+| `ConditionTaxCode` |  | |  | `tax_type_code` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `ExtTaxCalcTaxJurisdiction` |  | |  | `tax_jurisdiction_code` | `CHAR(15)` | Tax Jurisdiction |
+| `PricingDate` |  | |  | `tax_date` | `DATS(8)` | Date for Pricing and Exchange Rate |
 | `ExtTaxCalcRequestPayloadText` |  | |  | `request` |  |  |
 | `ExtTaxCalcResponsePayloadText` |  | |  | `response` |  |  |
 

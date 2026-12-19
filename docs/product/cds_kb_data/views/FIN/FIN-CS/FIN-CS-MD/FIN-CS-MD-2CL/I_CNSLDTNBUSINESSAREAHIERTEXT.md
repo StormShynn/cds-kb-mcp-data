@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `CnsldtnBusinessAreaHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierHierarchyID as fincs_businessareahierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnBusinessAreaHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_description_text_50 preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnBusinessAreaHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierHierarchyID as fincs_businessareahierarchy preserving type )` | `CHAR(40)` | Consolidation Business Area Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnBusinessAreaHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_description_text_50 preserving type )` | `CHAR(50)` | Description |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

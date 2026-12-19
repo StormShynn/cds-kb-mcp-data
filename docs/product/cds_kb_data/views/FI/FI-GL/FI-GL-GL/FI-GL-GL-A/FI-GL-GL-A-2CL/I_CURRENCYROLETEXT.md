@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CurrencyRole` | ✓ | |  | `curtype` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `CurrencyRoleName` |  | |  | `cast( name as fac_crcyrole_txt preserving type )` |  |  |
+| `CurrencyRole` | ✓ | |  | `curtype` | `CHAR(2)` | Currency Type |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `CurrencyRoleName` |  | |  | `cast( name as fac_crcyrole_txt preserving type )` | `CHAR(60)` | Currency Role Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

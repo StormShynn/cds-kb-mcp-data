@@ -55,14 +55,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AFDFUniqueKeyUUID` | ✓ | |  |  |  |  |
-| `BillingDocument` | ✓ | |  | `cast( AFDFDocumentKey1 as vbeln_vf )` |  |  |
-| `OfficialDocumentNumberCountry` |  | |  |  |  |  |
-| `OfficialDocumentNumberType` |  | |  |  |  |  |
-| `OfficialDocumentNumber` |  | |  |  |  |  |
-| `ODNLegalDateTimeText` |  | |  |  |  |  |
-| `OfficialDocumentNumberIntType` |  | |  |  |  |  |
-| `OfficialDocumentNumberTypeText` |  | |  |  |  |  |
+| `AFDFUniqueKeyUUID` | ✓ | |  |  | `RAW(16)` | Globally Unique Identifier |
+| `BillingDocument` | ✓ | |  | `cast( AFDFDocumentKey1 as vbeln_vf )` | `CHAR(10)` | Billing Document |
+| `OfficialDocumentNumberCountry` |  | |  |  | `CHAR(3)` | Official Document Number Country/Region |
+| `OfficialDocumentNumberType` |  | |  |  | `CHAR(6)` | Official Document Number Type |
+| `OfficialDocumentNumber` |  | |  |  | `CHAR(200)` | DEPRECATED: ODN Value (200 Characters) |
+| `ODNLegalDateTimeText` |  | |  |  | `CHAR(30)` | ODN Legal Timestamp |
+| `OfficialDocumentNumberIntType` |  | |  |  | `CHAR(6)` | Official Document Number Internal Type |
+| `OfficialDocumentNumberTypeText` |  | |  |  | `CHAR(40)` | Official Document Number Type Description |
 | `_Country` | | ✓ | | | | |
 
 ## Associations

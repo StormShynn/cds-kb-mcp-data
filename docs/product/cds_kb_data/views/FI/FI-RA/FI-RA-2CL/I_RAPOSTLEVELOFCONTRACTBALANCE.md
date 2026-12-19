@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RAPostLevelOfContractBalance` | ✓ | |  | `cast(dd07l.domvalue_l as farr_liability_post_mode)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `RAPostLevelOfContractBalance` | ✓ | |  | `cast(dd07l.domvalue_l as farr_liability_post_mode)` | `CHAR(1)` | Level for Posting Liabilities and Assets to Posting Table |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

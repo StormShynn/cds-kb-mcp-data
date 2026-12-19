@@ -38,8 +38,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RAPerfOblgnCategory` | ✓ | |  | `cast(dd07l.domvalue_l as farr_cds_pob_category)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `RAPerfOblgnCategory` | ✓ | |  | `cast(dd07l.domvalue_l as farr_cds_pob_category)` | `CHAR(1)` | POB Category (Standard POB/Contract Acquisition Cost POB) |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

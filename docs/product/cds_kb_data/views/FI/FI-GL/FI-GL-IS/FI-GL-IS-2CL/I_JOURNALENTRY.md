@@ -41,111 +41,111 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `FiscalYear` | ✓ | |  | `gjahr` |  |  |
-| `AccountingDocument` | ✓ | |  | `belnr` |  |  |
-| `AccountingDocumentType` |  | |  | `blart` |  |  |
-| `DocumentDate` |  | |  | `bldat` |  |  |
-| `PostingDate` |  | |  | `budat` |  |  |
-| `FiscalPeriod` |  | |  | `cast( P_BKPF_COM.monat as fins_fiscalperiod )` |  |  |
-| `AccountingDocumentCreationDate` |  | |  | `cpudt` |  |  |
-| `CreationTime` |  | |  | `cputm` |  |  |
-| `LastManualChangeDate` |  | |  | `cast ( P_BKPF_COM.aedat as fis_lastmanualchangedate preserving type )` |  |  |
-| `LastAutomaticChangeDate` |  | |  | `cast ( P_BKPF_COM.upddt as fis_lastautomaticchangedate preserving type )` |  |  |
-| `LastChangeDate` |  | |  | `case when ( P_BKPF_COM.upddt is not initial and P_BKPF_COM.upddt > P_BKPF_COM.aedat ) then upddt when P_BKPF_COM.aedat is not initial then cast ( P_BKPF_COM.aedat as ttet_dt_chg_date preserving type ) else cast ( P_BKPF_COM.cpudt as ttet_dt_chg_date preserving type ) end` |  |  |
-| `ExchangeRateDate` |  | |  | `wwert` |  |  |
-| `AccountingDocCreatedByUser` |  | |  | `usnam` |  |  |
-| `TransactionCode` |  | |  | `tcode` |  |  |
-| `IntercompanyTransaction` |  | |  | `bvorg` |  |  |
-| `DocumentReferenceID` |  | |  | `xblnr` |  |  |
-| `RecurringAccountingDocument` |  | |  | `dbblg` |  |  |
-| `RecrrgJournalEntryCompanyCode` |  | |  | `dbblg_bukrs` |  |  |
-| `RecrrgJournalEntryFiscalYear` |  | |  | `dbblg_gjahr` |  |  |
-| `ReverseDocument` |  | |  | `stblg` |  |  |
-| `ReverseDocumentFiscalYear` |  | |  | `stjah` |  |  |
-| `AccountingDocumentHeaderText` |  | |  | `bktxt` |  |  |
-| `TransactionCurrency` |  | |  | `waers` |  |  |
-| `AbsoluteExchangeRate` |  | |  | `cast(abs(P_BKPF_COM.kursf) as fis_absolute_exchangerate preserving type)` |  |  |
-| `ExchangeRate` |  | |  | `kursf` |  |  |
-| `ExchRateIsIndirectQuotation` |  | |  | `cast(case when P_BKPF_COM.kursf < 0 then 'X' when P_BKPF_COM.kursf >= 0 then ' ' end as fis_indirect_quotation preserving type)` |  |  |
-| `EffectiveExchangeRate` |  | |  | `cast(case when P_BKPF_COM.kursf < 0 then division(1,abs(P_BKPF_COM.kursf),5) when P_BKPF_COM.kursf >= 0 then P_BKPF_COM.kursf end as fis_effective_exchangerate)` |  |  |
-| `AccountingDocumentCategory` |  | |  | `bstat` |  |  |
-| `NetAmountIsPosted` |  | |  | `xnetb` |  |  |
-| `JrnlEntryIsPostedToPrevPeriod` |  | |  | `xrueb` |  |  |
-| `BusinessTransactionType` |  | |  | `glvor` |  |  |
-| `JrnlEntryBusinessTransType` |  | |  | `cbttype` |  |  |
-| `BatchInputSession` |  | |  | `grpid` |  |  |
-| `ReferenceDocumentType` |  | |  | `awtyp` |  |  |
-| `OriginalReferenceDocument` |  | |  | `awkey` |  |  |
-| `FinancialManagementArea` |  | |  | `fikrs` |  |  |
-| `CompanyCodeCurrency` |  | |  | `hwaer` |  |  |
-| `AdditionalCurrency1` |  | |  | `hwae2` |  |  |
-| `AdditionalCurrency2` |  | |  | `hwae3` |  |  |
-| `ReversalIsPlanned` |  | |  | `xstov` |  |  |
-| `PlannedReversalDate` |  | |  | `stodt` |  |  |
-| `TaxIsCalculatedAutomatically` |  | |  | `xmwst` |  |  |
-| `AdditionalCurrency1Role` |  | |  | `curt2` |  |  |
-| `AdditionalCurrency2Role` |  | |  | `curt3` |  |  |
-| `TaxBaseAmountIsNetAmount` |  | |  | `xsnet` |  |  |
-| `SourceCompanyCode` |  | |  | `ausbk` |  |  |
-| `LogicalSystem` |  | |  | `awsys` |  |  |
-| `ReferenceDocumentLogicalSystem` |  | |  | `cast(P_BKPF_COM.awsys as fis_awsys preserving type)` |  |  |
-| `TaxAbsoluteExchangeRate` |  | |  | `cast(abs(P_BKPF_COM.txkrs) as fis_absolute_txkrs_bkpf preserving type)` |  |  |
-| `TaxExchangeRate` |  | |  | `txkrs` |  |  |
-| `TaxExchRateIsIndirectQuotation` |  | |  | `cast(case when P_BKPF_COM.txkrs < 0 then 'X' when P_BKPF_COM.txkrs >= 0 then ' ' end as fis_tax_indirect_quotation preserving type)` |  |  |
-| `TaxEffectiveExchangeRate` |  | |  | `cast(case when P_BKPF_COM.txkrs < 0 then division(1,abs(P_BKPF_COM.txkrs),5) when P_BKPF_COM.txkrs >= 0 then P_BKPF_COM.txkrs end as fis_tax_effective_exchangerate)` |  |  |
-| `CtryCrcyTxAbsoluteExchangeRate` |  | |  | `cast(abs(P_BKPF_COM.ctxkrs) as ctrycrcytxabsoluteexchangerate preserving type)` |  |  |
-| `CtryCrcyTaxEffctvExchangeRate` |  | |  | `cast(case when P_BKPF_COM.ctxkrs < 0 then division(1,abs(P_BKPF_COM.ctxkrs),5) when P_BKPF_COM.ctxkrs >= 0 then P_BKPF_COM.ctxkrs end as ctrycrcytaxeffctvexchangerate)` |  |  |
-| `ReversalReason` |  | |  | `stgrd` |  |  |
-| `ParkedByUser` |  | |  | `cast(P_BKPF_COM.ppnam as fis_ppnam preserving type )` |  |  |
-| `ParkingDate` |  | |  | `ppdat` |  |  |
-| `ParkingTime` |  | |  | `pptme` |  |  |
-| `ParkingTransactionCode` |  | |  | `PPTCOD` |  |  |
-| `Branch` |  | |  | `brnch` |  |  |
-| `NmbrOfPages` |  | |  | `numpg` |  |  |
-| `IsDiscountDocument` |  | |  | `adisc` |  |  |
-| `Reference1InDocumentHeader` |  | |  | `xref1_hd` |  |  |
-| `Reference2InDocumentHeader` |  | |  | `xref2_hd` |  |  |
-| `InvoiceReceiptDate` |  | |  | `reindat` |  |  |
-| `Ledger` |  | |  | `rldnr` |  |  |
-| `LedgerGroup` |  | |  | `ldgrp` |  |  |
-| `AlternativeReferenceDocument` |  | |  | `cast(P_BKPF_COM.xblnr_alt as fis_xblnr_alt_alpha preserving type )` |  |  |
-| `TaxReportingDate` |  | |  | `vatdate` |  |  |
-| `TaxFulfillmentDate` |  | |  | `fulfilldate` |  |  |
-| `AccountingDocumentClass` |  | |  | `doccat` |  |  |
-| `ExchangeRateType` |  | |  | `kurst` |  |  |
-| `MarketDataAbsoluteExchangeRate` |  | |  | `cast(abs(P_BKPF_COM.kursx) as marketdataabsoluteexchangerate preserving type)` |  |  |
-| `MktDataEffectiveExchangeRate` |  | |  | `cast(case when P_BKPF_COM.kursx < 0 then division(1,abs(P_BKPF_COM.kursx),5) when P_BKPF_COM.kursx >= 0 then P_BKPF_COM.kursx end as mktdataeffectiveexchangerate)` |  |  |
-| `SenderLogicalSystem` |  | |  | `logsystem_sender` |  |  |
-| `SenderCompanyCode` |  | |  | `bukrs_sender` |  |  |
-| `SenderAccountingDocument` |  | |  | `belnr_sender` |  |  |
-| `SenderFiscalYear` |  | |  | `gjahr_sender` |  |  |
-| `ReversalReferenceDocumentCntxt` |  | |  | `aworg_rev` |  |  |
-| `ReversalReferenceDocument` |  | |  | `awref_rev` |  |  |
-| `LatePaymentReason` |  | |  | `penrc` |  |  |
-| `SalesDocumentCondition` |  | |  | `knumv` |  |  |
-| `IsReversal` |  | |  | `xreversing` |  |  |
-| `IsReversed` |  | |  | `xreversed` |  |  |
-| `GLBusinessTransactionGroup` |  | |  | `glbtgrp` |  |  |
-| `CostAccountingValuationDate` |  | |  | `co_valdt` |  |  |
-| `TaxCountry` |  | |  | `TAX_COUNTRY_HD` |  |  |
-| `JournalEntryLastChangeDateTime` |  | |  | `last_change_datetime` |  |  |
-| `JournalEntryIsSecondaryEntry` |  | |  | `XSECONDARY` |  |  |
-| `JournalEntryReprocessingStatus` |  | |  | `reprocessing_status_code` |  |  |
-| `JrnlEntryCntrySpecificRef1` |  | |  | `glo_ref1_hd` |  |  |
-| `JrnlEntryCntrySpecificDate1` |  | |  | `glo_dat1_hd` |  |  |
-| `JrnlEntryCntrySpecificRef2` |  | |  | `glo_ref2_hd` |  |  |
-| `JrnlEntryCntrySpecificDate2` |  | |  | `glo_dat2_hd` |  |  |
-| `JrnlEntryCntrySpecificRef3` |  | |  | `glo_ref3_hd` |  |  |
-| `JrnlEntryCntrySpecificDate3` |  | |  | `glo_dat3_hd` |  |  |
-| `JrnlEntryCntrySpecificRef4` |  | |  | `glo_ref4_hd` |  |  |
-| `JrnlEntryCntrySpecificDate4` |  | |  | `glo_dat4_hd` |  |  |
-| `JrnlEntryCntrySpecificRef5` |  | |  | `glo_ref5_hd` |  |  |
-| `JrnlEntryCntrySpecificDate5` |  | |  | `glo_dat5_hd` |  |  |
-| `JrnlEntryCntrySpecificBP1` |  | |  | `glo_bp1_hd` |  |  |
-| `JrnlEntryCntrySpecificBP2` |  | |  | `glo_bp2_hd` |  |  |
-| `WithholdingTaxReportingDate` |  | |  | `whtdate` |  |  |
-| `EntryViewPostingControl` |  | |  | `ev_postng_ctrl` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `FiscalYear` | ✓ | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocument` | ✓ | |  | `belnr` | `CHAR(10)` | Journal Entry |
+| `AccountingDocumentType` |  | |  | `blart` | `CHAR(2)` | Journal Entry Type |
+| `DocumentDate` |  | |  | `bldat` | `DATS(8)` | Journal Entry Date |
+| `PostingDate` |  | |  | `budat` | `DATS(8)` | Posting Date |
+| `FiscalPeriod` |  | |  | `cast( P_BKPF_COM.monat as fins_fiscalperiod )` | `NUMC(3)` | Fiscal Period |
+| `AccountingDocumentCreationDate` |  | |  | `cpudt` | `DATS(8)` | Accounting Document Entry Date |
+| `CreationTime` |  | |  | `cputm` | `TIMS(6)` | Creation Time |
+| `LastManualChangeDate` |  | |  | `cast ( P_BKPF_COM.aedat as fis_lastmanualchangedate preserving type )` | `DATS(8)` | Calendar date of the last manual change in document |
+| `LastAutomaticChangeDate` |  | |  | `cast ( P_BKPF_COM.upddt as fis_lastautomaticchangedate preserving type )` | `DATS(8)` | Calendar date of the last automatic change in document |
+| `LastChangeDate` |  | |  | `case when ( P_BKPF_COM.upddt is not initial and P_BKPF_COM.upddt > P_BKPF_COM.aedat ) then upddt when P_BKPF_COM.aedat is not initial then cast ( P_BKPF_COM.aedat as ttet_dt_chg_date preserving type ) else cast ( P_BKPF_COM.cpudt as ttet_dt_chg_date preserving type ) end` | `DATS(8)` | Last Change Date |
+| `ExchangeRateDate` |  | |  | `wwert` | `DATS(8)` | Exchange Rate Date |
+| `AccountingDocCreatedByUser` |  | |  | `usnam` | `CHAR(12)` | User that created the journal entry |
+| `TransactionCode` |  | |  | `tcode` | `CHAR(20)` | Transaction Code |
+| `IntercompanyTransaction` |  | |  | `bvorg` | `CHAR(16)` | Intercompany Transaction Number |
+| `DocumentReferenceID` |  | |  | `xblnr` | `CHAR(16)` | Document Reference ID |
+| `RecurringAccountingDocument` |  | |  | `dbblg` | `CHAR(10)` | Recurring Journal Entry |
+| `RecrrgJournalEntryCompanyCode` |  | |  | `dbblg_bukrs` | `CHAR(4)` | Recurring Journal Entry Company Code |
+| `RecrrgJournalEntryFiscalYear` |  | |  | `dbblg_gjahr` | `NUMC(4)` | Recurring Journal Entry Fiscal Year |
+| `ReverseDocument` |  | |  | `stblg` | `CHAR(10)` | Reverse Document |
+| `ReverseDocumentFiscalYear` |  | |  | `stjah` | `NUMC(4)` | Reverse Document Fiscal Year |
+| `AccountingDocumentHeaderText` |  | |  | `bktxt` | `CHAR(25)` | Document Header Text |
+| `TransactionCurrency` |  | |  | `waers` | `CUKY(5)` | Currency Key |
+| `AbsoluteExchangeRate` |  | |  | `cast(abs(P_BKPF_COM.kursf) as fis_absolute_exchangerate preserving type)` | `DEC(9)` | Absolute Exchange Rate |
+| `ExchangeRate` |  | |  | `kursf` | `DEC(9)` | Exchange Rate |
+| `ExchRateIsIndirectQuotation` |  | |  | `cast(case when P_BKPF_COM.kursf < 0 then 'X' when P_BKPF_COM.kursf >= 0 then ' ' end as fis_indirect_quotation preserving type)` | `CHAR(1)` | Exchange Rate Is Indirect Quotation |
+| `EffectiveExchangeRate` |  | |  | `cast(case when P_BKPF_COM.kursf < 0 then division(1,abs(P_BKPF_COM.kursf),5) when P_BKPF_COM.kursf >= 0 then P_BKPF_COM.kursf end as fis_effective_exchangerate)` | `DEC(12)` | Effective Exchange Rate |
+| `AccountingDocumentCategory` |  | |  | `bstat` | `CHAR(1)` | Journal Entry Category |
+| `NetAmountIsPosted` |  | |  | `xnetb` | `CHAR(1)` | Net Amount Is Posted |
+| `JrnlEntryIsPostedToPrevPeriod` |  | |  | `xrueb` | `CHAR(1)` | Journal Entry Is Posted To Previous Period |
+| `BusinessTransactionType` |  | |  | `glvor` | `CHAR(4)` | Business Transaction Category |
+| `JrnlEntryBusinessTransType` |  | |  | `cbttype` | `CHAR(4)` | Business Transaction Type of Journal Entry |
+| `BatchInputSession` |  | |  | `grpid` | `CHAR(12)` | Batch Input Session |
+| `ReferenceDocumentType` |  | |  | `awtyp` | `CHAR(5)` | Reference Document Type |
+| `OriginalReferenceDocument` |  | |  | `awkey` | `CHAR(20)` | Object key |
+| `FinancialManagementArea` |  | |  | `fikrs` | `CHAR(4)` | Financial Management Area |
+| `CompanyCodeCurrency` |  | |  | `hwaer` | `CUKY(5)` | Company Code Currency |
+| `AdditionalCurrency1` |  | |  | `hwae2` | `CUKY(5)` | Additional Currency 1 |
+| `AdditionalCurrency2` |  | |  | `hwae3` | `CUKY(5)` | Additional Currency 2 |
+| `ReversalIsPlanned` |  | |  | `xstov` | `CHAR(1)` | Indicator: Reversal Is Planned for Document |
+| `PlannedReversalDate` |  | |  | `stodt` | `DATS(8)` | Planned Date for the Reversal Posting |
+| `TaxIsCalculatedAutomatically` |  | |  | `xmwst` | `CHAR(1)` | Tax Is Automatically Calculated |
+| `AdditionalCurrency1Role` |  | |  | `curt2` | `CHAR(2)` | Currency Type of Second Local Currency |
+| `AdditionalCurrency2Role` |  | |  | `curt3` | `CHAR(2)` | Currency Type of Third Local Currency |
+| `TaxBaseAmountIsNetAmount` |  | |  | `xsnet` | `CHAR(1)` | Tax Base Amount is Net Amount |
+| `SourceCompanyCode` |  | |  | `ausbk` | `CHAR(4)` | Source Company Code |
+| `LogicalSystem` |  | |  | `awsys` | `CHAR(10)` | Logical System |
+| `ReferenceDocumentLogicalSystem` |  | |  | `cast(P_BKPF_COM.awsys as fis_awsys preserving type)` | `CHAR(10)` | Logical System of Reference Document |
+| `TaxAbsoluteExchangeRate` |  | |  | `cast(abs(P_BKPF_COM.txkrs) as fis_absolute_txkrs_bkpf preserving type)` | `DEC(9)` | Absolute Tax Exchange Rate |
+| `TaxExchangeRate` |  | |  | `txkrs` | `DEC(9)` | Tax Exchange Rate |
+| `TaxExchRateIsIndirectQuotation` |  | |  | `cast(case when P_BKPF_COM.txkrs < 0 then 'X' when P_BKPF_COM.txkrs >= 0 then ' ' end as fis_tax_indirect_quotation preserving type)` | `CHAR(1)` | Tax Exchange Rate Is Indirect Quotation |
+| `TaxEffectiveExchangeRate` |  | |  | `cast(case when P_BKPF_COM.txkrs < 0 then division(1,abs(P_BKPF_COM.txkrs),5) when P_BKPF_COM.txkrs >= 0 then P_BKPF_COM.txkrs end as fis_tax_effective_exchangerate)` | `DEC(12)` | Effective Tax Exchange Rate |
+| `CtryCrcyTxAbsoluteExchangeRate` |  | |  | `cast(abs(P_BKPF_COM.ctxkrs) as ctrycrcytxabsoluteexchangerate preserving type)` | `DEC(9)` | Absolute Exch. Rate for Tax in Country/Region Cur. |
+| `CtryCrcyTaxEffctvExchangeRate` |  | |  | `cast(case when P_BKPF_COM.ctxkrs < 0 then division(1,abs(P_BKPF_COM.ctxkrs),5) when P_BKPF_COM.ctxkrs >= 0 then P_BKPF_COM.ctxkrs end as ctrycrcytaxeffctvexchangerate)` | `DEC(12)` | Effective Exch. Rate for Tax in Country/Region Cur. |
+| `ReversalReason` |  | |  | `stgrd` | `CHAR(2)` | Reason for Reversal or Inverse Posting |
+| `ParkedByUser` |  | |  | `cast(P_BKPF_COM.ppnam as fis_ppnam preserving type )` | `CHAR(12)` | Name of User Who Parked This Document |
+| `ParkingDate` |  | |  | `ppdat` | `DATS(8)` | Day of Parking of Accounting Document |
+| `ParkingTime` |  | |  | `pptme` | `TIMS(6)` | Time of Parking |
+| `ParkingTransactionCode` |  | |  | `PPTCOD` | `CHAR(20)` | Parking Transaction Code |
+| `Branch` |  | |  | `brnch` | `CHAR(4)` | Branch |
+| `NmbrOfPages` |  | |  | `numpg` | `NUMC(3)` | Number of pages of invoice |
+| `IsDiscountDocument` |  | |  | `adisc` | `CHAR(1)` | Indicator: entry represents a discount document |
+| `Reference1InDocumentHeader` |  | |  | `xref1_hd` | `CHAR(20)` | Internal ID of Reference Key 1 in Document Header |
+| `Reference2InDocumentHeader` |  | |  | `xref2_hd` | `CHAR(20)` | Internal ID of Reference Key 2 in Document Header |
+| `InvoiceReceiptDate` |  | |  | `reindat` | `DATS(8)` | Invoice Receipt Date |
+| `Ledger` |  | |  | `rldnr` | `CHAR(2)` | Ledger |
+| `LedgerGroup` |  | |  | `ldgrp` | `CHAR(4)` | Ledger Group |
+| `AlternativeReferenceDocument` |  | |  | `cast(P_BKPF_COM.xblnr_alt as fis_xblnr_alt_alpha preserving type )` | `CHAR(26)` | Alternative Reference Document |
+| `TaxReportingDate` |  | |  | `vatdate` | `DATS(8)` | Tax Reporting Date |
+| `TaxFulfillmentDate` |  | |  | `fulfilldate` | `DATS(8)` | Tax Fulfillment Date |
+| `AccountingDocumentClass` |  | |  | `doccat` | `CHAR(6)` | Accounting Document Class |
+| `ExchangeRateType` |  | |  | `kurst` | `CHAR(4)` | Exchange Rate Type |
+| `MarketDataAbsoluteExchangeRate` |  | |  | `cast(abs(P_BKPF_COM.kursx) as marketdataabsoluteexchangerate preserving type)` | `DEC(28)` | Absolute Market Data Exchange Rate |
+| `MktDataEffectiveExchangeRate` |  | |  | `cast(case when P_BKPF_COM.kursx < 0 then division(1,abs(P_BKPF_COM.kursx),5) when P_BKPF_COM.kursx >= 0 then P_BKPF_COM.kursx end as mktdataeffectiveexchangerate)` | `DEC(31)` | Effective Market Data Exchange Rate |
+| `SenderLogicalSystem` |  | |  | `logsystem_sender` | `CHAR(10)` | Sender Logical System |
+| `SenderCompanyCode` |  | |  | `bukrs_sender` | `CHAR(4)` | Company Code in Sender System |
+| `SenderAccountingDocument` |  | |  | `belnr_sender` | `CHAR(10)` | Sender Journal Entry |
+| `SenderFiscalYear` |  | |  | `gjahr_sender` | `NUMC(4)` | Fiscal Year in Sender System |
+| `ReversalReferenceDocumentCntxt` |  | |  | `aworg_rev` | `CHAR(10)` | Reversal: Reference Organizations of Document to Be Reversed |
+| `ReversalReferenceDocument` |  | |  | `awref_rev` | `CHAR(10)` | Reversal: Reference Document No. of Document to Be Reversed |
+| `LatePaymentReason` |  | |  | `penrc` | `CHAR(2)` | Late Payment Reason |
+| `SalesDocumentCondition` |  | |  | `knumv` | `CHAR(10)` | Sales Document Condition |
+| `IsReversal` |  | |  | `xreversing` | `CHAR(1)` | Indicator: Item is Reversing Another Item |
+| `IsReversed` |  | |  | `xreversed` | `CHAR(1)` | Indicator: Item is Reversed |
+| `GLBusinessTransactionGroup` |  | |  | `glbtgrp` | `CHAR(1)` | General Ledger Business Transaction Group |
+| `CostAccountingValuationDate` |  | |  | `co_valdt` | `DATS(8)` | Special Valuation Date for Cost  Accounting |
+| `TaxCountry` |  | |  | `TAX_COUNTRY_HD` | `CHAR(3)` | Tax Country/Region |
+| `JournalEntryLastChangeDateTime` |  | |  | `last_change_datetime` | `DEC(15)` | Journal Entry Last Change Date Time |
+| `JournalEntryIsSecondaryEntry` |  | |  | `XSECONDARY` | `CHAR(1)` | Journal Entry Is Secondary Entry |
+| `JournalEntryReprocessingStatus` |  | |  | `reprocessing_status_code` | `CHAR(1)` | Journal Entry Reprocessing Status |
+| `JrnlEntryCntrySpecificRef1` |  | |  | `glo_ref1_hd` | `CHAR(80)` | Country/Region Specific Reference 1 in the Document |
+| `JrnlEntryCntrySpecificDate1` |  | |  | `glo_dat1_hd` | `DATS(8)` | Country/Region Specific Date 1 in the Document |
+| `JrnlEntryCntrySpecificRef2` |  | |  | `glo_ref2_hd` | `CHAR(25)` | Country/Region Specific Reference 2 in the Document |
+| `JrnlEntryCntrySpecificDate2` |  | |  | `glo_dat2_hd` | `DATS(8)` | Country/Region Specific Date 2 in the Document |
+| `JrnlEntryCntrySpecificRef3` |  | |  | `glo_ref3_hd` | `CHAR(25)` | Country/Region Specific Reference 3 in the Document |
+| `JrnlEntryCntrySpecificDate3` |  | |  | `glo_dat3_hd` | `DATS(8)` | Country/Region Specific Date 3 in the Document |
+| `JrnlEntryCntrySpecificRef4` |  | |  | `glo_ref4_hd` | `CHAR(50)` | Country/Region Specific Reference 4 in the Document |
+| `JrnlEntryCntrySpecificDate4` |  | |  | `glo_dat4_hd` | `DATS(8)` | Country/Region Specific Date 4 in the Document |
+| `JrnlEntryCntrySpecificRef5` |  | |  | `glo_ref5_hd` | `CHAR(50)` | Country/Region Specific Reference 5 in the Document |
+| `JrnlEntryCntrySpecificDate5` |  | |  | `glo_dat5_hd` | `DATS(8)` | Country/Region Specific Date 5 in the Document |
+| `JrnlEntryCntrySpecificBP1` |  | |  | `glo_bp1_hd` | `CHAR(10)` | Country/Region specific Business Partner 1 in the Document |
+| `JrnlEntryCntrySpecificBP2` |  | |  | `glo_bp2_hd` | `CHAR(10)` | Country/Region Specific Business Partner 2 in the Document |
+| `WithholdingTaxReportingDate` |  | |  | `whtdate` | `DATS(8)` | Withholding Tax Reporting Date |
+| `EntryViewPostingControl` |  | |  | `ev_postng_ctrl` | `CHAR(1)` | Control Posting of Entry View |
 | `_AccountingDocumentTypeText` | | ✓ | | | | |
 | `_BusinessTransactionTypeText` | | ✓ | | | | |
 | `_FinancialManagementAreaText` | | ✓ | | | | |

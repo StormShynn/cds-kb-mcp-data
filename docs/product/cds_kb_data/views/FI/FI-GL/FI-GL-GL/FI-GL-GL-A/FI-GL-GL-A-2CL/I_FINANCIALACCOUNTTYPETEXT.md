@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialAccountType` | ✓ | |  | `cast( substring( domvalue_l, 1, 1) as farp_koart )` |  |  |
-| `Language` | ✓ | |  | `cast( ddlanguage as spras )` |  |  |
-| `FinancialAccountTypeName` |  | |  | `cast(ddtext as fis_fin_acc_type_name)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `FinancialAccountType` | ✓ | |  | `cast( substring( domvalue_l, 1, 1) as farp_koart )` | `CHAR(1)` | Account Type |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras )` | `LANG(1)` | Language Key |
+| `FinancialAccountTypeName` |  | |  | `cast(ddtext as fis_fin_acc_type_name)` | `CHAR(60)` | Financial Account Type Name |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

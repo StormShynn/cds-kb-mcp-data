@@ -40,31 +40,31 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  |  |  |  |
-| `TaxCalculationProcedure` | ✓ | |  |  |  |  |
-| `TaxCode` | ✓ | |  |  |  |  |
-| `CndnRecordValidityStartDate` | ✓ | |  |  |  |  |
-| `VATConditionType` | ✓ | |  |  |  |  |
-| `CndnRecordValidityEndDate` |  | |  |  |  |  |
-| `ConditionRateRatio` |  | | `_FinPrcgCndnRecordItem` | `ConditionRateRatio` |  |  |
-| `ConditionRateRatioUnit` |  | | `_FinPrcgCndnRecordItem` | `ConditionRateRatioUnit` |  |  |
-| `ConditionStep` |  | |  |  |  |  |
-| `ConditionFromRefStep` |  | |  |  |  |  |
-| `AccountKeyForGLAccount` |  | |  |  |  |  |
-| `TaxType` |  | |  |  |  |  |
-| `TargetTaxCode` |  | |  |  |  |  |
-| `EUTaxClassification` |  | |  |  |  |  |
-| `IsSalesTaxes` |  | |  |  |  |  |
-| `TaxCategory` |  | |  |  |  |  |
-| `UnitedStatesTaxCategory` |  | |  |  |  |  |
-| `TaxReturnCountry` |  | |  |  |  |  |
-| `TaxTolerancePercent` |  | |  |  |  |  |
-| `EUAcqnInputTaxCode` |  | |  |  |  |  |
-| `EUAcqnOutputTaxCode` |  | |  |  |  |  |
-| `TaxCodeIsInactive` |  | |  |  |  |  |
-| `MiniOneStopShopTxRptgCntry` |  | |  |  |  |  |
-| `OneStopShopTaxReportingCountry` |  | |  |  |  |  |
-| `OneStopShopScheme` |  | |  |  |  |  |
+| `Country` | ✓ | |  |  | `CHAR(3)` | Country/Region Key |
+| `TaxCalculationProcedure` | ✓ | |  |  | `CHAR(6)` | Procedure (Pricing, Output Control, Acct. Det., Costing,...) |
+| `TaxCode` | ✓ | |  |  | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `CndnRecordValidityStartDate` | ✓ | |  |  | `DATS(8)` | Validity start date of the condition record |
+| `VATConditionType` | ✓ | |  |  | `CHAR(4)` | Condition Type |
+| `CndnRecordValidityEndDate` |  | |  |  | `DATS(8)` | Validity end date of the condition record |
+| `ConditionRateRatio` |  | | `_FinPrcgCndnRecordItem` | `ConditionRateRatio` | `DEC(24)` | Condition Ratio (in Percent or Per Mille) |
+| `ConditionRateRatioUnit` |  | | `_FinPrcgCndnRecordItem` | `ConditionRateRatioUnit` | `UNIT(3)` | Unit of Measure |
+| `ConditionStep` |  | |  |  | `NUMC(3)` | Step Number |
+| `ConditionFromRefStep` |  | |  |  | `NUMC(3)` | From Reference Step |
+| `AccountKeyForGLAccount` |  | |  |  | `CHAR(3)` | Account Key |
+| `TaxType` |  | |  |  | `CHAR(1)` | Tax Type |
+| `TargetTaxCode` |  | |  |  | `CHAR(2)` | Target Tax Code (for Deferred Tax) |
+| `EUTaxClassification` |  | |  |  | `CHAR(1)` | EU Code |
+| `IsSalesTaxes` |  | |  |  | `CHAR(1)` | Indicator: Tax Code for Sales Taxes |
+| `TaxCategory` |  | |  |  | `CHAR(2)` | Tax Category in Account Master Record |
+| `UnitedStatesTaxCategory` |  | |  |  | `CHAR(1)` | Tax Category for US Taxes |
+| `TaxReturnCountry` |  | |  |  | `CHAR(3)` | Country/Region for Tax Report |
+| `TaxTolerancePercent` |  | |  |  | `DEC(3)` | Tolerance Percentage Rate for Tax Calculation |
+| `EUAcqnInputTaxCode` |  | |  |  | `CHAR(2)` | Target Tax Code for Deferred EU Acquisition Tax, Input Tax |
+| `EUAcqnOutputTaxCode` |  | |  |  | `CHAR(2)` | Target Tax Code for Deferred EU Acquisition Tax, Output Tax |
+| `TaxCodeIsInactive` |  | |  |  | `CHAR(1)` | Set Tax Code to "Inactive" - No Further Use |
+| `MiniOneStopShopTxRptgCntry` |  | |  |  | `CHAR(3)` | One-Stop Shop Tax Reporting Country/Region |
+| `OneStopShopTaxReportingCountry` |  | |  |  | `CHAR(3)` | One-Stop Shop Tax Reporting Country/Region |
+| `OneStopShopScheme` |  | |  |  | `CHAR(1)` | One-Stop Shop Procedure |
 | `_TaxCalculationProcedure` | | ✓ | | | | |
 | `_Country` | | ✓ | | | | |
 | `_ConditionType` | | ✓ | | | | |

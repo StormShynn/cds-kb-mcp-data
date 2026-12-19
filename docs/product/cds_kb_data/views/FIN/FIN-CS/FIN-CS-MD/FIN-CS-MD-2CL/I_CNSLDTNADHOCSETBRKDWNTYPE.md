@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnAdhocSetBrkdwnType` | ✓ | |  | `cast(left(_Domain.DomainValue, 1) as fincs_adhocsetbrkdwntype preserving type )` |  |  |
-| `DomainValue` |  | | `_Domain` | `DomainValue` |  |  |
+| `CnsldtnAdhocSetBrkdwnType` | ✓ | |  | `cast(left(_Domain.DomainValue, 1) as fincs_adhocsetbrkdwntype preserving type )` | `CHAR(1)` | Ad Hoc Set Breakdown Type |
+| `DomainValue` |  | | `_Domain` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

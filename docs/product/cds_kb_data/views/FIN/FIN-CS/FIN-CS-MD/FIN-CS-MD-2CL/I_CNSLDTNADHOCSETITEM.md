@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(_AdhocSetItem.itclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `CnsldtnAdhocSet` | ✓ | | `_AdhocSetItem` | `adhocset` |  |  |
-| `CnsldtnAdhocSetItem` | ✓ | | `_AdhocSetItem` | `adhocsetitem` |  |  |
-| `CnsldtnAdhocSetItemText` |  | | `_AdhocSetItem` | `adhocsetitemtext` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(_AdhocSetItem.itclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnAdhocSet` | ✓ | | `_AdhocSetItem` | `adhocset` | `CHAR(30)` | Ad Hoc Set |
+| `CnsldtnAdhocSetItem` | ✓ | | `_AdhocSetItem` | `adhocsetitem` | `NUMC(8)` | Ad Hoc Set Item |
+| `CnsldtnAdhocSetItemText` |  | | `_AdhocSetItem` | `adhocsetitemtext` | `CHAR(60)` | Ad Hoc Set Item Description |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_CnsldtnAdhocSet` | | ✓ | | | | |
 

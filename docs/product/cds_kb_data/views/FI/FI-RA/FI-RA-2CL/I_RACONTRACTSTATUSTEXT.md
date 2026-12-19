@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(dd07t.ddlanguage as spras preserving type)` |  |  |
-| `RevnAcctgContractStatus` | ✓ | |  | `domvalue_l` |  |  |
-| `RevnAcctgContractStatusName` |  | |  | `cast(dd07t.ddtext as farr_cds_contr_status_text preserving type)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `Language` | ✓ | |  | `cast(dd07t.ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `RevnAcctgContractStatus` | ✓ | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
+| `RevnAcctgContractStatusName` |  | |  | `cast(dd07t.ddtext as farr_cds_contr_status_text preserving type)` | `CHAR(60)` | Contract Status Description |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Language` | | ✓ | | | | |
 | `_RAContractStatus` | | ✓ | | | | |
 

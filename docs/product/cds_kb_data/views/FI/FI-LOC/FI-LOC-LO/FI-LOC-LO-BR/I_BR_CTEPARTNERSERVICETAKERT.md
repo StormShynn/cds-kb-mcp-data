@@ -54,9 +54,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` |  |  |
-| `BR_CTePartnerServiceTaker` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 1 ) as abap.char( 1 ) ) as logbr_srv_taker_cte preserving type)` |  |  |
-| `BR_CTePartnerServiceTakerDesc` |  | |  | `cast ( ddtext as logbr_srv_taker_cte_descr preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `BR_CTePartnerServiceTaker` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 1 ) as abap.char( 1 ) ) as logbr_srv_taker_cte preserving type)` | `CHAR(1)` | Service Taker |
+| `BR_CTePartnerServiceTakerDesc` |  | |  | `cast ( ddtext as logbr_srv_taker_cte_descr preserving type )` | `CHAR(60)` | Service Taker |
 | `_BR_CTePartnerServiceTaker` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

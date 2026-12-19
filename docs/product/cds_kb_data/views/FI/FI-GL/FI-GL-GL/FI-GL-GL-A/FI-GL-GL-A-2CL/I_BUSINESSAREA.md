@@ -52,7 +52,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessArea` | ✓ | |  | `gsber` |  |  |
+| `BusinessArea` | ✓ | |  | `gsber` | `CHAR(4)` | Business Area |
 | `_Text` | | ✓ | | | | |
 | `_BusinessAreaHierNode` | | ✓ | | | | |
 

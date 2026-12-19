@@ -53,7 +53,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NFDocumentType` | ✓ | | `_BR_NFDocumentType` | `doctyp` |  |  |
+| `BR_NFDocumentType` | ✓ | | `_BR_NFDocumentType` | `doctyp` | `CHAR(1)` | Document type |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_BR_CNAEText` | `spras` |  |  |
-| `BR_CNAE` | ✓ | | `_BR_CNAEText` | `j_1bcnae` |  |  |
-| `BR_CNAEDesc` |  | |  | `cast(_BR_CNAEText.j_1bcnaex as logbr_cnae_desc)` |  |  |
+| `Language` | ✓ | | `_BR_CNAEText` | `spras` | `LANG(1)` | Language Key |
+| `BR_CNAE` | ✓ | | `_BR_CNAEText` | `j_1bcnae` | `CHAR(7)` | CNAE |
+| `BR_CNAEDesc` |  | |  | `cast(_BR_CNAEText.j_1bcnaex as logbr_cnae_desc)` | `CHAR(100)` | CNAE Description |
 | `_BR_CNAE` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

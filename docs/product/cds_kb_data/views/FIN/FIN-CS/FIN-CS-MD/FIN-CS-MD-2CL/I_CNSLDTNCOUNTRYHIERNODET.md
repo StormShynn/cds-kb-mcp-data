@@ -40,14 +40,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyNodeText` | `Language` |  |  |
-| `ConsolidationCountryHierarchy` | ✓ | |  | `cast(_HierarchyNodeText.UniversalHierarchy as fincs_countryhierarchy preserving type )` |  |  |
-| `HierarchyNode` | ✓ | | `_HierarchyNodeText` | `HierarchyNode` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyNodeText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyNodeText` | `ValidityStartDate` |  |  |
-| `ParentNode` |  | | `_HierarchyNodeText` | `ParentNode` |  |  |
-| `HierarchyVersion` |  | | `_HierarchyNodeText` | `HierarchyVersion` |  |  |
-| `HierarchyNodeText` |  | | `_HierarchyNodeText` | `HierarchyNodeText` |  |  |
+| `Language` | ✓ | | `_HierarchyNodeText` | `Language` | `LANG(1)` | Language Key |
+| `ConsolidationCountryHierarchy` | ✓ | |  | `cast(_HierarchyNodeText.UniversalHierarchy as fincs_countryhierarchy preserving type )` | `CHAR(40)` | Consolidation Country/Region Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNodeText` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierarchyNodeText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyNodeText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | | `_HierarchyNodeText` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNodeText` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `HierarchyNodeText` |  | | `_HierarchyNodeText` | `HierarchyNodeText` | `CHAR(50)` | Consolidation Hierarchy Node Description |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

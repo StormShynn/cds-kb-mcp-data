@@ -44,7 +44,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BillingDocumentType` | ✓ | |  |  |  |  |
+| `BillingDocumentType` | ✓ | |  |  | `CHAR(4)` | Billing Document Type |
 
 ## Source Code
 

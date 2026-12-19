@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  | `ktopl` |  |  |
-| `GLAccountGroup` | ✓ | |  | `ktoks` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `AccountGroupName` |  | |  | `txt30` |  |  |
+| `ChartOfAccounts` | ✓ | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `GLAccountGroup` | ✓ | |  | `ktoks` | `CHAR(4)` | G/L Account Group |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `AccountGroupName` |  | |  | `txt30` | `CHAR(30)` | Account Group Name |
 | `_Language` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 

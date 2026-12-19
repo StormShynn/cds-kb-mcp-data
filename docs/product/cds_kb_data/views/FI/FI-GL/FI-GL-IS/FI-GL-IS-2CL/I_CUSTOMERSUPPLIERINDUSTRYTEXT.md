@@ -45,9 +45,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `Industry` | ✓ | |  | `cast(t016t.brsch as fis_brsch preserving type )` |  |  |
-| `CustomerSupplierIndustryName` |  | |  | `cast(t016t.brtxt as fis_customersupplierindustry_n preserving type )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `Industry` | ✓ | |  | `cast(t016t.brsch as fis_brsch preserving type )` | `CHAR(4)` | Customer Supplier Industry |
+| `CustomerSupplierIndustryName` |  | |  | `cast(t016t.brtxt as fis_customersupplierindustry_n preserving type )` | `CHAR(20)` | Customer or Supplier Industry Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

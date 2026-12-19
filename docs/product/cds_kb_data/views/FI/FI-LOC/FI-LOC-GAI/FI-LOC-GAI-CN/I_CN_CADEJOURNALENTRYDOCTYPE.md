@@ -41,13 +41,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` |  |  |
-| `CN_CADEDocumentTypeUsage` | ✓ | |  | `cade_jrnl_entr_type_ind` |  |  |
-| `CN_CADEDocumentListType` | ✓ | |  | `cade_jrnl_entr_type_code` |  |  |
-| `CN_CADEDocumentListTypeName` |  | |  | `cade_jrnl_entr_type_desc` |  |  |
-| `AccountingDocumentTypeName` |  | |  | `cade_jrnl_entr_type_s_desc` |  |  |
-| `IsDefaultValue` |  | |  | `is_default` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` | `CHAR(10)` | National Standard Release Version for CADE |
+| `CN_CADEDocumentTypeUsage` | ✓ | |  | `cade_jrnl_entr_type_ind` | `CHAR(2)` | Journal Entry Type Indicator for CADE |
+| `CN_CADEDocumentListType` | ✓ | |  | `cade_jrnl_entr_type_code` | `CHAR(60)` | Journal Entry Type Code for CADE |
+| `CN_CADEDocumentListTypeName` |  | |  | `cade_jrnl_entr_type_desc` | `CHAR(60)` | Journal Entry Type Description for CADE |
+| `AccountingDocumentTypeName` |  | |  | `cade_jrnl_entr_type_s_desc` | `CHAR(20)` | Journal Entry Type Short Description for CADE |
+| `IsDefaultValue` |  | |  | `is_default` | `CHAR(1)` | Checkbox |
 
 ## Source Code
 

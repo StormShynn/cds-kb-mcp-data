@@ -55,34 +55,34 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` |  |  |
-| `BR_TaxType` | ✓ | |  | `taxtyp` |  |  |
-| `TaxGroup` | ✓ | |  | `cast(NFTax.taxgrp as logbr_taxgrp preserving type)` |  |  |
-| `BR_NFItemBaseAmount` |  | |  | `base` |  |  |
-| `BR_NFItemTaxRate` |  | |  | `rate` |  |  |
-| `BR_NFItemTaxAmount` |  | |  | `taxval` |  |  |
-| `BR_NFItemExcludedBaseAmount` |  | |  | `cast(NFTax.excbas as logbr_excbas)` |  |  |
-| `BR_NFItemOtherBaseAmount` |  | |  | `othbas` |  |  |
-| `BR_NFItemTaxBasePct1Unit` |  | |  | `cast(' %' as msehi)` |  |  |
-| `BR_NFItemTaxBasePct1` |  | |  | `cast(NFTax.basered1 as logbr_taxbase preserving type)` |  |  |
-| `BR_NFItemTaxBasePct2Unit` |  | |  | `cast(' %' as msehi)` |  |  |
-| `BR_NFItemTaxBasePct2` |  | |  | `basered2` |  |  |
-| `BR_NFItemIsStatisticalTax` |  | |  | `cast(NFTax.stattx as logbr_stattx)` |  |  |
-| `BR_NFItemHasFixedMktTariff` |  | |  | `rectype` |  |  |
-| `BR_NFItemFixedMktTariffBaseQty` |  | |  | `pauta_base` |  |  |
-| `BR_NFItemFixedMarketTariffUnit` |  | |  | `unit` |  |  |
-| `BR_NFItemWhldgCollectionCode` |  | |  | `whtcollcode` |  |  |
-| `BR_NFItemFixedMktTariffTaxRate` |  | |  | `rate4dec` |  |  |
-| `BR_NFItemFixedMktTariffQty` |  | |  | `factor4dec` |  |  |
-| `BR_NFItmFxdMktTariffUnit4Dcmls` |  | |  | `unit4dec` |  |  |
-| `TaxesAreIncludedInNetAmount` |  | |  | `taxinnet` |  |  |
-| `BR_NFItemHasWithholdingTax` |  | |  | `cast(NFTax.withhold as logbr_withholdingtax preserving type)` |  |  |
-| `BR_NFSServiceTypeIncoming` |  | |  | `servtype_in` |  |  |
-| `BR_NFSServiceTypeOutgoing` |  | |  | `servtype_out` |  |  |
-| `TaxJurisdiction` |  | |  | `tax_loc` |  |  |
-| `AggregateBaseAmount` |  | |  | `(NFTax.base + NFTax.othbas)` |  |  |
-| `SalesDocumentCurrency` |  | | `_BR_NFDocumentCurrency` | `SalesDocumentCurrency` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` | `NUMC(6)` | Document Item Number |
+| `BR_TaxType` | ✓ | |  | `taxtyp` | `CHAR(4)` | Tax Type |
+| `TaxGroup` | ✓ | |  | `cast(NFTax.taxgrp as logbr_taxgrp preserving type)` | `CHAR(4)` | Tax Group |
+| `BR_NFItemBaseAmount` |  | |  | `base` | `CURR(15)` | Base Amount |
+| `BR_NFItemTaxRate` |  | |  | `rate` | `DEC(6)` | Tax Rate |
+| `BR_NFItemTaxAmount` |  | |  | `taxval` | `CURR(15)` | Tax value |
+| `BR_NFItemExcludedBaseAmount` |  | |  | `cast(NFTax.excbas as logbr_excbas)` | `DEC(15)` | Excluded Base Amount |
+| `BR_NFItemOtherBaseAmount` |  | |  | `othbas` | `CURR(15)` | Other base amount |
+| `BR_NFItemTaxBasePct1Unit` |  | |  | `cast(' %' as msehi)` | `UNIT(3)` | Unit of Measurement |
+| `BR_NFItemTaxBasePct1` |  | |  | `cast(NFTax.basered1 as logbr_taxbase preserving type)` | `DEC(6)` | Tax Base |
+| `BR_NFItemTaxBasePct2Unit` |  | |  | `cast(' %' as msehi)` | `UNIT(3)` | Unit of Measurement |
+| `BR_NFItemTaxBasePct2` |  | |  | `basered2` | `DEC(6)` | Tax base (%) |
+| `BR_NFItemIsStatisticalTax` |  | |  | `cast(NFTax.stattx as logbr_stattx)` | `CHAR(1)` | Statistical Tax Item |
+| `BR_NFItemHasFixedMktTariff` |  | |  | `rectype` | `CHAR(1)` | Nota Fiscal tax record type |
+| `BR_NFItemFixedMktTariffBaseQty` |  | |  | `pauta_base` | `QUAN(16)` | Pauta Base Four Decimals |
+| `BR_NFItemFixedMarketTariffUnit` |  | |  | `unit` | `UNIT(3)` | Pauta Unit |
+| `BR_NFItemWhldgCollectionCode` |  | |  | `whtcollcode` | `CHAR(16)` | Official Withholding Tax Collection Code |
+| `BR_NFItemFixedMktTariffTaxRate` |  | |  | `rate4dec` | `DEC(8)` | Tax Rate with 4 Decimal Places |
+| `BR_NFItemFixedMktTariffQty` |  | |  | `factor4dec` | `DEC(6)` | Number of Units for Pauta with 4 DP (for Reporting Only) |
+| `BR_NFItmFxdMktTariffUnit4Dcmls` |  | |  | `unit4dec` | `UNIT(3)` | UoM for Pauta with 4 Decimal Places (for Reporting Only) |
+| `TaxesAreIncludedInNetAmount` |  | |  | `taxinnet` | `CHAR(1)` | Tax Already Included in Net Value |
+| `BR_NFItemHasWithholdingTax` |  | |  | `cast(NFTax.withhold as logbr_withholdingtax preserving type)` | `CHAR(1)` | Withholding Tax |
+| `BR_NFSServiceTypeIncoming` |  | |  | `servtype_in` | `CHAR(16)` | Service Type (Incoming) |
+| `BR_NFSServiceTypeOutgoing` |  | |  | `servtype_out` | `CHAR(16)` | Service Type (Outgoing) |
+| `TaxJurisdiction` |  | |  | `tax_loc` | `CHAR(15)` | Tax Jurisdiction Code For Brazilian Tax Calculation |
+| `AggregateBaseAmount` |  | |  | `(NFTax.base + NFTax.othbas)` | `CURR(16)` |  |
+| `SalesDocumentCurrency` |  | | `_BR_NFDocumentCurrency` | `SalesDocumentCurrency` | `CUKY(5)` | SD Document Currency |
 | `_BR_NFItemTaxBasePct1Unit` | | ✓ | | | | |
 | `_BR_NFItemTaxBasePct2Unit` | | ✓ | | | | |
 | `_BR_NFItmFixedMarketTariffUnit` | | ✓ | | | | |

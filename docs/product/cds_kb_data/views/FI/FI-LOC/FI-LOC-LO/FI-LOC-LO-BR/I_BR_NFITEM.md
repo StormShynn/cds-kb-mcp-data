@@ -54,209 +54,209 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` |  |  |
-| `BR_ICMSTaxSituation` |  | |  | `cast(case NFItem.taxsit when 'A' then '41' when 'B' then '51' else concat(NFItem.taxsit, '0') end as logbr_taxsit preserving type)` |  |  |
-| `BR_IPITaxSituation` |  | |  | `cast(NFItem.taxsi2 as logbr_taxsi2 preserving type)` |  |  |
-| `BR_ISSTaxSituation` |  | |  | `cast(NFItem.taxsi3 as logbr_isstaxsituation)` |  |  |
-| `BR_COFINSTaxSituation` |  | |  | `cast(NFItem.taxsi4 as logbr_taxsi4 preserving type)` |  |  |
-| `BR_PISTaxSituation` |  | |  | `cast(NFItem.taxsi5 as logbr_taxsi5 preserving type)` |  |  |
-| `BR_ICMSBaseDetn` |  | |  | `cast(NFItem.modbc as logbr_icms_base_det preserving type)` |  |  |
-| `BR_ICMSSTBaseDetermination` |  | |  | `cast(NFItem.modbcst as logbr_icst_base_det preserving type)` |  |  |
-| `BR_ICMSSTLegalClassfctn` |  | |  | `cast(NFItem.cest as logbr_cest preserving type)` |  |  |
-| `BR_SubstituteICMSAmount` |  | |  | `cast(NFItem.vicmssubstituto as logbr_vicmssubstituto preserving type)` |  |  |
-| `BR_ICMSExemptionReason` |  | |  | `cast(NFItem.motdesicms as logbr_icmsexemptionreason preserving type)` |  |  |
-| `BR_ICMSDefermentAmount` |  | |  | `cast(NFItem.vicmsdif as logbr_nfe_rfc_vicmsdif preserving type)` |  |  |
-| `BR_ICMSDeferralTaxRate` |  | |  | `cast(NFItem.picmsdef as logbr_picmsdef preserving type)` |  |  |
-| `BR_WithholdingICMSSTBaseAmount` |  | |  | `cast(NFItem.vbcstret as logbr_nfe_rfc_icmsstretbase preserving type)` |  |  |
-| `BR_WithholdingICMSSTAmount` |  | |  | `cast(NFItem.vicmsstret as logbr_nfe_rfc_icmsstrettaxval preserving type)` |  |  |
-| `BR_IPILegalClassification` |  | |  | `cast(NFItem.cenq as logbr_ipi_legal_class_code preserving type)` |  |  |
-| `BR_TobaccoBeverageIPIClassfctn` |  | |  | `cast(NFItem.clenq as logbr_ipi_class_tbc_bev preserving type)` |  |  |
-| `BR_IPIControlSealCode` |  | |  | `cast(NFItem.cselo as logbr_ipi_contr_seal_code preserving type)` |  |  |
-| `BR_IPIControlSealQuantityValue` |  | |  | `cast(NFItem.qselo as logbr_ipi_contr_seal_quan preserving type)` |  |  |
-| `CostCenter` |  | |  | `kostl` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `InternalOrder` |  | |  | `aufnr` |  |  |
-| `ProjectNetwork` |  | |  | `nplnr` |  |  |
-| `WBSElementInternalID` |  | |  | `ps_psp_pnr` |  |  |
-| `CostObject` |  | |  | `kstrg` |  |  |
-| `Segment` |  | |  | `segment` |  |  |
-| `BR_NFNetFreightAmount` |  | |  | `netfre` |  |  |
-| `BR_NFNetInsuranceAmount` |  | |  | `netins` |  |  |
-| `BR_NFNetOtherExpensesAmount` |  | |  | `netoth` |  |  |
-| `NetPriceAmount` |  | |  | `cast(NFItem.netpr as j_1bnfpri preserving type)` |  |  |
-| `NetValueAmount` |  | |  | `cast(NFItem.netwr as logbr_netamount preserving type)` |  |  |
-| `BR_NFItemType` |  | |  | `cast(NFItem.itmtyp as logbr_itmtyp preserving type)` |  |  |
-| `BR_ICMSOrISSIsIncludedInPrice` |  | |  | `incltx` |  |  |
-| `BR_NFItemIsStatistical` |  | |  | `cast(NFItem.statit as logbr_statit preserving type)` |  |  |
-| `BR_NFIsServiceItem` |  | |  | `tmiss` |  |  |
-| `Material` |  | |  | `matnr` |  |  |
-| `MaterialName` |  | |  | `maktx` |  |  |
-| `ValuationArea` |  | |  | `bwkey` |  |  |
-| `ValuationType` |  | |  | `cast(NFItem.bwtar as logbr_bwtar_d preserving type)` |  |  |
-| `MaterialGroup` |  | |  | `cast(NFItem.matkl as logbr_matkl preserving type)` |  |  |
-| `BR_CFOPCategory` |  | |  | `indus3` |  |  |
-| `QuantityInBaseUnit` |  | |  | `menge` |  |  |
-| `BaseUnit` |  | |  | `meins` |  |  |
-| `Plant` |  | |  | `werks` |  |  |
-| `Batch` |  | |  | `charg` |  |  |
-| `BR_NFSourceDocumentType` |  | |  | `reftyp` |  |  |
-| `BR_NFSourceDocumentNumber` |  | |  | `cast(NFItem.refkey as logbr_refkey preserving type)` |  |  |
-| `BR_NFSourceDocumentItem` |  | |  | `refitm` |  |  |
-| `BR_ReferenceNFNumber` |  | |  | `cast(NFItem.docref as logbr_docref preserving type)` |  |  |
-| `BR_ReferenceNFItem` |  | |  | `cast(NFItem.itmref as logbr_itmref preserving type)` |  |  |
-| `BR_NFPercentReturned` |  | |  | `cast(NFItem.pipidevol as logbr_nfe_pret preserving type)` |  |  |
-| `BR_NFNetDiscountAmount` |  | |  | `cast(NFItem.netdis as logbr_nfnetdiscountamount)` |  |  |
-| `BR_ExemptedICMSAmount` |  | |  | `cast(NFItem.vicmsdeson as logbr_nfe_vicmsdeson preserving type)` |  |  |
-| `BR_ICMSStatisticalExemptionAmt` |  | |  | `cast(NFItem.ststcl_vicmsdeson as logbr_ststcl_vicmsdeson preserving type)` |  |  |
-| `BR_ICMSSTMarginAddedPercent` |  | |  | `cast(NFItem.p_mvast as logbr_pmvast preserving type)` |  |  |
-| `BR_CPRBIsRelevant` |  | |  | `cprb` |  |  |
-| `BR_NFTotalAmount` |  | |  | `netwrt` |  |  |
-| `BR_CFOPCode` |  | |  | `cast(NFItem.cfop as logbr_cfopcode preserving type)` |  |  |
-| `BR_MaterialOrigin` |  | |  | `cast(NFItem.matorg as logbr_matorg preserving type)` |  |  |
-| `BR_MaterialUsage` |  | |  | `cast(NFItem.matuse as logbr_matuse preserving type)` |  |  |
-| `IsProducedInhouse` |  | |  | `cast(NFItem.ownpro as logbr_ownpro preserving type)` |  |  |
-| `NCMCode` |  | |  | `cast(NFItem.nbm as logbr_steuc preserving type)` |  |  |
-| `BR_NBSCode` |  | |  | `cast(NFItem.nbs as logbr_nbs preserving type)` |  |  |
-| `BR_EFDREINFServiceCode` |  | |  | `reinf_service_code` |  |  |
-| `BR_LC116ServiceCode` |  | |  | `lc116_service_code` |  |  |
-| `BR_ISSBenefitCode` |  | |  | `cbenef_iss` |  |  |
-| `BR_CSTISSCode` |  | |  | `municipal_iss_taxsit` |  |  |
-| `BR_NFApproximateTotalTaxAmount` |  | |  | `cast(NFItem.vtottrib as logbr_nf_vtottrib)` |  |  |
-| `BR_FCINumber` |  | |  | `cast(NFItem.nfci as logbr_nfe_nfci preserving type)` |  |  |
-| `BR_ICMSTaxLaw` |  | |  | `cast(NFItem.taxlw1 as logbr_taxlw1 preserving type)` |  |  |
-| `BR_IPITaxLaw` |  | |  | `cast(NFItem.taxlw2 as logbr_taxlw2 preserving type)` |  |  |
-| `BR_ISSTaxLaw` |  | |  | `taxlw3` |  |  |
-| `BR_COFINSTaxLaw` |  | |  | `taxlw4` |  |  |
-| `BR_PISTaxLaw` |  | |  | `cast(NFItem.taxlw5 as logbr_taxlw5 preserving type)` |  |  |
-| `GLAccount` |  | |  | `cast(NFItem.cod_cta as logbr_gl_account preserving type)` |  |  |
-| `PurchaseOrder` |  | |  | `xped` |  |  |
-| `PurchaseOrderItem` |  | |  | `cast(NFItem.nitemped as logbr_purch_ord_item_ext preserving type)` |  |  |
-| `InternationalArticleNumber` |  | |  | `cast(NFItem.cean as logbr_article_number preserving type)` |  |  |
-| `BR_NFExternalItemNumber` |  | |  | `cast(NFItem.num_item as logbr_ext_item_num preserving type)` |  |  |
-| `BR_RECOPINumber` |  | |  | `cast(NFItem.nrecopi as logbr_recopi preserving type)` |  |  |
-| `BR_ISSSuspensionProcess` |  | |  | `cast(NFItem.nprocesso as logbr_nfe_nprocesso preserving type)` |  |  |
-| `BR_NFTributaryQuantity` |  | |  | `cast(NFItem.menge_trib as logbr_qtdtrb preserving type)` |  |  |
-| `BR_NFTributaryUnit` |  | |  | `cast(NFItem.meins_trib as logbr_unttrb preserving type)` |  |  |
-| `BR_NFIsPhysicalMvtOfMaterial` |  | |  | `cast(NFItem.ind_mov as logbr_phys_move_mat preserving type)` |  |  |
-| `BR_NFItemHasTaxIncentive` |  | |  | `indincentivo` |  |  |
-| `BR_NFPriceAmountWithTaxes` |  | |  | `cast(NFItem.nfpri as j_1bnfpri preserving type)` |  |  |
-| `BR_NFValueAmountWithTaxes` |  | |  | `nfnet` |  |  |
-| `BR_NFDiscountAmountWithTaxes` |  | |  | `nfdis` |  |  |
-| `BR_NFFreightAmountWithTaxes` |  | |  | `nffre` |  |  |
-| `BR_NFInsuranceAmountWithTaxes` |  | |  | `nfins` |  |  |
-| `BR_NFExpensesAmountWithTaxes` |  | |  | `nfoth` |  |  |
-| `BR_NFExemptedICMSWithTaxes` |  | |  | `nficmsdeson` |  |  |
-| `BR_NFTotalAmountWithTaxes` |  | |  | `nfnett` |  |  |
-| `BR_TaxCode` |  | |  | `mwskz` |  |  |
-| `ActivityNumber` |  | |  | `srvnr` |  |  |
-| `CreditCalculationBaseCode` |  | |  | `nat_bc_cred` |  |  |
-| `BR_ReducnPctEffctvCalcBasis` |  | |  | `cast(NFItem.predbcefet as logbr_predbcefet preserving type)` |  |  |
-| `BR_EffctvCalcBasisAmount` |  | |  | `cast(NFItem.vbcefet as logbr_vbcefet preserving type)` |  |  |
-| `BR_EffectiveICMSRate` |  | |  | `picmsefet` |  |  |
-| `BR_EffectiveICMSAmount` |  | |  | `cast(NFItem.vicmsefet as logbr_vicmsefet preserving type)` |  |  |
-| `ProductionIsInRelevantScale` |  | |  | `cast(NFItem.indescala as logbr_indescala preserving type)` |  |  |
-| `BR_ManufacturerCNPJ` |  | |  | `cast(case when NFItem.cnpjfab > '99999999999999' then '00000000000000' else NFItem.cnpjfab end as logbr_cnpj_numc)` |  |  |
-| `BR_ManufacturerCNPJ_2` |  | |  | `cast(NFItem.cnpjfab as logbr_cnpjfab preserving type)` |  |  |
-| `TaxIncentiveCode` |  | |  | `cast(NFItem.cbenef as logbr_cbenef preserving type)` |  |  |
-| `BR_ICMSSTDestTaxBaseAmount` |  | |  | `cast(NFItem.vbcstdest as logbr_vbcstdest preserving type)` |  |  |
-| `BR_ICMSSTDestTaxAmount` |  | |  | `cast(NFItem.vicmsstdest as logbr_vicmsstdest preserving type)` |  |  |
-| `BR_FCPOnICMSSTWithheldBaseAmt` |  | |  | `cast(NFItem.vbcfcpstret as logbr_vbcfcpstret preserving type)` |  |  |
-| `BR_FCPonICMSSTWithheldRate` |  | |  | `cast(NFItem.pfcpstret as logbr_pfcpstret preserving type)` |  |  |
-| `CustomsChargesAmount` |  | |  | `cast(NFItem.vdespadu as logbr_vdespadu preserving type)` |  |  |
-| `BR_FCPOnICMSSTWithheldAmount` |  | |  | `cast(NFItem.vfcpstret as logbr_vfcpstret preserving type)` |  |  |
-| `BR_IOFTaxAmount` |  | |  | `cast(NFItem.viof as logbr_viof preserving type)` |  |  |
-| `BR_ICMSSTRateIncludingFCP` |  | |  | `pst` |  |  |
-| `BR_NFeStatisticalAmount` |  | |  | `voutro` |  |  |
-| `SalesDocumentCurrency` |  | | `_BR_NFDocumentCurrency` | `SalesDocumentCurrency` |  |  |
-| `BR_NFPartnerCNAE` |  | |  | `item_cnae_partner` |  |  |
-| `BR_BusinessPlaceCNAE` |  | |  | `item_cnae_bupla` |  |  |
-| `BR_NFFreightNature` |  | |  | `ind_nat_frt` |  |  |
-| `BR_InternalBarcode` |  | |  | `cast(NFItem.cbarra as logbr_cbarra preserving type)` |  |  |
-| `BR_InternalTributaryBarcode` |  | |  | `cast(NFItem.cbarra_trib as logbr_cbarra_trib preserving type)` |  |  |
-| `BR_NFIsPISSTInTotalAmount` |  | |  | `cast(NFItem.indsomapisst as logbr_indsomapisst preserving type)` |  |  |
-| `BR_PISSTInNFTotal` |  | |  | `cast(NFItem.indsomapisst as logbr_indsomapisst preserving type)` |  |  |
-| `BR_PISSTTaxAmount` |  | |  | `cast(NFItem.pisst as logbr_pisst preserving type)` |  |  |
-| `BR_PISSTTaxIncludedTaxAmount` |  | |  | `cast(NFItem.nfpisst as logbr_nfpisst preserving type)` |  |  |
-| `BR_NFIsCOFINSSTInTotalAmount` |  | |  | `cast(NFItem.indsomacofinsst as logbr_indsomacofinsst preserving type)` |  |  |
-| `BR_COFINSSTInNFTotal` |  | |  | `cast(NFItem.indsomacofinsst as logbr_indsomacofinsst preserving type)` |  |  |
-| `BR_COFINSSTTaxAmount` |  | |  | `cast(NFItem.cofinsst as logbr_cofinsst preserving type)` |  |  |
-| `BR_COFINSSTTxIncludedTaxAmount` |  | |  | `cast(NFItem.nfcofinsst as logbr_nfcofinsst preserving type)` |  |  |
-| `BR_ExclICMSAmtFromPISAndCOFINS` |  | |  | `cast(NFItem.excluded_icms_from_piscofins as logbr_exc_icms_piscof preserving type)` |  |  |
-| `BR_ICMSDefermentPercent` |  | |  | `cast(NFItem.pdif as logbr_pdif preserving type)` |  |  |
-| `BR_FCPOnICMSDefermentAmount` |  | |  | `cast(NFItem.vfcpdif as logbr_vfcpdif preserving type)` |  |  |
-| `BR_FCPOnICMSDeferralTaxRate` |  | |  | `cast(NFItem.pfcpdef as logbr_pfcpdef preserving type)` |  |  |
-| `BR_FCPOnICMSDefermentPercent` |  | |  | `cast(NFItem.pfcpdif as logbr_pfcpdif preserving type)` |  |  |
-| `BR_ExemptedICMSSTAmount` |  | |  | `cast(NFItem.vicmsstdeson as logbr_vicmsstdeson preserving type)` |  |  |
-| `BR_ICMSSTExemptionReason` |  | |  | `cast(NFItem.motdesicmsst as logbr_motdesicmsst preserving type)` |  |  |
-| `BR_NFMonoICMSDeferredAmount` |  | |  | `cast(NFItem.vicmsmonodif as logbr_vicmsmonodif preserving type)` |  |  |
-| `BR_NFAdRemICMSRetainedTaxRate` |  | |  | `cast(NFItem.adremicmsret as logbr_adremicmsret preserving type)` |  |  |
-| `BR_NFMonoICMSRetainedAmount` |  | |  | `cast(NFItem.vicmsmonoret as logbr_vicmsmonoret preserving type)` |  |  |
-| `BR_NFMonoRetainedTaxedQuantity` |  | |  | `cast(NFItem.qbcmonoret as logbr_qbcmonoret preserving type)` |  |  |
-| `BR_NFAdRemICMSReductionReason` |  | |  | `cast(NFItem.motredadrem as logbr_motredadrem preserving type)` |  |  |
-| `BR_NFAdRemICMSReductionRate` |  | |  | `cast(NFItem.predadrem as logbr_predadrem preserving type)` |  |  |
-| `BR_NFMonoICMSOperationAmount` |  | |  | `cast(NFItem.vicmsmonoop as logbr_vicmsmonoop preserving type)` |  |  |
-| `BR_NFAdRemICMSDeferralPercent` |  | |  | `cast(NFItem.adremicmspdif as logbr_adremicmspdif preserving type )` |  |  |
-| `BR_FsclBnftCodeTxBaseReduction` |  | |  | `cast(NFItem.cbenef_rbc as logbr_rbcfiscalbenefitcode preserving type)` |  |  |
-| `BR_IsICMSDdctdNFTotal` |  | |  | `cast(NFItem.inddeduzdeson as logbr_inddeduzdeson preserving type)` |  |  |
-| `BR_IBSAndCBSIntTaxSitnCode` |  | |  | `cast(NFItem.taxsituation as logbr_tax_situation preserving type)` |  |  |
-| `BR_IBSAndCBSTaxSituationCode` |  | |  | `cast(NFItem.cst as logbr_cbs_ibs_cst preserving type)` |  |  |
-| `BR_IBSAndCBSTaxClfnCode` |  | |  | `cast(NFItem.cclasstrib as logbr_cbs_ibs_cclasstrib preserving type )` |  |  |
-| `BR_StateIBSRate` |  | |  | `pibsuf` |  |  |
-| `BR_StateIBSDeferralPercent` |  | |  | `pdifibsuf` |  |  |
-| `BR_StateIBSDeferralAmount` |  | |  | `vdifibsuf` |  |  |
-| `BR_StateIBSTaxRefundAmount` |  | |  | `vdevtribibsuf` |  |  |
-| `BR_StateIBSRateReducnPercent` |  | |  | `predaliqibsuf` |  |  |
-| `BR_MunicipalIBSRate` |  | |  | `pibsmun` |  |  |
-| `BR_MncplIBSDeferralPercent` |  | |  | `pdifibsmun` |  |  |
-| `BR_MncplIBSDeferralAmount` |  | |  | `vdifibsmun` |  |  |
-| `BR_MncplIBSTaxRefundAmount` |  | |  | `vdevtribibsmun` |  |  |
-| `BR_MncplIBSRateReducnPercent` |  | |  | `predaliqibsmun` |  |  |
-| `BR_CBSRate` |  | |  | `cast(NFItem.pcbs as logbr_pcbs preserving type )` |  |  |
-| `BR_CBSDeferralPercent` |  | |  | `pdifcbs` |  |  |
-| `BR_CBSDeferralAmount` |  | |  | `vdifcbs` |  |  |
-| `BR_CBSTaxRefundAmount` |  | |  | `vdevtribcbs` |  |  |
-| `BR_CBSRateReducnPercent` |  | |  | `cast(NFItem.predaliqcbs as logbr_cbs_rate_reduction preserving type )` |  |  |
-| `BR_IBSAndCBSRegularIntSitnCode` |  | |  | `cast(NFItem.taxsituationreg as logbr_tax_situation preserving type)` |  |  |
-| `BR_IBSAndCBSRegularTaxSitnCode` |  | |  | `cstreg` |  |  |
-| `BR_IBSAndCBSRegularTaxClfnCode` |  | |  | `cclasstribreg` |  |  |
-| `BR_StateIBSEffectiveRate` |  | |  | `paliqefetregibsuf` |  |  |
-| `BR_StateIBSAmount` |  | |  | `vtribregibsuf` |  |  |
-| `BR_MunicipalIBSEffectiveRate` |  | |  | `paliqefetregibsmun` |  |  |
-| `BR_MunicipalIBSAmount` |  | |  | `vtribregibsmun` |  |  |
-| `BR_CBSEffectiveRate` |  | |  | `paliqefetregcbs` |  |  |
-| `BR_CBSAmount` |  | |  | `vtribregcbs` |  |  |
-| `BR_IBSPresumedCreditClfnCode` |  | |  | `ccredpresibs` |  |  |
-| `BR_IBSPresumedCreditPercent` |  | |  | `pcredpresibs` |  |  |
-| `BR_IBSPresumedCreditAmount` |  | |  | `vcredpresibs` |  |  |
-| `BR_IBSPrsmdCrdtSuspCndnAmount` |  | |  | `vcredprescondsusibs` |  |  |
-| `BR_CBSPresumedCrdtClfnCode` |  | |  | `ccredprescbs` |  |  |
-| `BR_CBSPresumedCreditPercent` |  | |  | `pcredprescbs` |  |  |
-| `BR_CBSPresumedCreditAmount` |  | |  | `vcredprescbs` |  |  |
-| `BR_CBSPrsmdCrdtSuspCndnAmount` |  | |  | `vcredprescondsuscbs` |  |  |
-| `BR_ReferencedDFeAccessKey` |  | |  | `chavedeacessodfe` |  |  |
-| `BR_ReferencedDFeItemNumber` |  | |  | `nitemdfe` |  |  |
-| `BR_UsedMovableAsset` |  | |  | `indbemmovelusado` |  |  |
-| `BR_GvmntProcmtStateIBSRate` |  | |  | `pibsufgovpur` |  |  |
-| `BR_GvmntProcmtStateIBSFullAmt` |  | |  | `vibsufgovpur` |  |  |
-| `BR_GvmntProcmtMncplIBSRate` |  | |  | `pibsmungovpur` |  |  |
-| `BR_GvmntProcmtMncplIBSFullAmt` |  | |  | `vibsmungovpur` |  |  |
-| `BR_GvmntProcmtCBSRate` |  | |  | `pcbsgovpur` |  |  |
-| `BR_GvmntProcmtCBSFullAmount` |  | |  | `vcbsgovpur` |  |  |
-| `BR_CreditTransferIBSAmount` |  | |  | `vibstransfcred` |  |  |
-| `BR_CreditTransferCBSAmount` |  | |  | `vcbstransfcred` |  |  |
-| `BR_FreeTxZoneIBSPrsmdCrdtClfn` |  | |  | `tpcredpresibszfm` |  |  |
-| `BR_FreeTxZoneIBSPrsmdCrdtAmt` |  | |  | `vcredpresibszfm` |  |  |
-| `BR_FreeTxZoneIBSSbcalcClfnCode` |  | |  | `tpcredpresibszfmprod` |  |  |
-| `BR_NatureOfDonationOperation` |  | |  | `inddoacao` |  |  |
-| `BR_ValidationAdjustmentPeriod` |  | |  | `competapurajustecompet` |  |  |
-| `BR_IBSValdtnAdjustmentAmount` |  | |  | `vibsajustecompet` |  |  |
-| `BR_CBSValdtnAdjustmentAmount` |  | |  | `vcbsajustecompet` |  |  |
-| `BR_IBSReversalAmount` |  | |  | `vibsestcred` |  |  |
-| `BR_CBSReversalAmount` |  | |  | `vcbsestcred` |  |  |
-| `BR_PresumedCreditBaseAmount` |  | |  | `vbccredpres` |  |  |
-| `BR_PresumedCreditClfnCode` |  | |  | `ccredpres` |  |  |
-| `BR_FreeTxZoneIBSValdtnPerd` |  | |  | `competapurcredpresibszfm` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` | `NUMC(6)` | Document Item Number |
+| `BR_ICMSTaxSituation` |  | |  | `cast(case NFItem.taxsit when 'A' then '41' when 'B' then '51' else concat(NFItem.taxsit, '0') end as logbr_taxsit preserving type)` | `CHAR(2)` | ICMS Tax Situation |
+| `BR_IPITaxSituation` |  | |  | `cast(NFItem.taxsi2 as logbr_taxsi2 preserving type)` | `NUMC(5)` | IPI Tax Situation |
+| `BR_ISSTaxSituation` |  | |  | `cast(NFItem.taxsi3 as logbr_isstaxsituation)` | `CHAR(80)` | ISS Tax Situation |
+| `BR_COFINSTaxSituation` |  | |  | `cast(NFItem.taxsi4 as logbr_taxsi4 preserving type)` | `CHAR(2)` | COFINS Tax Situation |
+| `BR_PISTaxSituation` |  | |  | `cast(NFItem.taxsi5 as logbr_taxsi5 preserving type)` | `CHAR(2)` | PIS Tax Situation |
+| `BR_ICMSBaseDetn` |  | |  | `cast(NFItem.modbc as logbr_icms_base_det preserving type)` | `CHAR(1)` | ICMS Base Determination |
+| `BR_ICMSSTBaseDetermination` |  | |  | `cast(NFItem.modbcst as logbr_icst_base_det preserving type)` | `CHAR(1)` | ICMS ST Base Determination |
+| `BR_ICMSSTLegalClassfctn` |  | |  | `cast(NFItem.cest as logbr_cest preserving type)` | `CHAR(9)` | ICMS ST Legal Classification Code |
+| `BR_SubstituteICMSAmount` |  | |  | `cast(NFItem.vicmssubstituto as logbr_vicmssubstituto preserving type)` | `DEC(15)` | Substitute ICMS Amount Charged in Previous Transaction |
+| `BR_ICMSExemptionReason` |  | |  | `cast(NFItem.motdesicms as logbr_icmsexemptionreason preserving type)` | `CHAR(2)` | Exemption Reason |
+| `BR_ICMSDefermentAmount` |  | |  | `cast(NFItem.vicmsdif as logbr_nfe_rfc_vicmsdif preserving type)` | `DEC(15)` | Deferment Amount |
+| `BR_ICMSDeferralTaxRate` |  | |  | `cast(NFItem.picmsdef as logbr_picmsdef preserving type)` | `DEC(7)` | Tax Rate for ICMS Deferral |
+| `BR_WithholdingICMSSTBaseAmount` |  | |  | `cast(NFItem.vbcstret as logbr_nfe_rfc_icmsstretbase preserving type)` | `CURR(15)` | Withholding ICMS ST Base |
+| `BR_WithholdingICMSSTAmount` |  | |  | `cast(NFItem.vicmsstret as logbr_nfe_rfc_icmsstrettaxval preserving type)` | `CURR(15)` | Withholding ICMS ST Amount |
+| `BR_IPILegalClassification` |  | |  | `cast(NFItem.cenq as logbr_ipi_legal_class_code preserving type)` | `CHAR(3)` | IPI Classification Code |
+| `BR_TobaccoBeverageIPIClassfctn` |  | |  | `cast(NFItem.clenq as logbr_ipi_class_tbc_bev preserving type)` | `CHAR(5)` | IPI Tobacco/Beverage |
+| `BR_IPIControlSealCode` |  | |  | `cast(NFItem.cselo as logbr_ipi_contr_seal_code preserving type)` | `CHAR(10)` | IPI Control Seal Code |
+| `BR_IPIControlSealQuantityValue` |  | |  | `cast(NFItem.qselo as logbr_ipi_contr_seal_quan preserving type)` | `DEC(12)` | IPI Control Seal Quantity |
+| `CostCenter` |  | |  | `kostl` | `CHAR(10)` | Cost Center |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | Profit Centers |
+| `InternalOrder` |  | |  | `aufnr` | `CHAR(12)` | Order Number |
+| `ProjectNetwork` |  | |  | `nplnr` | `CHAR(12)` | Network Number for Account Assignment |
+| `WBSElementInternalID` |  | |  | `ps_psp_pnr` | `NUMC(8)` | Work Breakdown Structure Element (WBS Element) |
+| `CostObject` |  | |  | `kstrg` | `CHAR(12)` | Cost Objects |
+| `Segment` |  | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `BR_NFNetFreightAmount` |  | |  | `netfre` | `CURR(15)` | Net freight value in document currency |
+| `BR_NFNetInsuranceAmount` |  | |  | `netins` | `CURR(15)` | Net insurance value in document currency |
+| `BR_NFNetOtherExpensesAmount` |  | |  | `netoth` | `CURR(15)` | Net expenses in document currency |
+| `NetPriceAmount` |  | |  | `cast(NFItem.netpr as j_1bnfpri preserving type)` | `DEC(16)` | Net Price Including Tax |
+| `NetValueAmount` |  | |  | `cast(NFItem.netwr as logbr_netamount preserving type)` | `CURR(15)` | Net Amount |
+| `BR_NFItemType` |  | |  | `cast(NFItem.itmtyp as logbr_itmtyp preserving type)` | `CHAR(2)` | NF Item Type |
+| `BR_ICMSOrISSIsIncludedInPrice` |  | |  | `incltx` | `CHAR(1)` | Value and price including ICMS/ISS |
+| `BR_NFItemIsStatistical` |  | |  | `cast(NFItem.statit as logbr_statit preserving type)` | `CHAR(1)` | Statistical Item |
+| `BR_NFIsServiceItem` |  | |  | `tmiss` | `CHAR(1)` | Service tax - no ICMS/IPI calculation |
+| `Material` |  | |  | `matnr` | `CHAR(40)` | Material Number |
+| `MaterialName` |  | |  | `maktx` | `CHAR(40)` | Material Description |
+| `ValuationArea` |  | |  | `bwkey` | `CHAR(4)` | Valuation Area |
+| `ValuationType` |  | |  | `cast(NFItem.bwtar as logbr_bwtar_d preserving type)` | `CHAR(10)` | Valuation Type |
+| `MaterialGroup` |  | |  | `cast(NFItem.matkl as logbr_matkl preserving type)` | `CHAR(9)` | Material Group |
+| `BR_CFOPCategory` |  | |  | `indus3` | `CHAR(2)` | Material CFOP Category |
+| `QuantityInBaseUnit` |  | |  | `menge` | `QUAN(13)` | Quantity |
+| `BaseUnit` |  | |  | `meins` | `UNIT(3)` | Base unit of measure |
+| `Plant` |  | |  | `werks` | `CHAR(4)` | Plant |
+| `Batch` |  | |  | `charg` | `CHAR(10)` | Batch Number |
+| `BR_NFSourceDocumentType` |  | |  | `reftyp` | `CHAR(2)` | Reference type |
+| `BR_NFSourceDocumentNumber` |  | |  | `cast(NFItem.refkey as logbr_refkey preserving type)` | `CHAR(35)` | Source Document Key |
+| `BR_NFSourceDocumentItem` |  | |  | `refitm` | `NUMC(6)` | Reference item to source document |
+| `BR_ReferenceNFNumber` |  | |  | `cast(NFItem.docref as logbr_docref preserving type)` | `NUMC(10)` | Reference NF |
+| `BR_ReferenceNFItem` |  | |  | `cast(NFItem.itmref as logbr_itmref preserving type)` | `NUMC(6)` | NF Reference Item |
+| `BR_NFPercentReturned` |  | |  | `cast(NFItem.pipidevol as logbr_nfe_pret preserving type)` | `DEC(5)` | Quantity Returned |
+| `BR_NFNetDiscountAmount` |  | |  | `cast(NFItem.netdis as logbr_nfnetdiscountamount)` | `DEC(15)` | Net Discount Amount |
+| `BR_ExemptedICMSAmount` |  | |  | `cast(NFItem.vicmsdeson as logbr_nfe_vicmsdeson preserving type)` | `DEC(15)` | ICMS Exemption Amount |
+| `BR_ICMSStatisticalExemptionAmt` |  | |  | `cast(NFItem.ststcl_vicmsdeson as logbr_ststcl_vicmsdeson preserving type)` | `DEC(15)` | Statistical Exemption Value of ICMS |
+| `BR_ICMSSTMarginAddedPercent` |  | |  | `cast(NFItem.p_mvast as logbr_pmvast preserving type)` | `DEC(7)` | Margin percentage of value Added from ICMS ST |
+| `BR_CPRBIsRelevant` |  | |  | `cprb` | `CHAR(1)` | CPRB Relevance |
+| `BR_NFTotalAmount` |  | |  | `netwrt` | `CURR(15)` | Net value/Freight/Insurance/Expenses/Discount |
+| `BR_CFOPCode` |  | |  | `cast(NFItem.cfop as logbr_cfopcode preserving type)` | `CHAR(10)` | CFOP Code and Extension |
+| `BR_MaterialOrigin` |  | |  | `cast(NFItem.matorg as logbr_matorg preserving type)` | `CHAR(1)` | Material Origin |
+| `BR_MaterialUsage` |  | |  | `cast(NFItem.matuse as logbr_matuse preserving type)` | `CHAR(1)` | Material Usage |
+| `IsProducedInhouse` |  | |  | `cast(NFItem.ownpro as logbr_ownpro preserving type)` | `CHAR(1)` | Produced in-House |
+| `NCMCode` |  | |  | `cast(NFItem.nbm as logbr_steuc preserving type)` | `CHAR(16)` | Control Code |
+| `BR_NBSCode` |  | |  | `cast(NFItem.nbs as logbr_nbs preserving type)` | `CHAR(20)` | NBS Code |
+| `BR_EFDREINFServiceCode` |  | |  | `reinf_service_code` | `CHAR(9)` | EFD-REINF Service Type Code |
+| `BR_LC116ServiceCode` |  | |  | `lc116_service_code` | `CHAR(5)` | LC 116 Service Type Code |
+| `BR_ISSBenefitCode` |  | |  | `cbenef_iss` | `CHAR(10)` | Benefit Code for ISS Tax |
+| `BR_CSTISSCode` |  | |  | `municipal_iss_taxsit` | `CHAR(3)` | CST for ISS Defined by Municipality |
+| `BR_NFApproximateTotalTaxAmount` |  | |  | `cast(NFItem.vtottrib as logbr_nf_vtottrib)` | `DEC(15)` | Approximate Tax |
+| `BR_FCINumber` |  | |  | `cast(NFItem.nfci as logbr_nfe_nfci preserving type)` | `CHAR(36)` | FCI Number |
+| `BR_ICMSTaxLaw` |  | |  | `cast(NFItem.taxlw1 as logbr_taxlw1 preserving type)` | `CHAR(3)` | Tax Law ICMS |
+| `BR_IPITaxLaw` |  | |  | `cast(NFItem.taxlw2 as logbr_taxlw2 preserving type)` | `CHAR(3)` | Tax Law IPI |
+| `BR_ISSTaxLaw` |  | |  | `taxlw3` | `CHAR(3)` | ISS Tax Law |
+| `BR_COFINSTaxLaw` |  | |  | `taxlw4` | `CHAR(3)` | COFINS Tax Law |
+| `BR_PISTaxLaw` |  | |  | `cast(NFItem.taxlw5 as logbr_taxlw5 preserving type)` | `CHAR(3)` | Tax Law PIS |
+| `GLAccount` |  | |  | `cast(NFItem.cod_cta as logbr_gl_account preserving type)` | `CHAR(10)` | G/L Account Number |
+| `PurchaseOrder` |  | |  | `xped` | `CHAR(15)` | Purchase Order Number |
+| `PurchaseOrderItem` |  | |  | `cast(NFItem.nitemped as logbr_purch_ord_item_ext preserving type)` | `CHAR(6)` | Purchase Order Item |
+| `InternationalArticleNumber` |  | |  | `cast(NFItem.cean as logbr_article_number preserving type)` | `CHAR(18)` | European Article Number |
+| `BR_NFExternalItemNumber` |  | |  | `cast(NFItem.num_item as logbr_ext_item_num preserving type)` | `NUMC(3)` | External Item Number |
+| `BR_RECOPINumber` |  | |  | `cast(NFItem.nrecopi as logbr_recopi preserving type)` | `CHAR(20)` | Registro e Controle das Operações com o Papel Imune |
+| `BR_ISSSuspensionProcess` |  | |  | `cast(NFItem.nprocesso as logbr_nfe_nprocesso preserving type)` | `CHAR(30)` | Process Number |
+| `BR_NFTributaryQuantity` |  | |  | `cast(NFItem.menge_trib as logbr_qtdtrb preserving type)` | `DEC(15)` | Tributary Quantity |
+| `BR_NFTributaryUnit` |  | |  | `cast(NFItem.meins_trib as logbr_unttrb preserving type)` | `UNIT(3)` | Tributary Unit of Measure |
+| `BR_NFIsPhysicalMvtOfMaterial` |  | |  | `cast(NFItem.ind_mov as logbr_phys_move_mat preserving type)` | `CHAR(1)` | Material Movement |
+| `BR_NFItemHasTaxIncentive` |  | |  | `indincentivo` | `NUMC(1)` | Tax Incentive |
+| `BR_NFPriceAmountWithTaxes` |  | |  | `cast(NFItem.nfpri as j_1bnfpri preserving type)` | `DEC(16)` | Net Price Including Tax |
+| `BR_NFValueAmountWithTaxes` |  | |  | `nfnet` | `CURR(15)` | Net Value including taxes |
+| `BR_NFDiscountAmountWithTaxes` |  | |  | `nfdis` | `CURR(15)` | Discount value including taxes |
+| `BR_NFFreightAmountWithTaxes` |  | |  | `nffre` | `CURR(15)` | Freight value including taxes |
+| `BR_NFInsuranceAmountWithTaxes` |  | |  | `nfins` | `CURR(15)` | Insurance value including taxes |
+| `BR_NFExpensesAmountWithTaxes` |  | |  | `nfoth` | `CURR(15)` | Expenses including taxes |
+| `BR_NFExemptedICMSWithTaxes` |  | |  | `nficmsdeson` | `DEC(15)` | Exemption Value of ICMS Including Taxes |
+| `BR_NFTotalAmountWithTaxes` |  | |  | `nfnett` | `CURR(15)` | Net value/Freight/Insurance/Expenses/Discount |
+| `BR_TaxCode` |  | |  | `mwskz` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `ActivityNumber` |  | |  | `srvnr` | `CHAR(18)` | Activity Number |
+| `CreditCalculationBaseCode` |  | |  | `nat_bc_cred` | `CHAR(2)` | Credit Basis |
+| `BR_ReducnPctEffctvCalcBasis` |  | |  | `cast(NFItem.predbcefet as logbr_predbcefet preserving type)` | `DEC(7)` | Reduction Percentage of Effective Calculation Basis |
+| `BR_EffctvCalcBasisAmount` |  | |  | `cast(NFItem.vbcefet as logbr_vbcefet preserving type)` | `CURR(15)` | Effective Calculation Basis Amount |
+| `BR_EffectiveICMSRate` |  | |  | `picmsefet` | `DEC(7)` | Effective ICMS Rate |
+| `BR_EffectiveICMSAmount` |  | |  | `cast(NFItem.vicmsefet as logbr_vicmsefet preserving type)` | `CURR(15)` | Effective ICMS Amount |
+| `ProductionIsInRelevantScale` |  | |  | `cast(NFItem.indescala as logbr_indescala preserving type)` | `CHAR(1)` | Scale Production Indicator |
+| `BR_ManufacturerCNPJ` |  | |  | `cast(case when NFItem.cnpjfab > '99999999999999' then '00000000000000' else NFItem.cnpjfab end as logbr_cnpj_numc)` | `NUMC(14)` | [DEPRECATED] CNPJ Numeric |
+| `BR_ManufacturerCNPJ_2` |  | |  | `cast(NFItem.cnpjfab as logbr_cnpjfab preserving type)` | `CHAR(14)` | CNPJ of the Manufacturer |
+| `TaxIncentiveCode` |  | |  | `cast(NFItem.cbenef as logbr_cbenef preserving type)` | `CHAR(10)` | State Tax Incentive Code |
+| `BR_ICMSSTDestTaxBaseAmount` |  | |  | `cast(NFItem.vbcstdest as logbr_vbcstdest preserving type)` | `CURR(15)` | ICMS ST Basis Destination State |
+| `BR_ICMSSTDestTaxAmount` |  | |  | `cast(NFItem.vicmsstdest as logbr_vicmsstdest preserving type)` | `CURR(15)` | ICMS ST for Destination State |
+| `BR_FCPOnICMSSTWithheldBaseAmt` |  | |  | `cast(NFItem.vbcfcpstret as logbr_vbcfcpstret preserving type)` | `CURR(15)` | Withheld FCP Calculation Basis |
+| `BR_FCPonICMSSTWithheldRate` |  | |  | `cast(NFItem.pfcpstret as logbr_pfcpstret preserving type)` | `DEC(7)` | Withheld FCP ST |
+| `CustomsChargesAmount` |  | |  | `cast(NFItem.vdespadu as logbr_vdespadu preserving type)` | `DEC(15)` | Customs Expense Amount |
+| `BR_FCPOnICMSSTWithheldAmount` |  | |  | `cast(NFItem.vfcpstret as logbr_vfcpstret preserving type)` | `DEC(15)` | Withheld FCP ST Amount |
+| `BR_IOFTaxAmount` |  | |  | `cast(NFItem.viof as logbr_viof preserving type)` | `DEC(15)` | IOF Amount |
+| `BR_ICMSSTRateIncludingFCP` |  | |  | `pst` | `DEC(7)` | Final Consumer Rate |
+| `BR_NFeStatisticalAmount` |  | |  | `voutro` | `DEC(15)` | Statistical Amount |
+| `SalesDocumentCurrency` |  | | `_BR_NFDocumentCurrency` | `SalesDocumentCurrency` | `CUKY(5)` | SD Document Currency |
+| `BR_NFPartnerCNAE` |  | |  | `item_cnae_partner` | `CHAR(7)` | CNAE Code for Partner |
+| `BR_BusinessPlaceCNAE` |  | |  | `item_cnae_bupla` | `CHAR(7)` | CNAE Business Place Code |
+| `BR_NFFreightNature` |  | |  | `ind_nat_frt` | `CHAR(1)` | Freight Nature Indicator |
+| `BR_InternalBarcode` |  | |  | `cast(NFItem.cbarra as logbr_cbarra preserving type)` | `CHAR(30)` | Internal Barcode |
+| `BR_InternalTributaryBarcode` |  | |  | `cast(NFItem.cbarra_trib as logbr_cbarra_trib preserving type)` | `CHAR(30)` | Internal Tributary Barcode |
+| `BR_NFIsPISSTInTotalAmount` |  | |  | `cast(NFItem.indsomapisst as logbr_indsomapisst preserving type)` | `CHAR(1)` | Indicator of PIS ST in the Nota Fiscal Total |
+| `BR_PISSTInNFTotal` |  | |  | `cast(NFItem.indsomapisst as logbr_indsomapisst preserving type)` | `CHAR(1)` | Indicator of PIS ST in the Nota Fiscal Total |
+| `BR_PISSTTaxAmount` |  | |  | `cast(NFItem.pisst as logbr_pisst preserving type)` | `CURR(15)` | PIS ST Value |
+| `BR_PISSTTaxIncludedTaxAmount` |  | |  | `cast(NFItem.nfpisst as logbr_nfpisst preserving type)` | `CURR(15)` | PIS ST Value Including Taxes |
+| `BR_NFIsCOFINSSTInTotalAmount` |  | |  | `cast(NFItem.indsomacofinsst as logbr_indsomacofinsst preserving type)` | `CHAR(1)` | Indicator of COFINS ST in the Nota Fiscal Total |
+| `BR_COFINSSTInNFTotal` |  | |  | `cast(NFItem.indsomacofinsst as logbr_indsomacofinsst preserving type)` | `CHAR(1)` | Indicator of COFINS ST in the Nota Fiscal Total |
+| `BR_COFINSSTTaxAmount` |  | |  | `cast(NFItem.cofinsst as logbr_cofinsst preserving type)` | `CURR(15)` | COFINS ST Value |
+| `BR_COFINSSTTxIncludedTaxAmount` |  | |  | `cast(NFItem.nfcofinsst as logbr_nfcofinsst preserving type)` | `CURR(15)` | COFINS ST Value Including Taxes |
+| `BR_ExclICMSAmtFromPISAndCOFINS` |  | |  | `cast(NFItem.excluded_icms_from_piscofins as logbr_exc_icms_piscof preserving type)` | `DEC(15)` | ICMS Value Excluded from PIS/COFINS Calculation Base |
+| `BR_ICMSDefermentPercent` |  | |  | `cast(NFItem.pdif as logbr_pdif preserving type)` | `DEC(7)` | ICMS Deferral Percentage |
+| `BR_FCPOnICMSDefermentAmount` |  | |  | `cast(NFItem.vfcpdif as logbr_vfcpdif preserving type)` | `DEC(15)` | Deferred FCP Amount |
+| `BR_FCPOnICMSDeferralTaxRate` |  | |  | `cast(NFItem.pfcpdef as logbr_pfcpdef preserving type)` | `DEC(7)` | Tax Rate for FCP Deferral |
+| `BR_FCPOnICMSDefermentPercent` |  | |  | `cast(NFItem.pfcpdif as logbr_pfcpdif preserving type)` | `DEC(7)` | FCP Deferral Percentage |
+| `BR_ExemptedICMSSTAmount` |  | |  | `cast(NFItem.vicmsstdeson as logbr_vicmsstdeson preserving type)` | `DEC(15)` | Exemption Amount of ICMS ST |
+| `BR_ICMSSTExemptionReason` |  | |  | `cast(NFItem.motdesicmsst as logbr_motdesicmsst preserving type)` | `CHAR(2)` | ICMS ST Exemption Reason |
+| `BR_NFMonoICMSDeferredAmount` |  | |  | `cast(NFItem.vicmsmonodif as logbr_vicmsmonodif preserving type)` | `DEC(15)` | ICMS deferred amount |
+| `BR_NFAdRemICMSRetainedTaxRate` |  | |  | `cast(NFItem.adremicmsret as logbr_adremicmsret preserving type)` | `DEC(7)` | Ad rem tax rate of ICMS retained established for the product |
+| `BR_NFMonoICMSRetainedAmount` |  | |  | `cast(NFItem.vicmsmonoret as logbr_vicmsmonoret preserving type)` | `DEC(15)` | ICMS retained amount |
+| `BR_NFMonoRetainedTaxedQuantity` |  | |  | `cast(NFItem.qbcmonoret as logbr_qbcmonoret preserving type)` | `DEC(15)` | Retained taxed quantity |
+| `BR_NFAdRemICMSReductionReason` |  | |  | `cast(NFItem.motredadrem as logbr_motredadrem preserving type)` | `CHAR(1)` | Reason for ad rem reduction |
+| `BR_NFAdRemICMSReductionRate` |  | |  | `cast(NFItem.predadrem as logbr_predadrem preserving type)` | `DEC(5)` | ICMS ad rem percentage of reduction |
+| `BR_NFMonoICMSOperationAmount` |  | |  | `cast(NFItem.vicmsmonoop as logbr_vicmsmonoop preserving type)` | `DEC(15)` | ICMS operation amount |
+| `BR_NFAdRemICMSDeferralPercent` |  | |  | `cast(NFItem.adremicmspdif as logbr_adremicmspdif preserving type )` | `DEC(7)` | ICMS ad rem deferral percentage |
+| `BR_FsclBnftCodeTxBaseReduction` |  | |  | `cast(NFItem.cbenef_rbc as logbr_rbcfiscalbenefitcode preserving type)` | `CHAR(10)` | State Fiscal Benefit Code ICMS Deferral with Base Reduction |
+| `BR_IsICMSDdctdNFTotal` |  | |  | `cast(NFItem.inddeduzdeson as logbr_inddeduzdeson preserving type)` | `CHAR(1)` | Exempted ICMS value deduction from the nota fiscal total |
+| `BR_IBSAndCBSIntTaxSitnCode` |  | |  | `cast(NFItem.taxsituation as logbr_tax_situation preserving type)` | `CHAR(3)` | Internal Tax Situation for CBS and IBS |
+| `BR_IBSAndCBSTaxSituationCode` |  | |  | `cast(NFItem.cst as logbr_cbs_ibs_cst preserving type)` | `CHAR(3)` | Tax Situation Code for CBS and IBS |
+| `BR_IBSAndCBSTaxClfnCode` |  | |  | `cast(NFItem.cclasstrib as logbr_cbs_ibs_cclasstrib preserving type )` | `CHAR(6)` | Tax Classification Code for CBS and IBS |
+| `BR_StateIBSRate` |  | |  | `pibsuf` | `DEC(7)` | State IBS Rate |
+| `BR_StateIBSDeferralPercent` |  | |  | `pdifibsuf` | `DEC(7)` | State IBS Deferral Percentage |
+| `BR_StateIBSDeferralAmount` |  | |  | `vdifibsuf` | `DEC(15)` | State IBS Deferral Amount |
+| `BR_StateIBSTaxRefundAmount` |  | |  | `vdevtribibsuf` | `DEC(15)` | State IBS Refund Amount |
+| `BR_StateIBSRateReducnPercent` |  | |  | `predaliqibsuf` | `DEC(7)` | Percentage of Rate Reduction for State IBS |
+| `BR_MunicipalIBSRate` |  | |  | `pibsmun` | `DEC(7)` | Municipal IBS Rate |
+| `BR_MncplIBSDeferralPercent` |  | |  | `pdifibsmun` | `DEC(7)` | Municipal IBS Deferral Percentage |
+| `BR_MncplIBSDeferralAmount` |  | |  | `vdifibsmun` | `DEC(15)` | Municipal IBS Deferral Amount |
+| `BR_MncplIBSTaxRefundAmount` |  | |  | `vdevtribibsmun` | `DEC(15)` | Municipal IBS Refund Amount |
+| `BR_MncplIBSRateReducnPercent` |  | |  | `predaliqibsmun` | `DEC(7)` | Percentage of Rate Reduction for Municipal IBS |
+| `BR_CBSRate` |  | |  | `cast(NFItem.pcbs as logbr_pcbs preserving type )` | `DEC(7)` | CBS Rate |
+| `BR_CBSDeferralPercent` |  | |  | `pdifcbs` | `DEC(7)` | CBS Deferral Percentage |
+| `BR_CBSDeferralAmount` |  | |  | `vdifcbs` | `DEC(15)` | CBS Deferral Amount |
+| `BR_CBSTaxRefundAmount` |  | |  | `vdevtribcbs` | `DEC(15)` | CBS Tax Refund Amount |
+| `BR_CBSRateReducnPercent` |  | |  | `cast(NFItem.predaliqcbs as logbr_cbs_rate_reduction preserving type )` | `DEC(7)` | Percentage of Rate Reduction for CBS |
+| `BR_IBSAndCBSRegularIntSitnCode` |  | |  | `cast(NFItem.taxsituationreg as logbr_tax_situation preserving type)` | `CHAR(3)` | Internal Tax Situation for CBS and IBS |
+| `BR_IBSAndCBSRegularTaxSitnCode` |  | |  | `cstreg` | `CHAR(3)` | IBS and CBS Tax Situation Code for Regular Taxation |
+| `BR_IBSAndCBSRegularTaxClfnCode` |  | |  | `cclasstribreg` | `CHAR(6)` | Tax Classification Code for Regular Taxation |
+| `BR_StateIBSEffectiveRate` |  | |  | `paliqefetregibsuf` | `DEC(7)` | State IBS Effective Rate |
+| `BR_StateIBSAmount` |  | |  | `vtribregibsuf` | `DEC(15)` | IBS Amount for the State |
+| `BR_MunicipalIBSEffectiveRate` |  | |  | `paliqefetregibsmun` | `DEC(7)` | Municipal IBS Effective Rate |
+| `BR_MunicipalIBSAmount` |  | |  | `vtribregibsmun` | `DEC(15)` | Municipal IBS Amount |
+| `BR_CBSEffectiveRate` |  | |  | `paliqefetregcbs` | `DEC(7)` | CBS Effective Rate |
+| `BR_CBSAmount` |  | |  | `vtribregcbs` | `DEC(15)` | CBS Amount |
+| `BR_IBSPresumedCreditClfnCode` |  | |  | `ccredpresibs` | `CHAR(2)` | OBSOLETE: IBS Presumed Credit Classification Code |
+| `BR_IBSPresumedCreditPercent` |  | |  | `pcredpresibs` | `DEC(7)` | IBS Presumed Credit Percentage |
+| `BR_IBSPresumedCreditAmount` |  | |  | `vcredpresibs` | `DEC(15)` | IBS Presumed Credit Amount |
+| `BR_IBSPrsmdCrdtSuspCndnAmount` |  | |  | `vcredprescondsusibs` | `DEC(15)` | IBS Presumed Credit Amount in Suspended Condition |
+| `BR_CBSPresumedCrdtClfnCode` |  | |  | `ccredprescbs` | `CHAR(2)` | OBSOLETE: CBS Presumed Credit Classification Code |
+| `BR_CBSPresumedCreditPercent` |  | |  | `pcredprescbs` | `DEC(7)` | CBS Presumed Credit Percentage |
+| `BR_CBSPresumedCreditAmount` |  | |  | `vcredprescbs` | `DEC(15)` | CBS Presumed Credit Amount |
+| `BR_CBSPrsmdCrdtSuspCndnAmount` |  | |  | `vcredprescondsuscbs` | `DEC(15)` | CBS Presumed Credit Amount in Suspended Condition |
+| `BR_ReferencedDFeAccessKey` |  | |  | `chavedeacessodfe` | `CHAR(44)` | Referenced DF-e Access Key |
+| `BR_ReferencedDFeItemNumber` |  | |  | `nitemdfe` | `NUMC(6)` | Referenced DF-e Item Number |
+| `BR_UsedMovableAsset` |  | |  | `indbemmovelusado` | `CHAR(1)` | Used Movable Asset Supply Indicator |
+| `BR_GvmntProcmtStateIBSRate` |  | |  | `pibsufgovpur` | `DEC(7)` | State IBS Rate Informed for Government Procurement |
+| `BR_GvmntProcmtStateIBSFullAmt` |  | |  | `vibsufgovpur` | `DEC(15)` | State IBS Amount without Government Reductions |
+| `BR_GvmntProcmtMncplIBSRate` |  | |  | `pibsmungovpur` | `DEC(7)` | Municipal IBS Rate Informed for Government Procurement |
+| `BR_GvmntProcmtMncplIBSFullAmt` |  | |  | `vibsmungovpur` | `DEC(15)` | Municipal IBS Amount without Government Reductions |
+| `BR_GvmntProcmtCBSRate` |  | |  | `pcbsgovpur` | `DEC(7)` | CBS Rate Informed for Government Procurement |
+| `BR_GvmntProcmtCBSFullAmount` |  | |  | `vcbsgovpur` | `DEC(15)` | CBS Amount Without Government Reductions |
+| `BR_CreditTransferIBSAmount` |  | |  | `vibstransfcred` | `DEC(15)` | IBS Transfer Amount |
+| `BR_CreditTransferCBSAmount` |  | |  | `vcbstransfcred` | `DEC(15)` | CBS Transfer Amount |
+| `BR_FreeTxZoneIBSPrsmdCrdtClfn` |  | |  | `tpcredpresibszfm` | `CHAR(2)` | IBS Presumed Credit Classification in ZFM |
+| `BR_FreeTxZoneIBSPrsmdCrdtAmt` |  | |  | `vcredpresibszfm` | `DEC(15)` | Presumed Credit Amount Calculated on the Debit Balance |
+| `BR_FreeTxZoneIBSSbcalcClfnCode` |  | |  | `tpcredpresibszfmprod` | `CHAR(2)` | Classification for IBS Subcalculation in ZFM |
+| `BR_NatureOfDonationOperation` |  | |  | `inddoacao` | `CHAR(1)` | Nature of Donation Operation |
+| `BR_ValidationAdjustmentPeriod` |  | |  | `competapurajustecompet` | `CHAR(7)` | Reference Assessment Period Date |
+| `BR_IBSValdtnAdjustmentAmount` |  | |  | `vibsajustecompet` | `DEC(15)` | IBS Amount for Validation Adjustment |
+| `BR_CBSValdtnAdjustmentAmount` |  | |  | `vcbsajustecompet` | `DEC(15)` | CBS Amount for Validation Adjustment |
+| `BR_IBSReversalAmount` |  | |  | `vibsestcred` | `DEC(15)` | IBS Amount for Reversal |
+| `BR_CBSReversalAmount` |  | |  | `vcbsestcred` | `DEC(15)` | CBS Amount for Reversal |
+| `BR_PresumedCreditBaseAmount` |  | |  | `vbccredpres` | `DEC(15)` | Presumed Credit Base Amount Operation |
+| `BR_PresumedCreditClfnCode` |  | |  | `ccredpres` | `CHAR(2)` | Presumed Credit Classification Code |
+| `BR_FreeTxZoneIBSValdtnPerd` |  | |  | `competapurcredpresibszfm` | `CHAR(7)` | IBS Prsmd Crdt Calculation Period on Debit Validation in ZFM |
 | `_BaseUnit` | | ✓ | | | | |
 | `_NFTributaryUnit` | | ✓ | | | | |
 | `_SalesDocumentCurrency` | | ✓ | | | | |

@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `land` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `TaxDepreciationGroup` | ✓ | |  | `glo_tax_depr_grp` |  |  |
-| `TaxDepreciationGroupDesc` |  | |  | `glo_tax_depr_grp_desc` |  |  |
+| `Country` | ✓ | |  | `land` | `CHAR(3)` | Country/Region Key |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `TaxDepreciationGroup` | ✓ | |  | `glo_tax_depr_grp` | `CHAR(4)` | Tax Depreciation Group |
+| `TaxDepreciationGroupDesc` |  | |  | `glo_tax_depr_grp_desc` | `CHAR(30)` | Tax Depreciation Group Description |
 | `_Country` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

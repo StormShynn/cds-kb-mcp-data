@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras )` |  |  |
-| `GLRecordType` | ✓ | |  | `cast( substring(domvalue_l, 1, 1) as rrcty )` |  |  |
-| `GLRecordTypeName` |  | |  | `cast( ddtext as fis_glrecordtypename preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras )` | `LANG(1)` | Language Key |
+| `GLRecordType` | ✓ | |  | `cast( substring(domvalue_l, 1, 1) as rrcty )` | `CHAR(1)` | Record Type |
+| `GLRecordTypeName` |  | |  | `cast( ddtext as fis_glrecordtypename preserving type )` | `CHAR(60)` | GL Record Type Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

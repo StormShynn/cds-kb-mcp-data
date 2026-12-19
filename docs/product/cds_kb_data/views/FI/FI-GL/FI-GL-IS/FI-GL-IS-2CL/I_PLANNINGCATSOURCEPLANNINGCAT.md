@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PlanningCategory` | ✓ | |  |  |  |  |
-| `SourcePlanningCategory` | ✓ | |  |  |  |  |
+| `PlanningCategory` | ✓ | |  |  | `CHAR(10)` | Plan Category |
+| `SourcePlanningCategory` | ✓ | |  |  | `CHAR(10)` | Source Plan Category |
 | `_PlanningCategory` | | ✓ | | | | |
 | `_PlanningCategoryText` | | ✓ | | | | |
 | `_SourcePlanningCategory` | | ✓ | | | | |

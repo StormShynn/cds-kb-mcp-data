@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(dd07t.ddlanguage as spras preserving type)` |  |  |
-| `RAPerfOblgnCategory` | ✓ | |  | `cast(dd07t.domvalue_l as farr_cds_pob_category)` |  |  |
-| `RAPerfOblgnCategoryName` |  | |  | `ddtext` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `Language` | ✓ | |  | `cast(dd07t.ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `RAPerfOblgnCategory` | ✓ | |  | `cast(dd07t.domvalue_l as farr_cds_pob_category)` | `CHAR(1)` | POB Category (Standard POB/Contract Acquisition Cost POB) |
+| `RAPerfOblgnCategoryName` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Language` | | ✓ | | | | |
 | `_RAPerfOblgnCategory` | | ✓ | | | | |
 

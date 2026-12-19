@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `Ledger` | ✓ | |  |  |  |  |
-| `CorporateIncomeTaxHierarchy` | ✓ | |  |  |  |  |
-| `CompanyCodeName` |  | | `_CompanyCodeText` | `CompanyCodeName` |  |  |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `Ledger` | ✓ | |  |  | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `CorporateIncomeTaxHierarchy` | ✓ | |  |  | `CHAR(42)` | Hierarchy ID |
+| `CompanyCodeName` |  | | `_CompanyCodeText` | `CompanyCodeName` | `CHAR(25)` | Name of Company Code or Company |
 
 ## Associations
 

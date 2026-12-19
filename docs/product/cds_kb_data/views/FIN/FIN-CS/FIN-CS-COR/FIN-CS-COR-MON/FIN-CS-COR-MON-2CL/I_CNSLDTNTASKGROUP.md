@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationTaskGroup` | ✓ | |  | `cast( acgr as fincs_taskgroup preserving type )` |  |  |
+| `ConsolidationTaskGroup` | ✓ | |  | `cast( acgr as fincs_taskgroup preserving type )` | `CHAR(5)` | Consolidation Task Group |
 | `_Text` | | ✓ | | | | |
 | `_CnsldtnTaskAssignment` | | ✓ | | | | |
 | `_CnsldtnTaskPreceding` | | ✓ | | | | |

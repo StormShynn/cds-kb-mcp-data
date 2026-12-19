@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessTransactionType` | ✓ | |  | `cast(domvalue_l as transaction_type)` |  |  |
-| `Language` | ✓ | |  | `cast(ddlanguage as spras)` |  |  |
-| `BusinessTransactionTypeName` |  | |  | `ddtext` |  |  |
+| `BusinessTransactionType` | ✓ | |  | `cast(domvalue_l as transaction_type)` | `NUMC(2)` | Transaction Type |
+| `Language` | ✓ | |  | `cast(ddlanguage as spras)` | `LANG(1)` | Language Key |
+| `BusinessTransactionTypeName` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

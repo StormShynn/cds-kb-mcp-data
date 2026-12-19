@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCodeHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid_42 as fis_hryid_ccode_42 preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dirt_n.hryvalto as fis_datbi preserving type )` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ValidityStartDate` |  | |  | `cast(hrrp_dirt_n.hryvalfrom as fis_datab preserving type )` |  |  |
-| `CompanyCodeHierarchyName` |  | |  | `hrytxt` |  |  |
+| `CompanyCodeHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid_42 as fis_hryid_ccode_42 preserving type )` | `CHAR(42)` | Company Code Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dirt_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ValidityStartDate` |  | |  | `cast(hrrp_dirt_n.hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `CompanyCodeHierarchyName` |  | |  | `hrytxt` | `CHAR(50)` | Hierarchy description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

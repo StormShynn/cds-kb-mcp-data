@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | | `_CnsldtnChartOfAccounts` | `ConsolidationChartOfAccounts` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | | `_CnsldtnChartOfAccounts` | `ConsolidationChartOfAccounts` | `CHAR(2)` | Consolidation Chart of Accounts |
 
 ## Source Code
 

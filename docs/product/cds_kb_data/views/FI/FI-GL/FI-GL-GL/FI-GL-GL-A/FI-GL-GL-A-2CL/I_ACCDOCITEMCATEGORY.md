@@ -55,7 +55,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccountingDocumentItemCategory` | ✓ | |  | `cast(t8g02.linetype as fis_accdoc_itemcat preserving type )` |  |  |
+| `AccountingDocumentItemCategory` | ✓ | |  | `cast(t8g02.linetype as fis_accdoc_itemcat preserving type )` | `CHAR(5)` | Item Category of the Accounting Document |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

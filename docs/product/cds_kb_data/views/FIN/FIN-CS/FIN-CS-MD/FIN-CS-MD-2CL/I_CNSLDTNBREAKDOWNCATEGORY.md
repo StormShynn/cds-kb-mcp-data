@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(ConsolidationChartOfAccounts as fincs_conschartofaccounts preserving type )` |  |  |
-| `ConsolidationBreakdownCategory` | ✓ | |  | `cast(ConsolidationBreakdownCategory as fincs_breakdowncategory preserving type )` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(ConsolidationChartOfAccounts as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationBreakdownCategory` | ✓ | |  | `cast(ConsolidationBreakdownCategory as fincs_breakdowncategory preserving type )` | `CHAR(4)` | Consolidation Breakdown Category |
 | `_Text` | | ✓ | | | | |
 | `_BreakdownBySubassignment` | | ✓ | | | | |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |

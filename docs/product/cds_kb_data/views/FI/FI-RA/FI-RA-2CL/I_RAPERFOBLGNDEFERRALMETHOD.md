@@ -38,7 +38,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PerfObligationDeferralMethod` | ✓ | | `_BADIFilterCondition` | `value1` |  |  |
+| `PerfObligationDeferralMethod` | ✓ | | `_BADIFilterCondition` | `value1` | `CHAR(255)` | Uppercase and Lowercase Character Field of the Length 255 |
 | `_DeferralMethodText` | | ✓ | | | | |
 
 ## Associations
