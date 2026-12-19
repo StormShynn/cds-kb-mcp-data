@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `Country` | ✓ | |  | `cast( _Source.Country as fincs_country preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.CountryName as fincs_description_text_50 preserving type )` |  |  |
-| `CountryName` |  | |  | `cast( _Source.CountryName as fincs_countryname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `Country` | ✓ | |  | `cast( _Source.Country as fincs_country preserving type )` | `CHAR(3)` | Country/Region |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.CountryName as fincs_description_text_50 preserving type )` | `CHAR(50)` | Description |
+| `CountryName` |  | |  | `cast( _Source.CountryName as fincs_countryname preserving type )` | `CHAR(50)` | Country/Region Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_Country` | | ✓ | | | | |
 

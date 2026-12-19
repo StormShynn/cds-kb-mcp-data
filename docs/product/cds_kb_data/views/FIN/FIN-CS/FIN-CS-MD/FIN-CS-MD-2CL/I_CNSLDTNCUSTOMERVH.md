@@ -42,7 +42,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Customer` | ✓ | |  |  |  |  |
+| `Customer` | ✓ | |  |  | `CHAR(10)` | Customer |
 
 ## Source Code
 
