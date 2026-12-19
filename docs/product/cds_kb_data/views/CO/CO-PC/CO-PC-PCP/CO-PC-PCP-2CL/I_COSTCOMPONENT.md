@@ -1,6 +1,6 @@
 ---
 name: I_COSTCOMPONENT
-description: "Cost Component"
+description: "This CDS view provides a dimension for cost components, exposing keys, grouping, indicator fields, and enables associations to cost component structures, cost component groups, and multilingual text attributes. It is used for analytics, reporting, and controlling purposes where details about cost composition are needed. This CDS view provides the data to answer the following business questions: Which cost components are available and how are they structured for cost controlling and reporting? For a given cost component, how do you retrieve its group and structure assignments or relevant controlling indicators? How is a specific cost component described in different languages? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views."
 app_component: CO-PC-PCP-2CL
 software_component: SAPSCORE
 release_state: released
@@ -11,10 +11,10 @@ extensible_dev_ext: no
 system_type: S/4HANA Cloud Public Edition
 source_available: false
 source_url: https://api.sap.com/odata/1.0/catalog.svc/CdsViewsContent.CdsViews('I_COSTCOMPONENT')/$value
-semantic_en: "Cost Component"
+semantic_en: "This CDS view provides a dimension for cost components, exposing keys, grouping, indicator fields, and enables associations to cost component structures, cost component groups, and multilingual text attributes. It is used for analytics, reporting, and controlling purposes where details about cost composition are needed. This CDS view provides the data to answer the following business questions: Which cost components are available and how are they structured for cost controlling and reporting? For a given cost component, how do you retrieve its group and structure assignments or relevant controlling indicators? How is a specific cost component described in different languages? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views."
 tags:
   - CO
-  - bo:purchaseorder
+  - bo:companycode
   - CO-PC
   - CO-PC-PCP
   - CO-PC-PCP-2CL
@@ -25,7 +25,7 @@ tags:
 ---
 # I_COSTCOMPONENT
 
-**Cost Component**
+**This CDS view provides a dimension for cost components, exposing keys, grouping, indicator fields, and enables associations to cost component structures, cost component groups, and multilingual text attributes. It is used for analytics, reporting, and controlling purposes where details about cost composition are needed. This CDS view provides the data to answer the following business questions: Which cost components are available and how are they structured for cost controlling and reporting? For a given cost component, how do you retrieve its group and structure assignments or relevant controlling indicators? How is a specific cost component described in different languages? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views.**
 
 | Property | Value |
 |---|---|
