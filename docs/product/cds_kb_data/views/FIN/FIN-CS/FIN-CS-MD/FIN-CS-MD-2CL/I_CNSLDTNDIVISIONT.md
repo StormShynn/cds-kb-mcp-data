@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `Division` | ✓ | |  | `cast( _Source.Division as fincs_division preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.DivisionName as fincs_description_text_20 preserving type )` |  |  |
-| `DivisionName` |  | |  | `cast( _Source.DivisionName as fincs_divisionname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `Division` | ✓ | |  | `cast( _Source.Division as fincs_division preserving type )` | `CHAR(2)` | Division |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.DivisionName as fincs_description_text_20 preserving type )` | `CHAR(20)` | Description |
+| `DivisionName` |  | |  | `cast( _Source.DivisionName as fincs_divisionname preserving type )` | `CHAR(20)` | Division Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_Division` | | ✓ | | | | |
 

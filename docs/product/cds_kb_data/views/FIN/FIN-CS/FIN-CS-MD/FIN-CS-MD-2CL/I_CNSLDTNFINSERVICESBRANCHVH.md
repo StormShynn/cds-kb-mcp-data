@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialServicesBranch` | ✓ | | `_Source` | `FinancialServicesBranch` |  |  |
+| `FinancialServicesBranch` | ✓ | | `_Source` | `FinancialServicesBranch` | `CHAR(10)` | Financial Services Branch |
 
 ## Source Code
 

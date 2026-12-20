@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Division` | ✓ | |  |  |  |  |
+| `Division` | ✓ | |  |  | `CHAR(2)` | Division |
 
 ## Source Code
 

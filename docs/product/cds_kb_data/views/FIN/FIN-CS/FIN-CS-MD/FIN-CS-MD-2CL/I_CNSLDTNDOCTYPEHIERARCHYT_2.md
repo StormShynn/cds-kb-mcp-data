@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `spras` |  |  |
-| `ConsolidationDocTypeHierarchy` | ✓ | |  | `cast(_HierarchyText.hryid as fincs_doctypehierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(_HierarchyText.hryvalto as fincs_validityenddate preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast(_HierarchyText.hryvalfrom as fincs_validitystartdate preserving type )` |  |  |
-| `ConsolidationDocTypeHierTxt` |  | |  | `cast(_HierarchyText.hrytxt as fincs_hierarchytext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `spras` | `LANG(1)` | Language Key |
+| `ConsolidationDocTypeHierarchy` | ✓ | |  | `cast(_HierarchyText.hryid as fincs_doctypehierarchy preserving type )` | `CHAR(42)` | Consolidation Doc Type Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `cast(_HierarchyText.hryvalto as fincs_validityenddate preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `cast(_HierarchyText.hryvalfrom as fincs_validitystartdate preserving type )` | `DATS(8)` | Validity Start Date |
+| `ConsolidationDocTypeHierTxt` |  | |  | `cast(_HierarchyText.hrytxt as fincs_hierarchytext preserving type )` | `CHAR(50)` | Consolidation Hierarchy Description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

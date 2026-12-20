@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `CnsldtnFinSrvcsProdGroupHier` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_finsrvcsprodgrphier preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnFinSrvcsProdGrpHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_finsrvcsprodgrphiertext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnFinSrvcsProdGroupHier` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_finsrvcsprodgrphier preserving type )` | `CHAR(40)` | Consolidation Financial Services Product Group Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnFinSrvcsProdGrpHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_finsrvcsprodgrphiertext preserving type )` | `CHAR(50)` | Consolidation Fin Services Product Group Hierarchy Text |
 | `_Hierarchy` | | ✓ | | | | |
 
 ## Associations
