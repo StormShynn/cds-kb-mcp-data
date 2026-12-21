@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_FSItemAttribValueTxt` | `Language` |  |  |
-| `CnsldtnFSItemDataCollection` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemdatacollection preserving type )` |  |  |
-| `CnsldtnFSItemDataCollText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValueText` |  |  |
-| `CnsldtnFSItemDataCollLongText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValLongText` |  |  |
+| `Language` | ✓ | | `_FSItemAttribValueTxt` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnFSItemDataCollection` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemdatacollection preserving type )` | `CHAR(30)` | Data Collection Selection Attribute |
+| `CnsldtnFSItemDataCollText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValueText` | `CHAR(30)` | Description |
+| `CnsldtnFSItemDataCollLongText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValLongText` | `CHAR(60)` | Long Description |
 | `_CnsldtnFSItemDataCollection` | | ✓ | | | | |
 
 ## Associations

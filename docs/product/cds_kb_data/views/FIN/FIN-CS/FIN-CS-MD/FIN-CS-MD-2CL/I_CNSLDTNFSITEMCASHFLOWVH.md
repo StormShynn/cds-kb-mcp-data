@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemCashFlow` | ✓ | | `_CnsldtnFSItemCashFlow` | `CnsldtnFSItemCashFlow` |  |  |
+| `CnsldtnFSItemCashFlow` | ✓ | | `_CnsldtnFSItemCashFlow` | `CnsldtnFSItemCashFlow` | `CHAR(30)` | Cash Flow Selection Attribute |
 
 ## Source Code
 

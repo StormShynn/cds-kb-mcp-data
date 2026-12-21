@@ -40,22 +40,22 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | | `_ByTimeVersion` | `ConsolidationChartOfAccounts` |  |  |
-| `CnsldtnFinancialStatementItem` | ✓ | | `_ByTimeVersion` | `CnsldtnFinancialStatementItem` |  |  |
-| `ConsolidationVersion` | ✓ | | `_ByTimeVersion` | `ConsolidationVersion` |  |  |
-| `FromFiscalYearPeriod` | ✓ | | `_ByTimeVersion` | `FromFiscalYearPeriod` |  |  |
-| `ToFiscalYearPeriod` |  | | `_ByTimeVersion` | `ToFiscalYearPeriod` |  |  |
-| `CnsldtnFSItemRole` |  | | `_ByTimeVersion` | `CnsldtnFSItemRole` |  |  |
-| `CnsldtnFSItemDataCollection` |  | | `_ByTimeVersion` | `CnsldtnFSItemDataCollection` |  |  |
-| `CnsldtnFSItemCrcyTranslation` |  | | `_ByTimeVersion` | `CnsldtnFSItemCrcyTranslation` |  |  |
-| `CnsldtnFSItemElimination` |  | | `_ByTimeVersion` | `CnsldtnFSItemElimination` |  |  |
-| `CnsldtnFSItemCashFlow` |  | | `_ByTimeVersion` | `CnsldtnFSItemCashFlow` |  |  |
-| `CnsldtnFSItemScope` |  | | `_ByTimeVersion` | `CnsldtnFSItemScope` |  |  |
-| `CnsldtnFSItemCustomerSpecific` |  | | `_ByTimeVersion` | `CnsldtnFSItemCustomerSpecific` |  |  |
-| `CnsldtnEliminationTargetFSItem` |  | | `_ByTimeVersion` | `CnsldtnEliminationTargetFSItem` |  |  |
-| `CnsldtnNCITargetFSItem` |  | | `_ByTimeVersion` | `CnsldtnNCITargetFSItem` |  |  |
-| `CnsldtnPlanningTargetFSItem` |  | | `_ByTimeVersion` | `CnsldtnPlanningTargetFSItem` |  |  |
-| `CnsldtnOffsettingTargetFSItem` |  | | `_ByTimeVersion` | `CnsldtnOffsettingTargetFSItem` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | | `_ByTimeVersion` | `ConsolidationChartOfAccounts` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFinancialStatementItem` | ✓ | | `_ByTimeVersion` | `CnsldtnFinancialStatementItem` | `CHAR(10)` | Consolidation Financial Statement Item |
+| `ConsolidationVersion` | ✓ | | `_ByTimeVersion` | `ConsolidationVersion` | `CHAR(3)` | Consolidation Version |
+| `FromFiscalYearPeriod` | ✓ | | `_ByTimeVersion` | `FromFiscalYearPeriod` | `NUMC(7)` | From Fiscal Year Period |
+| `ToFiscalYearPeriod` |  | | `_ByTimeVersion` | `ToFiscalYearPeriod` | `NUMC(7)` | To Fiscal Year Period |
+| `CnsldtnFSItemRole` |  | | `_ByTimeVersion` | `CnsldtnFSItemRole` | `CHAR(30)` | FS Item Role |
+| `CnsldtnFSItemDataCollection` |  | | `_ByTimeVersion` | `CnsldtnFSItemDataCollection` | `CHAR(30)` | Data Collection Selection Attribute |
+| `CnsldtnFSItemCrcyTranslation` |  | | `_ByTimeVersion` | `CnsldtnFSItemCrcyTranslation` | `CHAR(30)` | Currency Translation Selection Attribute |
+| `CnsldtnFSItemElimination` |  | | `_ByTimeVersion` | `CnsldtnFSItemElimination` | `CHAR(30)` | Elimination Selection Attribute |
+| `CnsldtnFSItemCashFlow` |  | | `_ByTimeVersion` | `CnsldtnFSItemCashFlow` | `CHAR(30)` | Cash Flow Selection Attribute |
+| `CnsldtnFSItemScope` |  | | `_ByTimeVersion` | `CnsldtnFSItemScope` | `CHAR(30)` | Scope Selection Attribute |
+| `CnsldtnFSItemCustomerSpecific` |  | | `_ByTimeVersion` | `CnsldtnFSItemCustomerSpecific` | `CHAR(30)` | Other Selection Attribute |
+| `CnsldtnEliminationTargetFSItem` |  | | `_ByTimeVersion` | `CnsldtnEliminationTargetFSItem` | `CHAR(10)` | Elimination Target |
+| `CnsldtnNCITargetFSItem` |  | | `_ByTimeVersion` | `CnsldtnNCITargetFSItem` | `CHAR(10)` | Non-Controlling Interest Target |
+| `CnsldtnPlanningTargetFSItem` |  | | `_ByTimeVersion` | `CnsldtnPlanningTargetFSItem` | `CHAR(10)` | Planning Target |
+| `CnsldtnOffsettingTargetFSItem` |  | | `_ByTimeVersion` | `CnsldtnOffsettingTargetFSItem` | `CHAR(10)` | Offsetting Target |
 | `_CnsldtnElimTargetFSItem` | | ✓ | | | | |
 | `_CnsldtnNCITargetFSItem` | | ✓ | | | | |
 | `_CnsldtnPlanningTargetFSItem` | | ✓ | | | | |

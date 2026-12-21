@@ -40,8 +40,32 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `['ParentNode']` |  | |  | `parent: ['ParentNode']` |  |  |
-| `['HierarchyNode']` |  | |  | `child: ['HierarchyNode']` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | | `_HierarchyNode` | `ConsolidationChartOfAccounts` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFSItemHierarchy` | ✓ | |  | `cast( substring( _HierarchyNode.UniversalHierarchy, 9, 10 ) as fincs_fsitemhierarchy preserving type )` | `CHAR(10)` | Consolidation Financial Statement Item Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNode` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierarchyNode` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyNode` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | | `_HierarchyNode` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNode` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `CnsldtnFinancialStatementItem` |  | | `_HierarchyNode` | `CnsldtnFinancialStatementItem` | `CHAR(10)` | Consolidation FS Item |
+| `HierarchyNodeSequence` |  | | `_HierarchyNode` | `HierarchyNodeSequence` | `NUMC(6)` | Consolidation Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | | `_HierarchyNode` | `HierarchyNodeLevel` | `NUMC(6)` | Consolidation Hierarchy Level |
+| `NodeType` |  | | `_HierarchyNode` | `NodeType` | `CHAR(1)` | Consolidation Hierarchy Node Type |
+| `SignIsInverted` |  | |  | `cast( case when _GlobalSetting.CnsldtnCustomSignLogicIsActive = 'X' then '' else _HierarchyNode.SignIsInverted end as fincs_signisinverted )` | `CHAR(1)` | Sign is Inverted |
+| `_FSItem` | | ✓ | | | | |
+| `_CnsldtnChartOfAccounts` | | ✓ | | | | |
+| `_Hierarchy` | | ✓ | | | | |
+| `_Text` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_FSItem` | `I_CnsldtnFSItem_2` | [0..1] |
+| `_CnsldtnChartOfAccounts` | `I_CnsldtnChartOfAccounts` | [1..1] |
+| `_Hierarchy` | `I_CnsldtnFSItemHierarchy_2` | [1..1] |
+| `_Text` | `I_CnsldtnFSItemHierNodeText_2` | [0..*] |
+| `_GlobalSetting` | `I_CnsldtnGlobalSetting` | [1..1] |
 
 ## Source Code
 

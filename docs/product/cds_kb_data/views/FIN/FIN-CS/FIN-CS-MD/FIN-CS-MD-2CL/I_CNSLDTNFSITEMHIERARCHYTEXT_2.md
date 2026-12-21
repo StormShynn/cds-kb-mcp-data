@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `ConsolidationChartOfAccounts` | ✓ | |  |  |  |  |
-| `CnsldtnFSItemHierarchy` | ✓ | |  | `cast( substring(_HierarchyText.UniversalHierarchy, 9, 10 ) as fincs_fsitemhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnFSItemHierarchyText` |  | | `_HierarchyText` | `UniversalHierarchyText` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `ConsolidationChartOfAccounts` | ✓ | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFSItemHierarchy` | ✓ | |  | `cast( substring(_HierarchyText.UniversalHierarchy, 9, 10 ) as fincs_fsitemhierarchy preserving type )` | `CHAR(10)` | Consolidation Financial Statement Item Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnFSItemHierarchyText` |  | | `_HierarchyText` | `UniversalHierarchyText` | `CHAR(50)` | Consolidation Hierarchy Description |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |

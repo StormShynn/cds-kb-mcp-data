@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationFSItemType` | ✓ | |  |  |  |  |
-| `ConsolidationFSItemTypeText` |  | |  | `cast(_Text[1: Language=$session.system_language].ConsolidationFSItemTypeText as fincs_description_text_60 preserving type )` |  |  |
+| `ConsolidationFSItemType` | ✓ | |  |  | `CHAR(10)` | Consolidation Financial Statement Item Type |
+| `ConsolidationFSItemTypeText` |  | |  | `cast(_Text[1: Language=$session.system_language].ConsolidationFSItemTypeText as fincs_description_text_60 preserving type )` | `CHAR(60)` | Description |
 
 ## Source Code
 

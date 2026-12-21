@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemCashFlow` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemcashflow preserving type )` |  |  |
+| `CnsldtnFSItemCashFlow` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemcashflow preserving type )` | `CHAR(30)` | Cash Flow Selection Attribute |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

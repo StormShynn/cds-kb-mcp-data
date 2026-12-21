@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | | `_Source` | `ConsolidationChartOfAccounts` |  |  |
-| `ChartOfAccounts` | ✓ | | `_Source` | `ChartOfAccounts` |  |  |
-| `CnsldtnFSItemMapping` | ✓ | | `_Source` | `CnsldtnFSItemMapping` |  |  |
-| `CnsldtnFSItemMappingRevision` | ✓ | | `_Source` | `CnsldtnFSItemMappingRevision` |  |  |
-| `CnsldtnFSItemMappgRevisionText` |  | |  | `cast( _Source._Text[1: Language=$session.system_language].CnsldtnFSItemMappgRevisionText as fincs_description_text_60 preserving type )` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | | `_Source` | `ConsolidationChartOfAccounts` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ChartOfAccounts` | ✓ | | `_Source` | `ChartOfAccounts` | `CHAR(4)` | G/L Chart of Accounts |
+| `CnsldtnFSItemMapping` | ✓ | | `_Source` | `CnsldtnFSItemMapping` | `CHAR(10)` | Financial Statement Item Mapping |
+| `CnsldtnFSItemMappingRevision` | ✓ | | `_Source` | `CnsldtnFSItemMappingRevision` | `CHAR(10)` | Financial Statement Item Mapping Revision |
+| `CnsldtnFSItemMappgRevisionText` |  | |  | `cast( _Source._Text[1: Language=$session.system_language].CnsldtnFSItemMappgRevisionText as fincs_description_text_60 preserving type )` | `CHAR(60)` | Description |
 
 ## Source Code
 

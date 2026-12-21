@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialTransactionType` | ✓ | |  |  |  |  |
+| `FinancialTransactionType` | ✓ | |  |  | `CHAR(3)` | Financial Transaction Type |
 
 ## Source Code
 

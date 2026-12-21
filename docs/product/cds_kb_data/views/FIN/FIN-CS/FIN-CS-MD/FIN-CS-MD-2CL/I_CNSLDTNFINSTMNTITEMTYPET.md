@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainText.Language as spras preserving type )` |  |  |
-| `ConsolidationFSItemType` | ✓ | |  | `cast ( _DomainText.DomainValue as fincs_fsitemtype preserving type )` |  |  |
-| `ConsolidationFSItemTypeText` |  | |  | `cast(_DomainText.DomainValueText as fincs_fsitemtype_desc preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainText.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `ConsolidationFSItemType` | ✓ | |  | `cast ( _DomainText.DomainValue as fincs_fsitemtype preserving type )` | `CHAR(10)` | Consolidation Financial Statement Item Type |
+| `ConsolidationFSItemTypeText` |  | |  | `cast(_DomainText.DomainValueText as fincs_fsitemtype_desc preserving type )` | `CHAR(60)` | FS Item Type Description |
 | `_FSItemType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemDataCollection` | ✓ | | `_CnsldtnFSItemDataCollection` | `CnsldtnFSItemDataCollection` |  |  |
+| `CnsldtnFSItemDataCollection` | ✓ | | `_CnsldtnFSItemDataCollection` | `CnsldtnFSItemDataCollection` | `CHAR(30)` | Data Collection Selection Attribute |
 
 ## Source Code
 

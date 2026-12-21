@@ -40,14 +40,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | | `_Source` | `ConsolidationChartOfAccounts` |  |  |
-| `ChartOfAccounts` | ✓ | | `_Source` | `ChartOfAccounts` |  |  |
-| `ConsolidationVersion` | ✓ | | `_Source` | `ConsolidationVersion` |  |  |
-| `FromFiscalYearPeriod` | ✓ | | `_Source` | `FromFiscalYearPeriod` |  |  |
-| `ToFiscalYearPeriod` |  | | `_Source` | `ToFiscalYearPeriod` |  |  |
-| `CnsldtnFSItemMapping` |  | | `_Source` | `CnsldtnFSItemMapping` |  |  |
-| `CnsldtnFSItemMappingRevision` |  | | `_Source` | `CnsldtnFSItemMappingRevision` |  |  |
-| `ETag` |  | | `_Source` | `ETag` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | | `_Source` | `ConsolidationChartOfAccounts` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ChartOfAccounts` | ✓ | | `_Source` | `ChartOfAccounts` | `CHAR(4)` | G/L Chart of Accounts |
+| `ConsolidationVersion` | ✓ | | `_Source` | `ConsolidationVersion` | `CHAR(3)` | Consolidation Version |
+| `FromFiscalYearPeriod` | ✓ | | `_Source` | `FromFiscalYearPeriod` | `NUMC(7)` | Start of Assignment |
+| `ToFiscalYearPeriod` |  | | `_Source` | `ToFiscalYearPeriod` | `NUMC(7)` | End of Assignment |
+| `CnsldtnFSItemMapping` |  | | `_Source` | `CnsldtnFSItemMapping` | `CHAR(10)` | Financial Statement Item Mapping |
+| `CnsldtnFSItemMappingRevision` |  | | `_Source` | `CnsldtnFSItemMappingRevision` | `CHAR(10)` | Financial Statement Item Mapping Revision |
+| `ETag` |  | | `_Source` | `ETag` | `CHAR(32)` | ETag |
 
 ## Source Code
 

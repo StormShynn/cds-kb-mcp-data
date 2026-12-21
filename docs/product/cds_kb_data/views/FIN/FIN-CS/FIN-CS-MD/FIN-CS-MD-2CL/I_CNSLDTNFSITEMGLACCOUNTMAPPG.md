@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( _Source.ritclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `ChartOfAccounts` | ✓ | |  | `cast( _Source.ktopl as fincs_chartofaccounts preserving type )` |  |  |
-| `CnsldtnFSItemMapping` | ✓ | |  | `cast( _Source.mapping_id as fincs_fsitemmapping preserving type )` |  |  |
-| `CnsldtnFSItemMappingRevision` | ✓ | |  | `cast( _Source.revision as fincs_fsitemmappingrevision preserving type )` |  |  |
-| `GLAccount` | ✓ | |  | `cast( _Source.racct as fincs_glaccount preserving type )` |  |  |
-| `CnsldtnFinancialStatementItem` |  | |  | `cast( _Source.ritem as fincs_consolidationfsitem preserving type )` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( _Source.ritclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ChartOfAccounts` | ✓ | |  | `cast( _Source.ktopl as fincs_chartofaccounts preserving type )` | `CHAR(4)` | G/L Chart of Accounts |
+| `CnsldtnFSItemMapping` | ✓ | |  | `cast( _Source.mapping_id as fincs_fsitemmapping preserving type )` | `CHAR(10)` | Financial Statement Item Mapping |
+| `CnsldtnFSItemMappingRevision` | ✓ | |  | `cast( _Source.revision as fincs_fsitemmappingrevision preserving type )` | `CHAR(10)` | Financial Statement Item Mapping Revision |
+| `GLAccount` | ✓ | |  | `cast( _Source.racct as fincs_glaccount preserving type )` | `CHAR(10)` | G/L Account |
+| `CnsldtnFinancialStatementItem` |  | |  | `cast( _Source.ritem as fincs_consolidationfsitem preserving type )` | `CHAR(10)` | Consolidation FS Item |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 | `_CnsldtnFSItemMapping` | | ✓ | | | | |
