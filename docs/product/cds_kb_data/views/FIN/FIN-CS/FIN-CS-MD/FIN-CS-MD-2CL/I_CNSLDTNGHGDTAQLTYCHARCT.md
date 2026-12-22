@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `GHGDataQualityCharacteristic` | ✓ | |  | `cast( _Source.GHGDataQualityCharacteristic as fincs_ghgdtaqltycharc preserving type )` |  |  |
-| `GHGDtaQltyCharacteristicName` |  | |  | `cast( _Source.GHGDtaQltyCharacteristicName as fincs_ghgdtaqltycharcname preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `GHGDataQualityCharacteristic` | ✓ | |  | `cast( _Source.GHGDataQualityCharacteristic as fincs_ghgdtaqltycharc preserving type )` | `CHAR(4)` | Greenhouse Gas Data Quality Characteristic |
+| `GHGDtaQltyCharacteristicName` |  | |  | `cast( _Source.GHGDtaQltyCharacteristicName as fincs_ghgdtaqltycharcname preserving type )` | `CHAR(60)` | Greenhouse Gas Data Quality Characteristic Description |
 | `_Language` | | ✓ | | | | |
 | `_GHGDataQualityCharacteristic` | | ✓ | | | | |
 

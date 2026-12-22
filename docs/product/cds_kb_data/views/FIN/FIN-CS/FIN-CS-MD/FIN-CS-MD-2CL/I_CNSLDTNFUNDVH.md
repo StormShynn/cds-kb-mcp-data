@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialManagementArea` | ✓ | |  |  |  |  |
-| `Fund` | ✓ | |  |  |  |  |
+| `FinancialManagementArea` | ✓ | |  |  | `CHAR(4)` | Financial Management Area |
+| `Fund` | ✓ | |  |  | `CHAR(10)` | Fund |
 
 ## Source Code
 

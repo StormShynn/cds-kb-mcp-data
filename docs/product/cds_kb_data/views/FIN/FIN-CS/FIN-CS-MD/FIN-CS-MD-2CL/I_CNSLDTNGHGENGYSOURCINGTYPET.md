@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `GHGEnergySourcingType` | ✓ | |  | `cast( _Source.GHGEnergySourcingType as fincs_ghgenergysourcingtype preserving type )` |  |  |
-| `GHGEnergySourcingTypeName` |  | |  | `cast( _Source.GHGEnergySourcingTypeName as fincs_ghgengysourcingtypename preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `GHGEnergySourcingType` | ✓ | |  | `cast( _Source.GHGEnergySourcingType as fincs_ghgenergysourcingtype preserving type )` | `CHAR(10)` | Greenhouse Gas Energy Sourcing Type |
+| `GHGEnergySourcingTypeName` |  | |  | `cast( _Source.GHGEnergySourcingTypeName as fincs_ghgengysourcingtypename preserving type )` | `CHAR(60)` | Greenhouse Gas Energy Sourcing Type Description |
 | `_Language` | | ✓ | | | | |
 | `_GHGEnergySourcingType` | | ✓ | | | | |
 
