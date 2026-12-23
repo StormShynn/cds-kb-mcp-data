@@ -725,114 +725,114 @@
   },
   "C_CRDTLINEDRWGOBJUTILZNQRY": {
     "modifiedAt": 1796313767467,
-    "fetchedAt": "2026-12-22T14:50:04.772Z"
+    "fetchedAt": "2026-12-23T14:41:09.998Z"
   },
   "C_MAINTENANCEREVISIONDEX": {
     "modifiedAt": 1796310795005,
-    "fetchedAt": "2026-12-22T14:50:04.799Z"
+    "fetchedAt": "2026-12-23T14:41:09.998Z"
   },
   "C_SLSDOCITMBILLGPLANITEMDEX": {
     "modifiedAt": 1796311643306,
-    "fetchedAt": "2026-12-22T14:50:04.812Z"
+    "fetchedAt": "2026-12-23T14:41:10.035Z"
   },
   "I_CNSLDTNCRCYCNVRSNDIFFTYPE_2": {
     "modifiedAt": 1796313581260,
-    "fetchedAt": "2026-12-22T14:50:05.409Z"
+    "fetchedAt": "2026-12-23T14:41:10.744Z"
   },
   "I_CNSLDTNCRCYCNVRSNDIFFTYPET_3": {
     "modifiedAt": 1796313581250,
-    "fetchedAt": "2026-12-22T14:50:05.457Z"
+    "fetchedAt": "2026-12-23T14:41:10.903Z"
   },
   "I_CNSLDTNCRCYCNVRSNDIFFTYPEVH": {
     "modifiedAt": 1796313581240,
-    "fetchedAt": "2026-12-22T14:50:05.397Z"
+    "fetchedAt": "2026-12-23T14:41:10.726Z"
   },
   "I_CRDTLINEDRWGOBJUTILZNCUBE": {
     "modifiedAt": 1796313767535,
-    "fetchedAt": "2026-12-22T14:50:05.990Z"
+    "fetchedAt": "2026-12-23T14:41:11.418Z"
   },
   "I_CREDITLINEDRAWINGOBJDIMN": {
     "modifiedAt": 1796313767519,
-    "fetchedAt": "2026-12-22T14:50:06.092Z"
+    "fetchedAt": "2026-12-23T14:41:11.547Z"
   },
   "I_CREDITLINE": {
     "modifiedAt": 1796313767498,
-    "fetchedAt": "2026-12-22T14:50:06.109Z"
+    "fetchedAt": "2026-12-23T14:41:11.418Z"
   },
   "I_ENTERPRISEPROJECTCATEGORY": {
     "modifiedAt": 1796310834272,
-    "fetchedAt": "2026-12-22T14:50:06.722Z"
+    "fetchedAt": "2026-12-23T14:41:12.073Z"
   },
   "I_CREDITLINETEXT": {
     "modifiedAt": 1796313767432,
-    "fetchedAt": "2026-12-22T14:50:06.626Z"
+    "fetchedAt": "2026-12-23T14:41:12.178Z"
   },
   "I_ENTPROJECTCATEGORYTEXT": {
     "modifiedAt": 1796310834233,
-    "fetchedAt": "2026-12-22T14:50:06.704Z"
+    "fetchedAt": "2026-12-23T14:41:12.232Z"
   },
   "I_ENTPROJPROCGSTATUSTXT_2": {
     "modifiedAt": 1796310834253,
-    "fetchedAt": "2026-12-22T14:50:07.298Z"
+    "fetchedAt": "2026-12-23T14:41:12.891Z"
   },
   "I_ENTPROJPROCESSINGSTATUS_2": {
     "modifiedAt": 1796310834244,
-    "fetchedAt": "2026-12-22T14:50:07.198Z"
+    "fetchedAt": "2026-12-23T14:41:12.712Z"
   },
   "I_GR_EDOCGLACCTCATEGORY": {
     "modifiedAt": 1796311755170,
-    "fetchedAt": "2026-12-22T14:50:07.328Z"
+    "fetchedAt": "2026-12-23T14:41:12.891Z"
   },
   "I_GR_EDOCGLACCTINVOICETYPE": {
     "modifiedAt": 1796311755184,
-    "fetchedAt": "2026-12-22T14:50:07.988Z"
+    "fetchedAt": "2026-12-23T14:41:13.594Z"
   },
   "I_GR_EDOCGLACCTCLASSIFICATION": {
     "modifiedAt": 1796311755134,
-    "fetchedAt": "2026-12-22T14:50:07.854Z"
+    "fetchedAt": "2026-12-23T14:41:13.417Z"
   },
   "I_GR_EDOCPRINTTASKINVOICETYPE": {
     "modifiedAt": 1796311755242,
-    "fetchedAt": "2026-12-22T14:50:07.976Z"
+    "fetchedAt": "2026-12-23T14:41:13.578Z"
   },
   "I_GR_EDOCTAXCODECATEGORY": {
     "modifiedAt": 1796311755219,
-    "fetchedAt": "2026-12-22T14:50:08.423Z"
+    "fetchedAt": "2026-12-23T14:41:14.100Z"
   },
   "I_GR_EDOCWITHTAXCATEGORY": {
     "modifiedAt": 1796311755086,
-    "fetchedAt": "2026-12-22T14:50:08.588Z"
+    "fetchedAt": "2026-12-23T14:41:14.261Z"
   },
   "I_PROJBILLGTIMEEXPNDUEOVERDUE": {
     "modifiedAt": 1796310834263,
-    "fetchedAt": "2026-12-22T14:50:08.647Z"
+    "fetchedAt": "2026-12-23T14:41:14.225Z"
   },
   "I_RO_ELECTRONICDOCTRANSPTREGN": {
     "modifiedAt": 1796311755153,
-    "fetchedAt": "2026-12-22T14:50:09.168Z"
+    "fetchedAt": "2026-12-23T14:41:14.898Z"
   },
   "I_RO_EDOCTRANSPREGNCONFCODEVH": {
     "modifiedAt": 1796311755200,
-    "fetchedAt": "2026-12-22T14:50:08.993Z"
+    "fetchedAt": "2026-12-23T14:41:14.767Z"
   },
   "I_SI_EDOCBUSINESSPREMISE": {
     "modifiedAt": 1796311755102,
-    "fetchedAt": "2026-12-22T14:50:09.256Z"
+    "fetchedAt": "2026-12-23T14:41:14.869Z"
   },
   "I_SI_EDOCPAYTMETH": {
     "modifiedAt": 1796311755274,
-    "fetchedAt": "2026-12-22T14:50:09.765Z"
+    "fetchedAt": "2026-12-23T14:41:15.505Z"
   },
   "I_SI_EDOCINVCADDLDETAIL": {
     "modifiedAt": 1796311755120,
-    "fetchedAt": "2026-12-22T14:50:09.599Z"
+    "fetchedAt": "2026-12-23T14:41:15.354Z"
   },
   "I_SI_EDOCTXCODECAT": {
     "modifiedAt": 1796311755258,
-    "fetchedAt": "2026-12-22T14:50:09.829Z"
+    "fetchedAt": "2026-12-23T14:41:15.489Z"
   },
   "I_TAXPRICINGPROCEDUREITEM": {
     "modifiedAt": 1796311465409,
-    "fetchedAt": "2026-12-22T14:50:10.220Z"
+    "fetchedAt": "2026-12-23T14:41:16.056Z"
   }
 }
