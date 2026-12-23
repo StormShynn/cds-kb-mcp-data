@@ -39,17 +39,17 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationGroup` | ✓ | | `_Source` | `ConsolidationGroup` |  |  |
-| `ConsolidationUnit` | ✓ | | `_Source` | `ConsolidationUnit` |  |  |
-| `ConsolidationVersion` | ✓ | | `_Source` | `ConsolidationVersion` |  |  |
-| `GroupStrucFromFiscalYearPeriod` | ✓ | | `_Source` | `GroupStrucFromFiscalYearPeriod` |  |  |
-| `GroupStrucToFiscalYearPeriod` |  | | `_Source` | `GroupStrucToFiscalYearPeriod` |  |  |
-| `FirstCnsldtnFiscalYearPeriod` |  | | `_Source` | `FirstCnsldtnFiscalYearPeriod` |  |  |
-| `FirstCnsldtnIsAtEndOfPeriod` |  | | `_Source` | `FirstCnsldtnIsAtEndOfPeriod` |  |  |
-| `DivestitureFiscalYearPeriod` |  | | `_Source` | `DivestitureFiscalYearPeriod` |  |  |
-| `DivestitureIsAtBeginOfPeriod` |  | | `_Source` | `DivestitureIsAtBeginOfPeriod` |  |  |
-| `DivestitureIsDueToMerger` |  | | `_Source` | `DivestitureIsDueToMerger` |  |  |
-| `ETag` |  | | `_Source` | `ETag` |  |  |
+| `ConsolidationGroup` | ✓ | | `_Source` | `ConsolidationGroup` | `CHAR(18)` | Consolidation Group |
+| `ConsolidationUnit` | ✓ | | `_Source` | `ConsolidationUnit` | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationVersion` | ✓ | | `_Source` | `ConsolidationVersion` | `CHAR(3)` | Consolidation Version |
+| `GroupStrucFromFiscalYearPeriod` | ✓ | | `_Source` | `GroupStrucFromFiscalYearPeriod` | `NUMC(7)` | Start of Assignment |
+| `GroupStrucToFiscalYearPeriod` |  | | `_Source` | `GroupStrucToFiscalYearPeriod` | `NUMC(7)` | End of Assignment |
+| `FirstCnsldtnFiscalYearPeriod` |  | | `_Source` | `FirstCnsldtnFiscalYearPeriod` | `NUMC(7)` | Fiscal Year Period of First Consolidation |
+| `FirstCnsldtnIsAtEndOfPeriod` |  | | `_Source` | `FirstCnsldtnIsAtEndOfPeriod` | `CHAR(1)` | First Consolidation at End of Period |
+| `DivestitureFiscalYearPeriod` |  | | `_Source` | `DivestitureFiscalYearPeriod` | `NUMC(7)` | Fiscal Year Period of Divestiture |
+| `DivestitureIsAtBeginOfPeriod` |  | | `_Source` | `DivestitureIsAtBeginOfPeriod` | `CHAR(1)` | Divestiture at Beginning of Period |
+| `DivestitureIsDueToMerger` |  | | `_Source` | `DivestitureIsDueToMerger` | `CHAR(1)` | Divestiture Due to Merger |
+| `ETag` |  | | `_Source` | `ETag` | `CHAR(32)` | ETag |
 | `_CnsldtnVersion` | | ✓ | | | | |
 | `_CnsldtnGroup` | | ✓ | | | | |
 | `_CnsldtnUnit` | | ✓ | | | | |

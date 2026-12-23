@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `GHGScope2CalculationMethod` | ✓ | |  | `cast( _Source.GHGScope2CalculationMethod as fincs_ghgscp2calculationmethod preserving type )` |  |  |
-| `GHGScope2CalculationMethodName` |  | |  | `cast( _Source.GHGScope2CalculationMethodName as fincs_ghgscp2calcmethodname preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `GHGScope2CalculationMethod` | ✓ | |  | `cast( _Source.GHGScope2CalculationMethod as fincs_ghgscp2calculationmethod preserving type )` | `CHAR(2)` | Greenhouse Gas Scope 2 Calculation Method |
+| `GHGScope2CalculationMethodName` |  | |  | `cast( _Source.GHGScope2CalculationMethodName as fincs_ghgscp2calcmethodname preserving type )` | `CHAR(60)` | Greenhouse Gas Scope 2 Calculation Method Description |
 | `_Language` | | ✓ | | | | |
 | `_GHGScope2CalculationMethod` | | ✓ | | | | |
 

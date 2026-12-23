@@ -39,21 +39,21 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationGroup` | ✓ | | `_Source` | `ConsolidationGroup` |  |  |
-| `ConsolidationUnit` | ✓ | | `_Source` | `ConsolidationUnit` |  |  |
-| `ConsolidationVersion` | ✓ | | `_Source` | `ConsolidationVersion` |  |  |
-| `FromFiscalYearPeriod` | ✓ | |  | `cast( _Source.GroupStrucFromFiscalYearPeriod as fincs_fromfiscalyearperiod preserving type )` |  |  |
-| `ToFiscalYearPeriod` |  | |  | `cast( _Source.GroupStrucToFiscalYearPeriod as fincs_tofiscalyearperiod preserving type )` |  |  |
-| `YearOfFirstConsolidation` |  | | `_Source` | `YearOfFirstConsolidation` |  |  |
-| `PeriodOfFirstConsolidation` |  | | `_Source` | `PeriodOfFirstConsolidation` |  |  |
-| `FirstCnsldtnIsAtEndOfPeriod` |  | | `_Source` | `FirstCnsldtnIsAtEndOfPeriod` |  |  |
-| `YearOfDivestiture` |  | | `_Source` | `YearOfDivestiture` |  |  |
-| `PeriodOfDivestiture` |  | | `_Source` | `PeriodOfDivestiture` |  |  |
-| `DivestitureIsAtBeginOfPeriod` |  | | `_Source` | `DivestitureIsAtBeginOfPeriod` |  |  |
-| `ConsolidationMethod` |  | | `_Source` | `ConsolidationMethod` |  |  |
-| `AccountingTechnique` |  | | `_Source` | `AccountingTechnique` |  |  |
-| `DivestitureIsDueToMerger` |  | | `_Source` | `DivestitureIsDueToMerger` |  |  |
-| `ETag` |  | | `_Source` | `ETag` |  |  |
+| `ConsolidationGroup` | ✓ | | `_Source` | `ConsolidationGroup` | `CHAR(18)` | Consolidation Group |
+| `ConsolidationUnit` | ✓ | | `_Source` | `ConsolidationUnit` | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationVersion` | ✓ | | `_Source` | `ConsolidationVersion` | `CHAR(3)` | Consolidation Version |
+| `FromFiscalYearPeriod` | ✓ | |  | `cast( _Source.GroupStrucFromFiscalYearPeriod as fincs_fromfiscalyearperiod preserving type )` | `NUMC(7)` | From Fiscal Year Period |
+| `ToFiscalYearPeriod` |  | |  | `cast( _Source.GroupStrucToFiscalYearPeriod as fincs_tofiscalyearperiod preserving type )` | `NUMC(7)` | To Fiscal Year Period |
+| `YearOfFirstConsolidation` |  | | `_Source` | `YearOfFirstConsolidation` | `NUMC(4)` | Year of First Consolidation |
+| `PeriodOfFirstConsolidation` |  | | `_Source` | `PeriodOfFirstConsolidation` | `NUMC(3)` | Period of First Consolidation |
+| `FirstCnsldtnIsAtEndOfPeriod` |  | | `_Source` | `FirstCnsldtnIsAtEndOfPeriod` | `CHAR(1)` | First Consolidation at End of Period |
+| `YearOfDivestiture` |  | | `_Source` | `YearOfDivestiture` | `NUMC(4)` | Year of Divestiture |
+| `PeriodOfDivestiture` |  | | `_Source` | `PeriodOfDivestiture` | `NUMC(3)` | Period of Divestiture |
+| `DivestitureIsAtBeginOfPeriod` |  | | `_Source` | `DivestitureIsAtBeginOfPeriod` | `CHAR(1)` | Divestiture at Beginning of Period |
+| `ConsolidationMethod` |  | | `_Source` | `ConsolidationMethod` | `CHAR(5)` | Consolidation Method |
+| `AccountingTechnique` |  | | `_Source` | `AccountingTechnique` | `CHAR(1)` | Accounting Technique |
+| `DivestitureIsDueToMerger` |  | | `_Source` | `DivestitureIsDueToMerger` | `CHAR(1)` | Divestiture Due to Merger |
+| `ETag` |  | | `_Source` | `ETag` | `CHAR(32)` | ETag |
 | `_CnsldtnVersion` | | ✓ | | | | |
 | `_CnsldtnGroup` | | ✓ | | | | |
 | `_CnsldtnUnit` | | ✓ | | | | |

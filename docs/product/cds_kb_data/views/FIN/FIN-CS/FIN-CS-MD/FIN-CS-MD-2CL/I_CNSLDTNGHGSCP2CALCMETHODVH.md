@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GHGScope2CalculationMethod` | ✓ | | `_Source` | `GHGScope2CalculationMethod` |  |  |
+| `GHGScope2CalculationMethod` | ✓ | | `_Source` | `GHGScope2CalculationMethod` | `CHAR(2)` | Greenhouse Gas Scope 2 Calculation Method |
 
 ## Source Code
 

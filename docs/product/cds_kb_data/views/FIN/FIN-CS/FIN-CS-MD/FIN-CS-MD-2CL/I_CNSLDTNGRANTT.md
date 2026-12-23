@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `GrantID` | ✓ | |  | `cast( _Source.GrantID as fincs_grant preserving type )` |  |  |
-| `GrantName` |  | |  | `cast( _Source.GrantName as fincs_grantname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `GrantID` | ✓ | |  | `cast( _Source.GrantID as fincs_grant preserving type )` | `CHAR(20)` | Grant |
+| `GrantName` |  | |  | `cast( _Source.GrantName as fincs_grantname preserving type )` | `CHAR(20)` | Grant Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_Grant` | | ✓ | | | | |
 

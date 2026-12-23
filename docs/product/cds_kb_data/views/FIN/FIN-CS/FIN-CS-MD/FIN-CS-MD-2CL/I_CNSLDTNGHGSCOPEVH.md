@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GHGScope` | ✓ | | `_Source` | `GHGScope` |  |  |
+| `GHGScope` | ✓ | | `_Source` | `GHGScope` | `CHAR(1)` | Greenhouse Gas Scope |
 
 ## Source Code
 

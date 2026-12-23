@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationGroup` | ✓ | | `_Source` | `ConsolidationGroup` |  |  |
+| `ConsolidationGroup` | ✓ | | `_Source` | `ConsolidationGroup` | `CHAR(18)` | Consolidation Group |
 
 ## Source Code
 

@@ -40,13 +40,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `ChartOfAccounts` | ✓ | |  | `cast( _Source.ChartOfAccounts as fincs_chartofaccounts preserving type )` |  |  |
-| `GLAccount` | ✓ | |  | `cast( _Source.GLAccount as fincs_glaccount preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `GLAccountName` |  | |  | `cast( _Source.GLAccountName as fincs_glaccountname preserving type )` |  |  |
-| `GLAccountLongName` |  | |  | `cast( _Source.GLAccountLongName as fincs_long_description_50 preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `ChartOfAccounts` | ✓ | |  | `cast( _Source.ChartOfAccounts as fincs_chartofaccounts preserving type )` | `CHAR(4)` | G/L Chart of Accounts |
+| `GLAccount` | ✓ | |  | `cast( _Source.GLAccount as fincs_glaccount preserving type )` | `CHAR(10)` | G/L Account |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `GLAccountName` |  | |  | `cast( _Source.GLAccountName as fincs_glaccountname preserving type )` | `CHAR(20)` | G/L Account Name |
+| `GLAccountLongName` |  | |  | `cast( _Source.GLAccountLongName as fincs_long_description_50 preserving type )` | `CHAR(50)` | Long Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 | `_GLAccount` | | ✓ | | | | |
