@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `Industry` | ✓ | |  | `cast( _Source.Industry as fincs_industry preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.IndustryName as fincs_description_text_20 preserving type )` |  |  |
-| `IndustryName` |  | |  | `cast( _Source.IndustryName as fincs_industry_desc preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `Industry` | ✓ | |  | `cast( _Source.Industry as fincs_industry preserving type )` | `CHAR(4)` | Industry |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.IndustryName as fincs_description_text_20 preserving type )` | `CHAR(20)` | Description |
+| `IndustryName` |  | |  | `cast( _Source.IndustryName as fincs_industry_desc preserving type )` | `CHAR(20)` | Industry Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_Industry` | | ✓ | | | | |
 

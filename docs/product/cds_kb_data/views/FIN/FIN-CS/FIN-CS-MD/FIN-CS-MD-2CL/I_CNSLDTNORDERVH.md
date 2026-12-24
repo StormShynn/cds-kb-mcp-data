@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `OrderID` | ✓ | |  |  |  |  |
+| `OrderID` | ✓ | |  |  | `CHAR(12)` | Order |
 
 ## Source Code
 
