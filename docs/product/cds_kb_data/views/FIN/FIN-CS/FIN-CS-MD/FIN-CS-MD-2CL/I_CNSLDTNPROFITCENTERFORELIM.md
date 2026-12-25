@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  | `cast( ControllingArea as fincs_controllingarea preserving type )` |  |  |
-| `ProfitCenter` | ✓ | |  | `cast( ProfitCenter as fincs_elim_profitcenter preserving type )` |  |  |
+| `ControllingArea` | ✓ | |  | `cast( ControllingArea as fincs_controllingarea preserving type )` | `CHAR(4)` | Controlling Area |
+| `ProfitCenter` | ✓ | |  | `cast( ProfitCenter as fincs_elim_profitcenter preserving type )` | `CHAR(25)` | Consolidation Profit Center for Elimination |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Text_2` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |

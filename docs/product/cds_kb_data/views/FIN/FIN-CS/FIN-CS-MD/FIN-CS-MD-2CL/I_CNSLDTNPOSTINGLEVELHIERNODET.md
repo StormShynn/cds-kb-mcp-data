@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyNodeText` | `Language` |  |  |
-| `ConsolidationPostgLevelHier` | ✓ | |  | `cast( _HierarchyNodeText.UniversalHierarchy as fincs_postinglevelhierarchy preserving type )` |  |  |
-| `HierarchyNode` | ✓ | | `_HierarchyNodeText` | `HierarchyNode` |  |  |
-| `ParentNode` |  | | `_HierarchyNodeText` | `ParentNode` |  |  |
-| `HierarchyVersion` |  | | `_HierarchyNodeText` | `HierarchyVersion` |  |  |
-| `HierarchyNodeText` |  | | `_HierarchyNodeText` | `HierarchyNodeText` |  |  |
+| `Language` | ✓ | | `_HierarchyNodeText` | `Language` | `LANG(1)` | Language Key |
+| `ConsolidationPostgLevelHier` | ✓ | |  | `cast( _HierarchyNodeText.UniversalHierarchy as fincs_postinglevelhierarchy preserving type )` | `CHAR(40)` | Consolidation Posting Level Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNodeText` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ParentNode` |  | | `_HierarchyNodeText` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNodeText` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `HierarchyNodeText` |  | | `_HierarchyNodeText` | `HierarchyNodeText` | `CHAR(50)` | Consolidation Hierarchy Node Description |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

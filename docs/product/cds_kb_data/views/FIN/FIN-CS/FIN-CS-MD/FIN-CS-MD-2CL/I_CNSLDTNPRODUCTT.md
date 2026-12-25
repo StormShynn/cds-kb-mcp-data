@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `Product` | ✓ | |  | `cast( _Source.Product as fincs_product preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.AdditionalMasterDataText as fincs_description_text_40 preserving type )` |  |  |
-| `ProductName` |  | |  | `cast( _Source.AdditionalMasterDataText as fincs_productname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `Product` | ✓ | |  | `cast( _Source.Product as fincs_product preserving type )` | `CHAR(40)` | Product |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.AdditionalMasterDataText as fincs_description_text_40 preserving type )` | `CHAR(40)` | Description |
+| `ProductName` |  | |  | `cast( _Source.AdditionalMasterDataText as fincs_productname preserving type )` | `CHAR(40)` | Product Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_Product` | | ✓ | | | | |
 

@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  | `cast(_node.kokrs as fincs_controllingarea preserving type )` |  |  |
-| `ProfitCenter` | ✓ | |  | `cast(left(_node.nodevalue, 25) as fincs_elim_profitcenter preserving type )` |  |  |
+| `ControllingArea` | ✓ | |  | `cast(_node.kokrs as fincs_controllingarea preserving type )` | `CHAR(4)` | Controlling Area |
+| `ProfitCenter` | ✓ | |  | `cast(left(_node.nodevalue, 25) as fincs_elim_profitcenter preserving type )` | `CHAR(25)` | Consolidation Profit Center for Elimination |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 
