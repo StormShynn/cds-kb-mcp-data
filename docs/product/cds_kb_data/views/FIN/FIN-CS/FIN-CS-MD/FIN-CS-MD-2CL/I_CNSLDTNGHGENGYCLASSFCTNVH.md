@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GHGEnergyClassification` | ✓ | | `_Source` | `GHGEnergyClassification` |  |  |
+| `GHGEnergyClassification` | ✓ | | `_Source` | `GHGEnergyClassification` | `CHAR(4)` | Greenhouse Gas Energy Classification |
 
 ## Source Code
 

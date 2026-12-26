@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationQuestion` | ✓ | |  |  |  |  |
+| `ConsolidationQuestion` | ✓ | |  |  | `CHAR(32)` | Question |
 
 ## Source Code
 

@@ -53,7 +53,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_CNAE` | ✓ | | `_BR_CNAE` | `j_1bcnae` |  |  |
+| `BR_CNAE` | ✓ | | `_BR_CNAE` | `j_1bcnae` | `CHAR(7)` | CNAE |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

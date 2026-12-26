@@ -54,9 +54,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `BusinessPlace` | ✓ | |  |  |  |  |
-| `BusinessPlaceDescription` |  | |  |  |  |  |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `BusinessPlace` | ✓ | |  |  | `CHAR(4)` | Business Place |
+| `BusinessPlaceDescription` |  | |  |  | `CHAR(30)` | Name |
 
 ## Source Code
 

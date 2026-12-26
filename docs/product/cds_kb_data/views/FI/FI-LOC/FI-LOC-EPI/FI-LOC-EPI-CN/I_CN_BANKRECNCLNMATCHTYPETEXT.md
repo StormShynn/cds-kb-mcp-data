@@ -43,9 +43,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BankReconciliationMatchType` | ✓ | |  | `cast(left(domvalue_l,1) as epic_brs_matched_indicator preserving type )` |  |  |
-| `Language` | ✓ | |  | `cast(ddlanguage as spras preserving type )` |  |  |
-| `BkReconciliationMatchTypeName` |  | |  | `cast(ddtext as epic_brs_matched_indicator_txt preserving type )` |  |  |
+| `BankReconciliationMatchType` | ✓ | |  | `cast(left(domvalue_l,1) as epic_brs_matched_indicator preserving type )` | `CHAR(1)` | Matched Indicator |
+| `Language` | ✓ | |  | `cast(ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BkReconciliationMatchTypeName` |  | |  | `cast(ddtext as epic_brs_matched_indicator_txt preserving type )` | `CHAR(60)` | Description of Matched Indicator for Bk Reconcln Stmnt |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

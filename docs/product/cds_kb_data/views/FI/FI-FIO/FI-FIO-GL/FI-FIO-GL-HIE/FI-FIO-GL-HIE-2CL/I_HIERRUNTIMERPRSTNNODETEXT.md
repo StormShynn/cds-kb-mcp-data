@@ -39,25 +39,25 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RuntimeHierarchy` | ✓ | |  | `hryid` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(hryvalto as fis_datbi preserving type )` |  |  |
-| `HierarchyNode` | ✓ | |  | `hrynode` |  |  |
-| `HierarchyNodeClass` | ✓ | |  | `nodecls` |  |  |
-| `ParentNode` | ✓ | |  | `parnode` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `HierarchyType` |  | |  | `hrytyp` |  |  |
-| `ValidityStartDate` |  | |  | `cast(hryvalfrom as fis_datab preserving type)` |  |  |
-| `HierarchyNodeText` |  | |  | `nodetxt` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `ChartOfAccounts` |  | |  | `ktopl` |  |  |
-| `ConsolidationChartOfAccounts` |  | |  | `itclg` |  |  |
-| `SubItemCategory` |  | |  | `sityp` |  |  |
-| `ValidationScenarioID` |  | |  | `scen_id` |  |  |
-| `FinancialManagementArea` |  | |  | `fikrs` |  |  |
-| `FinMgmtAreaFiscalYear` |  | |  | `fma_fisyear` |  |  |
-| `HierarchyNodeIsTimeDependent` |  | |  | `node_timedep` |  |  |
-| `UniversalHierNodeID` |  | |  | `uhnodeid` |  |  |
-| `UniversalHierNodeParentID` |  | |  | `par_uhnodeid` |  |  |
+| `RuntimeHierarchy` | ✓ | |  | `hryid` | `CHAR(40)` | Hierarchy ID |
+| `ValidityEndDate` | ✓ | |  | `cast(hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `HierarchyNode` | ✓ | |  | `hrynode` | `CHAR(50)` | Hierarchy node |
+| `HierarchyNodeClass` | ✓ | |  | `nodecls` | `CHAR(12)` | Node class |
+| `ParentNode` | ✓ | |  | `parnode` | `CHAR(50)` | Hierarchy parent node |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `HierarchyType` |  | |  | `hrytyp` | `CHAR(4)` | Hierarchy Type |
+| `ValidityStartDate` |  | |  | `cast(hryvalfrom as fis_datab preserving type)` | `DATS(8)` | Validity Start Date |
+| `HierarchyNodeText` |  | |  | `nodetxt` | `CHAR(50)` | Hierarchy node description |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `ConsolidationChartOfAccounts` |  | |  | `itclg` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `SubItemCategory` |  | |  | `sityp` | `CHAR(3)` | Subitem Category |
+| `ValidationScenarioID` |  | |  | `scen_id` | `CHAR(5)` | Validation Scenario |
+| `FinancialManagementArea` |  | |  | `fikrs` | `CHAR(4)` | Financial Management Area |
+| `FinMgmtAreaFiscalYear` |  | |  | `fma_fisyear` | `NUMC(4)` | Fiscal Year for Financial Management Area |
+| `HierarchyNodeIsTimeDependent` |  | |  | `node_timedep` | `CHAR(1)` | Indicator: Node is time-dependent |
+| `UniversalHierNodeID` |  | |  | `uhnodeid` | `CHAR(40)` | Node ID |
+| `UniversalHierNodeParentID` |  | |  | `par_uhnodeid` | `CHAR(40)` | Node Parent ID |
 | `_Language` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 

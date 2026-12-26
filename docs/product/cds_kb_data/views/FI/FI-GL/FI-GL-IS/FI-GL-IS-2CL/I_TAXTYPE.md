@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `TaxType` | ✓ | |  | `cast(domvalue_l as mwart)` |  |  |
+| `TaxType` | ✓ | |  | `cast(domvalue_l as mwart)` | `CHAR(1)` | Tax Type |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GHGDataQualityCharacteristic` | ✓ | | `_Source` | `GHGDataQualityCharacteristic` |  |  |
+| `GHGDataQualityCharacteristic` | ✓ | | `_Source` | `GHGDataQualityCharacteristic` | `CHAR(4)` | Greenhouse Gas Data Quality Characteristic |
 
 ## Source Code
 

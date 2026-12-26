@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialManagementArea` | ✓ | |  | `cast (left(_Hierarchy.HierarchyClass, 4 ) as fincs_financialmanagementarea preserving type )` |  |  |
-| `CnsldtnFundHierarchy` | ✓ | |  | `cast(_Hierarchy.UniversalHierarchy as fincs_fundhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_Hierarchy` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_Hierarchy` | `ValidityStartDate` |  |  |
-| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` |  |  |
-| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` |  |  |
+| `FinancialManagementArea` | ✓ | |  | `cast (left(_Hierarchy.HierarchyClass, 4 ) as fincs_financialmanagementarea preserving type )` | `CHAR(4)` | Financial Management Area |
+| `CnsldtnFundHierarchy` | ✓ | |  | `cast(_Hierarchy.UniversalHierarchy as fincs_fundhierarchy preserving type )` | `CHAR(40)` | Fund Hierarchy |
+| `ValidityEndDate` | ✓ | | `_Hierarchy` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_Hierarchy` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` | `CHAR(12)` | Last Changed By |
+| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` | `DEC(15)` | Last Updated at (Timestamp) |
 | `_FinancialManagementArea` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

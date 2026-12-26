@@ -39,23 +39,23 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialStatementHierarchy` | ✓ | |  | `hryid_42` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dir_n.hryvalto as fis_datbi preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `case when hrrp_dir_n.hrysource = 'UH' then hrrp_dir_n.hryvalfrom else cast( '19000101' as fis_datab ) end` |  |  |
-| `HierarchyType` |  | |  | `hrytyp` |  |  |
-| `LastChangedByUser` |  | |  | `upduser` |  |  |
-| `LastChangeTime` |  | |  | `updtime` |  |  |
-| `LastChangeDateTime` |  | |  | `updtime` |  |  |
-| `ChartOfAccounts` |  | |  | `cast( hrrp_dir_n.ktopl as char80 )` |  |  |
-| `FinancialStatementAssetsItem` |  | |  | `cast( hrrp_dir_n.aktva as char80 )` |  |  |
-| `FinStatementLiabilitiesItem` |  | |  | `cast( hrrp_dir_n.pssva as char80 )` |  |  |
-| `FinancialStatementNetLossItem` |  | |  | `cast( hrrp_dir_n.ergak as char80 )` |  |  |
-| `FinStatementNetProfitItem` |  | |  | `cast( hrrp_dir_n.ergpa as char80 )` |  |  |
-| `FinStatementProfitAndLossItem` |  | |  | `cast( hrrp_dir_n.erggv as char80 )` |  |  |
-| `FinancialStatementOrphansItem` |  | |  | `cast( hrrp_dir_n.zuord as char80 )` |  |  |
-| `FinancialStatementNotesItem` |  | |  | `cast( hrrp_dir_n.anhng as char80 )` |  |  |
-| `GroupChartOfAccountIsUsed` |  | |  | `cast( hrrp_dir_n.xergs as char80 )` |  |  |
-| `FunctionalAreaIsUsed` |  | |  | `cast( hrrp_dir_n.funareaassigned as char80 )` |  |  |
+| `FinancialStatementHierarchy` | ✓ | |  | `hryid_42` | `CHAR(42)` | Hierarchy ID |
+| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dir_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `case when hrrp_dir_n.hrysource = 'UH' then hrrp_dir_n.hryvalfrom else cast( '19000101' as fis_datab ) end` | `DATS(8)` | Validity Start Date |
+| `HierarchyType` |  | |  | `hrytyp` | `CHAR(4)` | Hierarchy Type |
+| `LastChangedByUser` |  | |  | `upduser` | `CHAR(12)` | Last Changed By |
+| `LastChangeTime` |  | |  | `updtime` | `DEC(15)` | Last Updated At (Timestamp) |
+| `LastChangeDateTime` |  | |  | `updtime` | `DEC(15)` | Last Updated At (Timestamp) |
+| `ChartOfAccounts` |  | |  | `cast( hrrp_dir_n.ktopl as char80 )` | `CHAR(80)` | Char 80 |
+| `FinancialStatementAssetsItem` |  | |  | `cast( hrrp_dir_n.aktva as char80 )` | `CHAR(80)` | Char 80 |
+| `FinStatementLiabilitiesItem` |  | |  | `cast( hrrp_dir_n.pssva as char80 )` | `CHAR(80)` | Char 80 |
+| `FinancialStatementNetLossItem` |  | |  | `cast( hrrp_dir_n.ergak as char80 )` | `CHAR(80)` | Char 80 |
+| `FinStatementNetProfitItem` |  | |  | `cast( hrrp_dir_n.ergpa as char80 )` | `CHAR(80)` | Char 80 |
+| `FinStatementProfitAndLossItem` |  | |  | `cast( hrrp_dir_n.erggv as char80 )` | `CHAR(80)` | Char 80 |
+| `FinancialStatementOrphansItem` |  | |  | `cast( hrrp_dir_n.zuord as char80 )` | `CHAR(80)` | Char 80 |
+| `FinancialStatementNotesItem` |  | |  | `cast( hrrp_dir_n.anhng as char80 )` | `CHAR(80)` | Char 80 |
+| `GroupChartOfAccountIsUsed` |  | |  | `cast( hrrp_dir_n.xergs as char80 )` | `CHAR(80)` | Char 80 |
+| `FunctionalAreaIsUsed` |  | |  | `cast( hrrp_dir_n.funareaassigned as char80 )` | `CHAR(80)` | Char 80 |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RecurrenceEndType` | ✓ | |  | `cast( substring( dd07l.domvalue_l, 1, 1 ) as fac_rjet_end_by_type )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `RecurrenceEndType` | ✓ | |  | `cast( substring( dd07l.domvalue_l, 1, 1 ) as fac_rjet_end_by_type )` | `CHAR(1)` | Recurrence End Type |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

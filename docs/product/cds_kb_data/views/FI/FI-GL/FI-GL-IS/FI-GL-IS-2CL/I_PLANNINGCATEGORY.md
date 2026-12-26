@@ -39,28 +39,28 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PlanningCategory` | ✓ | |  | `category` |  |  |
-| `PlngCategoryApplicationType` |  | |  | `application_type` |  |  |
-| `ExchangeRateType` |  | |  | `kurst` |  |  |
-| `PlanDataUploadIsAllowed` |  | |  | `upload_allowed` |  |  |
-| `CopyToPlngCategoryIsAllowed` |  | |  | `copy_allowed` |  |  |
-| `PlanDataDeletionIsAllowed` |  | |  | `delete_allowed` |  |  |
-| `PlanDataCompressionIsAllowed` |  | |  | `compression_allowed` |  |  |
-| `PlanningCategoryUsage` |  | |  | `category_usage` |  |  |
-| `PlanningCatIsForAvailyCtrl` |  | |  | `availability_control` |  |  |
-| `PlngCatIsCommlProjMgmtBslnPlng` |  | |  | `baseline` |  |  |
-| `PlngCatIsCommlProjMgmtOngPlng` |  | |  | `ongoing` |  |  |
-| `PlngCatIsForProdnCostOrdPlng` |  | |  | `planord` |  |  |
-| `PlngCatIsForProdnCostMatlPlng` |  | |  | `preplanord` |  |  |
-| `PlngCatIsForProdnCostSlsPlng` |  | |  | `prediction` |  |  |
-| `PlngCatIsForMaintOrdBslnPlng` |  | |  | `pm_order_baseline_planned_cost` |  |  |
-| `PlngCatIsForMaintOrdOngPlng` |  | |  | `pm_order_planned_cost` |  |  |
-| `PlngCatIsForMaintOrdEstPlng` |  | |  | `pm_order_estimated_cost` |  |  |
-| `PlngCatIsForSrvcDocBslnPlng` |  | |  | `sd_baseline` |  |  |
-| `PlngCatIsForSrvcDocOngPlng` |  | |  | `sd_ongoing` |  |  |
-| `PlngCatIsForApplSpcfcPlngPrps1` |  | |  | `cat_purpose01` |  |  |
-| `PlngCatIsForApplSpcfcPlngPrps2` |  | |  | `cat_purpose02` |  |  |
-| `PlngCatIsForApplSpcfcPlngPrps3` |  | |  | `cat_purpose03` |  |  |
+| `PlanningCategory` | ✓ | |  | `category` | `CHAR(10)` | Plan Category |
+| `PlngCategoryApplicationType` |  | |  | `application_type` | `NUMC(2)` | Application Type |
+| `ExchangeRateType` |  | |  | `kurst` | `CHAR(4)` | Exchange Rate Type |
+| `PlanDataUploadIsAllowed` |  | |  | `upload_allowed` | `CHAR(1)` | Importing Financial Plan Data Allowed |
+| `CopyToPlngCategoryIsAllowed` |  | |  | `copy_allowed` | `CHAR(1)` | Copying Financial Plan Data into Category Allowed |
+| `PlanDataDeletionIsAllowed` |  | |  | `delete_allowed` | `CHAR(1)` | Deleting Financial Plan Data into Category Allowed |
+| `PlanDataCompressionIsAllowed` |  | |  | `compression_allowed` | `CHAR(1)` | Compression of Financial Plan Data in Category Allowed |
+| `PlanningCategoryUsage` |  | |  | `category_usage` | `NUMC(3)` | Category Usage |
+| `PlanningCatIsForAvailyCtrl` |  | |  | `availability_control` | `CHAR(1)` | Plan Data Used for Availability Control |
+| `PlngCatIsCommlProjMgmtBslnPlng` |  | |  | `baseline` | `CHAR(1)` | Category is used for baseline plan version |
+| `PlngCatIsCommlProjMgmtOngPlng` |  | |  | `ongoing` | `CHAR(1)` | Category is used for ongoing plan version |
+| `PlngCatIsForProdnCostOrdPlng` |  | |  | `planord` | `CHAR(1)` | Category is used for order plan/preliminary cost |
+| `PlngCatIsForProdnCostMatlPlng` |  | |  | `preplanord` | `CHAR(1)` | Category is used for material standard cost |
+| `PlngCatIsForProdnCostSlsPlng` |  | |  | `prediction` | `CHAR(1)` | Category is used for sales order cost estimate |
+| `PlngCatIsForMaintOrdBslnPlng` |  | |  | `pm_order_baseline_planned_cost` | `CHAR(1)` | Category is used for Plant Maint. Order Baseline Plan. Cost |
+| `PlngCatIsForMaintOrdOngPlng` |  | |  | `pm_order_planned_cost` | `CHAR(1)` | Category is used for Plant Maintenance Order Planned Cost |
+| `PlngCatIsForMaintOrdEstPlng` |  | |  | `pm_order_estimated_cost` | `CHAR(1)` | Category is used for Plant Maintenance Order Estimated Cost |
+| `PlngCatIsForSrvcDocBslnPlng` |  | |  | `sd_baseline` | `CHAR(1)` | Category is used for Service Document Baseline Planning |
+| `PlngCatIsForSrvcDocOngPlng` |  | |  | `sd_ongoing` | `CHAR(1)` | Category is used for Service Document Ongoing Planning |
+| `PlngCatIsForApplSpcfcPlngPrps1` |  | |  | `cat_purpose01` | `CHAR(1)` | Category is used for Appl. Type and Usage specific Purpose |
+| `PlngCatIsForApplSpcfcPlngPrps2` |  | |  | `cat_purpose02` | `CHAR(1)` | Category is used for Appl. Type and Usage specific Purpose |
+| `PlngCatIsForApplSpcfcPlngPrps3` |  | |  | `cat_purpose03` | `CHAR(1)` | Category is used for Appl. Type and Usage specific Purpose |
 | `_Text` | | ✓ | | | | |
 | `_VirtualPlanningCategory` | | ✓ | | | | |
 

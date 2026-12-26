@@ -55,9 +55,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `VehicleUsage` | ✓ | |  | `cast( espveic as logbr_vehicleusage preserving type )` |  |  |
-| `VehicleUsageDesc` |  | |  | `cast( espveict as logbr_vehicleusagedescription preserving type )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `VehicleUsage` | ✓ | |  | `cast( espveic as logbr_vehicleusage preserving type )` | `CHAR(1)` | Vehicle Usage |
+| `VehicleUsageDesc` |  | |  | `cast( espveict as logbr_vehicleusagedescription preserving type )` | `CHAR(60)` | Vehicle Usage Description |
 | `_VehicleUsage` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

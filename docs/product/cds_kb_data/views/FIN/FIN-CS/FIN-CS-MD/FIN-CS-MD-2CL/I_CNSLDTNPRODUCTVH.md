@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Product` | ✓ | |  |  |  |  |
+| `Product` | ✓ | |  |  | `CHAR(40)` | Product |
 
 ## Source Code
 

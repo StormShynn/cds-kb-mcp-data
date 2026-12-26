@@ -38,27 +38,27 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `company_code` |  |  |
-| `AccountingPrinciple` | ✓ | |  | `acct_principle` |  |  |
-| `RevenueAccountingContract` | ✓ | |  | `cast(contract_id as farr_cds_contract_id preserving type)` |  |  |
-| `RevnAcctgReconciliationKey` | ✓ | |  | `recon_key` |  |  |
-| `FiscalYearPeriod` |  | |  | `substring(recon_key, 1, 7)` |  |  |
-| `FiscalYear` |  | |  | `gjahr` |  |  |
-| `FiscalPeriod` |  | |  | `poper` |  |  |
-| `RevnAcctgRecnclnKeyStatus` |  | |  | `status` |  |  |
-| `RAProspectiveSplitDate` |  | |  | `pro_split_date` |  |  |
-| `RARecnclnKeyRunID` |  | |  | `runid` |  |  |
-| `RAParallelizationSubareaValue` | ✓ | |  | `keypp` |  |  |
-| `RARecnclnKeyCreatedByUser` |  | |  | `created_by` |  |  |
-| `RARecnclnKeyCreationDateTime` |  | |  | `created_on` |  |  |
-| `RARecnclnKeyChangedByUser` |  | |  | `last_changed_by` |  |  |
-| `RARecnclnKeyLastChangeDateTime` |  | |  | `last_changed_on` |  |  |
-| `RAContrLiabilityAssetIsCalcd` |  | |  | `liab_asset_flag` |  |  |
-| `ContrLiabilityAssetValueDate` |  | |  | `value_date` |  |  |
-| `OriginalReferenceDocumentType` |  | |  | `awtyp` |  |  |
-| `ReferenceDocumentLogicalSystem` |  | |  | `awsys` |  |  |
-| `ReferenceDocumentContext` |  | |  | `aworg` |  |  |
-| `ReferenceDocument` |  | |  | `awref` |  |  |
+| `CompanyCode` | ✓ | |  | `company_code` | `CHAR(4)` | Company Code |
+| `AccountingPrinciple` | ✓ | |  | `acct_principle` | `CHAR(4)` | Accounting Principle |
+| `RevenueAccountingContract` | ✓ | |  | `cast(contract_id as farr_cds_contract_id preserving type)` | `CHAR(14)` | Revenue Contract |
+| `RevnAcctgReconciliationKey` | ✓ | |  | `recon_key` | `CHAR(14)` | Reconciliation Key for a Contract in a Revenue Acctg. Period |
+| `FiscalYearPeriod` |  | |  | `substring(recon_key, 1, 7)` | `CHAR(7)` |  |
+| `FiscalYear` |  | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `FiscalPeriod` |  | |  | `poper` | `NUMC(3)` | Posting Period |
+| `RevnAcctgRecnclnKeyStatus` |  | |  | `status` | `CHAR(1)` | Status of Revenue Reconciliation Key |
+| `RAProspectiveSplitDate` |  | |  | `pro_split_date` | `DATS(8)` | Prospective split date |
+| `RARecnclnKeyRunID` |  | |  | `runid` | `NUMC(8)` | Posting Service Run ID |
+| `RAParallelizationSubareaValue` | ✓ | |  | `keypp` | `NUMC(3)` | Subarea for Parallelization |
+| `RARecnclnKeyCreatedByUser` |  | |  | `created_by` | `CHAR(12)` | Name of Person Responsible for Creating the Object |
+| `RARecnclnKeyCreationDateTime` |  | |  | `created_on` | `DEC(15)` | UTC Time Stamp in Short Form (YYYYMMDDhhmmss) |
+| `RARecnclnKeyChangedByUser` |  | |  | `last_changed_by` | `CHAR(12)` | Name of Person Who Changed Object |
+| `RARecnclnKeyLastChangeDateTime` |  | |  | `last_changed_on` | `DEC(15)` | UTC Time Stamp in Short Form (YYYYMMDDhhmmss) |
+| `RAContrLiabilityAssetIsCalcd` |  | |  | `liab_asset_flag` | `CHAR(1)` | Posting Job Includes Contract Liabilities/Assets |
+| `ContrLiabilityAssetValueDate` |  | |  | `value_date` | `DATS(8)` | Date |
+| `OriginalReferenceDocumentType` |  | |  | `awtyp` | `CHAR(5)` | Reference Transaction |
+| `ReferenceDocumentLogicalSystem` |  | |  | `awsys` | `CHAR(10)` | Logical System of Source Document |
+| `ReferenceDocumentContext` |  | |  | `aworg` | `CHAR(10)` | Reference Organizational Units |
+| `ReferenceDocument` |  | |  | `awref` | `CHAR(10)` | Reference Doc. Number |
 | `_RevenueAccountingContract` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_AccountingPrinciple` | | ✓ | | | | |

@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CurrencyRole` | ✓ | |  | `curtype` |  |  |
-| `LegalCurrencyRole` |  | |  | `legal_curtype` |  |  |
-| `AccountingValuationView` |  | |  | `valutyp` |  |  |
-| `AccountingValuationSubview` |  | |  | `valusubtyp` |  |  |
+| `CurrencyRole` | ✓ | |  | `curtype` | `CHAR(2)` | Currency Type |
+| `LegalCurrencyRole` |  | |  | `legal_curtype` | `CHAR(2)` | Plain Currency Type (Without Valuation Aspects) |
+| `AccountingValuationView` |  | |  | `valutyp` | `NUMC(1)` | Valuation View (for Transfer Prices) |
+| `AccountingValuationSubview` |  | |  | `valusubtyp` | `CHAR(2)` | Subtype of Valuation View (for Transfer Prices) |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

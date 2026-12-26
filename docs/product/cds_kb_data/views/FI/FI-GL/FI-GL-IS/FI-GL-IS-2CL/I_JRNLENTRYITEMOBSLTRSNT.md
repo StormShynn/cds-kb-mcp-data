@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `JrnlEntryItemObsoleteReason` | ✓ | |  | `cast( substring( dd07t.domvalue_l, 1, 1) as fins_obsolete_item_reason preserving type )` |  |  |
-| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras preserving type )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
-| `JrnlEntryItemObsoleteRsnName` |  | |  | `cast( dd07t.ddtext as fis_fin_acc_type_name preserving type )` |  |  |
+| `JrnlEntryItemObsoleteReason` | ✓ | |  | `cast( substring( dd07t.domvalue_l, 1, 1) as fins_obsolete_item_reason preserving type )` | `CHAR(1)` | Reason why this item is obsolete |
+| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
+| `JrnlEntryItemObsoleteRsnName` |  | |  | `cast( dd07t.ddtext as fis_fin_acc_type_name preserving type )` | `CHAR(60)` | Financial Account Type Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

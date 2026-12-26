@@ -39,21 +39,21 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `ValidityEndDate` | ✓ | |  | `endda` |  |  |
-| `ValidityStartDate` |  | |  | `begda` |  |  |
-| `PL_SAFTAccountSelectCriterion` |  | |  | `main_alt_acct` |  |  |
-| `PL_SAFTAccountingViewType` |  | |  | `fi_view` |  |  |
-| `EmailAddress` |  | |  | `cast(file_email as abap.char(241))` |  |  |
-| `PL_OfficialEntityRegistration` |  | |  | `regon` |  |  |
-| `PL_CompanyDistrictName` |  | |  | `district` |  |  |
-| `PL_CompanySubDistrictName` |  | |  | `sub_district` |  |  |
-| `PL_TaxOfficeCode` |  | |  | `tax_office` |  |  |
-| `BusinessType` |  | |  | `cast(business_type as abap.char(30))` |  |  |
-| `PL_EstonianCITIsUsedForSAFT` |  | |  | `cit` |  |  |
-| `PL_EstonianCITText` |  | |  | `cast(case when cit = 'X' then '1' else ' ' end as abap.char(1))` |  |  |
-| `PL_IFRSForSAFTIsUsed` |  | |  | `ifrs` |  |  |
-| `PL_IFRSText` |  | |  | `cast (case when ifrs = 'X' then '1' else ' ' end as abap.char(1))` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `ValidityEndDate` | ✓ | |  | `endda` | `DATS(8)` | End Date |
+| `ValidityStartDate` |  | |  | `begda` | `DATS(8)` | Start Date |
+| `PL_SAFTAccountSelectCriterion` |  | |  | `main_alt_acct` | `CHAR(1)` | SAF-T PL : Show Main Acccount account or Alternate account |
+| `PL_SAFTAccountingViewType` |  | |  | `fi_view` | `CHAR(1)` | SAF-T PL : FI View |
+| `EmailAddress` |  | |  | `cast(file_email as abap.char(241))` | `CHAR(241)` |  |
+| `PL_OfficialEntityRegistration` |  | |  | `regon` | `NUMC(14)` | Company Tax Number for Poland (REGON) |
+| `PL_CompanyDistrictName` |  | |  | `district` | `CHAR(40)` | District for Poland |
+| `PL_CompanySubDistrictName` |  | |  | `sub_district` | `CHAR(40)` | Sub District for Poland |
+| `PL_TaxOfficeCode` |  | |  | `tax_office` | `CHAR(4)` | SAF-T PL : Tax Office Code |
+| `BusinessType` |  | |  | `cast(business_type as abap.char(30))` | `CHAR(30)` |  |
+| `PL_EstonianCITIsUsedForSAFT` |  | |  | `cit` | `CHAR(1)` | Estonian CIT |
+| `PL_EstonianCITText` |  | |  | `cast(case when cit = 'X' then '1' else ' ' end as abap.char(1))` | `CHAR(1)` |  |
+| `PL_IFRSForSAFTIsUsed` |  | |  | `ifrs` | `CHAR(1)` | Entity Uses IFRS |
+| `PL_IFRSText` |  | |  | `cast (case when ifrs = 'X' then '1' else ' ' end as abap.char(1))` | `CHAR(1)` |  |
 
 ## Source Code
 

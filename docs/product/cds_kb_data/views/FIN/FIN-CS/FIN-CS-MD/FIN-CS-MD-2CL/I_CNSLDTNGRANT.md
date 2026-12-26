@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GrantID` | ✓ | |  | `cast( _Source.GrantID as fincs_grant preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | |  | `cast( max ( _Source.CnsldtnIsAdditionalMasterData ) as fincs_isadditionalmasterdata preserving type )` |  |  |
-| `CreationDateTime` |  | |  | `cast( min ( _Source.CreationDateTime ) as fincs_creationdatetime preserving type )` |  |  |
+| `GrantID` | ✓ | |  | `cast( _Source.GrantID as fincs_grant preserving type )` | `CHAR(20)` | Grant |
+| `CnsldtnIsAdditionalMasterData` |  | |  | `cast( max ( _Source.CnsldtnIsAdditionalMasterData ) as fincs_isadditionalmasterdata preserving type )` | `CHAR(1)` | Is Additional Master Data |
+| `CreationDateTime` |  | |  | `cast( min ( _Source.CreationDateTime ) as fincs_creationdatetime preserving type )` | `DEC(15)` | Creation Date Time |
 | `_Text` | | ✓ | | | | |
 | `_HierarchyNode` | | ✓ | | | | |
 

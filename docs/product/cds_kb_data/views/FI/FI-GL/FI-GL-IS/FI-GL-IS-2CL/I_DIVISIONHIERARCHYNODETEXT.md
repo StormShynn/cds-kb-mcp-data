@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `DivisionHierarchy` | ✓ | |  | `cast ( hrrp_nodet_n.hryid as fis_hryid_division preserving type )` |  |  |
-| `HierarchyNode` | ✓ | |  | `hrynode` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast (hrrp_nodet_n.hryvalto as fis_datbi preserving type )` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `HierarchyNodeText` |  | |  | `nodetxt` |  |  |
-| `ValidityStartDate` |  | |  | `cast (hrrp_nodet_n.hryvalfrom as fis_datab preserving type )` |  |  |
+| `DivisionHierarchy` | ✓ | |  | `cast ( hrrp_nodet_n.hryid as fis_hryid_division preserving type )` | `CHAR(40)` | Division Hierarchy |
+| `HierarchyNode` | ✓ | |  | `hrynode` | `CHAR(50)` | Hierarchy node |
+| `ValidityEndDate` | ✓ | |  | `cast (hrrp_nodet_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `HierarchyNodeText` |  | |  | `nodetxt` | `CHAR(50)` | Hierarchy node description |
+| `ValidityStartDate` |  | |  | `cast (hrrp_nodet_n.hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
 | `_Language` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 

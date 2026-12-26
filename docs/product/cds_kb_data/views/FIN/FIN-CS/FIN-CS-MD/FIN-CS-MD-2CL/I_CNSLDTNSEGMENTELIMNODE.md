@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Segment` | ✓ | |  | `cast(left(_node.nodevalue, 25) as fincs_elim_segment preserving type )` |  |  |
+| `Segment` | ✓ | |  | `cast(left(_node.nodevalue, 25) as fincs_elim_segment preserving type )` | `CHAR(25)` | Consolidation Segment for Elimination |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

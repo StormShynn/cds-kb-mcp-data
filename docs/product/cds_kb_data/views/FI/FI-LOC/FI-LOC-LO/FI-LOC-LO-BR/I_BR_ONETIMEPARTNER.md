@@ -55,19 +55,19 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_PartnerFunction` | ✓ | |  | `parvw` |  |  |
-| `BusinessPartnerName1` |  | |  | `name1` |  |  |
-| `BusinessPartnerName2` |  | |  | `name2` |  |  |
-| `BR_PartnerCNPJ` |  | |  | `stcd1` |  |  |
-| `BR_PartnerCPF` |  | |  | `stcd2` |  |  |
-| `BR_PartnerStateTaxNumberST` |  | |  | `j_1bstains` |  |  |
-| `BusinessPartnerTaxJurisdiction` |  | |  | `taxjurcode` |  |  |
-| `BusinessPartnerStreetNameOnly` |  | |  | `street` |  |  |
-| `BusinessPartnerStreetName` |  | |  | `stras` |  |  |
-| `BusinessPartnerHouseNumber` |  | |  | `house_num1` |  |  |
-| `BPHsNmbrSuplmntTxt` |  | |  | `house_num2` |  |  |
-| `BusinessPartnerDistrict` |  | |  | `city2` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_PartnerFunction` | ✓ | |  | `parvw` | `CHAR(2)` | Nota Fiscal Partner Function |
+| `BusinessPartnerName1` |  | |  | `name1` | `CHAR(35)` | Name |
+| `BusinessPartnerName2` |  | |  | `name2` | `CHAR(35)` | Name 2 |
+| `BR_PartnerCNPJ` |  | |  | `stcd1` | `CHAR(16)` | Tax Number 1 |
+| `BR_PartnerCPF` |  | |  | `stcd2` | `CHAR(11)` | Tax Number 2 |
+| `BR_PartnerStateTaxNumberST` |  | |  | `j_1bstains` | `CHAR(18)` | State Tax Number |
+| `BusinessPartnerTaxJurisdiction` |  | |  | `taxjurcode` | `CHAR(15)` | Tax Jurisdiction |
+| `BusinessPartnerStreetNameOnly` |  | |  | `street` | `CHAR(60)` | Street |
+| `BusinessPartnerStreetName` |  | |  | `stras` | `CHAR(35)` | Street and House Number |
+| `BusinessPartnerHouseNumber` |  | |  | `house_num1` | `CHAR(10)` | House Number |
+| `BPHsNmbrSuplmntTxt` |  | |  | `house_num2` | `CHAR(10)` | House number supplement |
+| `BusinessPartnerDistrict` |  | |  | `city2` | `CHAR(40)` | District |
 
 ## Source Code
 

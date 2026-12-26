@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnDocTypeBusinessAppl` | ✓ | |  | `cast(left(_Domain.DomainValue, 1) as fincs_doctypebusinessappl )` |  |  |
-| `DomainValue` |  | | `_Domain` | `DomainValue` |  |  |
+| `CnsldtnDocTypeBusinessAppl` | ✓ | |  | `cast(left(_Domain.DomainValue, 1) as fincs_doctypebusinessappl )` | `CHAR(1)` | Document Type Business Application |
+| `DomainValue` |  | | `_Domain` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -39,8 +39,27 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `['ParentNode']` |  | |  | `parent: ['ParentNode']` |  |  |
-| `['HierarchyNode']` |  | |  | `child: ['HierarchyNode']` |  |  |
+| `CnsldtnFinTransTypeHierarchy` | ✓ | |  | `cast(_HierarchyNode.CnsldtnUniversalHierarchy as fincs_fintransactiontypehier preserving type )` | `CHAR(42)` | Consolidation Transaction Type Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNode` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierarchyNode` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyNode` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | | `_HierarchyNode` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNode` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `FinancialTransactionType` |  | |  | `cast(left( _HierarchyNode.UniversalHierarchyLeafValue, 3 ) as fincs_financialtransactiontype preserving type )` | `CHAR(3)` | Financial Transaction Type |
+| `HierarchyNodeSequence` |  | | `_HierarchyNode` | `HierarchyNodeSequence` | `NUMC(6)` | Consolidation Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | | `_HierarchyNode` | `HierarchyNodeLevel` | `NUMC(6)` | Consolidation Hierarchy Level |
+| `NodeType` |  | | `_HierarchyNode` | `NodeType` | `CHAR(1)` | Consolidation Hierarchy Node Type |
+| `_FinTransType` | | ✓ | | | | |
+| `_Hierarchy` | | ✓ | | | | |
+| `_Text` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_FinTransType` | `I_CnsldtnFinTransType` | [0..1] |
+| `_Hierarchy` | `I_CnsldtnFinTransTypeHierarchy` | [1..1] |
+| `_Text` | `I_CnsldtnFinTransTypeHierNodeT` | [0..*] |
 
 ## Source Code
 

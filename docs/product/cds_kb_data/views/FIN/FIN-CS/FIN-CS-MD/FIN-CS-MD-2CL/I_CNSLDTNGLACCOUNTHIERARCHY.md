@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | | `_Hierarchy` | `ChartOfAccounts` |  |  |
-| `CnsldtnGLAccountHierarchy` | ✓ | |  | `cast(_Hierarchy.UniversalHierarchy as fincs_glaccounthierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_Hierarchy` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_Hierarchy` | `ValidityStartDate` |  |  |
-| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` |  |  |
-| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` |  |  |
+| `ChartOfAccounts` | ✓ | | `_Hierarchy` | `ChartOfAccounts` | `CHAR(4)` | G/L Chart of Accounts |
+| `CnsldtnGLAccountHierarchy` | ✓ | |  | `cast(_Hierarchy.UniversalHierarchy as fincs_glaccounthierarchy preserving type )` | `CHAR(40)` | Consolidation G/L Account Hierarchy |
+| `ValidityEndDate` | ✓ | | `_Hierarchy` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_Hierarchy` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` | `CHAR(12)` | Last Changed By |
+| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` | `DEC(15)` | Last Updated at (Timestamp) |
 | `_ChartOfAccounts` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

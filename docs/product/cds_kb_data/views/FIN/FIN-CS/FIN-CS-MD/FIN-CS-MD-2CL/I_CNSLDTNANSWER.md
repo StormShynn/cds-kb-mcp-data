@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationAnswer` | ✓ | |  | `answer` |  |  |
+| `ConsolidationAnswer` | ✓ | |  | `answer` | `CHAR(32)` | Answer |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

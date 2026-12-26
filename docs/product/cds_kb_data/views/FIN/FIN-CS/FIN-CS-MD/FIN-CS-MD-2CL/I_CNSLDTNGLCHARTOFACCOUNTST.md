@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `ChartOfAccounts` | ✓ | |  | `cast( _Source.ChartOfAccounts as fincs_chartofaccounts preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.ChartOfAccountsName as fincs_description_text_50 preserving type )` |  |  |
-| `ChartOfAccountsName` |  | |  | `cast( _Source.ChartOfAccountsName as fincs_chartofaccountsname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `ChartOfAccounts` | ✓ | |  | `cast( _Source.ChartOfAccounts as fincs_chartofaccounts preserving type )` | `CHAR(4)` | G/L Chart of Accounts |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.ChartOfAccountsName as fincs_description_text_50 preserving type )` | `CHAR(50)` | Description |
+| `ChartOfAccountsName` |  | |  | `cast( _Source.ChartOfAccountsName as fincs_chartofaccountsname preserving type )` | `CHAR(50)` | G/L Chart of Accounts Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 

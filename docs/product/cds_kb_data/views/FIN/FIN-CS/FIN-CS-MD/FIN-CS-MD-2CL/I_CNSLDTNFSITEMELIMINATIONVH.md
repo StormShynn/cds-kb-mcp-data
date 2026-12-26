@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemElimination` | ✓ | | `_CnsldtnFSItemElimination` | `CnsldtnFSItemElimination` |  |  |
+| `CnsldtnFSItemElimination` | ✓ | | `_CnsldtnFSItemElimination` | `CnsldtnFSItemElimination` | `CHAR(30)` | Elimination Selection Attribute |
 
 ## Source Code
 

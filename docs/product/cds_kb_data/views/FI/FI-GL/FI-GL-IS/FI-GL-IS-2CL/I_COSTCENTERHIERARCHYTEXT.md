@@ -43,12 +43,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  | `hrycls` |  |  |
-| `CostCenterHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid as fis_hryid_cctr preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `hryvalto` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ValidityStartDate` |  | |  | `hryvalfrom` |  |  |
-| `CostCenterHierarchyName` |  | |  | `hrytxt` |  |  |
+| `ControllingArea` | ✓ | |  | `hrycls` | `CHAR(12)` | Hierarchy Class |
+| `CostCenterHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid as fis_hryid_cctr preserving type )` | `CHAR(40)` | Cost Center Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `hryvalto` | `DATS(8)` | Valid To Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ValidityStartDate` |  | |  | `hryvalfrom` | `DATS(8)` | Valid-From Date |
+| `CostCenterHierarchyName` |  | |  | `hrytxt` | `CHAR(50)` | Hierarchy description |
 | `_ControllingAreaText` | | ✓ | | | | |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |

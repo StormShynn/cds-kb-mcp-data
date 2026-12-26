@@ -40,11 +40,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `StatryRptgEntity` | ✓ | |  | `statryrptgentity` |  |  |
-| `StatryRptCategory` | ✓ | |  | `statryrptcategory` |  |  |
-| `StatryRptRunID` | ✓ | |  | `statryrptrunid` |  |  |
-| `CompanyCode` | ✓ | |  | `companycode` |  |  |
-| `GLAccount` | ✓ | |  | `glaccount` |  |  |
+| `StatryRptgEntity` | ✓ | |  | `statryrptgentity` | `CHAR(10)` | Reporting Entity |
+| `StatryRptCategory` | ✓ | |  | `statryrptcategory` | `CHAR(30)` | Report Category ID |
+| `StatryRptRunID` | ✓ | |  | `statryrptrunid` | `NUMC(8)` | Report Run ID |
+| `CompanyCode` | ✓ | |  | `companycode` | `CHAR(4)` | Company Code |
+| `GLAccount` | ✓ | |  | `glaccount` | `CHAR(10)` | Account Number |
 
 ## Source Code
 

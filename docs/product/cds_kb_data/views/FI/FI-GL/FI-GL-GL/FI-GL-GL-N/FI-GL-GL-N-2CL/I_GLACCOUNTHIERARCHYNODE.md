@@ -40,9 +40,33 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `}` |  | |  | `recurse: { parent: ['ParentNode'], child: ['HierarchyNode'] }` |  |  |
-| `}]` |  | |  | `siblingsOrder: [{ by: 'HierarchyNodeSequence', direction: 'ASC' }]` |  |  |
-| `'_Hierarchy'` |  | |  | `directory: '_Hierarchy'` |  |  |
+| `GLAccountHierarchy` | ✓ | |  | `cast ( hrrp_node_n.hryid_42 as fis_glaccthier preserving type )` | `CHAR(42)` | G/L Account Hierarchy |
+| `HierarchyNode` | ✓ | |  | `hrynode` | `CHAR(50)` | Hierarchy node |
+| `ValidityEndDate` | ✓ | |  | `cast(hrrp_node_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `ParentNode` |  | |  | `parnode` | `CHAR(50)` | Hierarchy parent node |
+| `HierarchyVersion` |  | |  | `cast( '000000000000001' as hryversn )` | `NUMC(15)` | Hierarchy version |
+| `ValidityStartDate` |  | |  | `cast(hrrp_node_n.hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `GLAccount` |  | |  | `cast(hrrp_node_n.saknr as fis_saknr preserving type )` | `CHAR(10)` | General Ledger Account |
+| `SequenceNumber` |  | |  | `concat(hrrp_node_n.hryseqnbr, hrrp_node_n.hrynode)` | `CHAR(56)` |  |
+| `HierarchyNodeSequence` |  | |  | `hryseqnbr` | `NUMC(6)` | Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | |  | `hrylevel` | `NUMC(6)` | Hierarchy Level |
+| `NodeType` |  | |  | `nodetype` | `CHAR(1)` | Hierarchy node type |
+| `SignIsInverted` |  | |  | `cast(hrrp_node_n.sign as hryattrvalue )` | `CHAR(80)` | Hierarchy Attribute Value |
+| `HierarchyNodeVal` |  | |  | `nodevalue` | `CHAR(40)` | Node value |
+| `_Text` | | ✓ | | | | |
+| `_GLAccountInChartOfAccounts` | | ✓ | | | | |
+| `_Hierarchy` | | ✓ | | | | |
+| `_ChartOfAccounts` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_Text` | `I_GLAccountHierarchyNodeT` | [0..*] |
+| `_GLAccountInChartOfAccounts` | `I_GLAccountInChartOfAccounts` | [0..1] |
+| `_Hierarchy` | `I_GLAccountHierarchy` | [0..1] |
+| `_ChartOfAccounts` | `I_ChartOfAccounts` | [0..1] |
 
 ## Source Code
 

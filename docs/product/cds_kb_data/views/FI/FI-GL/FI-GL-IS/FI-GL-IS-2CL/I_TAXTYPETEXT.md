@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `TaxType` | ✓ | |  | `cast(domvalue_l as mwart)` |  |  |
-| `Language` | ✓ | |  | `cast(ddlanguage as spras)` |  |  |
-| `TaxTypeName` |  | |  | `ddtext` |  |  |
+| `TaxType` | ✓ | |  | `cast(domvalue_l as mwart)` | `CHAR(1)` | Tax Type |
+| `Language` | ✓ | |  | `cast(ddlanguage as spras)` | `LANG(1)` | Language Key |
+| `TaxTypeName` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

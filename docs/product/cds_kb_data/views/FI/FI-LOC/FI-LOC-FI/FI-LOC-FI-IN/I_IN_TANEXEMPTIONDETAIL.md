@@ -39,20 +39,20 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `FinancialAccountType` | ✓ | |  | `koart` |  |  |
-| `CustomerSupplierAccount` | ✓ | |  | `accno` |  |  |
-| `TaxSection` | ✓ | |  | `seccode` |  |  |
-| `WithholdingTaxType` | ✓ | |  | `witht` |  |  |
-| `WithholdingTaxCode` | ✓ | |  | `wt_withcd` |  |  |
-| `ExemptionDateBegin` | ✓ | |  | `wt_exdf` |  |  |
-| `BusinessPartnerPanNumber` | ✓ | |  | `pan_no` |  |  |
-| `ExemptionDateEnd` |  | |  | `wt_exdt` |  |  |
-| `WhldgTaxExmptCertificate` |  | |  | `wt_exnr` |  |  |
-| `ExemptionRate` |  | |  | `wt_exrt` |  |  |
-| `WithholdingTaxExemptionReason` |  | |  | `wt_wtexrs` |  |  |
-| `IN_ThresholdAmount` |  | |  | `fiwtin_exem_thr` |  |  |
-| `CompanyCodeCurrency` |  | |  | `waers` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `FinancialAccountType` | ✓ | |  | `koart` | `CHAR(1)` | Account Type |
+| `CustomerSupplierAccount` | ✓ | |  | `accno` | `CHAR(10)` | Vendor/Customer Account Number |
+| `TaxSection` | ✓ | |  | `seccode` | `CHAR(4)` | Section Code |
+| `WithholdingTaxType` | ✓ | |  | `witht` | `CHAR(2)` | Indicator for Withholding Tax Type |
+| `WithholdingTaxCode` | ✓ | |  | `wt_withcd` | `CHAR(2)` | Withholding Tax Code |
+| `ExemptionDateBegin` | ✓ | |  | `wt_exdf` | `DATS(8)` | Date on Which Exemption Begins |
+| `BusinessPartnerPanNumber` | ✓ | |  | `pan_no` | `CHAR(40)` | Permanent Account Number |
+| `ExemptionDateEnd` |  | |  | `wt_exdt` | `DATS(8)` | Date on Which Exemption Ends |
+| `WhldgTaxExmptCertificate` |  | |  | `wt_exnr` | `CHAR(25)` | Exemption Certificate Number |
+| `ExemptionRate` |  | |  | `wt_exrt` | `DEC(5)` | Exemption Rate |
+| `WithholdingTaxExemptionReason` |  | |  | `wt_wtexrs` | `CHAR(2)` | Reason for Exemption |
+| `IN_ThresholdAmount` |  | |  | `fiwtin_exem_thr` | `CURR(23)` | Threshold amount for Exemption (India) |
+| `CompanyCodeCurrency` |  | |  | `waers` | `CUKY(5)` | Currency Key |
 
 ## Source Code
 

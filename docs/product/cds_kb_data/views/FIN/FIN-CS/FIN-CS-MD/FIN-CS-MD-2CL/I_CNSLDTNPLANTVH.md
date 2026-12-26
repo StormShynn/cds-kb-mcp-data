@@ -42,7 +42,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Plant` | ✓ | |  |  |  |  |
+| `Plant` | ✓ | |  |  | `CHAR(4)` | Plant |
 
 ## Source Code
 

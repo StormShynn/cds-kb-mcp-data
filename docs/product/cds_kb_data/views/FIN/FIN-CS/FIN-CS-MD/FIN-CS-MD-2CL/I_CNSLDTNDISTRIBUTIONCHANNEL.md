@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `DistributionChannel` | ✓ | |  | `cast( DistributionChannel as fincs_distributionchannel preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( max ( AdditionalMasterDataSource ) as fincs_masterdatasource preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | |  | `cast( max ( CnsldtnIsAdditionalMasterData ) as fincs_isadditionalmasterdata preserving type )` |  |  |
+| `DistributionChannel` | ✓ | |  | `cast( DistributionChannel as fincs_distributionchannel preserving type )` | `CHAR(2)` | Distribution Channel |
+| `AdditionalMasterDataSource` |  | |  | `cast( max ( AdditionalMasterDataSource ) as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `CnsldtnIsAdditionalMasterData` |  | |  | `cast( max ( CnsldtnIsAdditionalMasterData ) as fincs_isadditionalmasterdata preserving type )` | `CHAR(1)` | Is Additional Master Data |
 | `_Text` | | ✓ | | | | |
 | `_MDSource` | | ✓ | | | | |
 | `_HierarchyNode` | | ✓ | | | | |

@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` |  |  |
-| `CnsldtnDocTypeBusinessAppl` | ✓ | |  | `cast(left(_DomainT.DomainValue, 1) as fincs_doctypebusinessappl preserving type)` |  |  |
-| `CnsldtnDocTypeBusinessApplText` |  | | `_DomainT` | `DomainValueText` |  |  |
-| `DomainValue` |  | | `_DomainT` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `CnsldtnDocTypeBusinessAppl` | ✓ | |  | `cast(left(_DomainT.DomainValue, 1) as fincs_doctypebusinessappl preserving type)` | `CHAR(1)` | Document Type Business Application |
+| `CnsldtnDocTypeBusinessApplText` |  | | `_DomainT` | `DomainValueText` | `CHAR(60)` | Description |
+| `DomainValue` |  | | `_DomainT` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_DocTypeBusinessApplication` | | ✓ | | | | |
 
 ## Associations

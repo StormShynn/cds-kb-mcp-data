@@ -38,94 +38,94 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PerformanceObligation` | ✓ | |  | `cast(pob_id as farr_cds_pob_id preserving type)` |  |  |
-| `PerformanceObligationClass` |  | |  | `cast(pob_name as farr_cds_pob_name preserving type)` |  |  |
-| `RevenueAccountingContract` |  | |  | `cast(contract_id as farr_cds_contract_id preserving type)` |  |  |
-| `Segment` |  | |  | `segment` |  |  |
-| `ControllingArea` |  | | `_CompanyCode` | `ControllingArea` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `AllocatedPriceInSalesDocCrcy` |  | |  | `alloc_amt` |  |  |
-| `ContractualPrcInSlsDocCrcy` |  | |  | `cast(trx_price as farr_cds_contractual_price preserving type)` |  |  |
-| `RATotalInterestAmtInSlsDocCrcy` |  | |  | `cast(total_interest_amount as farr_cds_total_interest_amount preserving type)` |  |  |
-| `PerUnitSSPriceInSlsDocCrcy` |  | |  | `cast(unit_ssp as farr_cds_unit_ssp preserving type)` |  |  |
-| `SSPriceInSalesDocCrcy` |  | |  | `cast(ssp as farr_cds_standalone_price preserving type)` |  |  |
-| `SSPriceTolerancePercent` |  | |  | `cast(ssp_range_perc as farr_cds_ssp_range_percentage preserving type)` |  |  |
-| `SSPriceToleranceAmount` |  | |  | `ssp_range_amount` |  |  |
-| `SalesDocumentCurrency` |  | |  | `cast(alloc_amt_curk as waerk preserving type)` |  |  |
-| `PerfOblgnContractualQuantity` |  | |  | `cast(quantity as farr_cds_contractual_quantity)` |  |  |
-| `PerfOblgnContractualQtyUnit` |  | |  | `quantity_unit` |  |  |
-| `PerfOblgnEffectiveQuantity` |  | |  | `cast(effective_qty as farr_cds_effective_quantity)` |  |  |
-| `PerfOblgnEffectiveQuantityUnit` |  | |  | `effective_qty_unit` |  |  |
-| `PerfOblgnFulfillmentType` |  | |  | `cast(fulfill_type as farr_fulfill_type preserving type)` |  |  |
-| `RAPerfOblgnIsResidual` |  | |  | `cast(residual_pob as farr_cds_residual_pob preserving type)` |  |  |
-| `PerfOblgnEventType` |  | |  | `event_type` |  |  |
-| `PerformanceObligationStartDate` |  | |  | `start_date` |  |  |
-| `PerformanceObligationEndDate` |  | |  | `end_date` |  |  |
-| `RAPerfOblgnFinalizationDate` |  | |  | `final_date` |  |  |
-| `PerfObligationDeferralMethod` |  | |  | `deferral_method` |  |  |
-| `PerfOblgnStartDateType` |  | |  | `start_date_type` |  |  |
-| `PerfObligationDuration` |  | |  | `duration` |  |  |
-| `PerfObligationDurationUnit` |  | |  | `duration_unit` |  |  |
-| `PerfOblgnIsFullyFulfilled` |  | |  | `cast(fully_fulfilled as farr_cds_fully_fulfilled preserving type)` |  |  |
-| `PerfOblgnIsFinallyInvoiced` |  | |  | `final_invoice` |  |  |
-| `BusinessPartner` |  | |  | `partner` |  |  |
-| `CostCenter` |  | |  | `kostl` |  |  |
-| `WBSElementExternalID` |  | | `_InternalWBSElement` | `WBSElementExternalID` |  |  |
-| `WBSElementInternalID` |  | |  | `cast(ps_psp_pnr as ps_s4_pspnr preserving type)` |  |  |
-| `RevnAcctgSalesOrganization` |  | |  | `sales_org` |  |  |
-| `CompanyCode` |  | |  | `company_code` |  |  |
-| `AccountingPrinciple` |  | |  | `acct_principle` |  |  |
-| `PerfOblgnCreatedByUser` |  | |  | `cast(created_by as fis_cc_erfnm preserving type)` |  |  |
-| `PerfOblgnCreationDate` |  | |  | `cast(created_on as fis_cc_erfdt preserving type)` |  |  |
-| `PerfOblgnLastChangeDate` |  | |  | `last_changed_on` |  |  |
-| `PerfOblgnLastChangedByUsr` |  | |  | `cast(last_changed_by as fis_aufaenam preserving type)` |  |  |
-| `PerfOblgnIsExclFromPriceAlloc` |  | |  | `cast(prevent_alloc as farr_cds_exclude_allocation preserving type)` |  |  |
-| `PerfOblgnPostingIsSusp` |  | |  | `rev_rec_block` |  |  |
-| `OplContractualPrcInSlsDocCrcy` |  | |  | `distributed_org_price` |  |  |
-| `PerfOblgnHasContrModification` |  | |  | `cast(has_pro_change as farr_cds_has_pro_change preserving type)` |  |  |
-| `RAHigherLevelPerfOblgn` |  | |  | `hi_level_pob_id` |  |  |
-| `PerfOblgnIsSoftDeleted` |  | |  | `soft_deleted` |  |  |
-| `RAPerfOblgnInvoiceEffectType` |  | |  | `invoice_effect_type` |  |  |
-| `RAFulfillmentIsValueBased` |  | |  | `cast(value_based_fulfillments as farr_cds_ful_based_on_value preserving type)` |  |  |
-| `RevnAcctgPerfOblgnStatus` |  | |  | `cast(status as farr_cds_pob_status preserving type)` |  |  |
-| `RAPerfOblgnCompletionDate` |  | |  | `cast(completion_date as farr_cds_pob_completion_date preserving type)` |  |  |
-| `Customer` |  | |  | `customer_id` |  |  |
-| `RAPerformanceObligationType` |  | |  | `cast(pob_type as farr_cds_pob_type preserving type)` |  |  |
-| `RAPerfOblgnCategory` |  | |  | `cast(pob_category as farr_cds_pob_category preserving type)` |  |  |
-| `FunctionalArea` |  | |  | `fkber` |  |  |
-| `BusinessArea` |  | |  | `gsber` |  |  |
-| `ProfitabilitySegment` |  | |  | `cast(case when paobjnr > '9999999999' then '9999999999' else lpad(paobjnr, 10, '0') end as rkeobjnr_numc)` |  |  |
-| `ProfitabilitySegment_2` |  | |  | `cast(paobjnr as rkeobjnr_char preserving type)` |  |  |
-| `OrderID` |  | |  | `aufnr` |  |  |
-| `SalesOrder` |  | |  | `cast(kdauf as farr_cds_acct_assmt_so preserving type)` |  |  |
-| `SalesOrderItem` |  | |  | `cast(kdpos as farr_cds_acct_assmt_so_item preserving type)` |  |  |
-| `RAPerfOblgnAccruedCostAccount` |  | |  | `accrued_cost_account` |  |  |
-| `RAPerfOblgnDeferredCostAccount` |  | |  | `deferred_cost_account` |  |  |
-| `RAContractAssetAccount` |  | |  | `asset_account` |  |  |
-| `RAContractLiabilityAccount` |  | |  | `liability_account` |  |  |
-| `RAPerfOblgnIsManuallyChanged` |  | |  | `manual_changed` |  |  |
-| `RAPerfOblgnIsManuallyCreated` |  | |  | `manual_created` |  |  |
-| `RAPerfOblgnIsManuallyDeleted` |  | |  | `manual_deleted` |  |  |
-| `RAPerfOblgnCostAmtInSlsDocCrcy` |  | |  | `cost` |  |  |
-| `CostCurrency` |  | |  | `cost_curk` |  |  |
-| `RAPerfOblgnDistinctType` |  | |  | `distinct_type` |  |  |
-| `RAPerfOblgnIsCostRecognizable` |  | |  | `cast(cost_recognition as farr_cds_cost_recognition preserving type)` |  |  |
-| `RAInitialEffectiveDate` |  | |  | `initial_effective_date` |  |  |
-| `RootPerformanceObligationInBOM` |  | |  | `bom_pob_id` |  |  |
-| `PerfOblgnDeliveredQuantity` |  | |  | `cast(delivered_quantity as farr_cds_delivered_quantity)` |  |  |
-| `RAItemDifferenceToDeliveredQty` |  | |  | `cast(delivered_qty_diff as farr_cds_diff_to_delivered_qty)` |  |  |
-| `PerformanceObligationRole` |  | |  | `cast(pob_role as farr_cds_pob_role preserving type)` |  |  |
-| `LeadingPerformanceObligation` |  | |  | `cast(leading_pob_id as farr_cds_leading_pob_id preserving type)` |  |  |
-| `RAPerfOblgnInceptionDate` |  | |  | `inception_date` |  |  |
-| `RevnAcctgSuspensionDate` |  | |  | `suspension_date` |  |  |
-| `RevnAcctgSuspensionReason` |  | |  | `suspension_reason` |  |  |
-| `PerfOblgnHasManualSpreading` |  | |  | `manual_spreading` |  |  |
-| `PerfOblgnHasSprdgConflict` |  | |  | `spread_conflict` |  |  |
-| `RAAttributeHasConflict` |  | |  | `attr_conflict` |  |  |
-| `RAUnivRevnRecgnIntegType` |  | |  | `urr_integration_type` |  |  |
-| `RevnAcctgReceivablesAccount` |  | |  | `receivable_account` |  |  |
-| `BusinessSolutionOrder` |  | |  | `solution_order_id` |  |  |
-| `BusinessSolutionOrderItem` |  | |  | `solution_order_item_id` |  |  |
+| `PerformanceObligation` | ✓ | |  | `cast(pob_id as farr_cds_pob_id preserving type)` | `CHAR(16)` | Performance Obligation |
+| `PerformanceObligationClass` |  | |  | `cast(pob_name as farr_cds_pob_name preserving type)` | `CHAR(30)` | Performance Obligation Name |
+| `RevenueAccountingContract` |  | |  | `cast(contract_id as farr_cds_contract_id preserving type)` | `CHAR(14)` | Revenue Contract |
+| `Segment` |  | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `ControllingArea` |  | | `_CompanyCode` | `ControllingArea` | `CHAR(4)` | Controlling Area |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | Profit Center |
+| `AllocatedPriceInSalesDocCrcy` |  | |  | `alloc_amt` | `CURR(23)` | Allocated Amount |
+| `ContractualPrcInSlsDocCrcy` |  | |  | `cast(trx_price as farr_cds_contractual_price preserving type)` | `CURR(25)` | Contractual Price |
+| `RATotalInterestAmtInSlsDocCrcy` |  | |  | `cast(total_interest_amount as farr_cds_total_interest_amount preserving type)` | `CURR(25)` | Total Interest Amount |
+| `PerUnitSSPriceInSlsDocCrcy` |  | |  | `cast(unit_ssp as farr_cds_unit_ssp preserving type)` | `CURR(23)` | Standalone Selling Price per Unit |
+| `SSPriceInSalesDocCrcy` |  | |  | `cast(ssp as farr_cds_standalone_price preserving type)` | `CURR(23)` | Standalone Selling Price |
+| `SSPriceTolerancePercent` |  | |  | `cast(ssp_range_perc as farr_cds_ssp_range_percentage preserving type)` | `DEC(11)` | Standalone Selling Price Tolerance Percentage |
+| `SSPriceToleranceAmount` |  | |  | `ssp_range_amount` | `CURR(23)` | Standalone Selling Price Tolerance |
+| `SalesDocumentCurrency` |  | |  | `cast(alloc_amt_curk as waerk preserving type)` | `CUKY(5)` | SD Document Currency |
+| `PerfOblgnContractualQuantity` |  | |  | `cast(quantity as farr_cds_contractual_quantity)` | `QUAN(18)` | Quantity |
+| `PerfOblgnContractualQtyUnit` |  | |  | `quantity_unit` | `UNIT(3)` | Unit of Measure |
+| `PerfOblgnEffectiveQuantity` |  | |  | `cast(effective_qty as farr_cds_effective_quantity)` | `QUAN(18)` | Effective Quantity |
+| `PerfOblgnEffectiveQuantityUnit` |  | |  | `effective_qty_unit` | `UNIT(3)` | Unit of Measure |
+| `PerfOblgnFulfillmentType` |  | |  | `cast(fulfill_type as farr_fulfill_type preserving type)` | `CHAR(1)` | Fulfillment Type |
+| `RAPerfOblgnIsResidual` |  | |  | `cast(residual_pob as farr_cds_residual_pob preserving type)` | `CHAR(1)` | Residual Allocation |
+| `PerfOblgnEventType` |  | |  | `event_type` | `CHAR(2)` | Event Type |
+| `PerformanceObligationStartDate` |  | |  | `start_date` | `DATS(8)` | Start Date |
+| `PerformanceObligationEndDate` |  | |  | `end_date` | `DATS(8)` | End Date |
+| `RAPerfOblgnFinalizationDate` |  | |  | `final_date` | `DATS(8)` | Finalization Date |
+| `PerfObligationDeferralMethod` |  | |  | `deferral_method` | `CHAR(1)` | Deferral Method |
+| `PerfOblgnStartDateType` |  | |  | `start_date_type` | `CHAR(1)` | Start Date Type |
+| `PerfObligationDuration` |  | |  | `duration` | `QUAN(7)` | Duration |
+| `PerfObligationDurationUnit` |  | |  | `duration_unit` | `UNIT(3)` | Duration Unit |
+| `PerfOblgnIsFullyFulfilled` |  | |  | `cast(fully_fulfilled as farr_cds_fully_fulfilled preserving type)` | `CHAR(1)` | Is Fully Fulfilled |
+| `PerfOblgnIsFinallyInvoiced` |  | |  | `final_invoice` | `CHAR(1)` | Is Final Invoice |
+| `BusinessPartner` |  | |  | `partner` | `CHAR(10)` | Business Partner Number |
+| `CostCenter` |  | |  | `kostl` | `CHAR(10)` | Cost Center |
+| `WBSElementExternalID` |  | | `_InternalWBSElement` | `WBSElementExternalID` | `CHAR(24)` | Work Breakdown Structure Element (WBS Element) Edited |
+| `WBSElementInternalID` |  | |  | `cast(ps_psp_pnr as ps_s4_pspnr preserving type)` | `NUMC(8)` | WBS Element |
+| `RevnAcctgSalesOrganization` |  | |  | `sales_org` | `CHAR(20)` | Sales Organization for Revenue Accounting |
+| `CompanyCode` |  | |  | `company_code` | `CHAR(4)` | Company Code |
+| `AccountingPrinciple` |  | |  | `acct_principle` | `CHAR(4)` | Accounting Principle |
+| `PerfOblgnCreatedByUser` |  | |  | `cast(created_by as fis_cc_erfnm preserving type)` | `CHAR(12)` | Created By |
+| `PerfOblgnCreationDate` |  | |  | `cast(created_on as fis_cc_erfdt preserving type)` | `DATS(8)` | Created On |
+| `PerfOblgnLastChangeDate` |  | |  | `last_changed_on` | `DATS(8)` | Last Changed On |
+| `PerfOblgnLastChangedByUsr` |  | |  | `cast(last_changed_by as fis_aufaenam preserving type)` | `CHAR(12)` | Last Changed By |
+| `PerfOblgnIsExclFromPriceAlloc` |  | |  | `cast(prevent_alloc as farr_cds_exclude_allocation preserving type)` | `CHAR(1)` | Excluded from Allocation |
+| `PerfOblgnPostingIsSusp` |  | |  | `rev_rec_block` | `CHAR(1)` | Suspend Posting |
+| `OplContractualPrcInSlsDocCrcy` |  | |  | `distributed_org_price` | `CURR(25)` | Distributed Original Price |
+| `PerfOblgnHasContrModification` |  | |  | `cast(has_pro_change as farr_cds_has_pro_change preserving type)` | `CHAR(1)` | Has Contract Modification |
+| `RAHigherLevelPerfOblgn` |  | |  | `hi_level_pob_id` | `CHAR(16)` | Higher-Level Performance Obligation ID |
+| `PerfOblgnIsSoftDeleted` |  | |  | `soft_deleted` | `CHAR(1)` | Soft Deleted |
+| `RAPerfOblgnInvoiceEffectType` |  | |  | `invoice_effect_type` | `CHAR(1)` | Defines How Invoices Affect POB Price and Quantity |
+| `RAFulfillmentIsValueBased` |  | |  | `cast(value_based_fulfillments as farr_cds_ful_based_on_value preserving type)` | `CHAR(1)` | Fulfillments Based on Values |
+| `RevnAcctgPerfOblgnStatus` |  | |  | `cast(status as farr_cds_pob_status preserving type)` | `CHAR(1)` | Performance Obligation Status |
+| `RAPerfOblgnCompletionDate` |  | |  | `cast(completion_date as farr_cds_pob_completion_date preserving type)` | `DATS(8)` | Performance Obligation Completion Date |
+| `Customer` |  | |  | `customer_id` | `CHAR(10)` | Customer Number |
+| `RAPerformanceObligationType` |  | |  | `cast(pob_type as farr_cds_pob_type preserving type)` | `CHAR(10)` | Revenue Accounting Performance Obligation Type |
+| `RAPerfOblgnCategory` |  | |  | `cast(pob_category as farr_cds_pob_category preserving type)` | `CHAR(1)` | POB Category (Standard POB/Contract Acquisition Cost POB) |
+| `FunctionalArea` |  | |  | `fkber` | `CHAR(16)` | Functional Area |
+| `BusinessArea` |  | |  | `gsber` | `CHAR(4)` | Business Area |
+| `ProfitabilitySegment` |  | |  | `cast(case when paobjnr > '9999999999' then '9999999999' else lpad(paobjnr, 10, '0') end as rkeobjnr_numc)` | `NUMC(10)` | Deprecated: Profitability Segment |
+| `ProfitabilitySegment_2` |  | |  | `cast(paobjnr as rkeobjnr_char preserving type)` | `CHAR(10)` | Profitability Segment |
+| `OrderID` |  | |  | `aufnr` | `CHAR(12)` | Order Number |
+| `SalesOrder` |  | |  | `cast(kdauf as farr_cds_acct_assmt_so preserving type)` | `CHAR(10)` | Account assignment Sales Order |
+| `SalesOrderItem` |  | |  | `cast(kdpos as farr_cds_acct_assmt_so_item preserving type)` | `NUMC(6)` | Account assignment Sales Order Item |
+| `RAPerfOblgnAccruedCostAccount` |  | |  | `accrued_cost_account` | `CHAR(10)` | Accrued Cost Account |
+| `RAPerfOblgnDeferredCostAccount` |  | |  | `deferred_cost_account` | `CHAR(10)` | Deferred Cost Account |
+| `RAContractAssetAccount` |  | |  | `asset_account` | `CHAR(10)` | Contract Asset Account |
+| `RAContractLiabilityAccount` |  | |  | `liability_account` | `CHAR(10)` | Contract Liability Account |
+| `RAPerfOblgnIsManuallyChanged` |  | |  | `manual_changed` | `CHAR(1)` | Manually Changed |
+| `RAPerfOblgnIsManuallyCreated` |  | |  | `manual_created` | `CHAR(1)` | Manually Created |
+| `RAPerfOblgnIsManuallyDeleted` |  | |  | `manual_deleted` | `CHAR(1)` | Manually Deleted |
+| `RAPerfOblgnCostAmtInSlsDocCrcy` |  | |  | `cost` | `CURR(23)` | Cost |
+| `CostCurrency` |  | |  | `cost_curk` | `CUKY(5)` | Cost Currency |
+| `RAPerfOblgnDistinctType` |  | |  | `distinct_type` | `CHAR(1)` | Performance Obligation Composition |
+| `RAPerfOblgnIsCostRecognizable` |  | |  | `cast(cost_recognition as farr_cds_cost_recognition preserving type)` | `CHAR(1)` | Cost Recognition |
+| `RAInitialEffectiveDate` |  | |  | `initial_effective_date` | `DATS(8)` | Initial effect. date when POB is created & becomes effective |
+| `RootPerformanceObligationInBOM` |  | |  | `bom_pob_id` | `CHAR(16)` | POB ID of the Root POB in the BOM Structure |
+| `PerfOblgnDeliveredQuantity` |  | |  | `cast(delivered_quantity as farr_cds_delivered_quantity)` | `QUAN(18)` | Delivery Quantity |
+| `RAItemDifferenceToDeliveredQty` |  | |  | `cast(delivered_qty_diff as farr_cds_diff_to_delivered_qty)` | `QUAN(18)` | Difference to Delivered Quantity |
+| `PerformanceObligationRole` |  | |  | `cast(pob_role as farr_cds_pob_role preserving type)` | `CHAR(1)` | Performance Obligation Role |
+| `LeadingPerformanceObligation` |  | |  | `cast(leading_pob_id as farr_cds_leading_pob_id preserving type)` | `CHAR(16)` | Leading Performance Obligation |
+| `RAPerfOblgnInceptionDate` |  | |  | `inception_date` | `DATS(8)` | Inception Date |
+| `RevnAcctgSuspensionDate` |  | |  | `suspension_date` | `DATS(8)` | Suspension date |
+| `RevnAcctgSuspensionReason` |  | |  | `suspension_reason` | `CHAR(1)` | Suspension Reason |
+| `PerfOblgnHasManualSpreading` |  | |  | `manual_spreading` | `CHAR(1)` | Spreading Manually Changed |
+| `PerfOblgnHasSprdgConflict` |  | |  | `spread_conflict` | `CHAR(1)` | Conflict During Spreading |
+| `RAAttributeHasConflict` |  | |  | `attr_conflict` | `CHAR(1)` | Attribute Conflict |
+| `RAUnivRevnRecgnIntegType` |  | |  | `urr_integration_type` | `CHAR(1)` | URR Integration Type |
+| `RevnAcctgReceivablesAccount` |  | |  | `receivable_account` | `CHAR(10)` | Receivables Account |
+| `BusinessSolutionOrder` |  | |  | `solution_order_id` | `CHAR(10)` | Solution Order ID |
+| `BusinessSolutionOrderItem` |  | |  | `solution_order_item_id` | `NUMC(6)` | Solution Order Item ID |
 | `_RevenueAccountingContract` | | ✓ | | | | |
 | `_Mapping` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |

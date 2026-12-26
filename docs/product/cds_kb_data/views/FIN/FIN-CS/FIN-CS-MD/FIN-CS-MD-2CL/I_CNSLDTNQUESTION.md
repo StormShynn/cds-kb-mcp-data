@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationQuestion` | ✓ | | `_Source` | `question` |  |  |
-| `ConsolidationQuestionType` |  | | `_Source` | `question_type` |  |  |
-| `CnsldtnQstnAreMultiAnswAllowed` |  | | `_Source` | `are_multiple_answers_allowed` |  |  |
-| `CnsldtnQstnMaxNrOfAllwdAnswers` |  | | `_Source` | `max_allowed_answers` |  |  |
-| `CnsldtnQstnMinNrOfRqdAnswers` |  | | `_Source` | `min_required_answers` |  |  |
+| `ConsolidationQuestion` | ✓ | | `_Source` | `question` | `CHAR(32)` | Question |
+| `ConsolidationQuestionType` |  | | `_Source` | `question_type` | `CHAR(1)` | Question Type |
+| `CnsldtnQstnAreMultiAnswAllowed` |  | | `_Source` | `are_multiple_answers_allowed` | `CHAR(1)` | Are Multiple Answers Allowed |
+| `CnsldtnQstnMaxNrOfAllwdAnswers` |  | | `_Source` | `max_allowed_answers` | `INT1(3)` | Maximum Number of Allowed Answers |
+| `CnsldtnQstnMinNrOfRqdAnswers` |  | | `_Source` | `min_required_answers` | `INT1(3)` | Minimum Number of Required Answers |
 | `_AnswerAssignment` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

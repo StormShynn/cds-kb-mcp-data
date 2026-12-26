@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RevnAcctgContractStatus` | ✓ | |  | `cast(dd07l.domvalue_l as farr_contract_status)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `RevnAcctgContractStatus` | ✓ | |  | `cast(dd07l.domvalue_l as farr_contract_status)` | `CHAR(1)` | Contract Status |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

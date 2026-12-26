@@ -53,7 +53,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `VehicleUsage` | ✓ | |  | `cast ( espveic as logbr_vehicleusage preserving type )` |  |  |
+| `VehicleUsage` | ✓ | |  | `cast ( espveic as logbr_vehicleusage preserving type )` | `CHAR(1)` | Vehicle Usage |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

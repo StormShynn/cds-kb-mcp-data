@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingObject` | ✓ | |  |  |  |  |
-| `ControllingArea` |  | |  |  |  |  |
+| `ControllingObject` | ✓ | |  |  | `CHAR(22)` | Object Number |
+| `ControllingArea` |  | |  |  | `CHAR(4)` | Controlling Area |
 
 ## Source Code
 

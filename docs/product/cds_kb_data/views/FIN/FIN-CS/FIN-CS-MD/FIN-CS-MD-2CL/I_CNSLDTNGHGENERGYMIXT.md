@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `GHGEnergyMix` | ✓ | |  | `cast( _Source.GHGEnergyMix as fincs_ghgenergymix preserving type )` |  |  |
-| `GHGEnergyMixName` |  | |  | `cast( _Source.GHGEnergyMixName as fincs_ghgenergymixname preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `GHGEnergyMix` | ✓ | |  | `cast( _Source.GHGEnergyMix as fincs_ghgenergymix preserving type )` | `CHAR(9)` | Greenhouse Gas Energy Mix |
+| `GHGEnergyMixName` |  | |  | `cast( _Source.GHGEnergyMixName as fincs_ghgenergymixname preserving type )` | `CHAR(60)` | Greenhouse Gas Energy Mix Description |
 | `_Language` | | ✓ | | | | |
 | `_GHGEnergyMix` | | ✓ | | | | |
 

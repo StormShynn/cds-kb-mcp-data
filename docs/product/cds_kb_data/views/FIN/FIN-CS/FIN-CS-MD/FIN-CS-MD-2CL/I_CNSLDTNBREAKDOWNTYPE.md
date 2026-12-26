@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationBreakdownType` | ✓ | |  | `cast(_Domain.DomainValue as fincs_breakdowntype )` |  |  |
-| `DomainValue` |  | | `_Domain` | `DomainValue` |  |  |
+| `ConsolidationBreakdownType` | ✓ | |  | `cast(_Domain.DomainValue as fincs_breakdowntype )` | `NUMC(1)` | Consolidation Breakdown Type |
+| `DomainValue` |  | | `_Domain` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

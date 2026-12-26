@@ -49,9 +49,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NFType` | ✓ | |  | `cast( PartnerPlaceMap.nfe_type as logbr_nftype preserving type )` |  |  |
-| `BR_NFPartnerPlaceType` | ✓ | |  | `cast( PartnerPlaceMap.partner_role as logbr_part_role preserving type )` |  |  |
-| `BR_NFPartnerFunction` |  | |  | `cast( PartnerPlaceMap.parvw as logbr_parvw preserving type )` |  |  |
+| `BR_NFType` | ✓ | |  | `cast( PartnerPlaceMap.nfe_type as logbr_nftype preserving type )` | `CHAR(2)` | Nota Fiscal Type |
+| `BR_NFPartnerPlaceType` | ✓ | |  | `cast( PartnerPlaceMap.partner_role as logbr_part_role preserving type )` | `CHAR(1)` | Nota Fiscal Partner Place Type |
+| `BR_NFPartnerFunction` |  | |  | `cast( PartnerPlaceMap.parvw as logbr_parvw preserving type )` | `CHAR(2)` | Partner Function |
 | `_BR_NFPartnerPlaceType` | | ✓ | | | | |
 
 ## Associations

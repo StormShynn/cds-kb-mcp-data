@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CN_TaxInvcDeductionType` | ✓ | |  |  |  |  |
-| `Language` | ✓ | |  |  |  |  |
-| `CN_TaxInvcDeductionTypeTxt` |  | |  |  |  |  |
+| `CN_TaxInvcDeductionType` | ✓ | |  |  | `CHAR(1)` | China Tax Invoice Deduction Type |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `CN_TaxInvcDeductionTypeTxt` |  | |  |  | `CHAR(80)` | China Tax Invoice Deduction Type Description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

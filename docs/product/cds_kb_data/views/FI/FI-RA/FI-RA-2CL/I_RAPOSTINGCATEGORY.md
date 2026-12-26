@@ -38,8 +38,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RevnAcctgPostingCategory` | ✓ | |  | `cast(dd07l.domvalue_l as farr_post_category)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `RevnAcctgPostingCategory` | ✓ | |  | `cast(dd07l.domvalue_l as farr_post_category)` | `CHAR(2)` | Category for Posting Document |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_Source.Language as spras preserving type )` |  |  |
-| `ConsolidationPostingLevel` | ✓ | |  | `cast(left(_Source.DomainValue, 2) as fincs_postinglevel preserving type )` |  |  |
-| `ConsolidationPostingLevelText` |  | | `_Source` | `DomainValueText` |  |  |
-| `DomainValue` |  | | `_Source` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `ConsolidationPostingLevel` | ✓ | |  | `cast(left(_Source.DomainValue, 2) as fincs_postinglevel preserving type )` | `CHAR(2)` | Posting Level |
+| `ConsolidationPostingLevelText` |  | | `_Source` | `DomainValueText` | `CHAR(60)` | Description |
+| `DomainValue` |  | | `_Source` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_PostingLevel` | | ✓ | | | | |
 
 ## Associations

@@ -40,13 +40,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccountHierarchy` | ✓ | |  |  |  |  |
-| `ValidityEndDate` | ✓ | |  |  |  |  |
-| `ValidityStartDate` |  | |  |  |  |  |
-| `HierarchyType` |  | |  |  |  |  |
-| `LastChangedByUser` |  | |  |  |  |  |
-| `LastChangeTime` |  | |  |  |  |  |
-| `LastChangeDateTime` |  | |  |  |  |  |
+| `GLAccountHierarchy` | ✓ | |  |  | `CHAR(42)` | G/L Account Hierarchy |
+| `ValidityEndDate` | ✓ | |  |  | `DATS(8)` | Valid To Date |
+| `ValidityStartDate` |  | |  |  | `DATS(8)` | Valid-From Date |
+| `HierarchyType` |  | |  |  | `CHAR(4)` | Hierarchy Type |
+| `LastChangedByUser` |  | |  |  | `CHAR(12)` | Last Changed By |
+| `LastChangeTime` |  | |  |  | `DEC(15)` | Last Updated At (Timestamp) |
+| `LastChangeDateTime` |  | |  |  | `DEC(15)` | Last Updated At (Timestamp) |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

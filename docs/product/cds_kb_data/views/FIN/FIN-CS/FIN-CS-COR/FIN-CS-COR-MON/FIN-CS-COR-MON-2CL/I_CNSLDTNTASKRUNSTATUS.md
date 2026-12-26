@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationTaskRunStatus` | ✓ | |  | `cast( left( Domain.domvalue_l,2 ) as fincs_taskrun_status preserving type )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `ConsolidationTaskRunStatus` | ✓ | |  | `cast( left( Domain.domvalue_l,2 ) as fincs_taskrun_status preserving type )` | `CHAR(2)` | Consolidation Task Run Status |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

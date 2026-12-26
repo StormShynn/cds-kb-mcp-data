@@ -53,10 +53,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` |  |  |
-| `BR_SIMPLESClassCode` | ✓ | |  | `cast ( domvalue_l as logbr_simples_class )` |  |  |
-| `BR_SIMPLESClassCodeDesc` |  | |  | `cast ( ddtext as logbr_simples_class_desc preserving type)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `BR_SIMPLESClassCode` | ✓ | |  | `cast ( domvalue_l as logbr_simples_class )` | `CHAR(1)` | Simples Nacional Classes Table |
+| `BR_SIMPLESClassCodeDesc` |  | |  | `cast ( ddtext as logbr_simples_class_desc preserving type)` | `CHAR(60)` | Simples Nacional Classes Table Description |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_BR_SIMPLESClassCode` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

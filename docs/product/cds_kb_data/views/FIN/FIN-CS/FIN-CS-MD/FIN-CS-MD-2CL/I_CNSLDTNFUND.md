@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialManagementArea` | ✓ | |  | `cast(_source.FinancialManagementArea as fincs_financialmanagementarea preserving type )` |  |  |
-| `Fund` | ✓ | |  | `cast( _source.Fund as fincs_fund preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | |  | `cast( max ( _source.CnsldtnIsAdditionalMasterData ) as fincs_isadditionalmasterdata preserving type )` |  |  |
-| `CreationDateTime` |  | |  | `cast( min ( _source.CreationDateTime ) as fincs_creationdatetime preserving type )` |  |  |
+| `FinancialManagementArea` | ✓ | |  | `cast(_source.FinancialManagementArea as fincs_financialmanagementarea preserving type )` | `CHAR(4)` | Financial Management Area |
+| `Fund` | ✓ | |  | `cast( _source.Fund as fincs_fund preserving type )` | `CHAR(10)` | Fund |
+| `CnsldtnIsAdditionalMasterData` |  | |  | `cast( max ( _source.CnsldtnIsAdditionalMasterData ) as fincs_isadditionalmasterdata preserving type )` | `CHAR(1)` | Is Additional Master Data |
+| `CreationDateTime` |  | |  | `cast( min ( _source.CreationDateTime ) as fincs_creationdatetime preserving type )` | `DEC(15)` | Creation Date Time |
 | `_FinancialManagementArea` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 | `_HierarchyNode` | | ✓ | | | | |

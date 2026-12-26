@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `FinancialManagementArea` | ✓ | |  | `cast (left(_HierarchyText.HierarchyClass, 4 ) as fincs_financialmanagementarea preserving type )` |  |  |
-| `CnsldtnFundHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_fundhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnFundHierarchyText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_fundhierarchytext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `FinancialManagementArea` | ✓ | |  | `cast (left(_HierarchyText.HierarchyClass, 4 ) as fincs_financialmanagementarea preserving type )` | `CHAR(4)` | Financial Management Area |
+| `CnsldtnFundHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_fundhierarchy preserving type )` | `CHAR(40)` | Fund Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnFundHierarchyText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_fundhierarchytext preserving type )` | `CHAR(50)` | Fund Hierarchy Text |
 | `_FinancialManagementArea` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 

@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `BR_NFeTextNumber` | ✓ | |  | `textnum` |  |  |
-| `BR_NFeSortDescription` |  | |  | `text` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `BR_NFeTextNumber` | ✓ | |  | `textnum` | `NUMC(3)` | Number of the Report Text |
+| `BR_NFeSortDescription` |  | |  | `text` | `CHAR(50)` | Sort text for Modelo1 and Modelo 2 |
 
 ## Source Code
 

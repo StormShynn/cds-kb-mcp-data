@@ -40,59 +40,59 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `FiscalYear` | ✓ | |  |  |  |  |
-| `AccountingDocument` | ✓ | |  |  |  |  |
-| `AccountingDocumentItem` | ✓ | |  |  |  |  |
-| `Ledger` |  | |  |  |  |  |
-| `BalanceTransactionCurrency` |  | |  |  |  |  |
-| `AmountInBalanceTransacCrcy` |  | |  | `sum(I_JournalEntryItem.AmountInBalanceTransacCrcy)` |  |  |
-| `TransactionCurrency` |  | |  |  |  |  |
-| `AmountInTransactionCurrency` |  | |  | `sum(I_JournalEntryItem.AmountInTransactionCurrency)` |  |  |
-| `CompanyCodeCurrency` |  | |  |  |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `sum(I_JournalEntryItem.AmountInCompanyCodeCurrency)` |  |  |
-| `GlobalCurrency` |  | |  |  |  |  |
-| `AmountInGlobalCurrency` |  | |  | `sum(I_JournalEntryItem.AmountInGlobalCurrency)` |  |  |
-| `FreeDefinedCurrency1` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency1` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency1)` |  |  |
-| `FreeDefinedCurrency2` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency2` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency2)` |  |  |
-| `FreeDefinedCurrency3` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency3` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency3)` |  |  |
-| `FreeDefinedCurrency4` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency4` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency4)` |  |  |
-| `FreeDefinedCurrency5` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency5` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency5)` |  |  |
-| `FreeDefinedCurrency6` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency6` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency6)` |  |  |
-| `FreeDefinedCurrency7` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency7` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency7)` |  |  |
-| `FreeDefinedCurrency8` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency8` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency8)` |  |  |
-| `DebitAmountInCoCodeCrcy` |  | |  | `sum(I_JournalEntryItem.DebitAmountInCoCodeCrcy)` |  |  |
-| `CreditAmountInCoCodeCrcy` |  | |  | `sum(I_JournalEntryItem.CreditAmountInCoCodeCrcy)` |  |  |
-| `DebitAmountInTransCrcy` |  | |  | `sum(I_JournalEntryItem.DebitAmountInTransCrcy)` |  |  |
-| `CreditAmountInTransCrcy` |  | |  | `sum(I_JournalEntryItem.CreditAmountInTransCrcy)` |  |  |
-| `DebitAmountInBalanceTransCrcy` |  | |  | `sum(I_JournalEntryItem.DebitAmountInBalanceTransCrcy)` |  |  |
-| `CreditAmountInBalanceTransCrcy` |  | |  | `sum(I_JournalEntryItem.CreditAmountInBalanceTransCrcy)` |  |  |
-| `DebitAmountInGlobalCrcy` |  | |  | `sum(I_JournalEntryItem.DebitAmountInGlobalCrcy)` |  |  |
-| `CreditAmountInGlobalCrcy` |  | |  | `sum(I_JournalEntryItem.CreditAmountInGlobalCrcy)` |  |  |
-| `DebitAmountInFreeDfndCrcy1` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy1)` |  |  |
-| `CreditAmountInFreeDfndCrcy1` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy1)` |  |  |
-| `DebitAmountInFreeDfndCrcy2` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy2)` |  |  |
-| `CreditAmountInFreeDfndCrcy2` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy2)` |  |  |
-| `DebitAmountInFreeDfndCrcy3` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy3)` |  |  |
-| `CreditAmountInFreeDfndCrcy3` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy3)` |  |  |
-| `DebitAmountInFreeDfndCrcy4` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy4)` |  |  |
-| `CreditAmountInFreeDfndCrcy4` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy4)` |  |  |
-| `DebitAmountInFreeDfndCrcy5` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy5)` |  |  |
-| `CreditAmountInFreeDfndCrcy5` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy5)` |  |  |
-| `DebitAmountInFreeDfndCrcy6` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy6)` |  |  |
-| `CreditAmountInFreeDfndCrcy6` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy6)` |  |  |
-| `DebitAmountInFreeDfndCrcy7` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy7)` |  |  |
-| `CreditAmountInFreeDfndCrcy7` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy7)` |  |  |
-| `DebitAmountInFreeDfndCrcy8` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy8)` |  |  |
-| `CreditAmountInFreeDfndCrcy8` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy8)` |  |  |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `FiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `AccountingDocument` | ✓ | |  |  | `CHAR(10)` | Journal Entry |
+| `AccountingDocumentItem` | ✓ | |  |  | `NUMC(3)` | Journal Entry Posting View Item |
+| `Ledger` |  | |  |  | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `BalanceTransactionCurrency` |  | |  |  | `CUKY(5)` | Balance Transaction Currency |
+| `AmountInBalanceTransacCrcy` |  | |  | `sum(I_JournalEntryItem.AmountInBalanceTransacCrcy)` | `CURR(23)` |  |
+| `TransactionCurrency` |  | |  |  | `CUKY(5)` | Transaction Currency |
+| `AmountInTransactionCurrency` |  | |  | `sum(I_JournalEntryItem.AmountInTransactionCurrency)` | `CURR(23)` |  |
+| `CompanyCodeCurrency` |  | |  |  | `CUKY(5)` | Company Code Currency |
+| `AmountInCompanyCodeCurrency` |  | |  | `sum(I_JournalEntryItem.AmountInCompanyCodeCurrency)` | `CURR(23)` |  |
+| `GlobalCurrency` |  | |  |  | `CUKY(5)` | Global Currency |
+| `AmountInGlobalCurrency` |  | |  | `sum(I_JournalEntryItem.AmountInGlobalCurrency)` | `CURR(23)` |  |
+| `FreeDefinedCurrency1` |  | |  |  | `CUKY(5)` | Freely Defined Currency 1 |
+| `AmountInFreeDefinedCurrency1` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency1)` | `CURR(23)` |  |
+| `FreeDefinedCurrency2` |  | |  |  | `CUKY(5)` | Freely Defined Currency 2 |
+| `AmountInFreeDefinedCurrency2` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency2)` | `CURR(23)` |  |
+| `FreeDefinedCurrency3` |  | |  |  | `CUKY(5)` | Freely Defined Currency 3 |
+| `AmountInFreeDefinedCurrency3` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency3)` | `CURR(23)` |  |
+| `FreeDefinedCurrency4` |  | |  |  | `CUKY(5)` | Freely Defined Currency 4 |
+| `AmountInFreeDefinedCurrency4` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency4)` | `CURR(23)` |  |
+| `FreeDefinedCurrency5` |  | |  |  | `CUKY(5)` | Freely Defined Currency 5 |
+| `AmountInFreeDefinedCurrency5` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency5)` | `CURR(23)` |  |
+| `FreeDefinedCurrency6` |  | |  |  | `CUKY(5)` | Freely Defined Currency 6 |
+| `AmountInFreeDefinedCurrency6` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency6)` | `CURR(23)` |  |
+| `FreeDefinedCurrency7` |  | |  |  | `CUKY(5)` | Freely Defined Currency 7 |
+| `AmountInFreeDefinedCurrency7` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency7)` | `CURR(23)` |  |
+| `FreeDefinedCurrency8` |  | |  |  | `CUKY(5)` | Freely Defined Currency 8 |
+| `AmountInFreeDefinedCurrency8` |  | |  | `sum(I_JournalEntryItem.AmountInFreeDefinedCurrency8)` | `CURR(23)` |  |
+| `DebitAmountInCoCodeCrcy` |  | |  | `sum(I_JournalEntryItem.DebitAmountInCoCodeCrcy)` | `CURR(23)` |  |
+| `CreditAmountInCoCodeCrcy` |  | |  | `sum(I_JournalEntryItem.CreditAmountInCoCodeCrcy)` | `CURR(23)` |  |
+| `DebitAmountInTransCrcy` |  | |  | `sum(I_JournalEntryItem.DebitAmountInTransCrcy)` | `CURR(23)` |  |
+| `CreditAmountInTransCrcy` |  | |  | `sum(I_JournalEntryItem.CreditAmountInTransCrcy)` | `CURR(23)` |  |
+| `DebitAmountInBalanceTransCrcy` |  | |  | `sum(I_JournalEntryItem.DebitAmountInBalanceTransCrcy)` | `CURR(23)` |  |
+| `CreditAmountInBalanceTransCrcy` |  | |  | `sum(I_JournalEntryItem.CreditAmountInBalanceTransCrcy)` | `CURR(23)` |  |
+| `DebitAmountInGlobalCrcy` |  | |  | `sum(I_JournalEntryItem.DebitAmountInGlobalCrcy)` | `CURR(23)` |  |
+| `CreditAmountInGlobalCrcy` |  | |  | `sum(I_JournalEntryItem.CreditAmountInGlobalCrcy)` | `CURR(23)` |  |
+| `DebitAmountInFreeDfndCrcy1` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy1)` | `CURR(23)` |  |
+| `CreditAmountInFreeDfndCrcy1` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy1)` | `CURR(23)` |  |
+| `DebitAmountInFreeDfndCrcy2` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy2)` | `CURR(23)` |  |
+| `CreditAmountInFreeDfndCrcy2` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy2)` | `CURR(23)` |  |
+| `DebitAmountInFreeDfndCrcy3` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy3)` | `CURR(23)` |  |
+| `CreditAmountInFreeDfndCrcy3` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy3)` | `CURR(23)` |  |
+| `DebitAmountInFreeDfndCrcy4` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy4)` | `CURR(23)` |  |
+| `CreditAmountInFreeDfndCrcy4` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy4)` | `CURR(23)` |  |
+| `DebitAmountInFreeDfndCrcy5` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy5)` | `CURR(23)` |  |
+| `CreditAmountInFreeDfndCrcy5` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy5)` | `CURR(23)` |  |
+| `DebitAmountInFreeDfndCrcy6` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy6)` | `CURR(23)` |  |
+| `CreditAmountInFreeDfndCrcy6` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy6)` | `CURR(23)` |  |
+| `DebitAmountInFreeDfndCrcy7` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy7)` | `CURR(23)` |  |
+| `CreditAmountInFreeDfndCrcy7` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy7)` | `CURR(23)` |  |
+| `DebitAmountInFreeDfndCrcy8` |  | |  | `sum(I_JournalEntryItem.DebitAmountInFreeDefinedCrcy8)` | `CURR(23)` |  |
+| `CreditAmountInFreeDfndCrcy8` |  | |  | `sum(I_JournalEntryItem.CreditAmountInFreeDefinedCrcy8)` | `CURR(23)` |  |
 
 ## Source Code
 

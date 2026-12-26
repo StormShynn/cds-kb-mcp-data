@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | | `_CnsldtnFSItem_2` | `ConsolidationChartOfAccounts` |  |  |
-| `ConsolidationReportingItem` | ✓ | |  | `cast ( _CnsldtnFSItem_2.CnsldtnFinancialStatementItem as fincs_reportingitem preserving type )` |  |  |
-| `CreationDateTime` |  | | `_CnsldtnFSItem_2` | `CreationDateTime` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | | `_CnsldtnFSItem_2` | `ConsolidationChartOfAccounts` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationReportingItem` | ✓ | |  | `cast ( _CnsldtnFSItem_2.CnsldtnFinancialStatementItem as fincs_reportingitem preserving type )` | `CHAR(10)` | Reporting Item |
+| `CreationDateTime` |  | | `_CnsldtnFSItem_2` | `CreationDateTime` | `DEC(15)` | Creation Date Time |
 | `_Text` | | ✓ | | | | |
 | `_HierarchyNode` | | ✓ | | | | |
 

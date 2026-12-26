@@ -53,7 +53,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PaymentForm` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 1 ) as abap.char( 1 ) ) as logbr_indpag preserving type )` |  |  |
+| `PaymentForm` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 1 ) as abap.char( 1 ) ) as logbr_indpag preserving type )` | `CHAR(1)` | Form |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

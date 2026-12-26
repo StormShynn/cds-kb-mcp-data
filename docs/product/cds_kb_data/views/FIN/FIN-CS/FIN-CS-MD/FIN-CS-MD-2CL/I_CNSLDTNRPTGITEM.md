@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `itclg` |  |  |
-| `ConsolidationReportingItem` | ✓ | |  | `cast( item as fc_item )` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `itclg` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationReportingItem` | ✓ | |  | `cast( item as fc_item )` | `CHAR(10)` | Financial Statement Item |
 | `_Text` | | ✓ | | | | |
 | `_RptgItmHierNode` | | ✓ | | | | |
 | `_ConsChartOfAccounts` | | ✓ | | | | |

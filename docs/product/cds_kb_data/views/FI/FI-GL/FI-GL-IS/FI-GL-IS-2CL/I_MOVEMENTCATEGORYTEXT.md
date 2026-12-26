@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AssetAcctTransClassfctn` | ✓ | |  | `movcat` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `AssetAcctTransClassfctnName` |  | |  | `cast (description as faa_movcat_text)` |  |  |
+| `AssetAcctTransClassfctn` | ✓ | |  | `movcat` | `CHAR(2)` | Transaction Type Category |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `AssetAcctTransClassfctnName` |  | |  | `cast (description as faa_movcat_text)` | `CHAR(50)` | Transaction Type Category Text |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

@@ -51,11 +51,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `AccountAssignmentType` | ✓ | |  | `cast(obart as j_obart preserving type )` |  |  |
-| `AccountAssignmentTypeName` |  | |  | `cast(txt20 as fis_accasty_txt20 preserving type )` |  |  |
-| `AccountAssignmentTypeDesc` |  | |  | `cast (txt60 as fis_accasty_txt60 preserving type )` |  |  |
-| `AcctAsgtTypeLanguageDependent` |  | |  | `cast(obart_ld as fis_j_obart3 preserving type )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `AccountAssignmentType` | ✓ | |  | `cast(obart as j_obart preserving type )` | `CHAR(2)` | Object Type |
+| `AccountAssignmentTypeName` |  | |  | `cast(txt20 as fis_accasty_txt20 preserving type )` | `CHAR(20)` | FIS_ACCASTY_TXT20 |
+| `AccountAssignmentTypeDesc` |  | |  | `cast (txt60 as fis_accasty_txt60 preserving type )` | `CHAR(60)` | FIS_ACCASTY_TXT60 |
+| `AcctAsgtTypeLanguageDependent` |  | |  | `cast(obart_ld as fis_j_obart3 preserving type )` | `CHAR(3)` | Three-character, language-dependent value for object type |
 
 ## Source Code
 

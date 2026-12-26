@@ -38,9 +38,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `EarmarkedFundsDecisionReason` | ✓ | |  | `fmreason` |  |  |
-| `EmrkdFundsDecisionReasonText` |  | |  | `cast ( fmreasntxt as fmis_efd_decisionreasontext preserving type )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `EarmarkedFundsDecisionReason` | ✓ | |  | `fmreason` | `CHAR(2)` | Reason for Decision for Workflow |
+| `EmrkdFundsDecisionReasonText` |  | |  | `cast ( fmreasntxt as fmis_efd_decisionreasontext preserving type )` | `CHAR(50)` | Text of the Decision Reason of an Earmarked Funds Document |
 | `_Language` | | ✓ | | | | |
 | `_EarmarkedFundsDcsnReason` | | ✓ | | | | |
 

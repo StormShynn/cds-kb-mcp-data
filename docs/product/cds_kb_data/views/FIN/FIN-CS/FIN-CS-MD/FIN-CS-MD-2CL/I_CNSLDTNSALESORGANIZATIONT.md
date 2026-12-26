@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `SalesOrganization` | ✓ | |  | `cast( _Source.SalesOrganization as fincs_salesorganization preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast ( _Source.SalesOrganizationName as fincs_description_text_20 preserving type )` |  |  |
-| `SalesOrganizationName` |  | |  | `cast( _Source.SalesOrganizationName as fincs_salesorganizationname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `SalesOrganization` | ✓ | |  | `cast( _Source.SalesOrganization as fincs_salesorganization preserving type )` | `CHAR(4)` | Sales Organization |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast ( _Source.SalesOrganizationName as fincs_description_text_20 preserving type )` | `CHAR(20)` | Description |
+| `SalesOrganizationName` |  | |  | `cast( _Source.SalesOrganizationName as fincs_salesorganizationname preserving type )` | `CHAR(20)` | Sales Organization Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_SalesOrganization` | | ✓ | | | | |
 

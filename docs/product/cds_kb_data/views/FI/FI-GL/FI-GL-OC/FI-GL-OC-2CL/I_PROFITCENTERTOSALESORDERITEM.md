@@ -44,23 +44,23 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SalesDocument` | ✓ | |  | `cast(kdauf as vbeln_va preserving type)` |  |  |
-| `SalesDocumentItem` | ✓ | |  | `cast(kdpos as posnr_va preserving type)` |  |  |
-| `ValidityStartDate` | ✓ | |  | `valid_from` |  |  |
-| `ValidityEndDate` |  | |  | `valid_to` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `CompanyCode` |  | |  | `bukrs` |  |  |
-| `ProfitCenterBeforeOrglChange` |  | |  | `prctr_old` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `OrganizationalChange` |  | |  | `orgl_change` |  |  |
-| `OrglChangeReassignmentStatus` |  | |  | `reassgmt_status` |  |  |
-| `ProfitCenterDerivationSrceType` |  | |  | `prctr_drvtn_source_type` |  |  |
-| `SourceWBSElementInternalID` |  | |  | `srce_ps_psp_pnr` |  |  |
-| `SourceProjectInternalID` |  | |  | `cast (srce_ps_prj_pnr as ps_s4_proj_pspnr preserving type)` |  |  |
-| `SourceProduct` |  | |  | `srce_matnr` |  |  |
-| `SourcePlant` |  | |  | `srce_werks` |  |  |
-| `SourceOrder` |  | |  | `cast(srce_aufnr as aufnr preserving type)` |  |  |
-| `SourceCostCenter` |  | |  | `cast(srce_kostl as kostl preserving type)` |  |  |
+| `SalesDocument` | ✓ | |  | `cast(kdauf as vbeln_va preserving type)` | `CHAR(10)` | Sales Document |
+| `SalesDocumentItem` | ✓ | |  | `cast(kdpos as posnr_va preserving type)` | `NUMC(6)` | Sales Document Item |
+| `ValidityStartDate` | ✓ | |  | `valid_from` | `DATS(8)` | Valid from |
+| `ValidityEndDate` |  | |  | `valid_to` | `DATS(8)` | Valid to |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `CompanyCode` |  | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `ProfitCenterBeforeOrglChange` |  | |  | `prctr_old` | `CHAR(10)` | Old Profit Center |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | New Profit Center |
+| `OrganizationalChange` |  | |  | `orgl_change` | `CHAR(10)` | Orgl Change |
+| `OrglChangeReassignmentStatus` |  | |  | `reassgmt_status` | `CHAR(4)` | Reassgmt Status |
+| `ProfitCenterDerivationSrceType` |  | |  | `prctr_drvtn_source_type` | `CHAR(2)` | Profit Center Derivation Source |
+| `SourceWBSElementInternalID` |  | |  | `srce_ps_psp_pnr` | `NUMC(8)` | Source WBS Element |
+| `SourceProjectInternalID` |  | |  | `cast (srce_ps_prj_pnr as ps_s4_proj_pspnr preserving type)` | `NUMC(8)` | Project (internal) |
+| `SourceProduct` |  | |  | `srce_matnr` | `CHAR(40)` | Source Product |
+| `SourcePlant` |  | |  | `srce_werks` | `CHAR(4)` | Source Plant |
+| `SourceOrder` |  | |  | `cast(srce_aufnr as aufnr preserving type)` | `CHAR(12)` | Order Number |
+| `SourceCostCenter` |  | |  | `cast(srce_kostl as kostl preserving type)` | `CHAR(10)` | Cost Center |
 | `_OrglChgReassignmentStatus` | | ✓ | | | | |
 | `_ProfitCtrDerivationSrceType` | | ✓ | | | | |
 | `_SalesDocument` | | ✓ | | | | |

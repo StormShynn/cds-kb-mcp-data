@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  |  |  |  |
-| `CnsldtnAdhocSet` | ✓ | |  |  |  |  |
-| `CnsldtnAdhocSetText` |  | |  | `cast(_AdhocSet._Text[1: Language=$session.system_language].CnsldtnAdhocSetText as fincs_description_text_60 preserving type)` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnAdhocSet` | ✓ | |  |  | `CHAR(30)` | Ad Hoc Set |
+| `CnsldtnAdhocSetText` |  | |  | `cast(_AdhocSet._Text[1: Language=$session.system_language].CnsldtnAdhocSetText as fincs_description_text_60 preserving type)` | `CHAR(60)` | Description |
 
 ## Source Code
 

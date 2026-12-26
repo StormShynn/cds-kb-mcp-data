@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `langu` |  |  |
-| `CnsldtnFSItemMapping` | ✓ | |  | `cast ( _Source.mapping_id as fincs_fsitemmapping preserving type )` |  |  |
-| `CnsldtnFSItemMappingText` |  | |  | `cast ( _Source.mapping_text as fincs_fsitemmappingtext preserving type )` |  |  |
+| `Language` | ✓ | | `_Source` | `langu` | `LANG(1)` | Language Key |
+| `CnsldtnFSItemMapping` | ✓ | |  | `cast ( _Source.mapping_id as fincs_fsitemmapping preserving type )` | `CHAR(10)` | Financial Statement Item Mapping |
+| `CnsldtnFSItemMappingText` |  | |  | `cast ( _Source.mapping_text as fincs_fsitemmappingtext preserving type )` | `CHAR(60)` | Financial Statement Item Mapping Description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

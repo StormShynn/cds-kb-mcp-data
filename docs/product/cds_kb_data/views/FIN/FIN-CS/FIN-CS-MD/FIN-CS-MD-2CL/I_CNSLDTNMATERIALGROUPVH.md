@@ -42,7 +42,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `MaterialGroup` | ✓ | |  |  |  |  |
+| `MaterialGroup` | ✓ | |  |  | `CHAR(9)` | Material Group |
 
 ## Source Code
 

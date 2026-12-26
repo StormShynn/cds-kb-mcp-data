@@ -38,8 +38,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RAPerfOblgnChangeType` | ✓ | |  | `cast(dd07l.domvalue_l as farr_change_type)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `RAPerfOblgnChangeType` | ✓ | |  | `cast(dd07l.domvalue_l as farr_change_type)` | `CHAR(1)` | Change Type |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

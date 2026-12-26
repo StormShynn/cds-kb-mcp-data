@@ -40,28 +40,28 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  | `ktopl` |  |  |
-| `GLAccount` | ✓ | |  | `saknr` |  |  |
-| `IsBalanceSheetAccount` |  | |  | `cast( ska1.xbilk as isbalancesheetaccount )` |  |  |
-| `GLAccountGroup` |  | |  | `ktoks` |  |  |
-| `CorporateGroupChartOfAccounts` |  | | `_ChartOfAccounts` | `CorporateGroupChartOfAccounts` |  |  |
-| `CorporateGroupAccount` |  | |  | `bilkt` |  |  |
-| `ProfitLossAccountType` |  | |  | `gvtyp` |  |  |
-| `SampleGLAccount` |  | |  | `mustr` |  |  |
-| `AccountIsMarkedForDeletion` |  | |  | `xloev` |  |  |
-| `AccountIsBlockedForCreation` |  | |  | `xspea` |  |  |
-| `AccountIsBlockedForPosting` |  | |  | `xspeb` |  |  |
-| `AccountIsBlockedForPlanning` |  | |  | `xspep` |  |  |
-| `PartnerCompany` |  | |  | `vbund` |  |  |
-| `FunctionalArea` |  | |  | `func_area` |  |  |
-| `CreationDate` |  | |  | `erdat` |  |  |
-| `CreatedByUser` |  | |  | `ernam` |  |  |
-| `LastChangeDateTime` |  | |  | `last_changed_ts` |  |  |
-| `GLAccountType` |  | |  | `glaccount_type` |  |  |
-| `GLAccountSubtype` |  | |  | `glaccount_subtype` |  |  |
-| `GLAccountExternal` |  | |  | `cast( ska1.sakan as fac_sakan )` |  |  |
-| `BankReconciliationAccount` |  | |  | `main_saknr` |  |  |
-| `IsProfitLossAccount` |  | |  | `cast(case when ska1.xbilk = 'X' then ' ' else 'X' end as xbilk)` |  |  |
+| `ChartOfAccounts` | ✓ | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `GLAccount` | ✓ | |  | `saknr` | `CHAR(10)` | G/L Account Number |
+| `IsBalanceSheetAccount` |  | |  | `cast( ska1.xbilk as isbalancesheetaccount )` | `CHAR(1)` | Is Balance Sheet Account |
+| `GLAccountGroup` |  | |  | `ktoks` | `CHAR(4)` | G/L Account Group |
+| `CorporateGroupChartOfAccounts` |  | | `_ChartOfAccounts` | `CorporateGroupChartOfAccounts` | `CHAR(4)` | Group Chart of Accts |
+| `CorporateGroupAccount` |  | |  | `bilkt` | `CHAR(10)` | Group Account Number |
+| `ProfitLossAccountType` |  | |  | `gvtyp` | `CHAR(2)` | P&L statement account type |
+| `SampleGLAccount` |  | |  | `mustr` | `CHAR(10)` | Number of the Sample Account |
+| `AccountIsMarkedForDeletion` |  | |  | `xloev` | `CHAR(1)` | Indicator: Account Marked for Deletion? |
+| `AccountIsBlockedForCreation` |  | |  | `xspea` | `CHAR(1)` | Indicator: Account Is Blocked for Creation ? |
+| `AccountIsBlockedForPosting` |  | |  | `xspeb` | `CHAR(1)` | Indicator: Is Account Blocked for Posting? |
+| `AccountIsBlockedForPlanning` |  | |  | `xspep` | `CHAR(1)` | Indicator: Account Blocked for Planning ? |
+| `PartnerCompany` |  | |  | `vbund` | `CHAR(6)` | Company ID of Trading Partner |
+| `FunctionalArea` |  | |  | `func_area` | `CHAR(16)` | Functional Area |
+| `CreationDate` |  | |  | `erdat` | `DATS(8)` | Record Created On |
+| `CreatedByUser` |  | |  | `ernam` | `CHAR(12)` | Name of Person who Created the Object |
+| `LastChangeDateTime` |  | |  | `last_changed_ts` | `DEC(15)` | UTC Time Stamp in Short Form (YYYYMMDDhhmmss) |
+| `GLAccountType` |  | |  | `glaccount_type` | `CHAR(1)` | Type of a General Ledger Account |
+| `GLAccountSubtype` |  | |  | `glaccount_subtype` | `CHAR(1)` | Subtype of a GL Account |
+| `GLAccountExternal` |  | |  | `cast( ska1.sakan as fac_sakan )` | `CHAR(10)` | G/L Account Number |
+| `BankReconciliationAccount` |  | |  | `main_saknr` | `CHAR(10)` | Bank Reconciliation Account |
+| `IsProfitLossAccount` |  | |  | `cast(case when ska1.xbilk = 'X' then ' ' else 'X' end as xbilk)` | `CHAR(1)` | Indicator: Account is a balance sheet account? |
 | `_ChartOfAccountsText` | | ✓ | | | | |
 | `_GLAccountGroupText` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |

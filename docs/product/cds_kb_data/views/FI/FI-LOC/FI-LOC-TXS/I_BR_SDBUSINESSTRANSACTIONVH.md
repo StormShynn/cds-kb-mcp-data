@@ -53,8 +53,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ExtTxCalcInternalCodeValue` | ✓ | |  |  |  |  |
-| `ExtTxCalcInternalCodeText` |  | |  | `cast ( max( ExtTxCalcInternalCodeText ) as txs_intcode_desc )` |  |  |
+| `ExtTxCalcInternalCodeValue` | ✓ | |  |  | `CHAR(50)` | External Tax Calculation Engines Internal Code Value |
+| `ExtTxCalcInternalCodeText` |  | |  | `cast ( max( ExtTxCalcInternalCodeText ) as txs_intcode_desc )` | `CHAR(80)` | Internal Code Description |
 
 ## Source Code
 

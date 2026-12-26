@@ -53,34 +53,34 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` |  |  |
-| `VehicleModel` |  | |  | `cmod` |  |  |
-| `VehicleModelYear` |  | |  | `cast(anomod as logbr_veh_model_year preserving type)` |  |  |
-| `VehicleYearOfManufacture` |  | |  | `cast(anofab as logbr_manufacturing_year preserving type)` |  |  |
-| `VehicleType` |  | |  | `cast(tpveic as logbr_vehicletype preserving type )` |  |  |
-| `VehicleFuelType` |  | |  | `cast(tpcomb as logbr_vehiclefueltype preserving type)` |  |  |
-| `VehicleEnginePower` |  | |  | `cast(pot as logbr_engine_power preserving type)` |  |  |
-| `VehicleCylinderCapacityValue` |  | |  | `cilin` |  |  |
-| `VehicleEngineNumber` |  | |  | `nmotor` |  |  |
-| `VehicleCarMakerColor` |  | |  | `cast(ccor as logbr_veh_color preserving type)` |  |  |
-| `VehiclePaintingType` |  | |  | `tppint` |  |  |
-| `BR_NFeVehicleDENATRANColor` |  | |  | `ccordenatran` |  |  |
-| `VehicleColorDesc` |  | |  | `xcor` |  |  |
-| `VehicleChassis` |  | |  | `chassi` |  |  |
-| `VehicleSerialNumber` |  | |  | `nserie` |  |  |
-| `VehicleNetWeightUnit` |  | |  | `cast('TO' as msehi)` |  |  |
-| `VehicleNetWeight` |  | |  | `cast(pesol as logbr_vehiclenetweight)` |  |  |
-| `VehicleGrossWeightUnit` |  | |  | `cast('TO' as msehi)` |  |  |
-| `VehicleGrossWeight` |  | |  | `cast(pesob as logbr_vehiclegrossweight)` |  |  |
-| `VehicleMaximumCapacityValue` |  | |  | `cast(lota as logbr_veh_max_capacity preserving type)` |  |  |
-| `VehicleMaxTractionCapacity` |  | |  | `cast(cmt as logbr_max_traction_cap preserving type)` |  |  |
-| `DistanceBetweenAxlesQtyValue` |  | |  | `cast(dist as logbr_dist_axels preserving type)` |  |  |
-| `VehicleUsage` |  | |  | `espveic` |  |  |
-| `BR_NFItemVINCondition` |  | |  | `vin` |  |  |
-| `VehicleCondition` |  | |  | `condveic` |  |  |
-| `VehicleRestriction` |  | |  | `cast(tprest as logbr_vehiclerestriction preserving type)` |  |  |
-| `VehicleOperationType` |  | |  | `cast(tpop as logbr_vehicleoperationtype preserving type)` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` | `NUMC(6)` | Document Item Number |
+| `VehicleModel` |  | |  | `cmod` | `NUMC(6)` | Brand Model Code |
+| `VehicleModelYear` |  | |  | `cast(anomod as logbr_veh_model_year preserving type)` | `NUMC(4)` | Vehicle Model Year |
+| `VehicleYearOfManufacture` |  | |  | `cast(anofab as logbr_manufacturing_year preserving type)` | `NUMC(4)` | Manufacturing Year |
+| `VehicleType` |  | |  | `cast(tpveic as logbr_vehicletype preserving type )` | `CHAR(2)` | Vehicle Type |
+| `VehicleFuelType` |  | |  | `cast(tpcomb as logbr_vehiclefueltype preserving type)` | `CHAR(2)` | Vehicle Fuel Type |
+| `VehicleEnginePower` |  | |  | `cast(pot as logbr_engine_power preserving type)` | `CHAR(4)` | Engine Power |
+| `VehicleCylinderCapacityValue` |  | |  | `cilin` | `CHAR(4)` | Cylinder Capacity |
+| `VehicleEngineNumber` |  | |  | `nmotor` | `CHAR(21)` | Engine Number |
+| `VehicleCarMakerColor` |  | |  | `cast(ccor as logbr_veh_color preserving type)` | `CHAR(4)` | Carmaker Color Code |
+| `VehiclePaintingType` |  | |  | `tppint` | `CHAR(1)` | Painting Type |
+| `BR_NFeVehicleDENATRANColor` |  | |  | `ccordenatran` | `CHAR(2)` | Color Code (DENATRAN) |
+| `VehicleColorDesc` |  | |  | `xcor` | `CHAR(40)` | Color Description |
+| `VehicleChassis` |  | |  | `chassi` | `CHAR(17)` | Vehicle Chassis |
+| `VehicleSerialNumber` |  | |  | `nserie` | `CHAR(9)` | Serial Number |
+| `VehicleNetWeightUnit` |  | |  | `cast('TO' as msehi)` | `UNIT(3)` | Unit of Measurement |
+| `VehicleNetWeight` |  | |  | `cast(pesol as logbr_vehiclenetweight)` | `QUAN(13)` | Net Weight |
+| `VehicleGrossWeightUnit` |  | |  | `cast('TO' as msehi)` | `UNIT(3)` | Unit of Measurement |
+| `VehicleGrossWeight` |  | |  | `cast(pesob as logbr_vehiclegrossweight)` | `QUAN(13)` | Gross Weight |
+| `VehicleMaximumCapacityValue` |  | |  | `cast(lota as logbr_veh_max_capacity preserving type)` | `NUMC(3)` | Maximum Capacity |
+| `VehicleMaxTractionCapacity` |  | |  | `cast(cmt as logbr_max_traction_cap preserving type)` | `CHAR(9)` | Traction Capacity |
+| `DistanceBetweenAxlesQtyValue` |  | |  | `cast(dist as logbr_dist_axels preserving type)` | `CHAR(4)` | Distance Between Axles |
+| `VehicleUsage` |  | |  | `espveic` | `CHAR(1)` | Vehicle Usage |
+| `BR_NFItemVINCondition` |  | |  | `vin` | `CHAR(1)` | VIN Condition |
+| `VehicleCondition` |  | |  | `condveic` | `CHAR(1)` | Vehicle Condition |
+| `VehicleRestriction` |  | |  | `cast(tprest as logbr_vehiclerestriction preserving type)` | `CHAR(1)` | Vehicle Restriction |
+| `VehicleOperationType` |  | |  | `cast(tpop as logbr_vehicleoperationtype preserving type)` | `CHAR(1)` | Vehicle Operation |
 | `_VehicleNetWeightUnit` | | ✓ | | | | |
 | `_VehicleGrossWeightUnit` | | ✓ | | | | |
 | `_BR_VehicleCondition` | | ✓ | | | | |

@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( left( _HierarchyText.HierarchyClass, 2) as fincs_conschartofaccounts preserving type )` |  |  |
-| `ConsolidationReportingItemHier` | ✓ | |  | `cast( substring( _HierarchyText.UniversalHierHierarchyID, 9, 10 ) as fincs_reportingitemhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `ConsolidationRptgItemHierText` |  | | `_HierarchyText` | `UniversalHierarchyText` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( left( _HierarchyText.HierarchyClass, 2) as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationReportingItemHier` | ✓ | |  | `cast( substring( _HierarchyText.UniversalHierHierarchyID, 9, 10 ) as fincs_reportingitemhierarchy preserving type )` | `CHAR(10)` | Reporting Item Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ConsolidationRptgItemHierText` |  | | `_HierarchyText` | `UniversalHierarchyText` | `CHAR(50)` | Consolidation Hierarchy Description |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

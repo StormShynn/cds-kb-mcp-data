@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PartnerCompany` | ✓ | |  | `Company` |  |  |
-| `CompanyName` |  | |  |  |  |  |
-| `Language` |  | |  | `CompanyLanguage` |  |  |
+| `PartnerCompany` | ✓ | |  | `Company` | `CHAR(6)` | Company |
+| `CompanyName` |  | |  |  | `CHAR(30)` | Company Name |
+| `Language` |  | |  | `CompanyLanguage` | `LANG(1)` | Language Key |
 | `_Language` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_GLAccount` | | ✓ | | | | |

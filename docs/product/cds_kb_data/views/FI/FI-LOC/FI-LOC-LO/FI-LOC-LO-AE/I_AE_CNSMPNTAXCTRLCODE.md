@@ -54,8 +54,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CountryCode` | ✓ | |  | `land1` |  |  |
-| `ConsumptionTaxCtrlCode` | ✓ | |  | `steuc` |  |  |
+| `CountryCode` | ✓ | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `ConsumptionTaxCtrlCode` | ✓ | |  | `steuc` | `CHAR(16)` | Control code for consumption taxes in foreign trade |
 | `_Country` | | ✓ | | | | |
 | `_ControlCodeText` | | ✓ | | | | |
 

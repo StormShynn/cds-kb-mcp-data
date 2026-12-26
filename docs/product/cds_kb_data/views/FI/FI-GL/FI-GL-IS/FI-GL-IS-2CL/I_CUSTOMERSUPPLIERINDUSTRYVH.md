@@ -44,7 +44,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Industry` | ✓ | |  |  |  |  |
+| `Industry` | ✓ | |  |  | `CHAR(4)` | Customer Supplier Industry |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

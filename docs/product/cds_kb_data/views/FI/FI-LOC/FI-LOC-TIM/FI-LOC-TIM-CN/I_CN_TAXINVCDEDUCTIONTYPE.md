@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CN_TaxInvcDeductionType` | ✓ | |  |  |  |  |
-| `StatusIsActive` |  | |  | `IsEnabled` |  |  |
+| `CN_TaxInvcDeductionType` | ✓ | |  |  | `CHAR(1)` | China Tax Invoice Deduction Type |
+| `StatusIsActive` |  | |  | `IsEnabled` | `CHAR(1)` | China Tax Invoice Deduction Type Activated |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

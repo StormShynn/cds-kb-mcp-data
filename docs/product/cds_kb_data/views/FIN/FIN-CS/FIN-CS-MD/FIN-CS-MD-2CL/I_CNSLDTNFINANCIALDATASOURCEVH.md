@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialDataSource` | ✓ | | `_Source` | `FinancialDataSource` |  |  |
+| `FinancialDataSource` | ✓ | | `_Source` | `FinancialDataSource` | `CHAR(10)` | Financial Data Source |
 
 ## Source Code
 

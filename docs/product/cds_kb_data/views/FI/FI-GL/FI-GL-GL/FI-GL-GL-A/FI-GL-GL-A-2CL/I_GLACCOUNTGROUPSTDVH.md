@@ -42,8 +42,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  |  |  |  |
-| `GLAccountGroup` | ✓ | |  |  |  |  |
+| `ChartOfAccounts` | ✓ | |  |  | `CHAR(4)` | Chart of Accounts |
+| `GLAccountGroup` | ✓ | |  |  | `CHAR(4)` | G/L Account Group |
 | `_GLAccountGroupText` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 

@@ -39,16 +39,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `cast( I_CompanyCode.CompanyCode as fis_bukrs preserving type )` |  |  |
-| `FiscalYearPeriod` | ✓ | |  | `fiscal_year_period` |  |  |
-| `FiscalYear` |  | |  | `fiscal_year` |  |  |
-| `FiscalPeriod` |  | |  | `fiscal_period` |  |  |
-| `FiscalYearVariant` |  | |  | `fiscal_year_variant` |  |  |
-| `FiscalPeriodStartDate` |  | |  | `fiscal_period_start_date` |  |  |
-| `FiscalPeriodEndDate` |  | |  | `fiscal_period_end_date` |  |  |
-| `IsSpecialPeriod` |  | |  | `is_special_period` |  |  |
-| `FiscalYearStartDate` |  | |  | `fiscal_year_start_date` |  |  |
-| `FiscalYearEndDate` |  | |  | `fiscal_year_end_date` |  |  |
+| `CompanyCode` | ✓ | |  | `cast( I_CompanyCode.CompanyCode as fis_bukrs preserving type )` | `CHAR(4)` | Company Code |
+| `FiscalYearPeriod` | ✓ | |  | `fiscal_year_period` | `NUMC(7)` | Fiscal Year + Fiscal Period |
+| `FiscalYear` |  | |  | `fiscal_year` | `NUMC(4)` | Fiscal Year |
+| `FiscalPeriod` |  | |  | `fiscal_period` | `NUMC(3)` | Fiscal Period |
+| `FiscalYearVariant` |  | |  | `fiscal_year_variant` | `CHAR(2)` | Fiscal Year Variant |
+| `FiscalPeriodStartDate` |  | |  | `fiscal_period_start_date` | `DATS(8)` | Start Date of Fiscal Period |
+| `FiscalPeriodEndDate` |  | |  | `fiscal_period_end_date` | `DATS(8)` | End Date of Fiscal Period |
+| `IsSpecialPeriod` |  | |  | `is_special_period` | `CHAR(1)` | Indicator: Is Special Period |
+| `FiscalYearStartDate` |  | |  | `fiscal_year_start_date` | `DATS(8)` | Start Date of Fiscal Year |
+| `FiscalYearEndDate` |  | |  | `fiscal_year_end_date` | `DATS(8)` | End Date of Fiscal Year |
 | `_CompanyCode` | | ✓ | | | | |
 | `_FiscalYearVariant` | | ✓ | | | | |
 | `_FiscalYear` | | ✓ | | | | |

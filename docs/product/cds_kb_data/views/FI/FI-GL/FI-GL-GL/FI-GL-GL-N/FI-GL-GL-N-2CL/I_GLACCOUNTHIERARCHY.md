@@ -40,17 +40,17 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccountHierarchy` | ✓ | |  | `cast ( hrrp_dir_n.hryid_42 as fis_glaccthier preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `hryvalto` |  |  |
-| `ValidityStartDate` |  | |  | `hryvalfrom` |  |  |
-| `HierarchyType` |  | |  | `hrytyp` |  |  |
-| `LastChangedByUser` |  | |  | `upduser` |  |  |
-| `LastChangeTime` |  | |  | `updtime` |  |  |
-| `LastChangeDateTime` |  | |  | `updtime` |  |  |
-| `HierarchyShortID` |  | |  | `hrysid` |  |  |
-| `FunctionalAreaIsUsed` |  | |  | `funareaassigned` |  |  |
-| `SemanticTagIsUsed` |  | |  | `semtagassigned` |  |  |
-| `ChartOfAccounts` |  | |  | `ktopl` |  |  |
+| `GLAccountHierarchy` | ✓ | |  | `cast ( hrrp_dir_n.hryid_42 as fis_glaccthier preserving type )` | `CHAR(42)` | G/L Account Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `hryvalto` | `DATS(8)` | Valid To Date |
+| `ValidityStartDate` |  | |  | `hryvalfrom` | `DATS(8)` | Valid-From Date |
+| `HierarchyType` |  | |  | `hrytyp` | `CHAR(4)` | Hierarchy Type |
+| `LastChangedByUser` |  | |  | `upduser` | `CHAR(12)` | Last Changed By |
+| `LastChangeTime` |  | |  | `updtime` | `DEC(15)` | Last Updated At (Timestamp) |
+| `LastChangeDateTime` |  | |  | `updtime` | `DEC(15)` | Last Updated At (Timestamp) |
+| `HierarchyShortID` |  | |  | `hrysid` | `CHAR(20)` | Hierarchy ID |
+| `FunctionalAreaIsUsed` |  | |  | `funareaassigned` | `CHAR(1)` | Indicator: Functional Area Enabled |
+| `SemanticTagIsUsed` |  | |  | `semtagassigned` | `CHAR(1)` | Indicator: Semantic Tag Assigned |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
 | `_Text` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 

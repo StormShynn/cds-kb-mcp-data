@@ -42,11 +42,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `WithholdingTaxCode` | ✓ | |  | `wt_withcd` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `CountryCode` | ✓ | |  | `land1` |  |  |
-| `WithholdingTaxType` | ✓ | |  | `witht` |  |  |
-| `WhldgTaxCodeName` |  | |  | `text40` |  |  |
+| `WithholdingTaxCode` | ✓ | |  | `wt_withcd` | `CHAR(2)` | Withholding Tax Code |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `CountryCode` | ✓ | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `WithholdingTaxType` | ✓ | |  | `witht` | `CHAR(2)` | Indicator for Withholding Tax Type |
+| `WhldgTaxCodeName` |  | |  | `text40` | `CHAR(40)` | Text, 40 Characters Long |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

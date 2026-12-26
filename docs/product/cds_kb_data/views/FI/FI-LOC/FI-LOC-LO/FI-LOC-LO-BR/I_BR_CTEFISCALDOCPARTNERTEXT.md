@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_CTeFiscalDocumentPartner` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 1 ) as abap.char( 1 ) ) as j_1bcte_tomali preserving type )` |  |  |
-| `BR_CTeFiscalDocPartnerDesc` |  | |  | `ddtext` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_CTeFiscalDocumentPartner` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 1 ) as abap.char( 1 ) ) as j_1bcte_tomali preserving type )` | `CHAR(1)` | CT-e Partner in Fiscal Document |
+| `BR_CTeFiscalDocPartnerDesc` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_BR_CTeFiscalDocPartner` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

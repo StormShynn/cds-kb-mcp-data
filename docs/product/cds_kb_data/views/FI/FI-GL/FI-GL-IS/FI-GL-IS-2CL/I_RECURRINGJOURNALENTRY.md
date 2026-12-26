@@ -41,31 +41,31 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RecrrgAcctgDocCompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `RecurringJournalEntry` | ✓ | |  | `belnr` |  |  |
-| `RecrrgJournalEntryFiscalYear` | ✓ | |  | `gjahr` |  |  |
-| `RecurrenceFrequencyType` |  | |  | `dbmon` |  |  |
-| `RecurrenceRunDayOfMonth` |  | |  | `dbtag` |  |  |
-| `RecurrenceStartDate` |  | |  | `dbbdt` |  |  |
-| `RecurrenceNextCalculationDate` |  | |  | `dbatr` |  |  |
-| `RecurrenceEndDate` |  | |  | `dbedt` |  |  |
-| `RecrrgJournalEntryIsCompleted` |  | |  | `xdelt` |  |  |
-| `NumberOfCompletedRecurrences` |  | |  | `dbzhl` |  |  |
-| `RecurrenceSchedule` |  | |  | `dbakz` |  |  |
-| `AmountInNonTransCrcyIsTrnsfd` |  | |  | `xfwhw` |  |  |
-| `TaxAmtInNonTransCrcyIsTrnsfd` |  | |  | `xsfhw` |  |  |
-| `RecrrgJournalEntryTextIsTrnsfd` |  | |  | `xbllt` |  |  |
-| `RecurrenceType` |  | |  | `recurrence_type` |  |  |
-| `RecurrenceFrequency` |  | |  | `frequency` |  |  |
-| `OccurrenceType` |  | |  | `occur_day_type` |  |  |
-| `OccurrenceDayByRecurrenceType` |  | |  | `occur_day` |  |  |
-| `FirstOccurrenceDate` |  | |  | `first_occur_date` |  |  |
-| `RecurrenceEndType` |  | |  | `end_by_type` |  |  |
-| `LastOccurrenceDate` |  | |  | `last_occur_date` |  |  |
-| `NumberOfRecurrences` |  | |  | `number_of_occur` |  |  |
-| `PostingIsBlocked` |  | |  | `blocked_for_posting` |  |  |
-| `RecurrenceScheduleIsUsed` |  | |  | `recur_schedule_used` |  |  |
-| `ApplicationLog` |  | |  | `lognumber` |  |  |
+| `RecrrgAcctgDocCompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `RecurringJournalEntry` | ✓ | |  | `belnr` | `CHAR(10)` | Document Number of an Accounting Document |
+| `RecrrgJournalEntryFiscalYear` | ✓ | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `RecurrenceFrequencyType` |  | |  | `dbmon` | `NUMC(2)` | Run Frequency (Recurring Entry) |
+| `RecurrenceRunDayOfMonth` |  | |  | `dbtag` | `NUMC(2)` | Run Date (Recurring Entry) |
+| `RecurrenceStartDate` |  | |  | `dbbdt` | `DATS(8)` | Recurring Entry Starting Date |
+| `RecurrenceNextCalculationDate` |  | |  | `dbatr` | `DATS(8)` | Next Calculation Date of the Recurring Entry |
+| `RecurrenceEndDate` |  | |  | `dbedt` | `DATS(8)` | Recurring Entry End Date |
+| `RecrrgJournalEntryIsCompleted` |  | |  | `xdelt` | `CHAR(1)` | Indicator: Recurring Entry Carried Out (Can Be Deleted)? |
+| `NumberOfCompletedRecurrences` |  | |  | `dbzhl` | `DEC(5)` | Number of Runs (Recurring Entries) |
+| `RecurrenceSchedule` |  | |  | `dbakz` | `CHAR(4)` | Run Schedule for Recurring Entries |
+| `AmountInNonTransCrcyIsTrnsfd` |  | |  | `xfwhw` | `CHAR(1)` | Indicator: Transfer FC and LC Amounts in Original Document |
+| `TaxAmtInNonTransCrcyIsTrnsfd` |  | |  | `xsfhw` | `CHAR(1)` | Indicator: Also Transfer Tax Amounts in Local Currency |
+| `RecrrgJournalEntryTextIsTrnsfd` |  | |  | `xbllt` | `CHAR(1)` | Copy Texts |
+| `RecurrenceType` |  | |  | `recurrence_type` | `CHAR(1)` | Recurrence Type |
+| `RecurrenceFrequency` |  | |  | `frequency` | `INT2(5)` | Recurrence Frequency |
+| `OccurrenceType` |  | |  | `occur_day_type` | `CHAR(1)` | Occurrence Type |
+| `OccurrenceDayByRecurrenceType` |  | |  | `occur_day` | `NUMC(3)` | Occurrence Day |
+| `FirstOccurrenceDate` |  | |  | `first_occur_date` | `DATS(8)` | First Occurrence Date |
+| `RecurrenceEndType` |  | |  | `end_by_type` | `CHAR(1)` | Recurrence End Type |
+| `LastOccurrenceDate` |  | |  | `last_occur_date` | `DATS(8)` | Recurrence End Date |
+| `NumberOfRecurrences` |  | |  | `number_of_occur` | `INT2(5)` | Number of Occurrences |
+| `PostingIsBlocked` |  | |  | `blocked_for_posting` | `CHAR(1)` | Blocked For Posting |
+| `RecurrenceScheduleIsUsed` |  | |  | `recur_schedule_used` | `CHAR(1)` | Use Recurrence Schedule |
+| `ApplicationLog` |  | |  | `lognumber` | `CHAR(20)` | Application Log Number |
 | `_CompanyCode` | | ✓ | | | | |
 | `_RecurrenceRunSchedule` | | ✓ | | | | |
 

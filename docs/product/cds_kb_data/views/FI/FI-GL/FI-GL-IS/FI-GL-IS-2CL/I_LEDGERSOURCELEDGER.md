@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Ledger` | ✓ | |  | `rldnr` |  |  |
-| `SourceLedger` | ✓ | |  | `rldnr_pers` |  |  |
+| `Ledger` | ✓ | |  | `rldnr` | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `SourceLedger` | ✓ | |  | `rldnr_pers` | `CHAR(2)` | Source Ledger |
 | `_Ledger` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

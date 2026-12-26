@@ -57,9 +57,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_ICMSTaxSituation` | ✓ | |  | `cast(case substring( domvalue_l, 1, 1 ) when 'A' then '41' when 'B' then '51' else concat(substring( domvalue_l, 1, 1 ), '0') end as logbr_taxsit)` |  |  |
-| `BR_ICMSTaxSituationDesc` |  | |  | `cast(ddtext as logbr_icmstaxsituation preserving type)` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_ICMSTaxSituation` | ✓ | |  | `cast(case substring( domvalue_l, 1, 1 ) when 'A' then '41' when 'B' then '51' else concat(substring( domvalue_l, 1, 1 ), '0') end as logbr_taxsit)` | `CHAR(2)` | ICMS Tax Situation |
+| `BR_ICMSTaxSituationDesc` |  | |  | `cast(ddtext as logbr_icmstaxsituation preserving type)` | `CHAR(60)` | ICMS Tax Situation |
 | `_BR_ICMSTaxSituation` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

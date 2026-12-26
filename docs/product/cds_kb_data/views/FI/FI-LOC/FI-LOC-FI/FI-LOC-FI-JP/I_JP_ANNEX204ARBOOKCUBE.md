@@ -40,34 +40,34 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Customer` | ✓ | |  |  |  |  |
-| `SourceLedger` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `FiscalYear` | ✓ | |  |  |  |  |
-| `AccountingDocument` | ✓ | |  |  |  |  |
-| `LedgerGLLineItem` | ✓ | |  |  |  |  |
-| `Ledger` | ✓ | |  |  |  |  |
-| `AccountingDocumentType` |  | |  |  |  |  |
-| `FiscalPeriod` |  | |  |  |  |  |
-| `PostingDate` |  | |  |  |  |  |
-| `DocumentDate` |  | |  |  |  |  |
-| `ClearingDate` |  | |  |  |  |  |
-| `DebitCreditCodeName` |  | |  |  |  |  |
-| `DebitCreditCode` |  | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `GLAccount` |  | |  |  |  |  |
-| `DocumentItemText` |  | |  |  |  |  |
-| `Product` |  | |  |  |  |  |
-| `BaseUnit` |  | |  |  |  |  |
-| `Quantity` |  | |  |  |  |  |
-| `TransactionCurrency` |  | |  |  |  |  |
-| `AmountInTransactionCurrency` |  | |  |  |  |  |
-| `CompanyCodeCurrency` |  | |  |  |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  |  |  |  |
-| `AcctsRblAmtInCCCrcy` |  | |  |  |  |  |
-| `NetPriceQuantityUnit` |  | | `_SOItem` | `NetPriceQuantityUnit` |  |  |
-| `NetPriceQuantity` |  | |  | `cast( _SOItem.NetPriceQuantity as glo_jp_netpriceqty )` |  |  |
-| `NetPriceAmount` |  | |  |  |  |  |
+| `Customer` | ✓ | |  |  | `CHAR(10)` | Customer Number |
+| `SourceLedger` | ✓ | |  |  | `CHAR(2)` | Source Ledger |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `FiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `AccountingDocument` | ✓ | |  |  | `CHAR(10)` | Journal Entry |
+| `LedgerGLLineItem` | ✓ | |  |  | `CHAR(6)` | General Ledger Journal Entry Line Item |
+| `Ledger` | ✓ | |  |  | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `AccountingDocumentType` |  | |  |  | `CHAR(2)` | Journal Entry Type |
+| `FiscalPeriod` |  | |  |  | `NUMC(3)` | Fiscal Period |
+| `PostingDate` |  | |  |  | `DATS(8)` | Posting Date |
+| `DocumentDate` |  | |  |  | `DATS(8)` | Journal Entry Date |
+| `ClearingDate` |  | |  |  | `DATS(8)` | Clearing Date |
+| `DebitCreditCodeName` |  | |  |  | `CHAR(60)` | Debit/Credit Code Name |
+| `DebitCreditCode` |  | |  |  | `CHAR(1)` | Debit/Credit Code |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `GLAccount` |  | |  |  | `CHAR(10)` | G/L Account |
+| `DocumentItemText` |  | |  |  | `CHAR(50)` | Item Text |
+| `Product` |  | |  |  | `CHAR(40)` | Product |
+| `BaseUnit` |  | |  |  | `UNIT(3)` | Base Unit of Measure |
+| `Quantity` |  | |  |  | `QUAN(13)` | Quantity |
+| `TransactionCurrency` |  | |  |  | `CUKY(5)` | Transaction Currency |
+| `AmountInTransactionCurrency` |  | |  |  | `CURR(23)` | Amount in Transaction Currency |
+| `CompanyCodeCurrency` |  | |  |  | `CUKY(5)` | Company Code Currency |
+| `AmountInCompanyCodeCurrency` |  | |  |  | `CURR(23)` | Amount in Company Code Currency |
+| `AcctsRblAmtInCCCrcy` |  | |  |  | `CURR(23)` | Increase (Decrease) in Accounts Receivable (Net) |
+| `NetPriceQuantityUnit` |  | | `_SOItem` | `NetPriceQuantityUnit` | `UNIT(3)` | Condition Unit |
+| `NetPriceQuantity` |  | |  | `cast( _SOItem.NetPriceQuantity as glo_jp_netpriceqty )` | `QUAN(5)` | Net price quantity |
+| `NetPriceAmount` |  | |  |  | `CURR(11)` | Net Price |
 | `_BaseUnitFromBilling` | | ✓ | | | | |
 | `_NetPriceQuantityUnit` | | ✓ | | | | |
 | `_BillToParty` | | ✓ | | | | |

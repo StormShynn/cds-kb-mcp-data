@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationFSItemType` | ✓ | |  | `cast ( _Domain.DomainValue as fincs_fsitemtype preserving type )` |  |  |
+| `ConsolidationFSItemType` | ✓ | |  | `cast ( _Domain.DomainValue as fincs_fsitemtype preserving type )` | `CHAR(10)` | Consolidation Financial Statement Item Type |
 | `_FSItemTypeSignLogic` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

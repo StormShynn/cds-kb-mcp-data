@@ -40,11 +40,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `VATRegistrationCountry` | ✓ | |  | `Country` |  |  |
-| `VATRegistration` |  | |  |  |  |  |
-| `CompanyCodeName` |  | |  |  |  |  |
-| `AddressID` |  | |  |  |  |  |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `VATRegistrationCountry` | ✓ | |  | `Country` | `CHAR(3)` | Country/Region Key |
+| `VATRegistration` |  | |  |  | `CHAR(20)` | VAT Registration Number |
+| `CompanyCodeName` |  | |  |  | `CHAR(25)` | Name of Company Code or Company |
+| `AddressID` |  | |  |  | `CHAR(10)` | Address |
 | `_CompanyCode` | | ✓ | | | | |
 | `_Country` | | ✓ | | | | |
 | `_Address` | | ✓ | | | | |

@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` |  |  |
-| `ConsolidationBreakdownType` | ✓ | |  | `cast(_DomainT.DomainValue as fincs_breakdowntype )` |  |  |
-| `ConsolidationBreakdownTypeText` |  | |  | `cast(_DomainT.DomainValueText as fincs_breakdowntype_text preserving type )` |  |  |
-| `DomainValue` |  | | `_DomainT` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `ConsolidationBreakdownType` | ✓ | |  | `cast(_DomainT.DomainValue as fincs_breakdowntype )` | `NUMC(1)` | Consolidation Breakdown Type |
+| `ConsolidationBreakdownTypeText` |  | |  | `cast(_DomainT.DomainValueText as fincs_breakdowntype_text preserving type )` | `CHAR(60)` | Consolidation Breakdown Type Description |
+| `DomainValue` |  | | `_DomainT` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_BreakdownType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

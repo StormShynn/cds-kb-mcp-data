@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `OrglChangeObjectTypeName` | ✓ | |  | `case when _Text[1:Language=$session.system_language].OrglChangeObjectTypeName is null then _Text[1:Language='E'].OrglChangeObjectTypeName else _Text[1:Language=$session.system_language].OrglChangeObjectTypeName end` |  |  |
-| `OrganizationalChangeObjectType` | ✓ | |  |  |  |  |
+| `OrglChangeObjectTypeName` | ✓ | |  | `case when _Text[1:Language=$session.system_language].OrglChangeObjectTypeName is null then _Text[1:Language='E'].OrglChangeObjectTypeName else _Text[1:Language=$session.system_language].OrglChangeObjectTypeName end` | `CHAR(60)` | Short Text for Fixed Values |
+| `OrganizationalChangeObjectType` | ✓ | |  |  | `CHAR(2)` | Organizational Change Object Type |
 
 ## Source Code
 

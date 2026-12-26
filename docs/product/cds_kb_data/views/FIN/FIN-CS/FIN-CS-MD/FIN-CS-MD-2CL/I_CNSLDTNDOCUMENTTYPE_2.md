@@ -40,16 +40,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationDocumentType` | ✓ | |  | `cast(docty as fincs_documenttype preserving type )` |  |  |
-| `PostingLevel` |  | |  | `cast(rlevl as fincs_postinglevel preserving type )` |  |  |
-| `ConsolidationBalanceCheck` |  | |  | `cast(blchk as fincs_balancecheck preserving type )` |  |  |
-| `CnsldtnOnlyManualPostgIsAllwd` |  | |  | `cast(mnpos as fincs_onlymanualpostgisallwd preserving type )` |  |  |
-| `CnsldtnDocTypeBusinessAppl` |  | |  | `cast(cacta as fincs_doctypebusinessappl preserving type )` |  |  |
-| `CnsldtnPostingIsInTransCrcy` |  | |  | `cast(tcind as fincs_postingisintranscrcy preserving type )` |  |  |
-| `CnsldtnPostingIsInLocalCrcy` |  | |  | `cast(lcind as fincs_postingisinlocalcrcy preserving type )` |  |  |
-| `CnsldtnPostingIsInGroupCrcy` |  | |  | `cast(gcind as fincs_postingisingroupcrcy preserving type )` |  |  |
-| `CnsldtnPostingIsWithQuantities` |  | |  | `cast(qntin as fincs_postingiswithquantities preserving type )` |  |  |
-| `ConsolidationPostingLevel` |  | |  | `cast(rlevl as fincs_postinglevel preserving type )` |  |  |
+| `ConsolidationDocumentType` | ✓ | |  | `cast(docty as fincs_documenttype preserving type )` | `CHAR(2)` | Document Type |
+| `PostingLevel` |  | |  | `cast(rlevl as fincs_postinglevel preserving type )` | `CHAR(2)` | Posting Level |
+| `ConsolidationBalanceCheck` |  | |  | `cast(blchk as fincs_balancecheck preserving type )` | `CHAR(1)` | Balance Check |
+| `CnsldtnOnlyManualPostgIsAllwd` |  | |  | `cast(mnpos as fincs_onlymanualpostgisallwd preserving type )` | `CHAR(1)` | Posting Item Auto Flag |
+| `CnsldtnDocTypeBusinessAppl` |  | |  | `cast(cacta as fincs_doctypebusinessappl preserving type )` | `CHAR(1)` | Document Type Business Application |
+| `CnsldtnPostingIsInTransCrcy` |  | |  | `cast(tcind as fincs_postingisintranscrcy preserving type )` | `CHAR(1)` | Posting Is in Transaction Currency |
+| `CnsldtnPostingIsInLocalCrcy` |  | |  | `cast(lcind as fincs_postingisinlocalcrcy preserving type )` | `CHAR(1)` | Posting Is in Local Currency |
+| `CnsldtnPostingIsInGroupCrcy` |  | |  | `cast(gcind as fincs_postingisingroupcrcy preserving type )` | `CHAR(1)` | Posting Is in Group Currency |
+| `CnsldtnPostingIsWithQuantities` |  | |  | `cast(qntin as fincs_postingiswithquantities preserving type )` | `CHAR(1)` | Posting Is with Quantities |
+| `ConsolidationPostingLevel` |  | |  | `cast(rlevl as fincs_postinglevel preserving type )` | `CHAR(2)` | Posting Level |
 | `_PostingLevel` | | ✓ | | | | |
 | `_PostingLevel_2` | | ✓ | | | | |
 | `_DocTypeBusinessAppl` | | ✓ | | | | |

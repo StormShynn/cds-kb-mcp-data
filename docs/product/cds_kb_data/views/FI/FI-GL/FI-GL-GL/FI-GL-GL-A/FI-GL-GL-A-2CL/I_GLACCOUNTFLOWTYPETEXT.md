@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccountFlowType` | ✓ | |  | `cast( dd07t.domvalue_l as fis_glaccount_flow_type preserving type )` |  |  |
-| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras preserving type )` |  |  |
-| `GLAccountFlowTypeName` |  | |  | `cast(dd07t.ddtext as fis_val_text preserving type )` |  |  |
+| `GLAccountFlowType` | ✓ | |  | `cast( dd07t.domvalue_l as fis_glaccount_flow_type preserving type )` | `CHAR(10)` | G/L Account Flow Type |
+| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `GLAccountFlowTypeName` |  | |  | `cast(dd07t.ddtext as fis_val_text preserving type )` | `CHAR(60)` | Short Text for Fixed Values |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

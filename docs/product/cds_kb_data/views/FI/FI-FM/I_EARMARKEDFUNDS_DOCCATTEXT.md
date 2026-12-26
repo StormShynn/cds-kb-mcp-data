@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `ddlanguage` |  |  |
-| `EarmarkedFundsDocumentCategory` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 3 ) as abap.numc( 3 ) ) as kbltyp preserving type )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
-| `EarmarkedFundsDocCategoryText` |  | |  | `cast ( ddtext as fmis_efd_doccategorytext preserving type )` |  |  |
+| `Language` | ✓ | |  | `ddlanguage` | `LANG(1)` | Language Key |
+| `EarmarkedFundsDocumentCategory` | ✓ | |  | `cast ( cast ( substring( domvalue_l, 1, 3 ) as abap.numc( 3 ) ) as kbltyp preserving type )` | `NUMC(3)` | Earmarked Funds Document Category |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
+| `EarmarkedFundsDocCategoryText` |  | |  | `cast ( ddtext as fmis_efd_doccategorytext preserving type )` | `CHAR(60)` | Text of the Category of an Earmarked Funds Document |
 | `_Language` | | ✓ | | | | |
 | `_EarmarkedFundsDocCategory` | | ✓ | | | | |
 

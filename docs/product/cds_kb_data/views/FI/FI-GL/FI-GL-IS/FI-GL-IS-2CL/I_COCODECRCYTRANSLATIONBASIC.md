@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `TargetCurrencyRole` | ✓ | |  | `cast( curtype as fins_target_crcyrole preserving type )` |  |  |
-| `TargetCurrency` |  | |  | `cast(waers as fac_targetcurrency preserving type )` |  |  |
-| `SourceCurrencyRole` |  | |  | `cast( source_curtype as fins_source_crcyrole preserving type )` |  |  |
-| `ExchangeRateType` |  | |  | `kurst` |  |  |
-| `CurrencyTranslationDateType` |  | |  | `curdt` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `TargetCurrencyRole` | ✓ | |  | `cast( curtype as fins_target_crcyrole preserving type )` | `CHAR(2)` | Target Currency Role |
+| `TargetCurrency` |  | |  | `cast(waers as fac_targetcurrency preserving type )` | `CUKY(5)` | To Currency |
+| `SourceCurrencyRole` |  | |  | `cast( source_curtype as fins_source_crcyrole preserving type )` | `CHAR(2)` | Source Currency Role |
+| `ExchangeRateType` |  | |  | `kurst` | `CHAR(4)` | Exchange Rate Type |
+| `CurrencyTranslationDateType` |  | |  | `curdt` | `CHAR(1)` | Type of Translation Date |
 | `_CompanyCode` | | ✓ | | | | |
 | `_TargetCurrencyRole` | | ✓ | | | | |
 | `_SourceCurrencyRole` | | ✓ | | | | |

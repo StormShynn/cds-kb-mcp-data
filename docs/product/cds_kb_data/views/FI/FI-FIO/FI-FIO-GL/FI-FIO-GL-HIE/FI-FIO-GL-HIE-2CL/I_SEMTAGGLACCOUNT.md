@@ -38,15 +38,15 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccountHierarchy` |  | |  |  |  |  |
-| `HierarchyNode` |  | |  | `cast ( '' as hrynode )` |  |  |
-| `SemanticTag` |  | |  |  |  |  |
-| `ValidityEndDate` |  | |  |  |  |  |
-| `ValidityStartDate` |  | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `GLAccount` |  | |  |  |  |  |
-| `FunctionalAreaIsUsed` |  | |  |  |  |  |
-| `IsFunctionalAreaPermitted` |  | |  | `cast( case when SemanticTag = 'NTINC_ALAC' then '' else FunctionalAreaIsUsed end as xfber_011 )` |  |  |
+| `GLAccountHierarchy` |  | |  |  | `CHAR(42)` | Financial Statement Version |
+| `HierarchyNode` |  | |  | `cast ( '' as hrynode )` | `CHAR(50)` | Hierarchy node |
+| `SemanticTag` |  | |  |  | `CHAR(10)` | Semantic Tag of a Hierarchy Node |
+| `ValidityEndDate` |  | |  |  | `DATS(8)` | Valid To Date |
+| `ValidityStartDate` |  | |  |  | `DATS(8)` | Valid-From Date |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `GLAccount` |  | |  |  | `CHAR(10)` | G/L Account |
+| `FunctionalAreaIsUsed` |  | |  |  | `CHAR(1)` | Indicator: Functional Area Enabled |
+| `IsFunctionalAreaPermitted` |  | |  | `cast( case when SemanticTag = 'NTINC_ALAC' then '' else FunctionalAreaIsUsed end as xfber_011 )` | `CHAR(1)` | Indicator: Assignment of Functional Areas Is Permitted |
 | `_GLAccountHierarchyNode` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 | `_SemanticTag` | | ✓ | | | | |

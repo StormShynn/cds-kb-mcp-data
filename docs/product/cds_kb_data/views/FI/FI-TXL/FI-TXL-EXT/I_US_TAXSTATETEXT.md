@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `US_TaxState` | ✓ | |  | `cast ( Region as fis_etxdc_region )` |  |  |
-| `Language` | ✓ | |  |  |  |  |
-| `US_TaxStateName` |  | |  | `RegionName` |  |  |
+| `US_TaxState` | ✓ | |  | `cast ( Region as fis_etxdc_region )` | `CHAR(2)` | Tax State |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `US_TaxStateName` |  | |  | `RegionName` | `CHAR(20)` | Description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations
