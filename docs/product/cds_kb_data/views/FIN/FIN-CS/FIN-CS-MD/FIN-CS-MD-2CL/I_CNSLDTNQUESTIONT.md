@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `langu` |  |  |
-| `ConsolidationQuestion` | ✓ | |  | `question` |  |  |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language |
+| `ConsolidationQuestion` | ✓ | |  | `question` | `CHAR(32)` | Question |
 | `ConsolidationQuestionText` |  | |  | `text` |  |  |
 | `_Language` | | ✓ | | | | |
 | `_Question` | | ✓ | | | | |

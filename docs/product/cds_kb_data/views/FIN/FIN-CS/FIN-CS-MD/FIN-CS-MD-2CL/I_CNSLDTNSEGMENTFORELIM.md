@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Segment` | ✓ | |  |  |  |  |
+| `Segment` | ✓ | |  |  | `CHAR(25)` | Consolidation Segment for Elimination |
 | `_Text_2` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 | `_SegmentHierNode_2` | | ✓ | | | | |

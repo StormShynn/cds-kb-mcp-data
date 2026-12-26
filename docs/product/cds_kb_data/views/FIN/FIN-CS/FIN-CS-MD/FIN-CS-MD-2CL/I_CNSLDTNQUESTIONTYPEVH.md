@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationQuestionType` | ✓ | |  |  |  |  |
-| `DomainValue` |  | |  |  |  |  |
+| `ConsolidationQuestionType` | ✓ | |  |  | `CHAR(1)` | Question Type |
+| `DomainValue` |  | |  |  | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 
 ## Source Code
 

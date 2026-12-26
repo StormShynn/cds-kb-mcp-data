@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `CnsldtnSalesDistrictHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_salesdistricthierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnSalesDistrictHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_salesdistricthiertext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnSalesDistrictHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_salesdistricthierarchy preserving type )` | `CHAR(40)` | Sales District Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnSalesDistrictHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_salesdistricthiertext preserving type )` | `CHAR(50)` | Sales District Hierarchy Text |
 | `_Hierarchy` | | ✓ | | | | |
 
 ## Associations

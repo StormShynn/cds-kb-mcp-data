@@ -19503,5 +19503,240 @@
     "attemptedAt": "2026-12-25T15:30:31.321Z",
     "found": false,
     "reason": "Hub catalog fetch failed for \"I_CNSLDTNPROFITCENTERTEXTTP\" (404)"
+  },
+  "I_CNSLDTNPROFITCENTERTP": {
+    "attemptedAt": "2026-12-26T14:43:01.300Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNPROFITCENTERTP\" (404)"
+  },
+  "I_CNSLDTNPROFITCENTERVH": {
+    "attemptedAt": "2026-12-26T14:43:02.124Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNPROFITCTRFORELIMT_2": {
+    "attemptedAt": "2026-12-26T14:43:02.608Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNQUESTION": {
+    "attemptedAt": "2026-12-26T14:43:03.113Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNQUESTIONT": {
+    "attemptedAt": "2026-12-26T14:43:03.558Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNQUESTIONTYPE": {
+    "attemptedAt": "2026-12-26T14:43:04.026Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNQUESTIONTYPET": {
+    "attemptedAt": "2026-12-26T14:43:04.505Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNQUESTIONTYPEVH": {
+    "attemptedAt": "2026-12-26T14:43:04.954Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNQUESTIONVH": {
+    "attemptedAt": "2026-12-26T14:43:05.466Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNREPORTINGLEVEL": {
+    "attemptedAt": "2026-12-26T14:43:05.897Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNREPORTINGLEVELTEXT_2": {
+    "attemptedAt": "2026-12-26T14:43:06.363Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNRPTDFINDATAUPLDMETH": {
+    "attemptedAt": "2026-12-26T14:43:06.828Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNRPTDFINDATAUPLDMETHT": {
+    "attemptedAt": "2026-12-26T14:43:07.383Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNRPTDFINDATAUPLDMETHVH": {
+    "attemptedAt": "2026-12-26T14:43:07.827Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNRPTGITEM": {
+    "attemptedAt": "2026-12-26T14:43:08.275Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNRPTGITEMHIERARCHYT_2": {
+    "attemptedAt": "2026-12-26T14:43:08.750Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNRPTGITEMHIERARCHY_2": {
+    "attemptedAt": "2026-12-26T14:43:09.220Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNRPTGITEMHIERNODET_2": {
+    "attemptedAt": "2026-12-26T14:43:09.665Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_CNSLDTNRPTGITEMHIERNODE_2": {
+    "attemptedAt": "2026-12-26T14:43:10.099Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_CNSLDTNRPTGITEMTEXT_2": {
+    "attemptedAt": "2026-12-26T14:43:10.589Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNRPTGITEM_2": {
+    "attemptedAt": "2026-12-26T14:43:11.061Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNRPTGITMHIERDIR": {
+    "attemptedAt": "2026-12-26T14:43:11.535Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNRPTGITMHIERDIRT": {
+    "attemptedAt": "2026-12-26T14:43:12.054Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNRPTGITMHIERDIRVH": {
+    "attemptedAt": "2026-12-26T14:43:12.498Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNRPTGITMTEXT": {
+    "attemptedAt": "2026-12-26T14:43:13.008Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNSALESDISTRICT": {
+    "attemptedAt": "2026-12-26T14:43:13.447Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNSALESDISTRICTHIER": {
+    "attemptedAt": "2026-12-26T14:43:13.957Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNSALESDISTRICTHIERNODE": {
+    "attemptedAt": "2026-12-26T14:43:14.418Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_CNSLDTNSALESDISTRICTHIERT": {
+    "attemptedAt": "2026-12-26T14:43:14.846Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNSALESDISTRICTT": {
+    "attemptedAt": "2026-12-26T14:43:15.308Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNSALESDISTRICTTEXTTP": {
+    "attemptedAt": "2026-12-26T14:43:15.556Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNSALESDISTRICTTEXTTP\" (404)"
+  },
+  "I_CNSLDTNSALESDISTRICTTP": {
+    "attemptedAt": "2026-12-26T14:43:15.982Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNSALESDISTRICTTP\" (404)"
+  },
+  "I_CNSLDTNSALESDISTRICTVH": {
+    "attemptedAt": "2026-12-26T14:43:16.805Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNSALESDSTRCTHIERNODET": {
+    "attemptedAt": "2026-12-26T14:43:17.262Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_CNSLDTNSALESORGANIZATION": {
+    "attemptedAt": "2026-12-26T14:43:17.770Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNSALESORGANIZATIONT": {
+    "attemptedAt": "2026-12-26T14:43:18.204Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNSALESORGANIZATIONTP": {
+    "attemptedAt": "2026-12-26T14:43:18.465Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNSALESORGANIZATIONTP\" (404)"
+  },
+  "I_CNSLDTNSALESORGANIZATIONVH": {
+    "attemptedAt": "2026-12-26T14:43:19.186Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNSALESORGHIERARCHY": {
+    "attemptedAt": "2026-12-26T14:43:19.709Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNSALESORGHIERARCHYT": {
+    "attemptedAt": "2026-12-26T14:43:20.138Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNSALESORGHIERNODE": {
+    "attemptedAt": "2026-12-26T14:43:20.627Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_CNSLDTNSALESORGHIERNODET": {
+    "attemptedAt": "2026-12-26T14:43:21.074Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_CNSLDTNSALESORGTEXTTP": {
+    "attemptedAt": "2026-12-26T14:43:21.213Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNSALESORGTEXTTP\" (404)"
+  },
+  "I_CNSLDTNSEGMENT": {
+    "attemptedAt": "2026-12-26T14:43:21.938Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNSEGMENTELIMNODE": {
+    "attemptedAt": "2026-12-26T14:43:22.376Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNSEGMENTELIMNODET": {
+    "attemptedAt": "2026-12-26T14:43:22.841Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNSEGMENTFORELIM": {
+    "attemptedAt": "2026-12-26T14:43:23.354Z",
+    "found": true,
+    "matched": 1
   }
 }

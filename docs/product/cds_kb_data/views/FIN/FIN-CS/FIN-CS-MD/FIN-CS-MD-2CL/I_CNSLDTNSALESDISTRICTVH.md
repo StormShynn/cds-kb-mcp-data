@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SalesDistrict` | ✓ | |  |  |  |  |
+| `SalesDistrict` | ✓ | |  |  | `CHAR(6)` | Sales District |
 
 ## Source Code
 

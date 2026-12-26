@@ -42,8 +42,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  |  |  |  |
-| `ProfitCenter` | ✓ | |  |  |  |  |
+| `ControllingArea` | ✓ | |  |  | `CHAR(4)` | Controlling Area |
+| `ProfitCenter` | ✓ | |  |  | `CHAR(10)` | Profit Center |
 
 ## Source Code
 

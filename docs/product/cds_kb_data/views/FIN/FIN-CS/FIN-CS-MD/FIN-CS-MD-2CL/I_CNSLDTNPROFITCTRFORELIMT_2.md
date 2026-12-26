@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  |  |  |  |
-| `ControllingArea` | ✓ | |  |  |  |  |
-| `ProfitCenter` | ✓ | |  |  |  |  |
-| `ProfitCenterName` |  | |  | `cast( _Source.ProfitCenterName as fincs_elim_profitcentername preserving type )` |  |  |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `ControllingArea` | ✓ | |  |  | `CHAR(4)` | Controlling Area |
+| `ProfitCenter` | ✓ | |  |  | `CHAR(25)` | Consolidation Profit Center for Elimination |
+| `ProfitCenterName` |  | |  | `cast( _Source.ProfitCenterName as fincs_elim_profitcentername preserving type )` | `CHAR(50)` | Profit Center for Elimination Description |
 | `_ControllingArea` | | ✓ | | | | |
 | `_ProfitCenterForElim` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |

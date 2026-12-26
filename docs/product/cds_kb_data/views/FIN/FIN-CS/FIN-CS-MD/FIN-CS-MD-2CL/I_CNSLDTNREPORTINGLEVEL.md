@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationReportingLevel` | ✓ | |  | `cast(left(_Domain.DomainValue, 2) as fincs_reportinglevel preserving type )` |  |  |
-| `DomainValue` |  | | `_Domain` | `DomainValue` |  |  |
+| `ConsolidationReportingLevel` | ✓ | |  | `cast(left(_Domain.DomainValue, 2) as fincs_reportinglevel preserving type )` | `CHAR(2)` | Reporting Level |
+| `DomainValue` |  | | `_Domain` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 | `_Text_2` | | ✓ | | | | |
 

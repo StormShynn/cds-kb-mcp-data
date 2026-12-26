@@ -42,7 +42,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SalesOrganization` | ✓ | |  |  |  |  |
+| `SalesOrganization` | ✓ | |  |  | `CHAR(4)` | Sales Organization |
 
 ## Source Code
 
