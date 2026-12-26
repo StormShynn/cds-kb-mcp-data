@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T22:19:13.974Z",
-  "coverageGeneratedAt": "2026-12-25T22:19:13.594Z",
+  "generatedAt": "2026-12-26T03:53:33.024Z",
+  "coverageGeneratedAt": "2026-12-26T03:53:32.514Z",
   "hubContainer": "SAPS4HANACloud",
   "note": "Locally tagged release_state: released, but not on the Hub's current RELEASED list for this container as of coverageGeneratedAt. Not proof the view is wrong — the Hub reflects the current moment only (deprecated/renamed/different-container views drop off it too) — needs a human look, not an automatic relabel. release_state is left untouched by this script.",
   "totalCandidates": 1710,
