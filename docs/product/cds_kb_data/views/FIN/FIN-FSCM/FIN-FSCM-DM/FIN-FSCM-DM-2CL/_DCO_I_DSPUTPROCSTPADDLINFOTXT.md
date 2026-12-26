@@ -1,16 +1,18 @@
 ---
 name: _DCO_I_DSPUTPROCSTPADDLINFOTXT
-description: "Add Info for Dispute Proc Step - Text"
+description: "This CDS view provides additional information for dispute processing steps in collections and dispute automation. It serves as a basic interface view that exposes customizing data related to dispute processing steps, including associated URL links for additional information resources. This CDS view provides the data to answer the following business questions: What additional information is available for a specific dispute processing step in a company code? Which URL links are configured for dispute processing steps across different company codes? How can I access supplementary documentation for dispute resolution procedures? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views."
 app_component: FIN-FSCM-DM-2CL
 software_component: SAPSCORE
 release_state: released
 system_type: S/4HANA Cloud Public Edition
 source_available: false
 source_url: https://api.sap.com/odata/1.0/catalog.svc/CdsViewsContent.CdsViews('_DCO_I_DSPUTPROCSTPADDLINFOTXT')/$value
-semantic_en: "Add Info for Dispute Proc Step - Text"
+semantic_en: "This CDS view provides additional information for dispute processing steps in collections and dispute automation. It serves as a basic interface view that exposes customizing data related to dispute processing steps, including associated URL links for additional information resources. This CDS view provides the data to answer the following business questions: What additional information is available for a specific dispute processing step in a company code? Which URL links are configured for dispute processing steps across different company codes? How can I access supplementary documentation for dispute resolution procedures? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views."
 tags:
   - FIN
+  - bo:companycode
   - component:FIN-FSCM-DM-2CL
+  - document
   - FIN-FSCM
   - FIN-FSCM-DM
   - FIN-FSCM-DM-2CL
@@ -19,7 +21,7 @@ tags:
 ---
 # _DCO_I_DSPUTPROCSTPADDLINFOTXT
 
-**Add Info for Dispute Proc Step - Text**
+**This CDS view provides additional information for dispute processing steps in collections and dispute automation. It serves as a basic interface view that exposes customizing data related to dispute processing steps, including associated URL links for additional information resources. This CDS view provides the data to answer the following business questions: What additional information is available for a specific dispute processing step in a company code? Which URL links are configured for dispute processing steps across different company codes? How can I access supplementary documentation for dispute resolution procedures? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views.**
 
 | Property | Value |
 |---|---|

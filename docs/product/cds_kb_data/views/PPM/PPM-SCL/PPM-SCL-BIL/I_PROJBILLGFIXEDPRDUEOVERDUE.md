@@ -54,5 +54,7 @@ tags:
 | `Project` |  | |  |  | `CHAR(24)` | Project |
 | `ProjectBillingElementIsOverdue` |  | |  |  | `CHAR(1)` | Flag to define whether billing element is overdue or not |
 | `Customer` |  | |  |  | `CHAR(10)` | Project Customer |
+| `CustomerName` |  | |  |  | `CHAR(80)` | Project Customer |
 | `ProfitCenter` |  | |  |  | `CHAR(10)` | Profit Center |
+| `ProfitCenterName` |  | |  |  | `CHAR(20)` | Profit Center |
 | `ProjectBillingRequest` |  | |  |  | `CHAR(10)` | Project Billing Request |
