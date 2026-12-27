@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnSubitemCategory` | ✓ | | `_Source` | `CnsldtnSubitemCategory` |  |  |
+| `CnsldtnSubitemCategory` | ✓ | | `_Source` | `CnsldtnSubitemCategory` | `CHAR(3)` | Subitem Category |
 
 ## Source Code
 

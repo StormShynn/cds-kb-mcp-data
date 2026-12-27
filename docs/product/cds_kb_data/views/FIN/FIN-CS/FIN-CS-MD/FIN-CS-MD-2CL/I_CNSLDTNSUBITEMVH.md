@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SubItemCategory` | ✓ | |  |  |  |  |
-| `SubItem` | ✓ | |  |  |  |  |
+| `SubItemCategory` | ✓ | |  |  | `CHAR(3)` | Subitem Category |
+| `SubItem` | ✓ | |  |  | `CHAR(10)` | Subitem |
 
 ## Source Code
 

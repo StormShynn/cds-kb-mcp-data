@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationSelection` | ✓ | |  | `cast(left(_Source.FinancialSelection, 20) as fincs_consolidationselection preserving type)` |  |  |
-| `FinancialSelection` |  | | `_Source` | `FinancialSelection` |  |  |
+| `ConsolidationSelection` | ✓ | |  | `cast(left(_Source.FinancialSelection, 20) as fincs_consolidationselection preserving type)` | `CHAR(20)` | Consolidation Selection |
+| `FinancialSelection` |  | | `_Source` | `FinancialSelection` | `CHAR(32)` | Selection |
 | `_Text` | | ✓ | | | | |
 | `_SelectionCondition` | | ✓ | | | | |
 

@@ -42,11 +42,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SubItemCategory` | ✓ | |  | `cast(sityp as fincs_subitemcategory preserving type )` |  |  |
-| `Language` | ✓ | |  | `cast(langu as spras preserving type )` |  |  |
-| `SubItem` | ✓ | |  | `cast(sitem as fincs_subitem preserving type )` |  |  |
-| `SubItemText` |  | |  | `cast(txtsh as fincs_description_text_15 preserving type )` |  |  |
-| `SubItemMediumText` |  | |  | `cast(txtmi as fincs_medium_text_30 preserving type )` |  |  |
+| `SubItemCategory` | ✓ | |  | `cast(sityp as fincs_subitemcategory preserving type )` | `CHAR(3)` | Subitem Category |
+| `Language` | ✓ | |  | `cast(langu as spras preserving type )` | `LANG(1)` | Language Key |
+| `SubItem` | ✓ | |  | `cast(sitem as fincs_subitem preserving type )` | `CHAR(10)` | Subitem |
+| `SubItemText` |  | |  | `cast(txtsh as fincs_description_text_15 preserving type )` | `CHAR(15)` | Description |
+| `SubItemMediumText` |  | |  | `cast(txtmi as fincs_medium_text_30 preserving type )` | `CHAR(30)` | Medium Description |
 | `_Language` | | ✓ | | | | |
 | `_SubItem` | | ✓ | | | | |
 | `_SubItemCategory` | | ✓ | | | | |

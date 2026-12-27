@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationSelection` | ✓ | |  |  |  |  |
-| `FinancialSelection` |  | |  |  |  |  |
-| `ConsolidationSelectionText` |  | |  | `cast(_Text[1: Language=$session.system_language].ConsolidationSelectionText as fincs_description_text_80 preserving type )` |  |  |
+| `ConsolidationSelection` | ✓ | |  |  | `CHAR(20)` | Consolidation Selection |
+| `FinancialSelection` |  | |  |  | `CHAR(32)` | Selection |
+| `ConsolidationSelectionText` |  | |  | `cast(_Text[1: Language=$session.system_language].ConsolidationSelectionText as fincs_description_text_80 preserving type )` | `CHAR(80)` | Description |
 
 ## Source Code
 

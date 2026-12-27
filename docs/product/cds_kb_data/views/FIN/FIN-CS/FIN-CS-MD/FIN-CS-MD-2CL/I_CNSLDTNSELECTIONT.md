@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `ConsolidationSelection` | ✓ | |  | `cast(left(_Source.FinancialSelection, 20) as fincs_consolidationselection preserving type)` |  |  |
-| `ConsolidationSelectionText` |  | |  | `cast(_Source.FinancialSelectionText as fincs_cnsldtnselection_desc preserving type)` |  |  |
-| `FinancialSelection` |  | | `_Source` | `FinancialSelection` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language |
+| `ConsolidationSelection` | ✓ | |  | `cast(left(_Source.FinancialSelection, 20) as fincs_consolidationselection preserving type)` | `CHAR(20)` | Consolidation Selection |
+| `ConsolidationSelectionText` |  | |  | `cast(_Source.FinancialSelectionText as fincs_cnsldtnselection_desc preserving type)` | `CHAR(80)` | Consolidation Selection Description |
+| `FinancialSelection` |  | | `_Source` | `FinancialSelection` | `CHAR(32)` | Selection |
 | `_Selection` | | ✓ | | | | |
 
 ## Associations

@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `ConsolidationSupplierHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_supplierhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnSupplierHierarchyText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_supplierhierarchytext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `ConsolidationSupplierHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_supplierhierarchy preserving type )` | `CHAR(40)` | Consolidation Supplier Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnSupplierHierarchyText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_supplierhierarchytext preserving type )` | `CHAR(50)` | Consolidation Supplier Hierarchy Description |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

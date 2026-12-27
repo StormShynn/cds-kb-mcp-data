@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `CnsldtnSubitemCategory` | ✓ | | `_HierarchyText` | `CnsldtnSubitemCategory` |  |  |
-| `ConsolidationSubitemHierarchy` | ✓ | |  | `cast(_HierarchyText.CnsldtnUniversalHierarchy as fincs_subitemhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `ConsolidationSubitemHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_subitemhierarchytext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnSubitemCategory` | ✓ | | `_HierarchyText` | `CnsldtnSubitemCategory` | `CHAR(3)` | Subitem Category |
+| `ConsolidationSubitemHierarchy` | ✓ | |  | `cast(_HierarchyText.CnsldtnUniversalHierarchy as fincs_subitemhierarchy preserving type )` | `CHAR(42)` | Consolidation Subitem Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ConsolidationSubitemHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_subitemhierarchytext preserving type )` | `CHAR(50)` | Subitem Hierarchy Text |
 | `_SubitemCategory` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
