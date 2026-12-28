@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnit` | ✓ | |  | `cast(left(_node.nodevalue, 25) as fincs_elim_unit preserving type )` |  |  |
+| `ConsolidationUnit` | ✓ | |  | `cast(left(_node.nodevalue, 25) as fincs_elim_unit preserving type )` | `CHAR(25)` | Consolidation Unit for Elimination |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

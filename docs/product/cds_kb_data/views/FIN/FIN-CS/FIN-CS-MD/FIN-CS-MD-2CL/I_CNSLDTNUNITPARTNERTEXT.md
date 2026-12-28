@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_UnitAttributeValueT` | `Language` |  |  |
-| `ConsolidationUnitPartner` | ✓ | |  | `cast( _UnitAttributeValueT.CnsldtnUnitAttributeValue as fincs_unitpartner preserving type )` |  |  |
-| `ConsolidationUnitPartnerText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValText` |  |  |
-| `CnsldtnUnitPartnerLongText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValLongText` |  |  |
+| `Language` | ✓ | | `_UnitAttributeValueT` | `Language` | `LANG(1)` | Language Key |
+| `ConsolidationUnitPartner` | ✓ | |  | `cast( _UnitAttributeValueT.CnsldtnUnitAttributeValue as fincs_unitpartner preserving type )` | `CHAR(30)` | Partner Selection Attribute |
+| `ConsolidationUnitPartnerText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValText` | `CHAR(30)` | Description |
+| `CnsldtnUnitPartnerLongText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValLongText` | `CHAR(60)` | Long Description |
 | `_CnsldtnUnitPartner` | | ✓ | | | | |
 
 ## Associations

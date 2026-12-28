@@ -39,23 +39,23 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnit` | ✓ | | `_UnitByTimeVersion` | `ConsolidationUnit` |  |  |
-| `ConsolidationVersion` | ✓ | | `_UnitByTimeVersion` | `ConsolidationVersion` |  |  |
-| `FromFiscalYearPeriod` | ✓ | | `_UnitByTimeVersion` | `FromFiscalYearPeriod` |  |  |
-| `ToFiscalYearPeriod` |  | |  |  |  |  |
-| `ConsolidationUnitIsPartnerOnly` |  | |  |  |  |  |
-| `CnsldtnCrcyTranslationMethod` |  | |  |  |  |  |
-| `CnsldtnTaxRate` |  | |  |  |  |  |
-| `FiscalYearVariant` |  | |  |  |  |  |
-| `CnsldtnUnivJournalIntegType` |  | |  |  |  |  |
-| `CnsldtnGroupCrcyIsLeadingCrcy` |  | |  |  |  |  |
-| `CnsldtnUnitLocalCrcySource` |  | |  |  |  |  |
-| `CnsldtnUnitGroupCrcySource` |  | |  |  |  |  |
-| `CnsldtnUploadMethod` |  | |  |  |  |  |
-| `CnsldtnUnitDataCollection` |  | | `_UnitByTimeVersion` | `CnsldtnUnitDataCollection` |  |  |
-| `ConsolidationUnitPartner` |  | | `_UnitByTimeVersion` | `ConsolidationUnitPartner` |  |  |
-| `ConsolidationUnitPostingRule` |  | | `_UnitByTimeVersion` | `ConsolidationUnitPostingRule` |  |  |
-| `ConsolidationUnitValidation` |  | | `_UnitByTimeVersion` | `ConsolidationUnitValidation` |  |  |
+| `ConsolidationUnit` | ✓ | | `_UnitByTimeVersion` | `ConsolidationUnit` | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationVersion` | ✓ | | `_UnitByTimeVersion` | `ConsolidationVersion` | `CHAR(3)` | Consolidation Version |
+| `FromFiscalYearPeriod` | ✓ | | `_UnitByTimeVersion` | `FromFiscalYearPeriod` | `NUMC(7)` | From Fiscal Year Period |
+| `ToFiscalYearPeriod` |  | |  |  | `NUMC(7)` | To Fiscal Year Period |
+| `ConsolidationUnitIsPartnerOnly` |  | |  |  | `CHAR(1)` | Consolidation Unit is Partner Unit Only |
+| `CnsldtnCrcyTranslationMethod` |  | |  |  | `CHAR(5)` | Currency Translation Method |
+| `CnsldtnTaxRate` |  | |  |  | `DEC(7)` | Tax Rate in Consolidation |
+| `FiscalYearVariant` |  | |  |  | `CHAR(2)` | Deviating Fiscal Year Variant |
+| `CnsldtnUnivJournalIntegType` |  | |  |  | `CHAR(1)` | Universal Journal Integration |
+| `CnsldtnGroupCrcyIsLeadingCrcy` |  | |  |  | `CHAR(1)` | Group Currency is Leading Currency |
+| `CnsldtnUnitLocalCrcySource` |  | |  |  | `CHAR(1)` | Source for Local Currency Key Figure |
+| `CnsldtnUnitGroupCrcySource` |  | |  |  | `CHAR(1)` | Source for Group Currency Key Figure |
+| `CnsldtnUploadMethod` |  | |  |  | `CHAR(5)` | Upload Method |
+| `CnsldtnUnitDataCollection` |  | | `_UnitByTimeVersion` | `CnsldtnUnitDataCollection` | `CHAR(30)` | Data Collection Selection Attribute |
+| `ConsolidationUnitPartner` |  | | `_UnitByTimeVersion` | `ConsolidationUnitPartner` | `CHAR(30)` | Partner Selection Attribute |
+| `ConsolidationUnitPostingRule` |  | | `_UnitByTimeVersion` | `ConsolidationUnitPostingRule` | `CHAR(30)` | Posting Rule Selection Attribute |
+| `ConsolidationUnitValidation` |  | | `_UnitByTimeVersion` | `ConsolidationUnitValidation` | `CHAR(30)` | Validation Selection Attribute |
 
 ## Associations
 

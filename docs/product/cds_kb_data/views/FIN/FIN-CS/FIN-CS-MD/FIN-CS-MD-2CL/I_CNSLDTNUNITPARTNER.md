@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnitPartner` | ✓ | |  | `cast( _UnitAttributeValue.CnsldtnUnitAttributeValue as fincs_unitpartner preserving type )` |  |  |
+| `ConsolidationUnitPartner` | ✓ | |  | `cast( _UnitAttributeValue.CnsldtnUnitAttributeValue as fincs_unitpartner preserving type )` | `CHAR(30)` | Partner Selection Attribute |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

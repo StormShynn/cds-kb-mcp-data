@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` |  |  |
-| `ConsolidationTaskCategory` | ✓ | |  | `cast(left(_DomainT.DomainValue, 2) as fincs_taskcategory preserving type )` |  |  |
-| `ConsolidationTaskCategoryText` |  | | `_DomainT` | `DomainValueText` |  |  |
-| `DomainValue` |  | | `_DomainT` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `ConsolidationTaskCategory` | ✓ | |  | `cast(left(_DomainT.DomainValue, 2) as fincs_taskcategory preserving type )` | `CHAR(2)` | Consolidation Task Category |
+| `ConsolidationTaskCategoryText` |  | | `_DomainT` | `DomainValueText` | `CHAR(60)` | Description |
+| `DomainValue` |  | | `_DomainT` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_TaskCategory` | | ✓ | | | | |
 
 ## Associations

@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_UnitAttributeValueT` | `Language` |  |  |
-| `CnsldtnUnitDataCollection` | ✓ | |  | `cast( _UnitAttributeValueT.CnsldtnUnitAttributeValue as fincs_unitdatacollection preserving type )` |  |  |
-| `CnsldtnUnitDataCollectionText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValText` |  |  |
-| `CnsldtnUnitDataCollLongText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValLongText` |  |  |
+| `Language` | ✓ | | `_UnitAttributeValueT` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnUnitDataCollection` | ✓ | |  | `cast( _UnitAttributeValueT.CnsldtnUnitAttributeValue as fincs_unitdatacollection preserving type )` | `CHAR(30)` | Data Collection Selection Attribute |
+| `CnsldtnUnitDataCollectionText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValText` | `CHAR(30)` | Description |
+| `CnsldtnUnitDataCollLongText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValLongText` | `CHAR(60)` | Long Description |
 | `_CnsldtnUnitDataColl` | | ✓ | | | | |
 
 ## Associations

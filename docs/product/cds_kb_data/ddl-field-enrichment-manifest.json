@@ -19973,5 +19973,240 @@
     "attemptedAt": "2026-12-27T15:06:43.923Z",
     "found": true,
     "matched": 10
+  },
+  "I_CNSLDTNSUPPLIERHIERNODET": {
+    "attemptedAt": "2026-12-28T18:39:13.101Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_CNSLDTNSUPPLIERT": {
+    "attemptedAt": "2026-12-28T18:39:13.709Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNSUPPLIERTEXTTP": {
+    "attemptedAt": "2026-12-28T18:39:13.906Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNSUPPLIERTEXTTP\" (404)"
+  },
+  "I_CNSLDTNSUPPLIERTP": {
+    "attemptedAt": "2026-12-28T18:39:14.397Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNSUPPLIERTP\" (404)"
+  },
+  "I_CNSLDTNSUPPLIERVH": {
+    "attemptedAt": "2026-12-28T18:39:15.155Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNSUSTMODEOFTRANSPORT": {
+    "attemptedAt": "2026-12-28T18:39:15.637Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNSUSTMODEOFTRANSPORTT": {
+    "attemptedAt": "2026-12-28T18:39:16.147Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNSUSTMODEOFTRANSPORTVH": {
+    "attemptedAt": "2026-12-28T18:39:16.629Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNTASKCATEGORY": {
+    "attemptedAt": "2026-12-28T18:39:17.243Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNTASKCATEGORYTEXT": {
+    "attemptedAt": "2026-12-28T18:39:17.849Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNTASKCATEGORYVH": {
+    "attemptedAt": "2026-12-28T18:39:18.344Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_CNSLDTNUNIT": {
+    "attemptedAt": "2026-12-28T18:39:18.830Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNUNITBYTIMETP": {
+    "attemptedAt": "2026-12-28T18:39:19.013Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNUNITBYTIMETP\" (404)"
+  },
+  "I_CNSLDTNUNITBYTIMEVERSIONTP": {
+    "attemptedAt": "2026-12-28T18:39:19.464Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNUNITBYTIMEVERSIONTP\" (404)"
+  },
+  "I_CNSLDTNUNITBYTIMEVERSION_2": {
+    "attemptedAt": "2026-12-28T18:39:20.245Z",
+    "found": true,
+    "matched": 17
+  },
+  "I_CNSLDTNUNITBYTIME_2": {
+    "attemptedAt": "2026-12-28T18:39:20.760Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNUNITDATACOLL": {
+    "attemptedAt": "2026-12-28T18:39:21.274Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNUNITDATACOLLTEXT": {
+    "attemptedAt": "2026-12-28T18:39:21.756Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNUNITDATACOLLVH": {
+    "attemptedAt": "2026-12-28T18:39:22.298Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNUNITELIMNODE": {
+    "attemptedAt": "2026-12-28T18:39:22.827Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNUNITELIMNODETEXT": {
+    "attemptedAt": "2026-12-28T18:39:23.304Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNUNITFORELIMHIERNODE_2": {
+    "attemptedAt": "2026-12-28T18:39:23.771Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_CNSLDTNUNITFORELIMINATIONT": {
+    "attemptedAt": "2026-12-28T18:39:24.278Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNUNITFORELIMINATIONT_2": {
+    "attemptedAt": "2026-12-28T18:39:24.790Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNUNITFORELIMINATIONVH": {
+    "attemptedAt": "2026-12-28T18:39:25.354Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNUNITFORELIMINATION_2": {
+    "attemptedAt": "2026-12-28T18:39:25.907Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNUNITHIERARCHY": {
+    "attemptedAt": "2026-12-28T18:39:26.428Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNUNITHIERARCHYTEXT": {
+    "attemptedAt": "2026-12-28T18:39:26.937Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNUNITHIERARCHYVH": {
+    "attemptedAt": "2026-12-28T18:39:27.467Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNUNITHIERDIRT": {
+    "attemptedAt": "2026-12-28T18:39:27.976Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNUNITHIERDIRVH": {
+    "attemptedAt": "2026-12-28T18:39:28.534Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_CNSLDTNUNITHIERNODETEXT_2": {
+    "attemptedAt": "2026-12-28T18:39:29.047Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_CNSLDTNUNITHIERNODE_3": {
+    "attemptedAt": "2026-12-28T18:39:29.508Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_CNSLDTNUNITPAIRELIMASSGMT": {
+    "attemptedAt": "2026-12-28T18:39:30.063Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNUNITPARTNER": {
+    "attemptedAt": "2026-12-28T18:39:30.552Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNUNITPARTNERTEXT": {
+    "attemptedAt": "2026-12-28T18:39:31.080Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNUNITPARTNERVH": {
+    "attemptedAt": "2026-12-28T18:39:31.572Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNUNITPOSTINGRULE": {
+    "attemptedAt": "2026-12-28T18:39:32.115Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNUNITPOSTINGRULETEXT": {
+    "attemptedAt": "2026-12-28T18:39:32.605Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CNSLDTNUNITPOSTINGRULEVH": {
+    "attemptedAt": "2026-12-28T18:39:33.157Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNUNITT": {
+    "attemptedAt": "2026-12-28T18:39:33.628Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNUNITTEXTTP": {
+    "attemptedAt": "2026-12-28T18:39:33.818Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNUNITTEXTTP\" (404)"
+  },
+  "I_CNSLDTNUNITTEXT_2": {
+    "attemptedAt": "2026-12-28T18:39:34.597Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNUNITTEXT_3": {
+    "attemptedAt": "2026-12-28T18:39:35.082Z",
+    "found": true,
+    "matched": 6
+  },
+  "I_CNSLDTNUNITTEXT_4": {
+    "attemptedAt": "2026-12-28T18:39:35.572Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CNSLDTNUNITTMPRLNODEHIERVH": {
+    "attemptedAt": "2026-12-28T18:39:36.134Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_CNSLDTNUNITTP": {
+    "attemptedAt": "2026-12-28T18:39:36.359Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CNSLDTNUNITTP\" (404)"
   }
 }

@@ -42,7 +42,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Supplier` | ✓ | |  |  |  |  |
+| `Supplier` | ✓ | |  |  | `CHAR(10)` | Supplier |
 
 ## Source Code
 

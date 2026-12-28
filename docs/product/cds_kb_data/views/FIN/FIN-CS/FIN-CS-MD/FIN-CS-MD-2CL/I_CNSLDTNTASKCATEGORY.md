@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationTaskCategory` | ✓ | |  | `cast(left(_Domain.DomainValue, 2) as fincs_taskcategory preserving type )` |  |  |
-| `DomainValue` |  | | `_Domain` | `DomainValue` |  |  |
+| `ConsolidationTaskCategory` | ✓ | |  | `cast(left(_Domain.DomainValue, 2) as fincs_taskcategory preserving type )` | `CHAR(2)` | Consolidation Task Category |
+| `DomainValue` |  | | `_Domain` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations
