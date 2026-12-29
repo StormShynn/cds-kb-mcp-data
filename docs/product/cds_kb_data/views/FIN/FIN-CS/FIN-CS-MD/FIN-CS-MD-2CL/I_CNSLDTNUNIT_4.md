@@ -39,13 +39,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnit` | ✓ | |  | `cast(bunit as fincs_consolidationunit preserving type )` |  |  |
-| `Country` |  | |  | `cast(cntry as fincs_country preserving type )` |  |  |
-| `Company` |  | |  | `cast(_Company.Company as fincs_company preserving type )` |  |  |
-| `ConsolidationUnitLink` |  | |  | `cast(link as fincs_md_link preserving type )` |  |  |
-| `ConsolidationUnitLinkLabel` |  | |  | `cast(linklabel as fincs_md_link_label preserving type )` |  |  |
-| `ETag` |  | |  | `etag` |  |  |
-| `CreationDateTime` |  | |  | `created_at` |  |  |
+| `ConsolidationUnit` | ✓ | |  | `cast(bunit as fincs_consolidationunit preserving type )` | `CHAR(18)` | Consolidation Unit |
+| `Country` |  | |  | `cast(cntry as fincs_country preserving type )` | `CHAR(3)` | Country/Region |
+| `Company` |  | |  | `cast(_Company.Company as fincs_company preserving type )` | `CHAR(6)` | Company |
+| `ConsolidationUnitLink` |  | |  | `cast(link as fincs_md_link preserving type )` | `CHAR(1333)` | Link URL |
+| `ConsolidationUnitLinkLabel` |  | |  | `cast(linklabel as fincs_md_link_label preserving type )` | `CHAR(255)` | Link Title |
+| `ETag` |  | |  | `etag` | `CHAR(32)` | Consolidation Unit ETag |
+| `CreationDateTime` |  | |  | `created_at` | `DEC(15)` | Creation Date Time |
 | `_Text` | | ✓ | | | | |
 | `_CnsldtnUnitHierNode` | | ✓ | | | | |
 | `_TmprlNde` | | ✓ | | | | |

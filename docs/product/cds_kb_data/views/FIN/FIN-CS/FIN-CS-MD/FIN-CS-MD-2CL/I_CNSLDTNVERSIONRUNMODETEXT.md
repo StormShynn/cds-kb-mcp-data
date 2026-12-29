@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` |  |  |
-| `CnsldtnVersionRunMode` | ✓ | |  | `cast(left(_DomainT.DomainValue, 1) as fincs_versionrunmode)` |  |  |
-| `CnsldtnVersionRunModeText` |  | | `_DomainT` | `DomainValueText` |  |  |
-| `DomainValue` |  | | `_DomainT` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `CnsldtnVersionRunMode` | ✓ | |  | `cast(left(_DomainT.DomainValue, 1) as fincs_versionrunmode)` | `CHAR(1)` | Consolidation Version Run Mode |
+| `CnsldtnVersionRunModeText` |  | | `_DomainT` | `DomainValueText` | `CHAR(60)` | Consolidation Version Run Mode Description |
+| `DomainValue` |  | | `_DomainT` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_CnsldtnVersionRunMode` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

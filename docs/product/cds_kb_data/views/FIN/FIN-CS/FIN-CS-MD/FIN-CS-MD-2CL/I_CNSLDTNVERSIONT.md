@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationVersion` | ✓ | |  | `cast ( _tf201.rvers as fincs_consolidationversion preserving type )` |  |  |
-| `Language` | ✓ | | `_tf201` | `langu` |  |  |
-| `ConsolidationVersionText` |  | |  | `cast (_tf201.txt as fincs_consolidationversiontext preserving type )` |  |  |
+| `ConsolidationVersion` | ✓ | |  | `cast ( _tf201.rvers as fincs_consolidationversion preserving type )` | `CHAR(3)` | Consolidation Version |
+| `Language` | ✓ | | `_tf201` | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationVersionText` |  | |  | `cast (_tf201.txt as fincs_consolidationversiontext preserving type )` | `CHAR(30)` | Consolidation Version Description |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnVersion` | | ✓ | | | | |
 
