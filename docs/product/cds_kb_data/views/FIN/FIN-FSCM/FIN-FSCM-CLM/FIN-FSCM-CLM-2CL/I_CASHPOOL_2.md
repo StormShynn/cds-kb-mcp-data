@@ -39,23 +39,23 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CashPool` | ✓ | |  |  |  |  |
-| `CashPoolIsDeleted` |  | |  |  |  |  |
-| `CashPoolType` |  | |  |  |  |  |
-| `CashPoolTransfDrctn` |  | |  |  |  |  |
-| `CashPoolSrvcPrvdr` |  | |  |  |  |  |
-| `CashPoolBalCalcPrfl` |  | |  |  |  |  |
-| `PlanningLevel` |  | |  |  |  |  |
-| `BankManagedCashPoolAuthGrp` |  | |  |  |  |  |
-| `CashPoolLastChangeDateTime` |  | |  |  |  |  |
-| `CashPoolCreatedByUser` |  | |  |  |  |  |
-| `CashPoolLastChangedByUser` |  | |  |  |  |  |
-| `CashPoolCreationDateTime` |  | |  |  |  |  |
-| `IHBBusinessPartner` |  | |  |  |  |  |
-| `IHBBankKey` |  | |  |  |  |  |
-| `IHBBankAreaCountry` |  | |  |  |  |  |
-| `CashConcentrationGroup` |  | |  |  |  |  |
-| `LocalLastChangeDateTime` |  | |  |  |  |  |
+| `CashPool` | ✓ | |  |  | `CHAR(10)` | Cash Pool Name |
+| `CashPoolIsDeleted` |  | |  |  | `CHAR(1)` | Marked for Deletion |
+| `CashPoolType` |  | |  |  | `CHAR(1)` | Cash Pool Type |
+| `CashPoolTransfDrctn` |  | |  |  | `CHAR(1)` | Allowed Directions of Transfer Postings in Cash Pool |
+| `CashPoolSrvcPrvdr` |  | |  |  | `CHAR(1)` | Service Provider |
+| `CashPoolBalCalcPrfl` |  | |  |  | `CHAR(10)` | Balance Calculation Profile Name |
+| `PlanningLevel` |  | |  |  | `CHAR(2)` | Planning Level |
+| `BankManagedCashPoolAuthGrp` |  | |  |  | `CHAR(4)` | Authorization Group for Time-Dependent Cash Pools |
+| `CashPoolLastChangeDateTime` |  | |  |  | `DEC(15)` | Change Timestamp |
+| `CashPoolCreatedByUser` |  | |  |  | `CHAR(12)` | Cash Pool Created By |
+| `CashPoolLastChangedByUser` |  | |  |  | `CHAR(12)` | Cash Pool Changed By |
+| `CashPoolCreationDateTime` |  | |  |  | `DEC(21)` | Cash Pool Created At |
+| `IHBBusinessPartner` |  | |  |  | `CHAR(10)` | Bank Area Owner (Business Partner) |
+| `IHBBankKey` |  | |  |  | `CHAR(15)` | In-House Banking: Bank Key |
+| `IHBBankAreaCountry` |  | |  |  | `CHAR(3)` | IHB Bank Area Country/Region |
+| `CashConcentrationGroup` |  | |  |  | `CHAR(4)` | Cash Concentration Group |
+| `LocalLastChangeDateTime` |  | |  |  | `DEC(21)` | Cash Pool Changed At |
 | `_DrctnText` | | ✓ | | | | |
 | `_SrvcPrvdrText` | | ✓ | | | | |
 | `_IsDeletedText` | | ✓ | | | | |

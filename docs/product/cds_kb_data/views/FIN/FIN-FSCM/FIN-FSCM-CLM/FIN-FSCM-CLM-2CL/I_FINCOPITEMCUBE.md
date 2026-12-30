@@ -41,21 +41,21 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `OriginSystem` | ✓ | |  |  |  |  |
-| `OriginApplication` | ✓ | |  |  |  |  |
-| `OriginDocument` | ✓ | |  |  |  |  |
-| `OriginTransaction` | ✓ | |  |  |  |  |
-| `OriginTransactionQualifier` | ✓ | |  |  |  |  |
-| `CashFlow` | ✓ | |  |  |  |  |
-| `ValidFrom` | ✓ | |  |  |  |  |
-| `ValidTo` | ✓ | |  |  |  |  |
-| `BankAccountInternalID` | ✓ | |  |  |  |  |
-| `CompanyCode` |  | |  |  |  |  |
-| `CertaintyLevel` |  | |  |  |  |  |
-| `LiquidityItem` |  | |  |  |  |  |
-| `TransactionCurrency` |  | |  |  |  |  |
-| `TransactionDate` |  | |  |  |  |  |
-| `AmountInTransactionCurrency` |  | |  |  |  |  |
+| `OriginSystem` | ✓ | |  |  | `CHAR(10)` | Logical System |
+| `OriginApplication` | ✓ | |  |  | `CHAR(5)` | Source Application |
+| `OriginDocument` | ✓ | |  |  | `CHAR(32)` | Source Document ID |
+| `OriginTransaction` | ✓ | |  |  | `CHAR(32)` | Source Transaction ID |
+| `OriginTransactionQualifier` | ✓ | |  |  | `CHAR(3)` | Source Transaction Qualifier |
+| `CashFlow` | ✓ | |  |  | `CHAR(32)` | Line Item in Source Document |
+| `ValidFrom` | ✓ | |  |  | `DEC(21)` | UTC Time Stamp in Long Form (YYYYMMDDhhmmssmmmuuun) |
+| `ValidTo` | ✓ | |  |  | `DEC(21)` | UTC Time Stamp in Long Form (YYYYMMDDhhmmssmmmuuun) |
+| `BankAccountInternalID` | ✓ | |  |  | `NUMC(10)` | Bank Account Technical ID |
+| `CompanyCode` |  | |  |  | `CHAR(4)` | Company Code |
+| `CertaintyLevel` |  | |  |  | `CHAR(6)` | Certainty Level |
+| `LiquidityItem` |  | |  |  | `CHAR(16)` | Liquidity Item |
+| `TransactionCurrency` |  | |  |  | `CUKY(5)` | Currency |
+| `TransactionDate` |  | |  |  | `DATS(8)` | Transaction Date |
+| `AmountInTransactionCurrency` |  | |  |  | `CURR(23)` | Amount |
 
 ## Source Code
 

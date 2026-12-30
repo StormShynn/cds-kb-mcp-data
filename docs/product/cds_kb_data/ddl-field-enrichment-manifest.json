@@ -20443,5 +20443,240 @@
     "attemptedAt": "2026-12-29T16:15:37.611Z",
     "found": false,
     "reason": "Hub catalog fetch failed for \"I_CREDITMGMTACCOUNTTP\" (404)"
+  },
+  "I_BANKPAYMENTDOCUMENT": {
+    "attemptedAt": "2026-12-30T15:48:56.698Z",
+    "found": true,
+    "matched": 157
+  },
+  "I_TOBEREVERSEDPAYMENTDOCUMENT": {
+    "attemptedAt": "2026-12-30T15:48:57.313Z",
+    "found": true,
+    "matched": 7
+  },
+  "C_LIQUIDITYPOSITIONQUERY": {
+    "attemptedAt": "2026-12-30T15:48:57.812Z",
+    "found": true,
+    "matched": 12
+  },
+  "I_CASHPOOLHEADERACCTASSGMT": {
+    "attemptedAt": "2026-12-30T15:48:58.437Z",
+    "found": true,
+    "matched": 14
+  },
+  "I_CASHPOOLHEADERACCTASSGMTTP": {
+    "attemptedAt": "2026-12-30T15:48:58.632Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CASHPOOLHEADERACCTASSGMTTP\" (404)"
+  },
+  "I_CASHPOOLMDDESC": {
+    "attemptedAt": "2026-12-30T15:48:59.453Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_CASHPOOLMDDESCTP": {
+    "attemptedAt": "2026-12-30T15:48:59.703Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CASHPOOLMDDESCTP\" (404)"
+  },
+  "I_CASHPOOLSUBACCTASSGMT": {
+    "attemptedAt": "2026-12-30T15:49:00.534Z",
+    "found": true,
+    "matched": 18
+  },
+  "I_CASHPOOLSUBACCTASSGMTTP": {
+    "attemptedAt": "2026-12-30T15:49:00.790Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CASHPOOLSUBACCTASSGMTTP\" (404)"
+  },
+  "I_CASHPOOLTP": {
+    "attemptedAt": "2026-12-30T15:49:01.276Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_CASHPOOLTP\" (404)"
+  },
+  "I_CASHPOOL_2": {
+    "attemptedAt": "2026-12-30T15:49:02.090Z",
+    "found": true,
+    "matched": 17
+  },
+  "I_CERTAINTYLEVELTEXT": {
+    "attemptedAt": "2026-12-30T15:49:02.634Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_CERTAINTYLEVEL_2": {
+    "attemptedAt": "2026-12-30T15:49:03.182Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_FINCOPITEMCUBE": {
+    "attemptedAt": "2026-12-30T15:49:03.738Z",
+    "found": true,
+    "matched": 15
+  },
+  "I_LIQUIDITYPOSITIONCUBE": {
+    "attemptedAt": "2026-12-30T15:49:04.280Z",
+    "found": true,
+    "matched": 16
+  },
+  "I_MEMORECORD2TP": {
+    "attemptedAt": "2026-12-30T15:49:04.479Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_MEMORECORD2TP\" (404)"
+  },
+  "I_MEMORECORD_2": {
+    "attemptedAt": "2026-12-30T15:49:05.291Z",
+    "found": true,
+    "matched": 50
+  },
+  "C_BANKACCTANALYSISQUERY": {
+    "attemptedAt": "2026-12-30T15:49:05.785Z",
+    "found": true,
+    "matched": 9
+  },
+  "C_BANKGROUPBANKFEEQUERY": {
+    "attemptedAt": "2026-12-30T15:49:06.289Z",
+    "found": true,
+    "matched": 23
+  },
+  "C_BANKGROUPPROFILEQUERY": {
+    "attemptedAt": "2026-12-30T15:49:06.828Z",
+    "found": true,
+    "matched": 3
+  },
+  "C_BANKPOWEROFATTORNEYFDP": {
+    "attemptedAt": "2026-12-30T15:49:07.349Z",
+    "found": true,
+    "matched": 10
+  },
+  "C_BANKPROFILEQUERY": {
+    "attemptedAt": "2026-12-30T15:49:07.947Z",
+    "found": true,
+    "matched": 6
+  },
+  "C_BANKRATINGANALYSISQUERY": {
+    "attemptedAt": "2026-12-30T15:49:08.492Z",
+    "found": true,
+    "matched": 7
+  },
+  "C_BKACCOUNTREVIEWWORKFLOWEDP": {
+    "attemptedAt": "2026-12-30T15:49:09.071Z",
+    "found": true,
+    "matched": 9
+  },
+  "C_BKCSHBALANCEFORPERIODQUERY": {
+    "attemptedAt": "2026-12-30T15:49:09.691Z",
+    "found": true,
+    "matched": 20
+  },
+  "C_BKCSHBALBYCSHBALDTEQUERY": {
+    "attemptedAt": "2026-12-30T15:49:10.335Z",
+    "found": true,
+    "matched": 20
+  },
+  "C_BKPOAACTIVITYASSIGNMENTFDP": {
+    "attemptedAt": "2026-12-30T15:49:10.857Z",
+    "found": true,
+    "matched": 4
+  },
+  "C_BKPOAAUTHZDREPRESENTATIVEFDP": {
+    "attemptedAt": "2026-12-30T15:49:11.373Z",
+    "found": true,
+    "matched": 10
+  },
+  "C_BKPOABANKACCOUNTFDP": {
+    "attemptedAt": "2026-12-30T15:49:11.958Z",
+    "found": true,
+    "matched": 18
+  },
+  "C_BKPOACOMPANYCODEFDP": {
+    "attemptedAt": "2026-12-30T15:49:12.533Z",
+    "found": true,
+    "matched": 5
+  },
+  "C_BKPOAPAYMENTWORKFLOWEDP": {
+    "attemptedAt": "2026-12-30T15:49:13.039Z",
+    "found": true,
+    "matched": 4
+  },
+  "C_BKPOAPRDCSSRAUTHZDRPRSTVFDP": {
+    "attemptedAt": "2026-12-30T15:49:13.563Z",
+    "found": true,
+    "matched": 11
+  },
+  "C_BKPOAPREDECESSORFDP": {
+    "attemptedAt": "2026-12-30T15:49:14.146Z",
+    "found": true,
+    "matched": 8
+  },
+  "C_BKPOWEROFATTORNEYWORKFLOWEDP": {
+    "attemptedAt": "2026-12-30T15:49:14.671Z",
+    "found": true,
+    "matched": 9
+  },
+  "C_HOUSEBANKACCTANLYSQRY": {
+    "attemptedAt": "2026-12-30T15:49:15.259Z",
+    "found": true,
+    "matched": 10
+  },
+  "C_PAYMENTAPPROVALRULEFDP": {
+    "attemptedAt": "2026-12-30T15:49:15.762Z",
+    "found": true,
+    "matched": 4
+  },
+  "C_PAYMENTAPPROVALRULEITEMFDP": {
+    "attemptedAt": "2026-12-30T15:49:16.352Z",
+    "found": true,
+    "matched": 6
+  },
+  "C_PAYMENTAPPROVALRULELIMITFDP": {
+    "attemptedAt": "2026-12-30T15:49:16.841Z",
+    "found": true,
+    "matched": 4
+  },
+  "C_PAYMENTBYBANKKPI": {
+    "attemptedAt": "2026-12-30T15:49:17.417Z",
+    "found": true,
+    "matched": 6
+  },
+  "C_PAYMENTBYBANKQUERY": {
+    "attemptedAt": "2026-12-30T15:49:17.966Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_BANK": {
+    "attemptedAt": "2026-12-30T15:49:18.488Z",
+    "found": true,
+    "matched": 22
+  },
+  "I_BANKACCOUNTANALYSISCUBE": {
+    "attemptedAt": "2026-12-30T15:49:18.981Z",
+    "found": true,
+    "matched": 8
+  },
+  "I_BANKACCOUNTCHANGEREQUEST": {
+    "attemptedAt": "2026-12-30T15:49:19.561Z",
+    "found": true,
+    "matched": 12
+  },
+  "I_BANKACCOUNTCHARACTERISTIC": {
+    "attemptedAt": "2026-12-30T15:49:20.065Z",
+    "found": true,
+    "matched": 1
+  },
+  "I_BANKACCOUNTCONTRACTTYPE": {
+    "attemptedAt": "2026-12-30T15:49:20.651Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BANKACCOUNTDEX": {
+    "attemptedAt": "2026-12-30T15:49:21.177Z",
+    "found": true,
+    "matched": 16
+  },
+  "I_BANKACCOUNTINTERNALTYPE": {
+    "attemptedAt": "2026-12-30T15:49:21.647Z",
+    "found": true,
+    "matched": 2
   }
 }

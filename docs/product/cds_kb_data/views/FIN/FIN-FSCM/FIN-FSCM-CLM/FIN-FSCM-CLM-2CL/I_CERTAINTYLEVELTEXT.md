@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras preserving type )` |  |  |
-| `CertaintyLevel` | ✓ | |  | `cast( dd07t.domvalue_l as fqm_certainty_level )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
-| `CertaintyLevelName` |  | |  | `cast( dd07t.ddtext as fclm_cl_name preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `CertaintyLevel` | ✓ | |  | `cast( dd07t.domvalue_l as fqm_certainty_level )` | `CHAR(6)` | Certainty Level |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
+| `CertaintyLevelName` |  | |  | `cast( dd07t.ddtext as fclm_cl_name preserving type )` | `CHAR(60)` | Certainty Level Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

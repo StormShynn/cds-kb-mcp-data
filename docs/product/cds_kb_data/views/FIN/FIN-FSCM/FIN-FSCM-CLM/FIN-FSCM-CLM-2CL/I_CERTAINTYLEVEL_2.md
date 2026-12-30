@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CertaintyLevel` | ✓ | |  | `cast( dd07l.domvalue_l as fqm_certainty_level)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `CertaintyLevel` | ✓ | |  | `cast( dd07l.domvalue_l as fqm_certainty_level)` | `CHAR(6)` | Certainty Level |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

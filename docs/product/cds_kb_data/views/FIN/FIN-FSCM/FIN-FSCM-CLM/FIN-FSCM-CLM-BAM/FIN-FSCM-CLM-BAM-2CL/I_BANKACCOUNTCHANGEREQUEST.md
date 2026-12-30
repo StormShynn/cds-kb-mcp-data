@@ -55,18 +55,18 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChangeRequest` | ✓ | |  | `request_id` |  |  |
-| `BankAccountChangeRequestStatus` |  | |  | `request_status` |  |  |
-| `BankAccountAction` |  | |  | `account_action` |  |  |
-| `BankAcctChangeReqHeadingText` |  | |  | `title` |  |  |
-| `BankAccountChangeRequestStep` |  | |  | `request_step` |  |  |
-| `CreationDate` |  | |  | `created_on` |  |  |
-| `CreatedByUser` |  | |  | `created_by` |  |  |
-| `CreationTime` |  | |  | `created_tm` |  |  |
-| `LastChangeDate` |  | |  | `lastchged_on` |  |  |
-| `LastChangedByUser` |  | |  | `lastchged_by` |  |  |
-| `LastChangeTime` |  | |  | `lastchged_tm` |  |  |
-| `BankAcctChangeRequestDueDate` |  | |  | `duedate` |  |  |
+| `ChangeRequest` | ✓ | |  | `request_id` | `NUMC(12)` | Change Request ID |
+| `BankAccountChangeRequestStatus` |  | |  | `request_status` | `CHAR(2)` | Change Request Status |
+| `BankAccountAction` |  | |  | `account_action` | `CHAR(2)` | Action Performed on Bank Account |
+| `BankAcctChangeReqHeadingText` |  | |  | `title` | `CHAR(60)` | Title |
+| `BankAccountChangeRequestStep` |  | |  | `request_step` | `CHAR(2)` | Change Request Step |
+| `CreationDate` |  | |  | `created_on` | `DATS(8)` | Bank Account Created On |
+| `CreatedByUser` |  | |  | `created_by` | `CHAR(12)` | Created By |
+| `CreationTime` |  | |  | `created_tm` | `TIMS(6)` | Time of Entry |
+| `LastChangeDate` |  | |  | `lastchged_on` | `DATS(8)` | Date of the Last Change |
+| `LastChangedByUser` |  | |  | `lastchged_by` | `CHAR(12)` | Last Changed By |
+| `LastChangeTime` |  | |  | `lastchged_tm` | `TIMS(6)` | Time of Entry |
+| `BankAcctChangeRequestDueDate` |  | |  | `duedate` | `DATS(8)` | Due Date |
 
 ## Source Code
 

@@ -39,56 +39,56 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `MemoRecord` | ✓ | |  | `document_id` |  |  |
-| `MemoRecordDescription` |  | |  | `description` |  |  |
-| `CompanyCode` |  | |  | `company_code` |  |  |
-| `MemoRecordCategory` |  | |  | `category` |  |  |
-| `MemoRecordType` |  | |  | `planning_type` |  |  |
-| `PlanningLevel` |  | |  | `planning_level` |  |  |
-| `MemoRecordBalanceDateDimension` |  | |  | `date_dimension` |  |  |
-| `TransactionDate` |  | |  | `transaction_date` |  |  |
-| `MemoRecordExpirationDateTime` |  | |  | `expiration_datetime` |  |  |
-| `MemoRecordStatus_2` |  | |  | `status` |  |  |
-| `MemoRecordStatus` |  | |  | `status` |  |  |
-| `BankAccountInternalID` |  | |  | `acc_id` |  |  |
-| `AmountInTransactionCurrency` |  | |  | `amount_in_transaction_currency` |  |  |
-| `TransactionCurrency` |  | |  | `transaction_currency` |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `amount_in_company_code_curr` |  |  |
-| `CompanyCodeCurrency` |  | |  | `company_code_currency` |  |  |
-| `CashFlowReconciliationBundle` |  | |  | `source_rcn_bndl` |  |  |
-| `CashPlanningGroup` |  | |  | `planning_group` |  |  |
-| `LiquidityItem` |  | |  | `liquidity_item` |  |  |
-| `BankStatementShortID` |  | |  | `kukey` |  |  |
-| `BankStatementItem` |  | |  | `esnum` |  |  |
-| `ProfitCenter` |  | |  | `profit_center` |  |  |
-| `Fund` |  | |  | `fund` |  |  |
-| `GrantID` |  | |  | `grant_nbr` |  |  |
-| `BusinessArea` |  | |  | `business_area` |  |  |
-| `MemoRecordStatisticsIndicator` |  | |  | `statistics_indicator` |  |  |
-| `MemoRecordCharacteristic` |  | |  | `characteristics` |  |  |
-| `MemoRecordInternalReference` |  | |  | `refer` |  |  |
-| `BankStatementDate` |  | |  | `azdat` |  |  |
-| `MemoRecordChannel` |  | |  | `channel` |  |  |
-| `CreationDate` |  | |  | `created_on` |  |  |
-| `LastChangeDate` |  | |  | `changed_on` |  |  |
-| `CreatedByUser` |  | |  | `created_by` |  |  |
-| `LastChangeByUser` |  | |  | `changed_by` |  |  |
-| `CreationDateTime` |  | |  | `created_at` |  |  |
-| `LastChangeDateTime` |  | |  | `changed_at` |  |  |
-| `LocalLastChangeDateTime` |  | |  | `local_changed_at` |  |  |
-| `HouseBank` |  | |  | `hbkid` |  |  |
-| `HouseBankAccount` |  | |  | `hktid` |  |  |
-| `PostingDate` |  | |  | `posting_date` |  |  |
-| `GLAccount` |  | |  | `gl_account` |  |  |
-| `MemoRecordImport` |  | |  | `memorecordimportid` |  |  |
-| `MemoRecordIsLeadingDocument` |  | |  | `is_leading_doc` |  |  |
-| `MemoRecdOffsettingCompanyCode` |  | |  | `offset_company_code` |  |  |
-| `MemoRecordOffsettingHouseBank` |  | |  | `offset_hbkid` |  |  |
-| `MemoRecdOffstgHouseBankAccount` |  | |  | `offset_hktid` |  |  |
-| `MemoRecordPairingReason` |  | |  | `pairing_reason` |  |  |
-| `MemoRecdOffstgBkAcctInternalID` |  | |  | `offset_acc_id` |  |  |
-| `OffsettingMemoRecord` |  | |  | `offset_doc_id` |  |  |
-| `MemoRecdOffstgTransactionDate` |  | |  | `offset_transaction_date` |  |  |
+| `MemoRecord` | ✓ | |  | `document_id` | `NUMC(10)` | Memo Record Document ID |
+| `MemoRecordDescription` |  | |  | `description` | `CHAR(50)` | Memo Record Description |
+| `CompanyCode` |  | |  | `company_code` | `CHAR(4)` | Company Code |
+| `MemoRecordCategory` |  | |  | `category` | `CHAR(6)` | Memo Record Category |
+| `MemoRecordType` |  | |  | `planning_type` | `CHAR(2)` | Memo Record Type |
+| `PlanningLevel` |  | |  | `planning_level` | `CHAR(2)` | Planning Level |
+| `MemoRecordBalanceDateDimension` |  | |  | `date_dimension` | `CHAR(1)` | Date Dimension |
+| `TransactionDate` |  | |  | `transaction_date` | `DATS(8)` | Memo Record Value Date |
+| `MemoRecordExpirationDateTime` |  | |  | `expiration_datetime` | `DEC(21)` | Expiration Time |
+| `MemoRecordStatus_2` |  | |  | `status` | `CHAR(1)` | Memo Record Status |
+| `MemoRecordStatus` |  | |  | `status` | `CHAR(1)` | Memo Record Status |
+| `BankAccountInternalID` |  | |  | `acc_id` | `NUMC(10)` | Bank Account Technical ID |
+| `AmountInTransactionCurrency` |  | |  | `amount_in_transaction_currency` | `CURR(23)` | Amount in Transaction Currency |
+| `TransactionCurrency` |  | |  | `transaction_currency` | `CUKY(5)` | Transaction Currency |
+| `AmountInCompanyCodeCurrency` |  | |  | `amount_in_company_code_curr` | `CURR(23)` | Amount in Company Code Currency |
+| `CompanyCodeCurrency` |  | |  | `company_code_currency` | `CUKY(5)` | Company Code Currency |
+| `CashFlowReconciliationBundle` |  | |  | `source_rcn_bndl` | `NUMC(10)` | Cash Flow Reconciliation Bundle |
+| `CashPlanningGroup` |  | |  | `planning_group` | `CHAR(10)` | Planning Group |
+| `LiquidityItem` |  | |  | `liquidity_item` | `CHAR(16)` | Liquidity Item |
+| `BankStatementShortID` |  | |  | `kukey` | `NUMC(8)` | Bank Statement Short Key |
+| `BankStatementItem` |  | |  | `esnum` | `NUMC(5)` | Line Item Number |
+| `ProfitCenter` |  | |  | `profit_center` | `CHAR(10)` | Profit Center |
+| `Fund` |  | |  | `fund` | `CHAR(10)` | Fund |
+| `GrantID` |  | |  | `grant_nbr` | `CHAR(20)` | Grant |
+| `BusinessArea` |  | |  | `business_area` | `CHAR(4)` | Business Area |
+| `MemoRecordStatisticsIndicator` |  | |  | `statistics_indicator` | `CHAR(1)` | Statistics Indicator |
+| `MemoRecordCharacteristic` |  | |  | `characteristics` | `CHAR(25)` | Characteristics |
+| `MemoRecordInternalReference` |  | |  | `refer` | `CHAR(16)` | Reference |
+| `BankStatementDate` |  | |  | `azdat` | `DATS(8)` | Statement Date |
+| `MemoRecordChannel` |  | |  | `channel` | `CHAR(10)` | Memo Record Channel |
+| `CreationDate` |  | |  | `created_on` | `DATS(8)` | Creation Date |
+| `LastChangeDate` |  | |  | `changed_on` | `DATS(8)` | Last Change Date |
+| `CreatedByUser` |  | |  | `created_by` | `CHAR(12)` | Created By User |
+| `LastChangeByUser` |  | |  | `changed_by` | `CHAR(12)` | Last Changed By User |
+| `CreationDateTime` |  | |  | `created_at` | `DEC(21)` | Creation Date Time |
+| `LastChangeDateTime` |  | |  | `changed_at` | `DEC(21)` | Last Change Date Time |
+| `LocalLastChangeDateTime` |  | |  | `local_changed_at` | `DEC(21)` | Local Instance Last Change Date Time |
+| `HouseBank` |  | |  | `hbkid` | `CHAR(5)` | House Bank Key |
+| `HouseBankAccount` |  | |  | `hktid` | `CHAR(5)` | House Bank Account |
+| `PostingDate` |  | |  | `posting_date` | `DATS(8)` | Posting Date |
+| `GLAccount` |  | |  | `gl_account` | `CHAR(10)` | G/L Account |
+| `MemoRecordImport` |  | |  | `memorecordimportid` | `NUMC(10)` | Memo Record Import ID |
+| `MemoRecordIsLeadingDocument` |  | |  | `is_leading_doc` | `CHAR(1)` | Memo Record Is Leading Document |
+| `MemoRecdOffsettingCompanyCode` |  | |  | `offset_company_code` | `CHAR(4)` | Memo Record Offsetting Company Code |
+| `MemoRecordOffsettingHouseBank` |  | |  | `offset_hbkid` | `CHAR(5)` | Memo Record Offsetting House Bank |
+| `MemoRecdOffstgHouseBankAccount` |  | |  | `offset_hktid` | `CHAR(5)` | Memo Record Offsetting House Bank Account |
+| `MemoRecordPairingReason` |  | |  | `pairing_reason` | `CHAR(1)` | Memo Record Pairing Reason |
+| `MemoRecdOffstgBkAcctInternalID` |  | |  | `offset_acc_id` | `NUMC(10)` | Memo Record Offsetting Bank Account Technical ID |
+| `OffsettingMemoRecord` |  | |  | `offset_doc_id` | `NUMC(10)` | Offsetting Memo Record Document ID |
+| `MemoRecdOffstgTransactionDate` |  | |  | `offset_transaction_date` | `DATS(8)` | Memo Record Offsetting Value Date |
 | `_CompanyCode` | | ✓ | | | | |
 | `_MemoRecordCategoryText` | | ✓ | | | | |
 | `_Currency` | | ✓ | | | | |
