@@ -55,23 +55,23 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BankAccountChangeRequest` | ✓ | |  | `request_id` |  |  |
-| `BankAcctChangeReqHeadingText` |  | |  | `title` |  |  |
-| `BankAccountAction` |  | |  | `account_action` |  |  |
-| `BankAccountActionText` |  | | `_actionText` | `BankAccountActionText` |  |  |
-| `BankAccountChangeRequestStatus` |  | |  | `request_status` |  |  |
-| `BankAccountReqStatusText` |  | | `_requestStatusText` | `BankAccountReqStatusText` |  |  |
-| `CreatedByUser` |  | |  | `created_by` |  |  |
-| `CreationDate` |  | |  | `created_on` |  |  |
-| `BankAcctChangeRequestDueDate` |  | |  | `duedate` |  |  |
-| `LastChangedByUser` |  | |  | `lastchged_by` |  |  |
-| `BankAcctRequestProcess` |  | |  | `request_process` |  |  |
-| `BankAccountChangeRequestStep` |  | |  | `request_step` |  |  |
-| `LastChangeDate` |  | |  | `lastchged_on` |  |  |
-| `LastChangeTime` |  | |  | `lastchged_tm` |  |  |
-| `CreationTime` |  | |  | `created_tm` |  |  |
-| `ChangeRequestIsBypassCheck` |  | |  | `bypass_check_mass` |  |  |
-| `ChgReqBypassChkIsHidn` |  | |  | `cast ( case when bypass_check_mass = 'X' then '' else 'X' end as boolean preserving type )` |  |  |
+| `BankAccountChangeRequest` | ✓ | |  | `request_id` | `NUMC(12)` | Change Request ID |
+| `BankAcctChangeReqHeadingText` |  | |  | `title` | `CHAR(60)` | Title |
+| `BankAccountAction` |  | |  | `account_action` | `CHAR(2)` | Action Performed on Bank Account |
+| `BankAccountActionText` |  | | `_actionText` | `BankAccountActionText` | `CHAR(60)` | Bank Statement Status Description |
+| `BankAccountChangeRequestStatus` |  | |  | `request_status` | `CHAR(2)` | Change Request Status |
+| `BankAccountReqStatusText` |  | | `_requestStatusText` | `BankAccountReqStatusText` | `CHAR(60)` | Change Request Status |
+| `CreatedByUser` |  | |  | `created_by` | `CHAR(12)` | Created By |
+| `CreationDate` |  | |  | `created_on` | `DATS(8)` | Bank Account Created On |
+| `BankAcctChangeRequestDueDate` |  | |  | `duedate` | `DATS(8)` | Due Date |
+| `LastChangedByUser` |  | |  | `lastchged_by` | `CHAR(12)` | Last Changed By |
+| `BankAcctRequestProcess` |  | |  | `request_process` | `CHAR(2)` | Change Request Process |
+| `BankAccountChangeRequestStep` |  | |  | `request_step` | `CHAR(2)` | Change Request Step |
+| `LastChangeDate` |  | |  | `lastchged_on` | `DATS(8)` | Date of the Last Change |
+| `LastChangeTime` |  | |  | `lastchged_tm` | `TIMS(6)` | Time of Entry |
+| `CreationTime` |  | |  | `created_tm` | `TIMS(6)` | Time of Entry |
+| `ChangeRequestIsBypassCheck` |  | |  | `bypass_check_mass` | `CHAR(1)` | Bypass Check when Mass Change Payment Signatories |
+| `ChgReqBypassChkIsHidn` |  | |  | `cast ( case when bypass_check_mass = 'X' then '' else 'X' end as boolean preserving type )` | `CHAR(1)` | Boolean Variable (X = True, - = False, Space = Unknown) |
 | `_Bankaccount` | | ✓ | | | | |
 
 ## Associations

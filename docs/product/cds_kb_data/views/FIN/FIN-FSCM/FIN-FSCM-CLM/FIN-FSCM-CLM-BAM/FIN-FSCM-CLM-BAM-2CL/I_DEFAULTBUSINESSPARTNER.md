@@ -42,17 +42,17 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BankCountry` | ✓ | |  | `banks` |  |  |
-| `BankInternalID` | ✓ | |  | `bankl` |  |  |
-| `BusinessPartnerNumber` | ✓ | |  | `partner` |  |  |
-| `ValidTo` | ✓ | |  | `valid_to` |  |  |
-| `ValidFrom` |  | |  | `valid_from` |  |  |
-| `CreatedByUser` |  | |  | `created_by` |  |  |
-| `CreationDate` |  | |  | `created_at_dat` |  |  |
-| `CreationTime` |  | |  | `created_at_tim` |  |  |
-| `LastChangedByUser` |  | |  | `last_changed_by` |  |  |
-| `LastChangeDate` |  | |  | `last_changed_at_dat` |  |  |
-| `LastChangeTime` |  | |  | `last_changed_at_tim` |  |  |
+| `BankCountry` | ✓ | |  | `banks` | `CHAR(3)` | Bank Country/Region Key |
+| `BankInternalID` | ✓ | |  | `bankl` | `CHAR(15)` | Bank Keys |
+| `BusinessPartnerNumber` | ✓ | |  | `partner` | `CHAR(10)` | Business Partner Number |
+| `ValidTo` | ✓ | |  | `valid_to` | `DATS(8)` | Valid To |
+| `ValidFrom` |  | |  | `valid_from` | `DATS(8)` | Valid From |
+| `CreatedByUser` |  | |  | `created_by` | `CHAR(12)` | Created By |
+| `CreationDate` |  | |  | `created_at_dat` | `DATS(8)` | Created On |
+| `CreationTime` |  | |  | `created_at_tim` | `TIMS(6)` | Created At |
+| `LastChangedByUser` |  | |  | `last_changed_by` | `CHAR(12)` | Changed By |
+| `LastChangeDate` |  | |  | `last_changed_at_dat` | `DATS(8)` | Changed On |
+| `LastChangeTime` |  | |  | `last_changed_at_tim` | `TIMS(6)` | Last Changed Time |
 
 ## Source Code
 

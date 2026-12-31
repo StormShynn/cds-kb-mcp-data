@@ -53,13 +53,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Bank` | ✓ | |  |  |  |  |
-| `BankCountry` | ✓ | |  |  |  |  |
-| `BankName` |  | |  |  |  |  |
-| `CreditRating` |  | |  |  |  |  |
-| `NumberOfBankAccounts` |  | |  |  |  |  |
-| `NumberOfCompanyCodes` |  | |  |  |  |  |
-| `NrOfBanksRated` |  | |  | `1` |  |  |
+| `Bank` | ✓ | |  |  | `CHAR(15)` | Bank Keys |
+| `BankCountry` | ✓ | |  |  | `CHAR(3)` | Bank Country/Region Key |
+| `BankName` |  | |  |  | `CHAR(60)` | Name of Financial Institution |
+| `CreditRating` |  | |  |  | `CHAR(3)` | Rating |
+| `NumberOfBankAccounts` |  | |  |  | `INT4(10)` |  |
+| `NumberOfCompanyCodes` |  | |  |  | `INT4(10)` |  |
+| `NrOfBanksRated` |  | |  | `1` | `INT1(3)` |  |
 | `_Country` | | ✓ | | | | |
 | `_BPCreditWorthinessRating` | | ✓ | | | | |
 

@@ -41,26 +41,26 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `HouseBank` | ✓ | |  | `hbkid` |  |  |
-| `HouseBankAccount` | ✓ | |  | `hktid` |  |  |
-| `BankAccountInternalID` |  | |  | `acc_id` |  |  |
-| `BankInternalID` |  | | `_HouseBank` | `BankInternalID` |  |  |
-| `BankCountry` |  | | `_HouseBank` | `BankCountry` |  |  |
-| `CompanyCodeName` |  | | `_CompanyCode` | `CompanyCodeName` |  |  |
-| `SWIFTCode` |  | | `_HouseBank._Bank` | `SWIFTCode` |  |  |
-| `BankName` |  | | `_HouseBank._Bank` | `BankName` |  |  |
-| `BankNumber` |  | | `_HouseBank._Bank` | `Bank` |  |  |
-| `BankAccount` |  | |  | `bankn` |  |  |
-| `BankAccountAlternative` |  | |  | `bnkn2` |  |  |
-| `ReferenceInfo` |  | |  | `refzl` |  |  |
-| `BankControlKey` |  | |  | `bkont` |  |  |
-| `BankAccountCurrency` |  | |  | `waers` |  |  |
-| `IBAN` |  | | `_BankAccount` | `IBAN` |  |  |
-| `BankAccountDescription` |  | |  | `_BankAccount._Text[1: Language = $session.system_language].BankAccountDescription` |  |  |
-| `GLAccount` |  | |  | `hkont` |  |  |
-| `BankAccountHolderName` |  | | `_BankAccount` | `BankAccountHolderName` |  |  |
-| `BankAccountNumber` |  | | `_BankAccount` | `BankAccountNumber` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `HouseBank` | ✓ | |  | `hbkid` | `CHAR(5)` | House Bank ID |
+| `HouseBankAccount` | ✓ | |  | `hktid` | `CHAR(5)` | House Bank Account |
+| `BankAccountInternalID` |  | |  | `acc_id` | `NUMC(10)` | Bank Account Technical ID |
+| `BankInternalID` |  | | `_HouseBank` | `BankInternalID` | `CHAR(15)` | Bank Keys |
+| `BankCountry` |  | | `_HouseBank` | `BankCountry` | `CHAR(3)` | Bank Country/Region Key |
+| `CompanyCodeName` |  | | `_CompanyCode` | `CompanyCodeName` | `CHAR(25)` | Name of Company Code or Company |
+| `SWIFTCode` |  | | `_HouseBank._Bank` | `SWIFTCode` | `CHAR(11)` | SWIFT/BIC for International Payments |
+| `BankName` |  | | `_HouseBank._Bank` | `BankName` | `CHAR(60)` | Name of Financial Institution |
+| `BankNumber` |  | | `_HouseBank._Bank` | `Bank` | `CHAR(15)` | Bank Number |
+| `BankAccount` |  | |  | `bankn` | `CHAR(18)` | Bank Account Number |
+| `BankAccountAlternative` |  | |  | `bnkn2` | `CHAR(24)` | Alternative Bank Account Number (for Ambiguous Acct Number) |
+| `ReferenceInfo` |  | |  | `refzl` | `CHAR(27)` | Reference Information |
+| `BankControlKey` |  | |  | `bkont` | `CHAR(2)` | Bank Control Key |
+| `BankAccountCurrency` |  | |  | `waers` | `CUKY(5)` | Currency Key |
+| `IBAN` |  | | `_BankAccount` | `IBAN` | `CHAR(34)` | IBAN (International Bank Account Number) |
+| `BankAccountDescription` |  | |  | `_BankAccount._Text[1: Language = $session.system_language].BankAccountDescription` | `CHAR(60)` | Account Description |
+| `GLAccount` |  | |  | `hkont` | `CHAR(10)` | General Ledger Account |
+| `BankAccountHolderName` |  | | `_BankAccount` | `BankAccountHolderName` | `CHAR(60)` | Bank Account Holder |
+| `BankAccountNumber` |  | | `_BankAccount` | `BankAccountNumber` | `CHAR(40)` | Bank Account Number |
 | `_BankAccount` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_HouseBank` | | ✓ | | | | |

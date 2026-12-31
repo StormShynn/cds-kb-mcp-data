@@ -41,39 +41,39 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `HouseBank` | ✓ | |  | `hbkid` |  |  |
-| `BankCountry` |  | |  | `banks` |  |  |
-| `BankInternalID` |  | |  | `bankl` |  |  |
-| `PhoneNumber1` |  | |  | `telf1` |  |  |
-| `TaxID1` |  | |  | `stcd1` |  |  |
-| `ContactPersonName` |  | |  | `name1` |  |  |
-| `Language` |  | |  | `spras` |  |  |
-| `BusinessPlace` |  | |  | `bupla` |  |  |
-| `EDIPartner` |  | |  | `edipn` |  |  |
-| `EDISignatureType` |  | |  | `edisn` |  |  |
-| `DataMediumExchangeBank` |  | |  | `dtbid` |  |  |
-| `DataMediumReceivingBank` |  | |  | `dtelz` |  |  |
-| `CustomerByHouseBank` |  | |  | `dtkid` |  |  |
-| `BankControlKey` |  | |  | `dtgko` |  |  |
-| `DataExchangeInstruction` |  | |  | `dtaws` |  |  |
-| `ExecutionLeadDays` |  | |  | `dtvta` |  |  |
-| `CentralBankReportIsRequired` |  | |  | `dtxbb` |  |  |
-| `RegionByCentralBank` |  | |  | `dtlbe` |  |  |
-| `PaymentIsForwardedToCentralBk` |  | |  | `dtxms` |  |  |
-| `ChargeAccountCurrencyISOCode` |  | |  | `dtgis` |  |  |
-| `ChargeAccount` |  | |  | `dtgbk` |  |  |
-| `ChargeAccountBank` |  | |  | `dtglz` |  |  |
-| `OrderingCompanyByBank` |  | |  | `dtfin` |  |  |
-| `DefaultPartnerValidToDate` |  | | `_DefaultableBP` | `ValidTo` |  |  |
-| `DefaultPartnerValidFromDate` |  | | `_DefaultableBP` | `ValidFrom` |  |  |
-| `DefaultPartnerNo` |  | | `_DefaultableBP` | `BusinessPartnerNumber` |  |  |
-| `RiskPartnerValidToDate` |  | | `_RiskBP` | `ValidTo` |  |  |
-| `RiskPartnerValidFromDate` |  | | `_RiskBP` | `ValidFrom` |  |  |
-| `RiskPartnerNo` |  | | `_RiskBP` | `BusinessPartnerNumber` |  |  |
-| `DataExchangeInstructionKey` |  | |  | `dtaws` |  |  |
-| `HouseBankChargeAccount` |  | |  | `dtgbk` |  |  |
-| `HsBkIsInstantBalanceEnabled` |  | |  | `insbalenabled` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `HouseBank` | ✓ | |  | `hbkid` | `CHAR(5)` | Short Key for a House Bank |
+| `BankCountry` |  | |  | `banks` | `CHAR(3)` | Bank Country/Region Key |
+| `BankInternalID` |  | |  | `bankl` | `CHAR(15)` | Bank Keys |
+| `PhoneNumber1` |  | |  | `telf1` | `CHAR(16)` | First telephone number |
+| `TaxID1` |  | |  | `stcd1` | `CHAR(16)` | Tax Number 1 |
+| `ContactPersonName` |  | |  | `name1` | `CHAR(30)` | Name of contact person |
+| `Language` |  | |  | `spras` | `LANG(1)` | Language Key |
+| `BusinessPlace` |  | |  | `bupla` | `CHAR(4)` | Business Place |
+| `EDIPartner` |  | |  | `edipn` | `CHAR(10)` | House Bank Partner Number |
+| `EDISignatureType` |  | |  | `edisn` | `CHAR(1)` | Type of Signature |
+| `DataMediumExchangeBank` |  | |  | `dtbid` | `CHAR(5)` | DME Bank Identification |
+| `DataMediumReceivingBank` |  | |  | `dtelz` | `CHAR(15)` | Bank Number of the Bank Receiving the Data Medium |
+| `CustomerByHouseBank` |  | |  | `dtkid` | `CHAR(18)` | Customer ID at House Bank |
+| `BankControlKey` |  | |  | `dtgko` | `CHAR(2)` | Bank Control Key |
+| `DataExchangeInstruction` |  | |  | `dtaws` | `CHAR(2)` | Instruction Key for Data Medium Exchange |
+| `ExecutionLeadDays` |  | |  | `dtvta` | `NUMC(2)` | Lead Days for Date of Execution |
+| `CentralBankReportIsRequired` |  | |  | `dtxbb` | `CHAR(1)` | Create Central Bank Report |
+| `RegionByCentralBank` |  | |  | `dtlbe` | `NUMC(2)` | Area Number |
+| `PaymentIsForwardedToCentralBk` |  | |  | `dtxms` | `CHAR(1)` | Forward Payment Data to the Central Bank |
+| `ChargeAccountCurrencyISOCode` |  | |  | `dtgis` | `CHAR(3)` | ISO Currency Code for Charge Account |
+| `ChargeAccount` |  | |  | `dtgbk` | `CHAR(35)` | Account Number of the Charge Account |
+| `ChargeAccountBank` |  | |  | `dtglz` | `CHAR(15)` | Charge Account Bank Number |
+| `OrderingCompanyByBank` |  | |  | `dtfin` | `CHAR(20)` | Company Number of Ordering Party |
+| `DefaultPartnerValidToDate` |  | | `_DefaultableBP` | `ValidTo` | `DATS(8)` | Valid To |
+| `DefaultPartnerValidFromDate` |  | | `_DefaultableBP` | `ValidFrom` | `DATS(8)` | Valid From |
+| `DefaultPartnerNo` |  | | `_DefaultableBP` | `BusinessPartnerNumber` | `CHAR(10)` | Business Partner Number |
+| `RiskPartnerValidToDate` |  | | `_RiskBP` | `ValidTo` | `DATS(8)` | Valid To |
+| `RiskPartnerValidFromDate` |  | | `_RiskBP` | `ValidFrom` | `DATS(8)` | Valid From |
+| `RiskPartnerNo` |  | | `_RiskBP` | `BusinessPartnerNumber` | `CHAR(10)` | Business Partner Number |
+| `DataExchangeInstructionKey` |  | |  | `dtaws` | `CHAR(2)` | Instruction Key for Data Medium Exchange |
+| `HouseBankChargeAccount` |  | |  | `dtgbk` | `CHAR(35)` | Account Number of the Charge Account |
+| `HsBkIsInstantBalanceEnabled` |  | |  | `insbalenabled` | `CHAR(1)` | Instant Balances Enabled |
 | `_Bank` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 
