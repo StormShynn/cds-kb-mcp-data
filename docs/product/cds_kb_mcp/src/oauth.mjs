@@ -135,11 +135,18 @@ function randomCode() {
   return randomBytes(24).toString('hex');
 }
 
+// Plain loop instead of /\/+$/, which backtracks quadratically on long runs of "/".
+function stripTrailingSlashes(s) {
+  let end = s.length;
+  while (end > 0 && s[end - 1] === '/') end--;
+  return s.slice(0, end);
+}
+
 export function issuerOf(req) {
   const explicit = (process.env.CDS_KB_PUBLIC_URL || '').trim();
-  if (explicit) return explicit.replace(/\/+$/, '');
+  if (explicit) return stripTrailingSlashes(explicit);
   const proto = req.headers['x-forwarded-proto'] || req.protocol || 'https';
-  return `${proto}://${req.get('host')}`.replace(/\/+$/, '');
+  return stripTrailingSlashes(`${proto}://${req.get('host')}`);
 }
 
 function signingKey() {

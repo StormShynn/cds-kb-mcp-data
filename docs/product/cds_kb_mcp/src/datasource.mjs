@@ -103,6 +103,15 @@ function filterSections(md, requestedSections) {
   return valid.map((s) => parsed[s]).filter(Boolean).join('\n\n');
 }
 
+// View names come from MCP/REST callers and end up in file paths and request
+// URLs. Real names only use A-Z 0-9 _ and "."; anything else (?, #, %2F, …)
+// could redirect the lookup to a different file or ref, so reject it.
+export function safeViewName(name) {
+  const safe = path.basename(String(name)).replace(/\.md$/i, '').toUpperCase();
+  if (!/^[A-Z0-9_.]+$/.test(safe)) throw new Error('Invalid view name');
+  return safe;
+}
+
 // ── Cache TTL ──────────────────────────────────────────────────────────────
 // Default 1 hour — short enough that a long-running session picks up upstream
 // updates without restart. The version.json check at startup short-circuits
@@ -156,7 +165,7 @@ export class LocalDataSource {
     }
   }
   async getView(name) {
-    const safe = path.basename(name).replace(/\.md$/i, '').toUpperCase();
+    const safe = safeViewName(name);
     let relPath = path.join('views', `${safe}.md`);
     try {
       const pathMap = JSON.parse(await fs.readFile(path.join(this.root, 'index', 'view-paths.json'), 'utf-8'));
@@ -468,7 +477,7 @@ export class RemoteDataSource {
   }
 
   async getView(name) {
-    const safe = path.basename(name).replace(/\.md$/i, '').toUpperCase();
+    const safe = safeViewName(name);
     const pathMap = await this.#loadPathMap();
     const relPath = (pathMap && pathMap[safe]) || `views/${safe}.md`;
     const cacheFile = path.join(this.cacheDir, relPath);
@@ -777,7 +786,7 @@ export class S3DataSource {
   }
 
   async getView(name) {
-    const safe = path.basename(name).replace(/\.md$/i, '').toUpperCase();
+    const safe = safeViewName(name);
     const pathMap = await this.#loadPathMap();
     const relPath = (pathMap && pathMap[safe]) || `views/${safe}.md`;
     const cacheFile = path.join(this.cacheDir, relPath);

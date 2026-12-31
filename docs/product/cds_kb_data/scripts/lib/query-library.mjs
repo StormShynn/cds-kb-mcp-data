@@ -33,7 +33,7 @@ export function slugifyLibraryId(title) {
   return String(title || 'query')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
+    .replace(/^-|-$/g, '') // runs are already collapsed to a single '-'
     .slice(0, 64) || 'query';
 }
 

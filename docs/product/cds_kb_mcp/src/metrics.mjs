@@ -22,11 +22,16 @@ function ensureMetric(name, type, help, labelNames = []) {
   return m;
 }
 
+// Prometheus text format: escape backslash first, then quote and newline.
+export function escapeLabel(v) {
+  return String(v).replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\n/g, '\\n');
+}
+
 function labelKey(labelValues = {}) {
   if (!Object.keys(labelValues).length) return '';
   return Object.entries(labelValues)
     .sort(([a], [b]) => (a < b ? -1 : 1))
-    .map(([k, v]) => `${k}="${String(v).replace(/"/g, '\\"')}"`)
+    .map(([k, v]) => `${k}="${escapeLabel(v)}"`)
     .join(',');
 }
 
