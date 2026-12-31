@@ -1,6 +1,6 @@
 ---
 name: I_CRDTMPAYTBEHAVIORKEYFIGS
-description: "Payment Behavior Newest Key Figures"
+description: "This CDS view provides a consolidated snapshot of the latest key figures related to credit management payment behavior. It exposes payment behavior metrics such as days sales outstanding, days in arrears, and outstanding amounts for use in analytical reporting and credit risk assessment processes. This CDS view provides the data to answer the following business questions: What are the most recent payment behavior metrics for a particular business partner and credit segment? How is payment punctuality and outstanding exposure trending by business partner or segment? Which partners have frequent or critical arrears situations in their payment behavior? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views."
 app_component: FIN-FSCM-CR-2CL
 software_component: SAPSCORE
 release_state: released
@@ -12,7 +12,7 @@ atc_state: released
 system_type: S/4HANA Cloud Public Edition
 source_available: false
 source_url: https://api.sap.com/odata/1.0/catalog.svc/CdsViewsContent.CdsViews('I_CRDTMPAYTBEHAVIORKEYFIGS')/$value
-semantic_en: "Payment Behavior Newest Key Figures"
+semantic_en: "This CDS view provides a consolidated snapshot of the latest key figures related to credit management payment behavior. It exposes payment behavior metrics such as days sales outstanding, days in arrears, and outstanding amounts for use in analytical reporting and credit risk assessment processes. This CDS view provides the data to answer the following business questions: What are the most recent payment behavior metrics for a particular business partner and credit segment? How is payment punctuality and outstanding exposure trending by business partner or segment? Which partners have frequent or critical arrears situations in their payment behavior? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views."
 tags:
   - FIN
   - bo:companycode
@@ -27,7 +27,7 @@ tags:
 ---
 # I_CRDTMPAYTBEHAVIORKEYFIGS
 
-**Payment Behavior Newest Key Figures**
+**This CDS view provides a consolidated snapshot of the latest key figures related to credit management payment behavior. It exposes payment behavior metrics such as days sales outstanding, days in arrears, and outstanding amounts for use in analytical reporting and credit risk assessment processes. This CDS view provides the data to answer the following business questions: What are the most recent payment behavior metrics for a particular business partner and credit segment? How is payment punctuality and outstanding exposure trending by business partner or segment? Which partners have frequent or critical arrears situations in their payment behavior? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views.**
 
 | Property | Value |
 |---|---|

@@ -1,13 +1,13 @@
 ---
 name: _DCO_I_ACCTCLASSIFICATIONTEXT
-description: "Account Classification - Text"
+description: "This CDS view provides access to account classification data used in collection processes. It serves as a basic interface view for retrieving account classification information from the underlying database table. This CDS view provides the data to answer the following business questions: What are the available account classifications in the system? How are accounts categorized for collection purposes? What classification is assigned to a specific account? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views."
 app_component: FIN-FSCM-COL-2CL
 software_component: SAPSCORE
 release_state: released
 system_type: S/4HANA Cloud Public Edition
 source_available: false
 source_url: https://api.sap.com/odata/1.0/catalog.svc/CdsViewsContent.CdsViews('_DCO_I_ACCTCLASSIFICATIONTEXT')/$value
-semantic_en: "Account Classification - Text"
+semantic_en: "This CDS view provides access to account classification data used in collection processes. It serves as a basic interface view for retrieving account classification information from the underlying database table. This CDS view provides the data to answer the following business questions: What are the available account classifications in the system? How are accounts categorized for collection purposes? What classification is assigned to a specific account? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views."
 tags:
   - FIN
   - account
@@ -22,7 +22,7 @@ tags:
 ---
 # _DCO_I_ACCTCLASSIFICATIONTEXT
 
-**Account Classification - Text**
+**This CDS view provides access to account classification data used in collection processes. It serves as a basic interface view for retrieving account classification information from the underlying database table. This CDS view provides the data to answer the following business questions: What are the available account classifications in the system? How are accounts categorized for collection purposes? What classification is assigned to a specific account? To help you decide which CDS view to use for your purposes, SAP has introduced the annotation ObjectModel.supportedCapabilities that indicates the most appropriate use cases for each CDS view. To find out what use cases are best supported by this CDS view, access the entry of the CDS view in the View Browser app and find the values for this annotation under the Annotation tab. For more information, see Supported Capabilities for CDS Views.**
 
 | Property | Value |
 |---|---|
