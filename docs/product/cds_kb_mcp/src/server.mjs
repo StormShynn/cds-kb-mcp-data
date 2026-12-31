@@ -1703,7 +1703,7 @@ async function main() {
 
     // ── OAuth 2.1 discovery + endpoints (mounted only when enabled) ──────────
     if (oauthEnabled()) {
-      app.get('/.well-known/oauth-protected-resource', (req, res) => {
+      app.get('/.well-known/oauth-protected-resource', limiter, (req, res) => {
         const metaDoc = buildOAuthMetadata(req);
         res.json({
           resource: `${metaDoc.issuer}/mcp`,
@@ -1712,7 +1712,7 @@ async function main() {
           resource_name: 'cds-kb-mcp SAP CDS knowledge base',
         });
       });
-      app.get('/.well-known/oauth-authorization-server', (req, res) => {
+      app.get('/.well-known/oauth-authorization-server', limiter, (req, res) => {
         res.json(buildOAuthMetadata(req));
       });
       // authorize/token/register are rate-limited too — minting codes,
