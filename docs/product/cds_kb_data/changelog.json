@@ -96611,5 +96611,49 @@
     "tags": 11,
     "error": null,
     "sourceUrl": "https://api.sap.com/odata/1.0/catalog.svc/CdsViewsContent.CdsViews('I_TAXPRICINGPROCEDUREITEM')/$value"
+  },
+  {
+    "viewName": "ZSCV_CDSVIEW.DDLS",
+    "action": "added",
+    "timestamp": "2026-12-31T13:59:29.655Z",
+    "source": "github",
+    "fields": 26,
+    "associations": 5,
+    "tags": 0,
+    "error": null,
+    "sourceUrl": "https://github.com/alwinvandeput/zscv_search_cds_views/blob/bc7197a3c1b03cfa42769be7c35e54cc2774318b/src/zscv_cdsview.ddls.asddls"
+  },
+  {
+    "viewName": "ZR_APG_POINT.DDLS",
+    "action": "added",
+    "timestamp": "2026-12-31T13:59:30.148Z",
+    "source": "github",
+    "fields": 15,
+    "associations": 1,
+    "tags": 3,
+    "error": null,
+    "sourceUrl": "https://github.com/greltel/abap-point-gate/blob/a7ddbe0b1477d48d504573d68fa24f45eecd4a1e/src/zr_apg_point.ddls.asddls"
+  },
+  {
+    "viewName": "ZTT_I_DOMAIN.DDLS",
+    "action": "added",
+    "timestamp": "2026-12-31T13:59:31.087Z",
+    "source": "github",
+    "fields": 3,
+    "associations": 1,
+    "tags": 0,
+    "error": null,
+    "sourceUrl": "https://github.com/jrodriguez-rc/abap-tasks-tracker/blob/4cf4b91e60a2d456968474ddaed3d870f4d5382f/src/ztt_i_domain.ddls.asddls"
+  },
+  {
+    "viewName": "ZR_ORDERITEM.DDLS",
+    "action": "added",
+    "timestamp": "2026-12-31T13:59:32.146Z",
+    "source": "github",
+    "fields": 8,
+    "associations": 1,
+    "tags": 3,
+    "error": null,
+    "sourceUrl": "https://github.com/SAP-samples/abap-platform-rap-transactional-outbox-with-bgpf/blob/8cd3f64340db119e1e8ae0c30e0da650c584fd9c/src/zr_orderitem.ddls.asddls"
   }
 ]
