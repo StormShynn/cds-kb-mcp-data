@@ -110,7 +110,9 @@ jobs:
             exit 0
           fi
 
-          if git diff --quiet HEAD -- views/ index/; then
+          # Only views/ counts: the rebuilt index/ always differs, and an index-only
+          # PR carries no descriptions yet blocks every later run (#142, #216).
+          if git diff --quiet HEAD -- views/; then
             echo "ℹ️  No new descriptions to commit (all views already enriched?)"
             exit 0
           fi
