@@ -39,8 +39,8 @@
 // LLM_ENRICH_API_KEY.
 //
 // Provider defaults (see PROVIDERS below):
-//   groq       -> llama-3.1-8b-instant   (14,400 req/day free tier)
-//   openrouter -> meta-llama/llama-3.1-8b-instruct:free (50 req/day free)
+//   groq       -> openai/gpt-oss-20b (free tier; Groq's replacement for llama-3.1-8b-instant)
+//   openrouter -> google/gemma-4-31b-it:free (50 req/day free)
 //   openai     -> gpt-4o-mini (paid — billed to the OPENAI_API_KEY account)
 
 import fs from 'node:fs/promises';
@@ -54,12 +54,12 @@ import { parseMdTable } from './lib/md-table.mjs';
 const PROVIDERS = {
   groq: {
     baseUrl: 'https://api.groq.com/openai/v1',
-    defaultModel: 'llama-3.1-8b-instant',
+    defaultModel: 'openai/gpt-oss-20b',
     apiKeyEnv: ['GROQ_API_KEY', 'LLM_ENRICH_API_KEY'],
   },
   openrouter: {
     baseUrl: 'https://openrouter.ai/api/v1',
-    defaultModel: 'meta-llama/llama-3.1-8b-instruct:free',
+    defaultModel: 'google/gemma-4-31b-it:free',
     apiKeyEnv: ['OPENROUTER_API_KEY', 'LLM_ENRICH_API_KEY'],
   },
   openai: {
@@ -288,7 +288,9 @@ async function callLLMOnce(view, p) {
       { role: 'user', content: buildPrompt(view) },
     ],
     temperature: 0.2,
-    max_tokens: 400,
+    // Reasoning models spend part of this budget before the JSON answer.
+    max_tokens: 1500,
+    ...(p.model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'low' } : {}),
   };
   const resp = await fetch(`${p.baseUrl}/chat/completions`, {
     method: 'POST',
@@ -356,6 +358,11 @@ async function callLLM(view, chain) {
       return { ...(await callWithRetry(view, p)), provider: p.name };
     } catch (err) {
       lastErr = err;
+      // One malformed answer is a problem with this view, not the provider.
+      if (!/API \d{3}|fetch failed|abort|timeout/i.test(String(err.message))) {
+        console.error(`⚠️  [${p.name}] unusable answer for ${view.name} — trying next provider (${err.message.slice(0, 120)})`);
+        continue;
+      }
       deadProviders.add(p.name);
       console.error(`⚠️  [${p.name}] exhausted retries — falling back to next provider for the rest of this run (${err.message.slice(0, 120)})`);
     }
@@ -425,6 +432,8 @@ async function main() {
   }
 
   console.log(`\nDone: ${ok} enriched, ${failed} failed, ${unchanged} unchanged.`);
+  // Every provider dead and nothing written: fail the run so it gets noticed.
+  if (ok === 0 && deadProviders.size >= providerChain.length) process.exitCode = 1;
   console.log('Next: run `npm run rebuild-index` (and the search-page generators) so the new semantic_en/vi reach the index.');
 }
 
