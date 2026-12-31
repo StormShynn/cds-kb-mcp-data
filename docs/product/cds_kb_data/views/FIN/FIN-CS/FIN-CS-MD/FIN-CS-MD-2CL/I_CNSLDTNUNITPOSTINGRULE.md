@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnitPostingRule` | ✓ | |  | `cast( _UnitAttributeValue.CnsldtnUnitAttributeValue as fincs_unitpostingrule preserving type )` |  |  |
+| `ConsolidationUnitPostingRule` | ✓ | |  | `cast( _UnitAttributeValue.CnsldtnUnitAttributeValue as fincs_unitpostingrule preserving type )` | `CHAR(30)` | Posting Rule Selection Attribute |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnSubassignment` | ✓ | |  |  |  |  |
-| `CnsldtnSubassignmentText` |  | |  | `cast(_SubAssignment._Text[1: Language=$session.system_language].CnsldtnSubassignmentText as fincs_description_text_40 preserving type )` |  |  |
+| `CnsldtnSubassignment` | ✓ | |  |  | `CHAR(30)` | Consolidation Subsassignment |
+| `CnsldtnSubassignmentText` |  | |  | `cast(_SubAssignment._Text[1: Language=$session.system_language].CnsldtnSubassignmentText as fincs_description_text_40 preserving type )` | `CHAR(40)` | Description |
 
 ## Source Code
 

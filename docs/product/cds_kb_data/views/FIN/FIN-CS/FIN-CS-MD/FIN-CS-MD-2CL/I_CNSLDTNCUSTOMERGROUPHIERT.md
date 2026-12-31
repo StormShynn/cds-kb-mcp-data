@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `CnsldtnCustomerGroupHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_customergrouphierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnCustomerGroupHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_customergrouphiertext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnCustomerGroupHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_customergrouphierarchy preserving type )` | `CHAR(40)` | Consolidation Customer Group Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnCustomerGroupHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_customergrouphiertext preserving type )` | `CHAR(50)` | Consolidation Customer Group Hierarchy Description |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

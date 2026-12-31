@@ -53,17 +53,17 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NFTransptVolumesSequence` | ✓ | |  | `counter` |  |  |
-| `BR_NFTransportedVolumeQtyVal` |  | |  | `cast(NFTransportedVolume.qvol as logbr_trans_vol_quan preserving type)` |  |  |
-| `BR_NFTransportedVolumeType` |  | |  | `cast(NFTransportedVolume.esp as logbr_trans_vol_type preserving type)` |  |  |
-| `BR_NFTransptVolumeTrademark` |  | |  | `cast(NFTransportedVolume.marca as logbr_trans_vol_trademark preserving type)` |  |  |
-| `BR_NFTransportedVolumeID` |  | |  | `cast(NFTransportedVolume.nvol as logbr_trans_vol_number preserving type)` |  |  |
-| `BR_NFTransptVolNetWeightUnit` |  | |  | `cast('KG' as msehi)` |  |  |
-| `BR_NFTransptVolumeNetWeight` |  | |  | `cast(NFTransportedVolume.pesol as logbr_trans_vol_net preserving type)` |  |  |
-| `BR_NFTransptVolGrossWgtUnit` |  | |  | `cast('KG' as msehi)` |  |  |
-| `BR_NFTransptVolumeGrossWeight` |  | |  | `cast(NFTransportedVolume.pesob as logbr_trans_vol_gross preserving type)` |  |  |
-| `BR_NFTransportedVolumeSeal` |  | |  | `nlacre` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NFTransptVolumesSequence` | ✓ | |  | `counter` | `NUMC(4)` | Counter |
+| `BR_NFTransportedVolumeQtyVal` |  | |  | `cast(NFTransportedVolume.qvol as logbr_trans_vol_quan preserving type)` | `DEC(15)` | Volume Quantity |
+| `BR_NFTransportedVolumeType` |  | |  | `cast(NFTransportedVolume.esp as logbr_trans_vol_type preserving type)` | `CHAR(60)` | Volume Type |
+| `BR_NFTransptVolumeTrademark` |  | |  | `cast(NFTransportedVolume.marca as logbr_trans_vol_trademark preserving type)` | `CHAR(60)` | Volume Trademark |
+| `BR_NFTransportedVolumeID` |  | |  | `cast(NFTransportedVolume.nvol as logbr_trans_vol_number preserving type)` | `CHAR(60)` | Volume Number |
+| `BR_NFTransptVolNetWeightUnit` |  | |  | `cast('KG' as msehi)` | `UNIT(3)` | Unit of Measurement |
+| `BR_NFTransptVolumeNetWeight` |  | |  | `cast(NFTransportedVolume.pesol as logbr_trans_vol_net preserving type)` | `DEC(15)` | Net Weight |
+| `BR_NFTransptVolGrossWgtUnit` |  | |  | `cast('KG' as msehi)` | `UNIT(3)` | Unit of Measurement |
+| `BR_NFTransptVolumeGrossWeight` |  | |  | `cast(NFTransportedVolume.pesob as logbr_trans_vol_gross preserving type)` | `DEC(15)` | Gross Weight |
+| `BR_NFTransportedVolumeSeal` |  | |  | `nlacre` | `CHAR(60)` | Seal Number |
 | `_BR_NFTransptVolNetWeightUnit` | | ✓ | | | | |
 | `_BR_NFTransptVolGrossWgtUnit` | | ✓ | | | | |
 

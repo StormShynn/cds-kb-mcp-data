@@ -41,42 +41,42 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `EDCTaxAuthRecordUUID` | ✓ | |  | `record_guid` |  |  |
-| `TaxInvoiceApprovalNmbr` |  | |  | `apprvl_no` |  |  |
-| `Currency` |  | |  | `waers` |  |  |
-| `EDCTaxableAmount` |  | |  | `tax_base_amt` |  |  |
-| `EDCTaxAmount` |  | |  | `tax_amount` |  |  |
-| `TotalAmountInCoCodeCrcy` |  | |  | `amount` |  |  |
-| `KR_EDocTransferDate` |  | |  | `transfer_date` |  |  |
-| `AccountingDocument` |  | |  | `belnr` |  |  |
-| `InvoiceDate` |  | |  | `invoice_date` |  |  |
-| `KR_ElectronicDocumentIssueDate` |  | |  | `issue_date` |  |  |
-| `KR_EDocSuplrRegistrationNumber` |  | |  | `s_supplier_stcd2` |  |  |
-| `KR_EDocSupplierBusinessPlace` |  | |  | `s_business_place` |  |  |
-| `KR_EDocSupplierCompanyName` |  | |  | `s_company_name` |  |  |
-| `KR_EDocSuplrRepresentativeName` |  | |  | `s_repres` |  |  |
-| `KR_EDocSupplierAddress` |  | |  | `s_address` |  |  |
-| `KR_EDocBuyerRegistrationNumber` |  | |  | `b_supplier_stcd2` |  |  |
-| `KR_EDocBuyerBusinessPlace` |  | |  | `b_business_place` |  |  |
-| `KR_EDocBuyerCompanyName` |  | |  | `b_company_name` |  |  |
-| `KR_EDocBuyerRepresentativeName` |  | |  | `b_repres` |  |  |
-| `KR_EDocBuyerAddress` |  | |  | `b_address` |  |  |
-| `KR_EDocTxInvoiceClassification` |  | |  | `invc_clfn` |  |  |
-| `KR_EDocInvoiceType` |  | |  | `invoice_type` |  |  |
-| `KR_EDocIssuanceType` |  | |  | `issuance_type` |  |  |
-| `KR_ElectronicDocumentRemark` |  | |  | `remark` |  |  |
-| `KR_EDocReceiptBilling` |  | |  | `rcpt_billg` |  |  |
-| `KR_EDocBuyrRespPersnEmlAddr1` |  | |  | `buyer_email` |  |  |
-| `KR_EDocBuyrRespPersnEmlAddr2` |  | |  | `buyer_email1` |  |  |
-| `KR_EDocBuyrRespPersnEmlAddr3` |  | |  | `buyer_email2` |  |  |
-| `KR_ElectronicDocumentItemDate` |  | |  | `item_date` |  |  |
-| `KR_ElectronicDocumentItemName` |  | |  | `item_name` |  |  |
-| `KR_ElectronicDocumentItemUnit` |  | |  | `item_unit_n` |  |  |
-| `KR_EDocItemQuantity` |  | |  | `item_quantity_n` |  |  |
-| `KR_EDocItmUntPriceInCoCodeCrcy` |  | |  | `item_unit_price` |  |  |
-| `TaxBaseAmountInCoCodeCrcy` |  | |  | `item_base_amt` |  |  |
-| `TaxAmountInCoCodeCrcy` |  | |  | `item_tax_amount` |  |  |
-| `KR_EDocItemRemark` |  | |  | `item_remarks` |  |  |
+| `EDCTaxAuthRecordUUID` | ✓ | |  | `record_guid` | `CHAR(32)` | Record GUID |
+| `TaxInvoiceApprovalNmbr` |  | |  | `apprvl_no` | `CHAR(27)` | Approval ID for Tax Invoice of South Korea |
+| `Currency` |  | |  | `waers` | `CUKY(5)` | Currency Key |
+| `EDCTaxableAmount` |  | |  | `tax_base_amt` | `CURR(23)` | Tax Base Amount in Local Currency |
+| `EDCTaxAmount` |  | |  | `tax_amount` | `CURR(23)` | Tax Amount in Local Currency |
+| `TotalAmountInCoCodeCrcy` |  | |  | `amount` | `CURR(23)` | Amount in local currency |
+| `KR_EDocTransferDate` |  | |  | `transfer_date` | `DATS(8)` | Transfer Date of Tax Invoice |
+| `AccountingDocument` |  | |  | `belnr` | `CHAR(10)` | Document Number of an Invoice Document |
+| `InvoiceDate` |  | |  | `invoice_date` | `DATS(8)` | Invoice Date in Document |
+| `KR_ElectronicDocumentIssueDate` |  | |  | `issue_date` | `DATS(8)` | Issue Date |
+| `KR_EDocSuplrRegistrationNumber` |  | |  | `s_supplier_stcd2` | `CHAR(11)` | Supplier: Business Registration Number |
+| `KR_EDocSupplierBusinessPlace` |  | |  | `s_business_place` | `CHAR(4)` | Supplier: Business Place |
+| `KR_EDocSupplierCompanyName` |  | |  | `s_company_name` | `CHAR(30)` | Supplier: Company Name |
+| `KR_EDocSuplrRepresentativeName` |  | |  | `s_repres` | `CHAR(100)` | Supplier: Representative Name |
+| `KR_EDocSupplierAddress` |  | |  | `s_address` | `CHAR(100)` | Supplier: Address |
+| `KR_EDocBuyerRegistrationNumber` |  | |  | `b_supplier_stcd2` | `CHAR(11)` | Buyer: Business Registration Number |
+| `KR_EDocBuyerBusinessPlace` |  | |  | `b_business_place` | `CHAR(4)` | Buyer: Business Place |
+| `KR_EDocBuyerCompanyName` |  | |  | `b_company_name` | `CHAR(30)` | Buyer: Company Name |
+| `KR_EDocBuyerRepresentativeName` |  | |  | `b_repres` | `CHAR(100)` | Buyer: Representative Name |
+| `KR_EDocBuyerAddress` |  | |  | `b_address` | `CHAR(100)` | Buyer: Address |
+| `KR_EDocTxInvoiceClassification` |  | |  | `invc_clfn` | `CHAR(20)` | Classification for Electronic Tax Invoice |
+| `KR_EDocInvoiceType` |  | |  | `invoice_type` | `CHAR(20)` | Type of Electronic Tax Invoice |
+| `KR_EDocIssuanceType` |  | |  | `issuance_type` | `CHAR(30)` | Issue Type |
+| `KR_ElectronicDocumentRemark` |  | |  | `remark` | `CHAR(100)` | Remark |
+| `KR_EDocReceiptBilling` |  | |  | `rcpt_billg` | `CHAR(20)` | Billing or Receipt |
+| `KR_EDocBuyrRespPersnEmlAddr1` |  | |  | `buyer_email` | `CHAR(100)` | Supplier: Email Address of Person Responsible |
+| `KR_EDocBuyrRespPersnEmlAddr2` |  | |  | `buyer_email1` | `CHAR(100)` | Buyer: Email Address 1 of Person Responsible |
+| `KR_EDocBuyrRespPersnEmlAddr3` |  | |  | `buyer_email2` | `CHAR(100)` | Buyer: Email Address 2 of Person Responsible |
+| `KR_ElectronicDocumentItemDate` |  | |  | `item_date` | `DATS(8)` | Item Date |
+| `KR_ElectronicDocumentItemName` |  | |  | `item_name` | `CHAR(100)` | Item Name |
+| `KR_ElectronicDocumentItemUnit` |  | |  | `item_unit_n` | `UNIT(3)` | Item Unit |
+| `KR_EDocItemQuantity` |  | |  | `item_quantity_n` | `QUAN(13)` | Item Quantity |
+| `KR_EDocItmUntPriceInCoCodeCrcy` |  | |  | `item_unit_price` | `DEC(18)` | Unit Price of Item |
+| `TaxBaseAmountInCoCodeCrcy` |  | |  | `item_base_amt` | `CURR(23)` | Tax Base Amount in Local Currency |
+| `TaxAmountInCoCodeCrcy` |  | |  | `item_tax_amount` | `CURR(23)` | Tax Amount in Local Currency |
+| `KR_EDocItemRemark` |  | |  | `item_remarks` | `CHAR(100)` | Item Remarks |
 
 ## Source Code
 

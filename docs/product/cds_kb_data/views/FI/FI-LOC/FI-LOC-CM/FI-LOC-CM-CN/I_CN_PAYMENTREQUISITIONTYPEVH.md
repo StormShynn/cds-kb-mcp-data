@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PaymentRequisitionType` | ✓ | |  | `cast( substring( domvalue_l, 1, 1 ) as payreqn_reqn_type preserving type)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `PaymentRequisitionType` | ✓ | |  | `cast( substring( domvalue_l, 1, 1 ) as payreqn_reqn_type preserving type)` | `CHAR(1)` | Payment Requisition Type |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

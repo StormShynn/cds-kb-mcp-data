@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | | `_CnsldtnFSItem` | `ConsolidationChartOfAccounts` |  |  |
-| `CnsldtnFinancialStatementItem` | ✓ | | `_CnsldtnFSItem` | `CnsldtnFinancialStatementItem` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | | `_CnsldtnFSItem` | `ConsolidationChartOfAccounts` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFinancialStatementItem` | ✓ | | `_CnsldtnFSItem` | `CnsldtnFinancialStatementItem` | `CHAR(10)` | Consolidation FS Item |
 
 ## Source Code
 

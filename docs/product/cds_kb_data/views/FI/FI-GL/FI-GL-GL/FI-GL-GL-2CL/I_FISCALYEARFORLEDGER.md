@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `cast( finsc_ld_cmp.bukrs as fis_bukrs preserving type )` |  |  |
-| `Ledger` | ✓ | |  | `cast( finsc_ld_cmp.rldnr as fis_rldnr preserving type )` |  |  |
-| `FiscalYear` | ✓ | |  |  |  |  |
-| `FiscalYearVariant` |  | |  |  |  |  |
-| `FiscalYearStartDate` |  | |  |  |  |  |
-| `FiscalYearEndDate` |  | |  |  |  |  |
+| `CompanyCode` | ✓ | |  | `cast( finsc_ld_cmp.bukrs as fis_bukrs preserving type )` | `CHAR(4)` | Company Code |
+| `Ledger` | ✓ | |  | `cast( finsc_ld_cmp.rldnr as fis_rldnr preserving type )` | `CHAR(2)` | Ledger |
+| `FiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `FiscalYearVariant` |  | |  |  | `CHAR(2)` | Fiscal Year Variant |
+| `FiscalYearStartDate` |  | |  |  | `DATS(8)` | Start Date of Fiscal Year |
+| `FiscalYearEndDate` |  | |  |  | `DATS(8)` | End Date of Fiscal Year |
 | `_FiscalYearVariant` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_Ledger` | | ✓ | | | | |

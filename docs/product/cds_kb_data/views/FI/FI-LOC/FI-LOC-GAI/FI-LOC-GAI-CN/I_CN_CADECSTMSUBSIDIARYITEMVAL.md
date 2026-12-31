@@ -40,14 +40,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` |  |  |
-| `CN_CADEArchive` | ✓ | |  | `cade_archive_code` |  |  |
-| `CN_CADEArchiveVal` | ✓ | |  | `cade_archive_value_code` |  |  |
-| `CN_CADEArchiveValName` |  | |  | `cade_archive_value_name` |  |  |
-| `CN_CADEArchiveValDesc` |  | |  | `cade_archive_value_desc` |  |  |
-| `CN_CADEArchiveValUprNode` |  | |  | `cade_archive_value_upper_node` |  |  |
-| `CN_CADEArchiveValLvl` |  | |  | `cade_archive_value_level` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` | `CHAR(10)` | National Standard Release Version for CADE |
+| `CN_CADEArchive` | ✓ | |  | `cade_archive_code` | `CHAR(60)` | Subsidiary Item Code for CADE |
+| `CN_CADEArchiveVal` | ✓ | |  | `cade_archive_value_code` | `CHAR(60)` | Subsidiary Item Value Code for CADE |
+| `CN_CADEArchiveValName` |  | |  | `cade_archive_value_name` | `CHAR(200)` | Subsidiary Item Value Name for CADE |
+| `CN_CADEArchiveValDesc` |  | |  | `cade_archive_value_desc` | `CHAR(1000)` | Subsidiary Item Value Description for CADE |
+| `CN_CADEArchiveValUprNode` |  | |  | `cade_archive_value_upper_node` | `CHAR(60)` | Subsidiary Item Value Upper Node for CADE |
+| `CN_CADEArchiveValLvl` |  | |  | `cade_archive_value_level` | `CHAR(2)` | Subsidiary Item Value Level for CADE |
 
 ## Source Code
 

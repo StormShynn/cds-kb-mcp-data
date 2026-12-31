@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationMethod` | ✓ | |  | `cast(cmeth as fincs_method preserving type )` |  |  |
-| `ConsolidationTaskCategory` |  | |  | `cast(cactt as fincs_taskcategory preserving type )` |  |  |
+| `ConsolidationMethod` | ✓ | |  | `cast(cmeth as fincs_method preserving type )` | `CHAR(5)` | Method |
+| `ConsolidationTaskCategory` |  | |  | `cast(cactt as fincs_taskcategory preserving type )` | `CHAR(2)` | Consolidation Task Category |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BillOfExchangeIsBlocked` | ✓ | |  | `cast( substring(domvalue_l, 1, 1) as xfeld preserving type)` |  |  |
-| `Language` | ✓ | |  | `cast ( ddlanguage as spras preserving type)` |  |  |
-| `BillOfExchangeBlockingTypeText` |  | |  | `ddtext` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `BillOfExchangeIsBlocked` | ✓ | |  | `cast( substring(domvalue_l, 1, 1) as xfeld preserving type)` | `CHAR(1)` | Checkbox |
+| `Language` | ✓ | |  | `cast ( ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `BillOfExchangeBlockingTypeText` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Language` | | ✓ | | | | |
 | `_BillOfExchangeBlock` | | ✓ | | | | |
 

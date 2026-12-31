@@ -50,7 +50,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `VehicleCondition` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_vehiclecondition )` |  |  |
+| `VehicleCondition` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_vehiclecondition )` | `CHAR(1)` | Vehicle Condition |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `GHGScope2ContractualInstrument` | ✓ | |  | `cast( _Source.GHGScope2ContractualInstrument as fincs_ghgscp2cntrctlinstrument preserving type )` |  |  |
-| `GHGScp2CntrctlInstrName` |  | |  | `cast( _Source.GHGScp2CntrctlInstrName as fincs_ghgscp2cntrctlinstrname preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `GHGScope2ContractualInstrument` | ✓ | |  | `cast( _Source.GHGScope2ContractualInstrument as fincs_ghgscp2cntrctlinstrument preserving type )` | `CHAR(5)` | Greenhouse Gas Scope 2 Contractual Instrument |
+| `GHGScp2CntrctlInstrName` |  | |  | `cast( _Source.GHGScp2CntrctlInstrName as fincs_ghgscp2cntrctlinstrname preserving type )` | `CHAR(60)` | Greenhouse Gas Scope 2 Contractual Instrument Description |
 | `_Language` | | ✓ | | | | |
 | `_GHGScp2ContractualInstrument` | | ✓ | | | | |
 

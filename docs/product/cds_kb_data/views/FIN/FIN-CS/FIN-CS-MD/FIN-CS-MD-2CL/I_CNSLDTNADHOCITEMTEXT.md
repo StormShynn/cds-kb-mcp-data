@@ -42,11 +42,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_AdhocItemT` | `langu` |  |  |
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(_AdhocItemT.itclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `CnsldtnAdhocItem` | ✓ | | `_AdhocItemT` | `adhocitem` |  |  |
-| `CnsldtnAdhocItemText` |  | | `_AdhocItemT` | `adhocitemtext` |  |  |
-| `CnsldtnAdhocItemLongText` |  | | `_AdhocItemT` | `adhocitemlongtext` |  |  |
+| `Language` | ✓ | | `_AdhocItemT` | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(_AdhocItemT.itclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnAdhocItem` | ✓ | | `_AdhocItemT` | `adhocitem` | `CHAR(30)` | Ad Hoc Item |
+| `CnsldtnAdhocItemText` |  | | `_AdhocItemT` | `adhocitemtext` | `CHAR(60)` | Ad Hoc Item Description |
+| `CnsldtnAdhocItemLongText` |  | | `_AdhocItemT` | `adhocitemlongtext` | `CHAR(250)` | Ad Hoc Item Long Description |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_CnsldtnAdhocItem` | | ✓ | | | | |

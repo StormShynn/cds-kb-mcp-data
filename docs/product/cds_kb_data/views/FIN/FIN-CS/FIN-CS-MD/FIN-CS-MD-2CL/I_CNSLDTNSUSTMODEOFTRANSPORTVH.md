@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SustainabilityModeOfTransport` | ✓ | | `_Source` | `SustainabilityModeOfTransport` |  |  |
+| `SustainabilityModeOfTransport` | ✓ | | `_Source` | `SustainabilityModeOfTransport` | `CHAR(3)` | Sustainability Mode of Transport |
 
 ## Source Code
 

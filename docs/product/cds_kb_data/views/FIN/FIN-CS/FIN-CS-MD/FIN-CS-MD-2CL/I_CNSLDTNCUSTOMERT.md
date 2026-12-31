@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `Customer` | ✓ | |  | `cast( _Source.Customer as fincs_customer preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.CustomerName as fincs_description_text_80 preserving type )` |  |  |
-| `CustomerName` |  | |  | `cast( _Source.CustomerName as fincs_customername preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `Customer` | ✓ | |  | `cast( _Source.Customer as fincs_customer preserving type )` | `CHAR(10)` | Customer |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.CustomerName as fincs_description_text_80 preserving type )` | `CHAR(80)` | Description |
+| `CustomerName` |  | |  | `cast( _Source.CustomerName as fincs_customername preserving type )` | `CHAR(80)` | Customer Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_Customer` | | ✓ | | | | |
 

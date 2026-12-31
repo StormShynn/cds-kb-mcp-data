@@ -40,19 +40,19 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnTaskLogUUID` | ✓ | |  | `cnsldtnlognumber` |  |  |
-| `CnsldtnTskLgMsgNmbr` | ✓ | |  | `cnsldtnlogmessageno` |  |  |
-| `CnsldtnTaskLogItemUUID` |  | |  | `cnsldtnlogitemnumber` |  |  |
-| `SystemMessageType` |  | |  | `msgty` |  |  |
-| `SystemMessageIdentification` |  | |  | `msgid` |  |  |
-| `SystemMessageNumber` |  | |  | `cast(message.msgno as msgnr)` |  |  |
-| `SystemMessageVariable1` |  | |  | `msgv1` |  |  |
-| `SystemMessageVariable2` |  | |  | `msgv2` |  |  |
-| `SystemMessageVariable3` |  | |  | `msgv3` |  |  |
-| `SystemMessageVariable4` |  | |  | `msgv4` |  |  |
-| `SortField` |  | |  | `cast(3 as eqfnr)` |  |  |
-| `CnsldtnTskLgMsgID` |  | |  | `cast(concat_with_space(message.msgid, message.msgno, 2) as fincs_msg_id preserving type)` |  |  |
-| `SystemMessageTypeSortOrder` |  | |  | `case when message.msgty = 'E' then cast(1 as fincs_msg_severity preserving type) when message.msgty = 'W' then cast(2 as fincs_msg_severity preserving type) when message.msgty = 'I' then cast(3 as fincs_msg_severity preserving type) when message.msgty = 'S' then cast(4 as fincs_msg_severity preserving type) else cast(5 as fincs_msg_severity preserving type) end` |  |  |
+| `CnsldtnTaskLogUUID` | ✓ | |  | `cnsldtnlognumber` | `CHAR(32)` | Consolidation Log GUID |
+| `CnsldtnTskLgMsgNmbr` | ✓ | |  | `cnsldtnlogmessageno` | `INT2(5)` | Consolidation Log Message Number |
+| `CnsldtnTaskLogItemUUID` |  | |  | `cnsldtnlogitemnumber` | `CHAR(32)` | Consolidation Log Item GUID |
+| `SystemMessageType` |  | |  | `msgty` | `CHAR(1)` | Message Type |
+| `SystemMessageIdentification` |  | |  | `msgid` | `CHAR(20)` | ABAP System Field: Message ID |
+| `SystemMessageNumber` |  | |  | `cast(message.msgno as msgnr)` | `CHAR(3)` | Message number |
+| `SystemMessageVariable1` |  | |  | `msgv1` | `CHAR(50)` | ABAP System Field: Message Variable |
+| `SystemMessageVariable2` |  | |  | `msgv2` | `CHAR(50)` | ABAP System Field: Message Variable |
+| `SystemMessageVariable3` |  | |  | `msgv3` | `CHAR(50)` | ABAP System Field: Message Variable |
+| `SystemMessageVariable4` |  | |  | `msgv4` | `CHAR(50)` | ABAP System Field: Message Variable |
+| `SortField` |  | |  | `cast(3 as eqfnr)` | `CHAR(30)` | Sort Field |
+| `CnsldtnTskLgMsgID` |  | |  | `cast(concat_with_space(message.msgid, message.msgno, 2) as fincs_msg_id preserving type)` | `CHAR(25)` | Message ID |
+| `SystemMessageTypeSortOrder` |  | |  | `case when message.msgty = 'E' then cast(1 as fincs_msg_severity preserving type) when message.msgty = 'W' then cast(2 as fincs_msg_severity preserving type) when message.msgty = 'I' then cast(3 as fincs_msg_severity preserving type) when message.msgty = 'S' then cast(4 as fincs_msg_severity preserving type) else cast(5 as fincs_msg_severity preserving type) end` | `INT1(3)` | Message Severity |
 | `_ConsolidationTaskLog` | | ✓ | | | | |
 | `_CnsldtnSystemMessageType` | | ✓ | | | | |
 

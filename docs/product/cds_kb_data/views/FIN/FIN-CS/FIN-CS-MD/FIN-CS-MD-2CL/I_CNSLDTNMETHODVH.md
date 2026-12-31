@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationMethod` | ✓ | |  |  |  |  |
-| `ConsolidationMethodText` |  | |  | `cast(_Text[1: Language=$session.system_language].ConsolidationMethodText as fincs_description_text_30 preserving type )` |  |  |
-| `ConsolidationTaskCategory` |  | |  |  |  |  |
+| `ConsolidationMethod` | ✓ | |  |  | `CHAR(5)` | Method |
+| `ConsolidationMethodText` |  | |  | `cast(_Text[1: Language=$session.system_language].ConsolidationMethodText as fincs_description_text_30 preserving type )` | `CHAR(30)` | Description |
+| `ConsolidationTaskCategory` |  | |  |  | `CHAR(2)` | Consolidation Task Category |
 
 ## Source Code
 

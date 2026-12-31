@@ -57,9 +57,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_CTeDocumentType` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_type_cte preserving type )` |  |  |
-| `BR_CTeDocumentTypeDesc` |  | |  | `ddtext` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_CTeDocumentType` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_type_cte preserving type )` | `CHAR(1)` | CT-e Type |
+| `BR_CTeDocumentTypeDesc` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_BR_CTeDocumentType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

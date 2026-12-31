@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyNodeText` | `Language` |  |  |
-| `CnsldtnBusinessAreaHierarchy` | ✓ | |  | `cast(_HierarchyNodeText.UniversalHierHierarchyID as fincs_businessareahierarchy preserving type )` |  |  |
-| `HierarchyNode` | ✓ | | `_HierarchyNodeText` | `HierarchyNode` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyNodeText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyNodeText` | `ValidityStartDate` |  |  |
-| `HierarchyNodeText` |  | | `_HierarchyNodeText` | `HierarchyNodeText` |  |  |
+| `Language` | ✓ | | `_HierarchyNodeText` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnBusinessAreaHierarchy` | ✓ | |  | `cast(_HierarchyNodeText.UniversalHierHierarchyID as fincs_businessareahierarchy preserving type )` | `CHAR(40)` | Consolidation Business Area Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNodeText` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierarchyNodeText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyNodeText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `HierarchyNodeText` |  | | `_HierarchyNodeText` | `HierarchyNodeText` | `CHAR(50)` | Consolidation Hierarchy Node Description |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

@@ -55,9 +55,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_NFReferencedProcessOrigin` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_processorigin preserving type )` |  |  |
-| `BR_NFReferencedProcOriginDesc` |  | |  | `cast( ddtext as logbr_processorigindescription preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_NFReferencedProcessOrigin` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_processorigin preserving type )` | `CHAR(1)` | Process Origin |
+| `BR_NFReferencedProcOriginDesc` |  | |  | `cast( ddtext as logbr_processorigindescription preserving type )` | `CHAR(60)` | Process Origin Description |
 | `_BR_NFReferencedProcessOrigin` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

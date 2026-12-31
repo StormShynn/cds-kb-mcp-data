@@ -54,9 +54,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `NFVehicleType` | ✓ | |  | `cast( tpveic as logbr_vehicletype preserving type )` |  |  |
-| `VehicleTypeDesc` |  | |  | `cast( tpveict as logbr_vehicletypedescription preserving type )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `NFVehicleType` | ✓ | |  | `cast( tpveic as logbr_vehicletype preserving type )` | `CHAR(2)` | Vehicle Type |
+| `VehicleTypeDesc` |  | |  | `cast( tpveict as logbr_vehicletypedescription preserving type )` | `CHAR(60)` | Vehicle Type Description |
 | `_BR_VehicleType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

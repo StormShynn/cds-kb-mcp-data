@@ -39,16 +39,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationDocTypeHierarchy` | ✓ | |  | `cast(_HierarchyNode.hryid as fincs_doctypehierarchy preserving type )` |  |  |
-| `HierarchyNode` | ✓ | |  | `cast(_HierarchyNode.hrynode as fincs_hierarchynode preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(_HierarchyNode.hryvalto as fincs_validityenddate preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast(_HierarchyNode.hryvalfrom as fincs_validitystartdate preserving type )` |  |  |
-| `ParentNode` |  | |  | `cast(_HierarchyNode.parnode as fincs_parentnode preserving type )` |  |  |
-| `HierarchyVersion` |  | |  | `cast(_HierarchyNode.hryver as fincs_hierarchyversion preserving type )` |  |  |
-| `ConsolidationDocumentType` |  | |  | `cast( left(_HierarchyNode.leafvalue, 2) as fincs_documenttype preserving type )` |  |  |
-| `HierarchyNodeSequence` |  | | `_HierarchyNode` | `hryseqnbr` |  |  |
-| `HierarchyNodeLevel` |  | | `_HierarchyNode` | `hrylevel` |  |  |
-| `NodeType` |  | | `_HierarchyNode` | `nodetype` |  |  |
+| `ConsolidationDocTypeHierarchy` | ✓ | |  | `cast(_HierarchyNode.hryid as fincs_doctypehierarchy preserving type )` | `CHAR(42)` | Consolidation Doc Type Hierarchy |
+| `HierarchyNode` | ✓ | |  | `cast(_HierarchyNode.hrynode as fincs_hierarchynode preserving type )` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | |  | `cast(_HierarchyNode.hryvalto as fincs_validityenddate preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `cast(_HierarchyNode.hryvalfrom as fincs_validitystartdate preserving type )` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | |  | `cast(_HierarchyNode.parnode as fincs_parentnode preserving type )` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | |  | `cast(_HierarchyNode.hryver as fincs_hierarchyversion preserving type )` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `ConsolidationDocumentType` |  | |  | `cast( left(_HierarchyNode.leafvalue, 2) as fincs_documenttype preserving type )` | `CHAR(2)` | Document Type |
+| `HierarchyNodeSequence` |  | | `_HierarchyNode` | `hryseqnbr` | `NUMC(6)` | Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | | `_HierarchyNode` | `hrylevel` | `NUMC(6)` | Hierarchy Level |
+| `NodeType` |  | | `_HierarchyNode` | `nodetype` | `CHAR(1)` | Hierarchy node type |
 | `_Text` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 | `_DocumentType` | | ✓ | | | | |

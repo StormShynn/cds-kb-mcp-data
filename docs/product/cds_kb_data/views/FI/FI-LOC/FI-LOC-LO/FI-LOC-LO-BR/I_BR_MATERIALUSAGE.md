@@ -53,8 +53,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_MaterialUsage` | ✓ | |  | `cast ( domvalue_l as logbr_matuse )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `BR_MaterialUsage` | ✓ | |  | `cast ( domvalue_l as logbr_matuse )` | `CHAR(1)` | Material Usage |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

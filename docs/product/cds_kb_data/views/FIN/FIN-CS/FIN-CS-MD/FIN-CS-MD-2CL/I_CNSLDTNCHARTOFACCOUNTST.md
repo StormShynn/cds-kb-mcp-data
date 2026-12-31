@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(itclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `ConsolidationChartOfAcctsText` |  | |  | `cast(txt as fincs_description_text_30 preserving type )` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(itclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationChartOfAcctsText` |  | |  | `cast(txt as fincs_description_text_30 preserving type )` | `CHAR(30)` | Description |
 | `_Language` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 

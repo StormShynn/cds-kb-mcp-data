@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_UnitAttributeValueT` | `Language` |  |  |
-| `ConsolidationUnitPostingRule` | ✓ | |  | `cast( _UnitAttributeValueT.CnsldtnUnitAttributeValue as fincs_unitpostingrule preserving type )` |  |  |
-| `CnsldtnUnitPostingRuleText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValText` |  |  |
-| `CnsldtnUnitPostingRuleLongText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValLongText` |  |  |
+| `Language` | ✓ | | `_UnitAttributeValueT` | `Language` | `LANG(1)` | Language Key |
+| `ConsolidationUnitPostingRule` | ✓ | |  | `cast( _UnitAttributeValueT.CnsldtnUnitAttributeValue as fincs_unitpostingrule preserving type )` | `CHAR(30)` | Posting Rule Selection Attribute |
+| `CnsldtnUnitPostingRuleText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValText` | `CHAR(30)` | Description |
+| `CnsldtnUnitPostingRuleLongText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValLongText` | `CHAR(60)` | Long Description |
 | `_CnsldtnUnitPostingRule` | | ✓ | | | | |
 
 ## Associations

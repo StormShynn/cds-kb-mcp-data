@@ -52,7 +52,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NFeDestination` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_nfe_iddest preserving type )` |  |  |
+| `BR_NFeDestination` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_nfe_iddest preserving type )` | `CHAR(1)` | Destination |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

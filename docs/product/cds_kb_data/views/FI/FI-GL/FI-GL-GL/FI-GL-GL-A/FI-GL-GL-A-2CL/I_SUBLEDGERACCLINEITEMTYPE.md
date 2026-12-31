@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SubLedgerAcctLineItemType` | ✓ | |  | `slalittype` |  |  |
+| `SubLedgerAcctLineItemType` | ✓ | |  | `slalittype` | `NUMC(5)` | Subledger-Specific Line Item Type |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

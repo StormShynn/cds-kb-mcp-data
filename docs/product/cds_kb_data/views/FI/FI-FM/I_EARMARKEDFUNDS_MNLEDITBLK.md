@@ -38,7 +38,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `EarmarkedFundsManualEditBlock` | ✓ | |  | `locktype` |  |  |
+| `EarmarkedFundsManualEditBlock` | ✓ | |  | `locktype` | `CHAR(2)` | Manual Processing Block |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

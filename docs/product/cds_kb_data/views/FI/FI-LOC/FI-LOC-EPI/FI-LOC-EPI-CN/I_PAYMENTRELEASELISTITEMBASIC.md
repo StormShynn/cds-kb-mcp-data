@@ -42,137 +42,137 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PaymentReleaseListItemUUID` | ✓ | |  | `guid` |  |  |
-| `PaymentReleaseList` |  | |  | `cast ( list_id as fprl_list_id preserving type)` |  |  |
-| `PaymentReleaseListItemStatus` |  | |  | `cast ( status as fprl_item_status preserving type )` |  |  |
-| `PaytRelListItemApprovalLevel` |  | |  | `cast ( alevel as fprl_level preserving type )` |  |  |
-| `CreatedByUser` |  | |  | `crea_user` |  |  |
-| `LastChangedByUser` |  | |  | `change_user` |  |  |
-| `PaymentReleaseListApplication` |  | |  | `cast ( applic as fprl_application preserving type )` |  |  |
-| `CompanyCode` |  | |  | `cast( bukrs as bukrs preserving type )` |  |  |
-| `AccountingDocument` |  | |  | `belnr` |  |  |
-| `FiscalYear` |  | |  | `gjahr` |  |  |
-| `AccountingDocumentItem` |  | |  | `buzei` |  |  |
-| `Supplier` |  | |  | `cast ( lifnr as lifnr preserving type )` |  |  |
-| `Customer` |  | |  | `cast ( kunnr as kunnr preserving type )` |  |  |
-| `BranchAccount` |  | |  | `filkd` |  |  |
-| `PayerPayee` |  | |  | `empfb` |  |  |
-| `PartnerCompany` |  | |  | `cast ( vbund as rassc preserving type )` |  |  |
-| `DebitCreditCode` |  | |  | `shkzg` |  |  |
-| `TransactionCurrency` |  | |  | `cast ( waers as waers preserving type )` |  |  |
-| `AmountInTransactionCurrency` |  | |  | `wrbtr` |  |  |
-| `CashDiscountBaseAmount` |  | |  | `skfbt` |  |  |
-| `CashDiscountAmtInTransacCrcy` |  | |  | `wskto` |  |  |
-| `WhldgTaxAmtInTransacCrcy` |  | |  | `qbshb` |  |  |
-| `BalanceTransactionCurrency` |  | |  | `pswsl` |  |  |
-| `AmountInBalanceTransacCrcy` |  | |  | `pswbt` |  |  |
-| `CashDiscountAmount` |  | |  | `psskt` |  |  |
-| `AccountingDocumentType` |  | |  | `cast ( blart as blart preserving type )` |  |  |
-| `PostingDate` |  | |  | `budat` |  |  |
-| `DocumentDate` |  | |  | `bldat` |  |  |
-| `FinancialAccountType` |  | |  | `koart` |  |  |
-| `PostingKey` |  | |  | `cast ( bschl as bschl preserving type )` |  |  |
-| `GLAccount` |  | |  | `cast ( hkont as hkont preserving type )` |  |  |
-| `OperationalGLAccount` |  | |  | `cast ( saknr as saknr preserving type )` |  |  |
-| `SpecialGLCode` |  | |  | `cast ( umskz as umskz preserving type )` |  |  |
-| `BusinessArea` |  | |  | `cast ( gsber as gsber preserving type )` |  |  |
-| `TaxCode` |  | |  | `mwskz` |  |  |
-| `WithholdingTaxCode` |  | |  | `qsskz` |  |  |
-| `DocumentItemText` |  | |  | `sgtxt` |  |  |
-| `DueCalculationBaseDate` |  | |  | `zfbdt` |  |  |
-| `CashDiscount1Days` |  | |  | `zbd1t` |  |  |
-| `CashDiscount2Days` |  | |  | `zbd2t` |  |  |
-| `NetPaymentDays` |  | |  | `zbd3t` |  |  |
-| `CashDiscount1Percent` |  | |  | `zbd1p` |  |  |
-| `CashDiscount2Percent` |  | |  | `zbd2p` |  |  |
-| `PurchasingDocument` |  | |  | `cast ( ebeln as ebeln preserving type )` |  |  |
-| `PurchasingDocumentItem` |  | |  | `cast ( ebelp as ebelp preserving type )` |  |  |
-| `VATRegistration` |  | |  | `stceg` |  |  |
-| `DocumentReferenceID` |  | |  | `xblnr` |  |  |
-| `StateCentralBankPaymentReason` |  | |  | `cast ( lzbkz as lzbkz preserving type )` |  |  |
-| `SupplyingCountry` |  | |  | `cast ( landl as landl preserving type )` |  |  |
-| `ProjectNetwork` |  | |  | `nplnr` |  |  |
-| `OrderInternalBillOfOperations` |  | |  | `aufpl` |  |  |
-| `AssignmentReference` |  | |  | `zuonr` |  |  |
-| `AssetContract` |  | |  | `vertn` |  |  |
-| `FollowOnDocumentType` |  | |  | `rebzt` |  |  |
-| `CostCenter` |  | |  | `kostl` |  |  |
-| `SalesDocument` |  | |  | `vbel2` |  |  |
-| `SalesDocumentItem` |  | |  | `posn2` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `Reference1IDByBusinessPartner` |  | |  | `xref1` |  |  |
-| `Reference2IDByBusinessPartner` |  | |  | `xref2` |  |  |
-| `Reference3IDByBusinessPartner` |  | |  | `xref3` |  |  |
-| `DataExchangeInstruction1` |  | |  | `dtws1` |  |  |
-| `DataExchangeInstruction2` |  | |  | `dtws2` |  |  |
-| `DataExchangeInstruction3` |  | |  | `dtws3` |  |  |
-| `DataExchangeInstruction4` |  | |  | `dtws4` |  |  |
-| `AddressAndBankIsSetManually` |  | |  | `xcpdd` |  |  |
-| `BusinessPlace` |  | |  | `bupla` |  |  |
-| `PartnerProfitCenter` |  | |  | `pprct` |  |  |
-| `GrantID` |  | |  | `grant_nbr` |  |  |
-| `FunctionalArea` |  | |  | `fkber` |  |  |
-| `Fund` |  | |  | `geber` |  |  |
-| `PaymentRequest` | ✓ | |  | `keyno` |  |  |
-| `PaymentRequestAmountInPaytCrcy` |  | |  | `pamtf` |  |  |
-| `PaymentRequestOrigin` |  | |  | `origin` |  |  |
-| `CurrentProcessor` |  | |  | `epic_processor` |  |  |
-| `PaymentItemStatus` |  | |  | `epic_status` |  |  |
-| `ReferencePurchasingDocument` |  | |  | `ebeln_co` |  |  |
-| `EarmarkedFundsDocument` |  | |  | `kblnr` |  |  |
-| `TaxID2` |  | |  | `stcd2` |  |  |
-| `PaymentRunItemMessageNumber` |  | |  | `poken` |  |  |
-| `PaymentBlockingReason` |  | |  | `cast ( zlspr as dzlspr preserving type )` |  |  |
-| `PaymentRunDate` |  | |  | `laufd_pay` |  |  |
-| `PaymentRunID` |  | |  | `laufi_pay` |  |  |
-| `PaymentDocument` |  | |  | `vblnr_pay` |  |  |
-| `PaymentOrder` |  | |  | `pyord_pay` |  |  |
-| `ProposalRunDate` |  | |  | `laufd` |  |  |
-| `ProposalRunNumber` |  | |  | `laufi` |  |  |
-| `PayingCompanyCode` |  | |  | `cast ( zbukr as dzbukr preserving type )` |  |  |
-| `SendingCompanyCode` |  | |  | `absbu` |  |  |
-| `PayeeAdditionalName` |  | |  | `znme1` |  |  |
-| `PayeePostalCode` |  | |  | `zpstl` |  |  |
-| `PayeeCityName` |  | |  | `zort1` |  |  |
-| `PayeeCountry` |  | |  | `zland` |  |  |
-| `PayeeRegion` |  | |  | `zregi` |  |  |
-| `PayeeLanguage` |  | |  | `zspra` |  |  |
-| `Name` |  | |  | `name1` |  |  |
-| `PayeeBankCountry` |  | |  | `zbnks` |  |  |
-| `PayeeBank` |  | |  | `zbnky` |  |  |
-| `PayeeBankNumber` |  | |  | `zbnkl` |  |  |
-| `PayeeBankAccount` |  | |  | `zbnkn` |  |  |
-| `PayeeBankControlKey` |  | |  | `zbkon` |  |  |
-| `BankDetailReference` |  | |  | `bkref` |  |  |
-| `PayeeBankIdentifierCode` |  | |  | `zswif` |  |  |
-| `PayeeIBAN` |  | |  | `ziban` |  |  |
-| `BankAccountHolderName` |  | |  | `koinh` |  |  |
-| `HouseBankAccount` |  | |  | `hktid` |  |  |
-| `HouseBank` |  | |  | `cast ( hbkid as hbkid preserving type )` |  |  |
-| `BankCountry` |  | |  | `ubnks` |  |  |
-| `Bank` |  | |  | `ubnky` |  |  |
-| `BankNumber` |  | |  | `ubnkl` |  |  |
-| `BankAccount` |  | |  | `ubknt` |  |  |
-| `BankControlKey` |  | |  | `ubkon` |  |  |
-| `GLAccountForBankAccount` |  | |  | `ubhkt` |  |  |
-| `SupplierPaymentMethod` |  | |  | `cast ( rzawe as dzlsch preserving type )` |  |  |
-| `PaymentMethodSupplement` |  | |  | `cast ( uzawe as uzawe preserving type )` |  |  |
-| `DataExchangeInstructionKey` |  | |  | `dtaws` |  |  |
-| `PaymentDocumentPostingDate` |  | |  | `zaldt` |  |  |
-| `ValueDate` |  | |  | `valut` |  |  |
-| `PaidItemDueDate` |  | |  | `ausfd` |  |  |
-| `BillOfExchangeDueDate` |  | |  | `wefae` |  |  |
-| `BillOfExchangeIssueDate` |  | |  | `wdate` |  |  |
-| `AccountingClerk` |  | |  | `busab` |  |  |
-| `AccountByShipper` |  | |  | `eikto` |  |  |
-| `PaymentReference` |  | |  | `kidno` |  |  |
-| `SEPAMandateUUID` |  | |  | `mguid` |  |  |
-| `SEPAMandate` |  | |  | `mndid` |  |  |
-| `InvoiceReference` |  | |  | `inv_no` |  |  |
-| `InvoiceReferenceFiscalYear` |  | |  | `inv_year` |  |  |
-| `InvoiceItemReference` |  | |  | `inv_item` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `ValidityEndDate` |  | |  | `datbi` |  |  |
+| `PaymentReleaseListItemUUID` | ✓ | |  | `guid` | `RAW(16)` | UUID in X form (binary) |
+| `PaymentReleaseList` |  | |  | `cast ( list_id as fprl_list_id preserving type)` | `NUMC(10)` | Payment Release List ID |
+| `PaymentReleaseListItemStatus` |  | |  | `cast ( status as fprl_item_status preserving type )` | `CHAR(3)` | Item Status ID |
+| `PaytRelListItemApprovalLevel` |  | |  | `cast ( alevel as fprl_level preserving type )` | `NUMC(2)` | Approval Level |
+| `CreatedByUser` |  | |  | `crea_user` | `CHAR(12)` | Created By |
+| `LastChangedByUser` |  | |  | `change_user` | `CHAR(12)` | Last Changed By |
+| `PaymentReleaseListApplication` |  | |  | `cast ( applic as fprl_application preserving type )` | `CHAR(10)` | Payment Release List Application ID |
+| `CompanyCode` |  | |  | `cast( bukrs as bukrs preserving type )` | `CHAR(4)` | Company Code |
+| `AccountingDocument` |  | |  | `belnr` | `CHAR(10)` | Document Number of an Accounting Document |
+| `FiscalYear` |  | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocumentItem` |  | |  | `buzei` | `NUMC(3)` | Number of Line Item Within Accounting Document |
+| `Supplier` |  | |  | `cast ( lifnr as lifnr preserving type )` | `CHAR(10)` | Account Number of Supplier |
+| `Customer` |  | |  | `cast ( kunnr as kunnr preserving type )` | `CHAR(10)` | Customer Number |
+| `BranchAccount` |  | |  | `filkd` | `CHAR(10)` | Account Number of the Branch |
+| `PayerPayee` |  | |  | `empfb` | `CHAR(10)` | Payee/Payer |
+| `PartnerCompany` |  | |  | `cast ( vbund as rassc preserving type )` | `CHAR(6)` | Company ID of Trading Partner |
+| `DebitCreditCode` |  | |  | `shkzg` | `CHAR(1)` | Debit/Credit Indicator |
+| `TransactionCurrency` |  | |  | `cast ( waers as waers preserving type )` | `CUKY(5)` | Currency Key |
+| `AmountInTransactionCurrency` |  | |  | `wrbtr` | `CURR(23)` | Amount in document currency |
+| `CashDiscountBaseAmount` |  | |  | `skfbt` | `CURR(23)` | Amount Eligible for Cash Discount in Document Currency |
+| `CashDiscountAmtInTransacCrcy` |  | |  | `wskto` | `CURR(23)` | Cash Discount Amount in Document Currency |
+| `WhldgTaxAmtInTransacCrcy` |  | |  | `qbshb` | `CURR(23)` | Withholding Tax Amount (in Document Currency) |
+| `BalanceTransactionCurrency` |  | |  | `pswsl` | `CUKY(5)` | Update Currency for General Ledger Transaction Figures |
+| `AmountInBalanceTransacCrcy` |  | |  | `pswbt` | `CURR(23)` | Amount for Updating in General Ledger |
+| `CashDiscountAmount` |  | |  | `psskt` | `CURR(23)` | Cash Discount Deduction for the Item |
+| `AccountingDocumentType` |  | |  | `cast ( blart as blart preserving type )` | `CHAR(2)` | Document Type |
+| `PostingDate` |  | |  | `budat` | `DATS(8)` | Posting Date in the Document |
+| `DocumentDate` |  | |  | `bldat` | `DATS(8)` | Document Date in Document |
+| `FinancialAccountType` |  | |  | `koart` | `CHAR(1)` | Account Type |
+| `PostingKey` |  | |  | `cast ( bschl as bschl preserving type )` | `CHAR(2)` | Posting Key |
+| `GLAccount` |  | |  | `cast ( hkont as hkont preserving type )` | `CHAR(10)` | General Ledger Account |
+| `OperationalGLAccount` |  | |  | `cast ( saknr as saknr preserving type )` | `CHAR(10)` | G/L Account Number |
+| `SpecialGLCode` |  | |  | `cast ( umskz as umskz preserving type )` | `CHAR(1)` | Special G/L Indicator |
+| `BusinessArea` |  | |  | `cast ( gsber as gsber preserving type )` | `CHAR(4)` | Business Area |
+| `TaxCode` |  | |  | `mwskz` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `WithholdingTaxCode` |  | |  | `qsskz` | `CHAR(2)` | Withholding Tax Code |
+| `DocumentItemText` |  | |  | `sgtxt` | `CHAR(50)` | Item Text |
+| `DueCalculationBaseDate` |  | |  | `zfbdt` | `DATS(8)` | Baseline Date for Due Date Calculation |
+| `CashDiscount1Days` |  | |  | `zbd1t` | `DEC(3)` | Cash Discount Days 1 |
+| `CashDiscount2Days` |  | |  | `zbd2t` | `DEC(3)` | Cash Discount Days 2 |
+| `NetPaymentDays` |  | |  | `zbd3t` | `DEC(3)` | Net Payment Terms Period |
+| `CashDiscount1Percent` |  | |  | `zbd1p` | `DEC(5)` | Cash Discount Percentage 1 |
+| `CashDiscount2Percent` |  | |  | `zbd2p` | `DEC(5)` | Cash Discount Percentage 2 |
+| `PurchasingDocument` |  | |  | `cast ( ebeln as ebeln preserving type )` | `CHAR(10)` | Purchasing Document Number |
+| `PurchasingDocumentItem` |  | |  | `cast ( ebelp as ebelp preserving type )` | `NUMC(5)` | Item Number of Purchasing Document |
+| `VATRegistration` |  | |  | `stceg` | `CHAR(20)` | VAT Registration Number |
+| `DocumentReferenceID` |  | |  | `xblnr` | `CHAR(16)` | Reference Document Number |
+| `StateCentralBankPaymentReason` |  | |  | `cast ( lzbkz as lzbkz preserving type )` | `CHAR(3)` | State Central Bank Indicator |
+| `SupplyingCountry` |  | |  | `cast ( landl as landl preserving type )` | `CHAR(3)` | Supplying Country/Region |
+| `ProjectNetwork` |  | |  | `nplnr` | `CHAR(12)` | Network Number for Account Assignment |
+| `OrderInternalBillOfOperations` |  | |  | `aufpl` | `NUMC(10)` | Routing Number of Operations in the Order |
+| `AssignmentReference` |  | |  | `zuonr` | `CHAR(18)` | Assignment Number |
+| `AssetContract` |  | |  | `vertn` | `CHAR(13)` | Contract Number |
+| `FollowOnDocumentType` |  | |  | `rebzt` | `CHAR(1)` | Follow-On Document Type |
+| `CostCenter` |  | |  | `kostl` | `CHAR(10)` | Cost Center |
+| `SalesDocument` |  | |  | `vbel2` | `CHAR(10)` | Sales Document |
+| `SalesDocumentItem` |  | |  | `posn2` | `NUMC(6)` | Sales Document Item |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | Profit Center |
+| `Reference1IDByBusinessPartner` |  | |  | `xref1` | `CHAR(12)` | Business Partner Reference Key |
+| `Reference2IDByBusinessPartner` |  | |  | `xref2` | `CHAR(12)` | Business Partner Reference Key |
+| `Reference3IDByBusinessPartner` |  | |  | `xref3` | `CHAR(20)` | Reference key for line item |
+| `DataExchangeInstruction1` |  | |  | `dtws1` | `NUMC(2)` | Instruction Key 1 |
+| `DataExchangeInstruction2` |  | |  | `dtws2` | `NUMC(2)` | Instruction Key 2 |
+| `DataExchangeInstruction3` |  | |  | `dtws3` | `NUMC(2)` | Instruction key 3 |
+| `DataExchangeInstruction4` |  | |  | `dtws4` | `NUMC(2)` | Instruction key 4 |
+| `AddressAndBankIsSetManually` |  | |  | `xcpdd` | `CHAR(1)` | Indicator: Address and Bank Data Set Individually |
+| `BusinessPlace` |  | |  | `bupla` | `CHAR(4)` | Business Place |
+| `PartnerProfitCenter` |  | |  | `pprct` | `CHAR(10)` | Partner Profit Center |
+| `GrantID` |  | |  | `grant_nbr` | `CHAR(20)` | Grant |
+| `FunctionalArea` |  | |  | `fkber` | `CHAR(16)` | Functional Area |
+| `Fund` |  | |  | `geber` | `CHAR(10)` | Fund |
+| `PaymentRequest` | ✓ | |  | `keyno` | `CHAR(10)` | Key Number for Payment Request |
+| `PaymentRequestAmountInPaytCrcy` |  | |  | `pamtf` | `CURR(23)` | Payment Request Amount in Payment Currency |
+| `PaymentRequestOrigin` |  | |  | `origin` | `CHAR(8)` | Origin Indicator |
+| `CurrentProcessor` |  | |  | `epic_processor` | `CHAR(12)` | Processor |
+| `PaymentItemStatus` |  | |  | `epic_status` | `CHAR(3)` | Item Status |
+| `ReferencePurchasingDocument` |  | |  | `ebeln_co` | `CHAR(10)` | Purchasing Document Number |
+| `EarmarkedFundsDocument` |  | |  | `kblnr` | `CHAR(10)` | Document Number for Earmarked Funds |
+| `TaxID2` |  | |  | `stcd2` | `CHAR(11)` | Tax Number 2 |
+| `PaymentRunItemMessageNumber` |  | |  | `poken` | `CHAR(3)` | Item Indicator |
+| `PaymentBlockingReason` |  | |  | `cast ( zlspr as dzlspr preserving type )` | `CHAR(1)` | Payment Block Key |
+| `PaymentRunDate` |  | |  | `laufd_pay` | `DATS(8)` | Date on Which the Program Is to Be Run |
+| `PaymentRunID` |  | |  | `laufi_pay` | `CHAR(6)` | Additional Identification |
+| `PaymentDocument` |  | |  | `vblnr_pay` | `CHAR(10)` | Document Number of the Payment Document |
+| `PaymentOrder` |  | |  | `pyord_pay` | `CHAR(10)` | Payment Order |
+| `ProposalRunDate` |  | |  | `laufd` | `DATS(8)` | Date of Proposal Run |
+| `ProposalRunNumber` |  | |  | `laufi` | `CHAR(6)` | Payment Proposal |
+| `PayingCompanyCode` |  | |  | `cast ( zbukr as dzbukr preserving type )` | `CHAR(4)` | Paying Company Code |
+| `SendingCompanyCode` |  | |  | `absbu` | `CHAR(4)` | Sending company code |
+| `PayeeAdditionalName` |  | |  | `znme1` | `CHAR(35)` | Name of the payee |
+| `PayeePostalCode` |  | |  | `zpstl` | `CHAR(10)` | Postal Code of the Payee |
+| `PayeeCityName` |  | |  | `zort1` | `CHAR(35)` | City of the payee |
+| `PayeeCountry` |  | |  | `zland` | `CHAR(3)` | Country/Region Key |
+| `PayeeRegion` |  | |  | `zregi` | `CHAR(3)` | Regional code of the payee |
+| `PayeeLanguage` |  | |  | `zspra` | `LANG(1)` | Language key of the payee |
+| `Name` |  | |  | `name1` | `CHAR(35)` | Name |
+| `PayeeBankCountry` |  | |  | `zbnks` | `CHAR(3)` | Country/Region Key |
+| `PayeeBank` |  | |  | `zbnky` | `CHAR(15)` | Bank key of the payee's bank |
+| `PayeeBankNumber` |  | |  | `zbnkl` | `CHAR(15)` | Bank Number of the Payee's Bank |
+| `PayeeBankAccount` |  | |  | `zbnkn` | `CHAR(18)` | Bank account number of the payee |
+| `PayeeBankControlKey` |  | |  | `zbkon` | `CHAR(2)` | Bank Control Key of the Payee's Bank |
+| `BankDetailReference` |  | |  | `bkref` | `CHAR(20)` | Reference Details for Bank Details |
+| `PayeeBankIdentifierCode` |  | |  | `zswif` | `CHAR(11)` | SWIFT/BIC for International Payments |
+| `PayeeIBAN` |  | |  | `ziban` | `CHAR(34)` | IBAN (International Bank Account Number) |
+| `BankAccountHolderName` |  | |  | `koinh` | `CHAR(60)` | Account Holder Name |
+| `HouseBankAccount` |  | |  | `hktid` | `CHAR(5)` | ID for Account Details |
+| `HouseBank` |  | |  | `cast ( hbkid as hbkid preserving type )` | `CHAR(5)` | Short Key for a House Bank |
+| `BankCountry` |  | |  | `ubnks` | `CHAR(3)` | Bank Country/Region Key |
+| `Bank` |  | |  | `ubnky` | `CHAR(15)` | Bank Key of Our Bank |
+| `BankNumber` |  | |  | `ubnkl` | `CHAR(15)` | Bank number of our bank |
+| `BankAccount` |  | |  | `ubknt` | `CHAR(18)` | Our account number at the bank |
+| `BankControlKey` |  | |  | `ubkon` | `CHAR(2)` | Bank control key at our bank |
+| `GLAccountForBankAccount` |  | |  | `ubhkt` | `CHAR(10)` | G/L Account Number for Our Bank Account / Bank Subaccount |
+| `SupplierPaymentMethod` |  | |  | `cast ( rzawe as dzlsch preserving type )` | `CHAR(1)` | Payment Method |
+| `PaymentMethodSupplement` |  | |  | `cast ( uzawe as uzawe preserving type )` | `CHAR(2)` | Payment method supplement |
+| `DataExchangeInstructionKey` |  | |  | `dtaws` | `CHAR(2)` | Instruction Key for Data Medium Exchange |
+| `PaymentDocumentPostingDate` |  | |  | `zaldt` | `DATS(8)` | Posting Date of Payment Document |
+| `ValueDate` |  | |  | `valut` | `DATS(8)` | Value Date |
+| `PaidItemDueDate` |  | |  | `ausfd` | `DATS(8)` | Due Date of the Paid Items |
+| `BillOfExchangeDueDate` |  | |  | `wefae` | `DATS(8)` | Bill of Exchange Due Date |
+| `BillOfExchangeIssueDate` |  | |  | `wdate` | `DATS(8)` | Bill of Exchange Issue Date |
+| `AccountingClerk` |  | |  | `busab` | `CHAR(2)` | Accounting Clerk Abbreviation |
+| `AccountByShipper` |  | |  | `eikto` | `CHAR(12)` | Shipper's (Our) Account Number at the Customer or Vendor |
+| `PaymentReference` |  | |  | `kidno` | `CHAR(30)` | Payment Reference |
+| `SEPAMandateUUID` |  | |  | `mguid` | `RAW(16)` | Mandate: GUID of Mandate |
+| `SEPAMandate` |  | |  | `mndid` | `CHAR(35)` | Unique Reference to Mandate for each Payee |
+| `InvoiceReference` |  | |  | `inv_no` | `CHAR(10)` | Document Number or Invoice Reference Number |
+| `InvoiceReferenceFiscalYear` |  | |  | `inv_year` | `NUMC(4)` | Fiscal Year of DocNo/Inf.ref. |
+| `InvoiceItemReference` |  | |  | `inv_item` | `NUMC(3)` | Line Item within Accounting Document or Relevant Invoice |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `ValidityEndDate` |  | |  | `datbi` | `DATS(8)` | Valid To Date |
 
 ## Associations
 

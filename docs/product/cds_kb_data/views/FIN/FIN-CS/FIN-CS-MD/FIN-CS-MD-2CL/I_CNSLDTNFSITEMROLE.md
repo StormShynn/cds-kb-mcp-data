@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemRole` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemrole preserving type )` |  |  |
+| `CnsldtnFSItemRole` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemrole preserving type )` | `CHAR(30)` | FS Item Role |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -41,13 +41,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` |  |  |
-| `CN_CADEArchive` | ✓ | |  | `cade_archive_code` |  |  |
-| `CN_CADEArchiveDesc` |  | |  | `cade_archive_desc` |  |  |
-| `CN_CADEArchiveHasHier` |  | |  | `cast ( cade_archive_hierarchy as abap_boolean )` |  |  |
-| `CN_CADEArchiveCodeRule` |  | |  | `cade_archive_num_rule` |  |  |
-| `CN_CADESubsidiaryItemSqncValue` |  | |  | `cade_archive_sqnc_nmbr` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` | `CHAR(10)` | National Standard Release Version for CADE |
+| `CN_CADEArchive` | ✓ | |  | `cade_archive_code` | `CHAR(60)` | Subsidiary Item Code for CADE |
+| `CN_CADEArchiveDesc` |  | |  | `cade_archive_desc` | `CHAR(1000)` | Subsidiary Item Description for CADE |
+| `CN_CADEArchiveHasHier` |  | |  | `cast ( cade_archive_hierarchy as abap_boolean )` | `CHAR(1)` | Truth Value: True/False |
+| `CN_CADEArchiveCodeRule` |  | |  | `cade_archive_num_rule` | `CHAR(200)` | Subsidiary Item Numbering Rule for CADE |
+| `CN_CADESubsidiaryItemSqncValue` |  | |  | `cade_archive_sqnc_nmbr` | `CHAR(60)` | Subsidiary Item Sequence Number for CADE |
 
 ## Source Code
 

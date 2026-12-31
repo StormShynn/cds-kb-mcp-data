@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `TaxCategory` | ✓ | |  |  |  |  |
-| `Language` | ✓ | |  |  |  |  |
-| `CategoryDescription` |  | |  |  |  |  |
+| `TaxCategory` | ✓ | |  |  | `CHAR(2)` | China Tax Input VAT Category |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `CategoryDescription` |  | |  |  | `CHAR(100)` | China Tax Input VAT Category Description |
 | `_Language` | | ✓ | | | | |
 | `_TaxCategory` | | ✓ | | | | |
 

@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FiscalYearVariant` | ✓ | |  | `cast( t009c.periv as fis_periv preserving type )` |  |  |
-| `FiscalYear` | ✓ | |  | `cast( t009c.bdatj as fins_gjahr_no_conv preserving type )` |  |  |
+| `FiscalYearVariant` | ✓ | |  | `cast( t009c.periv as fis_periv preserving type )` | `CHAR(2)` | Fiscal Year Variant |
+| `FiscalYear` | ✓ | |  | `cast( t009c.bdatj as fins_gjahr_no_conv preserving type )` | `NUMC(4)` | Fiscal Year |
 | `_FiscalYearVariant` | | ✓ | | | | |
 
 ## Associations

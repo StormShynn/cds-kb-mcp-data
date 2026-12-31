@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationPeriodCategory` | ✓ | |  | `cast( pertp as fincs_periodcategory preserving type )` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `CnsldtnPeriodCategoryText` |  | |  | `cast(txt as fincs_periodcategory_txt preserving type )` |  |  |
+| `ConsolidationPeriodCategory` | ✓ | |  | `cast( pertp as fincs_periodcategory preserving type )` | `CHAR(4)` | Consolidation Period Category |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `CnsldtnPeriodCategoryText` |  | |  | `cast(txt as fincs_periodcategory_txt preserving type )` | `CHAR(30)` | Consolidation Period Category Text |
 | `_CnsldtnPeriodCategory` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

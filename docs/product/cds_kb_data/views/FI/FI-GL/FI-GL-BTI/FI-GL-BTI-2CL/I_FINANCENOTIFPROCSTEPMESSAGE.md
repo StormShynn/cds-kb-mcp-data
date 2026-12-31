@@ -74,7 +74,7 @@ tags:
 | `FinanceNotificationType` |  | | `_FinanceNotif` | `FinanceNotificationType` | `CHAR(30)` | Finance Notification Object Type |
 | `ReferenceDocumentType` |  | | `_FinanceNotif` | `ReferenceDocumentType` | `CHAR(5)` | Reference Document Type |
 | `ReferenceDocumentOID` |  | | `_FinanceNotif` | `ReferenceDocumentOID` | `CHAR(128)` | Reference Document OID |
-| `ReferenceDocumentDisplayID` |  | | `_FinanceNotif` | `ReferenceDocumentDisplayID` | `CHAR(64)` | Reference Document Display ID |
+| `ReferenceDocumentDisplayID` |  | | `_FinanceNotif` | `ReferenceDocumentDisplayID` | `CHAR(64)` | Reference Document |
 | `ReferenceDocumentEventOID` |  | | `_FinanceNotif` | `ReferenceDocumentEventOID` | `CHAR(128)` | Reference Document Event OID |
 | `RefDocumentEventDisplayID` |  | | `_FinanceNotif` | `RefDocumentEventDisplayID` | `CHAR(64)` | Reference Document Event Display ID |
 | `ReferenceDocumentLogicalSystem` |  | | `_FinanceNotif` | `ReferenceDocumentLogicalSystem` | `CHAR(10)` | Reference Document Logical System |

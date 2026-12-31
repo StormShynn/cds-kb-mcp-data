@@ -41,28 +41,28 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CompanyCodeName` |  | |  | `butxt` |  |  |
-| `CityName` |  | |  | `ort01` |  |  |
-| `Country` |  | |  | `land1` |  |  |
-| `Currency` |  | |  | `waers` |  |  |
-| `Language` |  | |  | `spras` |  |  |
-| `ChartOfAccounts` |  | |  | `ktopl` |  |  |
-| `FiscalYearVariant` |  | |  | `periv` |  |  |
-| `Company` |  | |  | `rcomp` |  |  |
-| `CreditControlArea` |  | |  | `kkber` |  |  |
-| `CountryChartOfAccounts` |  | |  | `ktop2` |  |  |
-| `FinancialManagementArea` |  | |  | `fikrs` |  |  |
-| `AddressID` |  | |  | `adrnr` |  |  |
-| `TaxableEntity` |  | |  | `umkrs` |  |  |
-| `VATRegistration` |  | |  | `stceg` |  |  |
-| `ExtendedWhldgTaxIsActive` |  | |  | `wt_newwt` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `FieldStatusVariant` |  | |  | `fstva` |  |  |
-| `NonTaxableTransactionTaxCode` |  | |  | `mwska` |  |  |
-| `DocDateIsUsedForTaxDetn` |  | |  | `xstdt` |  |  |
-| `TaxRptgDateIsActive` |  | |  | `xvatdate` |  |  |
-| `CashDiscountBaseAmtIsNetAmt` |  | |  | `xskfn` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CompanyCodeName` |  | |  | `butxt` | `CHAR(25)` | Name of Company Code or Company |
+| `CityName` |  | |  | `ort01` | `CHAR(25)` | City |
+| `Country` |  | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `Currency` |  | |  | `waers` | `CUKY(5)` | Currency Key |
+| `Language` |  | |  | `spras` | `LANG(1)` | Language Key |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `FiscalYearVariant` |  | |  | `periv` | `CHAR(2)` | Fiscal Year Variant |
+| `Company` |  | |  | `rcomp` | `CHAR(6)` | Company |
+| `CreditControlArea` |  | |  | `kkber` | `CHAR(4)` | Credit Control Area |
+| `CountryChartOfAccounts` |  | |  | `ktop2` | `CHAR(4)` | Alternative Chart of Accounts |
+| `FinancialManagementArea` |  | |  | `fikrs` | `CHAR(4)` | Financial Management Area |
+| `AddressID` |  | |  | `adrnr` | `CHAR(10)` | Address |
+| `TaxableEntity` |  | |  | `umkrs` | `CHAR(4)` | Taxes on Sales/Purchases Group |
+| `VATRegistration` |  | |  | `stceg` | `CHAR(20)` | VAT Registration Number |
+| `ExtendedWhldgTaxIsActive` |  | |  | `wt_newwt` | `CHAR(1)` | Indicator: Extended Withholding Tax Active |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `FieldStatusVariant` |  | |  | `fstva` | `CHAR(4)` | Field Status Variant |
+| `NonTaxableTransactionTaxCode` |  | |  | `mwska` | `CHAR(2)` | Output Tax Code for Non-Taxable Transactions |
+| `DocDateIsUsedForTaxDetn` |  | |  | `xstdt` | `CHAR(1)` | Indicator: Document Date As the Basis for Tax Determination |
+| `TaxRptgDateIsActive` |  | |  | `xvatdate` | `CHAR(1)` | Tax Reporting Date Active in Documents |
+| `CashDiscountBaseAmtIsNetAmt` |  | |  | `xskfn` | `CHAR(1)` | Indicator: Discount base amount is the net value |
 | `_ChartOfAccountsText` | | ✓ | | | | |
 | `_CountryChartOfAccountsText` | | ✓ | | | | |
 | `_ControllingAreaText` | | ✓ | | | | |

@@ -40,35 +40,35 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccount` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `GLAccountGroup` |  | | `_GLAccountInChartOfAccounts` | `GLAccountGroup` |  |  |
-| `CorporateGroupAccount` |  | | `_GLAccountInChartOfAccounts` | `CorporateGroupAccount` |  |  |
-| `AccountIsBlockedForPosting` |  | |  |  |  |  |
-| `AccountIsBlockedForPlanning` |  | | `_GLAccountInChartOfAccounts` | `AccountIsBlockedForPlanning` |  |  |
-| `AccountIsBlockedForCreation` |  | | `_GLAccountInChartOfAccounts` | `AccountIsBlockedForCreation` |  |  |
-| `IsBalanceSheetAccount` |  | | `_GLAccountInChartOfAccounts` | `IsBalanceSheetAccount` |  |  |
-| `AccountIsMarkedForDeletion` |  | |  |  |  |  |
-| `PartnerCompany` |  | | `_GLAccountInChartOfAccounts` | `PartnerCompany` |  |  |
-| `FunctionalArea` |  | | `_GLAccountInChartOfAccounts` | `FunctionalArea` |  |  |
-| `CreationDate` |  | |  |  |  |  |
-| `SampleGLAccount` |  | | `_GLAccountInChartOfAccounts` | `SampleGLAccount` |  |  |
-| `IsProfitLossAccount` |  | | `_GLAccountInChartOfAccounts` | `IsProfitLossAccount` |  |  |
-| `GLAccountType` |  | | `_GLAccountInChartOfAccounts` | `GLAccountType` |  |  |
-| `CreatedByUser` |  | |  |  |  |  |
-| `ProfitLossAccountType` |  | | `_GLAccountInChartOfAccounts` | `ProfitLossAccountType` |  |  |
-| `ReconciliationAccountType` |  | |  |  |  |  |
-| `LineItemDisplayIsEnabled` |  | |  |  |  |  |
-| `IsOpenItemManaged` |  | |  |  |  |  |
-| `AlternativeGLAccount` |  | |  |  |  |  |
-| `AcctgDocItmDisplaySequenceRule` |  | |  |  |  |  |
-| `GLAccountExternal` |  | |  | `cast( _GLAccountInChartOfAccounts.GLAccountExternal as fac_sakan preserving type )` |  |  |
-| `CountryChartOfAccounts` |  | |  |  |  |  |
-| `AuthorizationGroup` |  | |  |  |  |  |
-| `TaxCategory` |  | |  |  |  |  |
-| `IsAutomaticallyPosted` |  | |  |  |  |  |
-| `CompanyCodeName` |  | | `_CompanyCode` | `CompanyCodeName` |  |  |
+| `GLAccount` | ✓ | |  |  | `CHAR(10)` | G/L Account Number |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `GLAccountGroup` |  | | `_GLAccountInChartOfAccounts` | `GLAccountGroup` | `CHAR(4)` | G/L Account Group |
+| `CorporateGroupAccount` |  | | `_GLAccountInChartOfAccounts` | `CorporateGroupAccount` | `CHAR(10)` | Group Account Number |
+| `AccountIsBlockedForPosting` |  | |  |  | `CHAR(1)` | Indicator: Is Account Blocked for Posting? |
+| `AccountIsBlockedForPlanning` |  | | `_GLAccountInChartOfAccounts` | `AccountIsBlockedForPlanning` | `CHAR(1)` | Indicator: Account Blocked for Planning ? |
+| `AccountIsBlockedForCreation` |  | | `_GLAccountInChartOfAccounts` | `AccountIsBlockedForCreation` | `CHAR(1)` | Indicator: Account Is Blocked for Creation ? |
+| `IsBalanceSheetAccount` |  | | `_GLAccountInChartOfAccounts` | `IsBalanceSheetAccount` | `CHAR(1)` | Is Balance Sheet Account |
+| `AccountIsMarkedForDeletion` |  | |  |  | `CHAR(1)` | Indicator: Account Marked for Deletion? |
+| `PartnerCompany` |  | | `_GLAccountInChartOfAccounts` | `PartnerCompany` | `CHAR(6)` | Company ID of Trading Partner |
+| `FunctionalArea` |  | | `_GLAccountInChartOfAccounts` | `FunctionalArea` | `CHAR(16)` | Functional Area |
+| `CreationDate` |  | |  |  | `DATS(8)` | Record Created On |
+| `SampleGLAccount` |  | | `_GLAccountInChartOfAccounts` | `SampleGLAccount` | `CHAR(10)` | Number of the Sample Account |
+| `IsProfitLossAccount` |  | | `_GLAccountInChartOfAccounts` | `IsProfitLossAccount` | `CHAR(1)` | Indicator: Account is a balance sheet account? |
+| `GLAccountType` |  | | `_GLAccountInChartOfAccounts` | `GLAccountType` | `CHAR(1)` | Type of a General Ledger Account |
+| `CreatedByUser` |  | |  |  | `CHAR(12)` | Name of Person who Created the Object |
+| `ProfitLossAccountType` |  | | `_GLAccountInChartOfAccounts` | `ProfitLossAccountType` | `CHAR(2)` | P&L statement account type |
+| `ReconciliationAccountType` |  | |  |  | `CHAR(1)` | Account Is Reconciliation Account |
+| `LineItemDisplayIsEnabled` |  | |  |  | `CHAR(1)` | Indicator: Can Line Items Be Displayed by Account? |
+| `IsOpenItemManaged` |  | |  |  | `CHAR(1)` | Indicator: Open Item Management? |
+| `AlternativeGLAccount` |  | |  |  | `CHAR(10)` | Alternative G/L Account Number In Company Code |
+| `AcctgDocItmDisplaySequenceRule` |  | |  |  | `CHAR(3)` | Key for sorting according to assignment numbers |
+| `GLAccountExternal` |  | |  | `cast( _GLAccountInChartOfAccounts.GLAccountExternal as fac_sakan preserving type )` | `CHAR(10)` | G/L Account Number |
+| `CountryChartOfAccounts` |  | |  |  | `CHAR(4)` | Alternative Chart of Accounts |
+| `AuthorizationGroup` |  | |  |  | `CHAR(4)` | Authorization Group |
+| `TaxCategory` |  | |  |  | `CHAR(2)` | Tax Category in Account Master Record |
+| `IsAutomaticallyPosted` |  | |  |  | `CHAR(1)` | Indicator: Is Account only Posted to Automatically? |
+| `CompanyCodeName` |  | | `_CompanyCode` | `CompanyCodeName` | `CHAR(25)` | Name of Company Code or Company |
 | `_ChartOfAccountsText` | | ✓ | | | | |
 | `_GLAccountInCompanyCode` | | ✓ | | | | |
 | `_GLAccountInChartOfAccounts` | | ✓ | | | | |

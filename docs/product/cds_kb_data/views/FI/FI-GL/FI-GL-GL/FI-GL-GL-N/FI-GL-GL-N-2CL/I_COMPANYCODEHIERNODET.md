@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCodeHierarchy` | ✓ | |  | `cast ( hrrp_nodet_n.hryid_42 as fis_hryid_ccode_42 preserving type )` |  |  |
-| `HierarchyNode` | ✓ | |  | `hrynode` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast (hrrp_nodet_n.hryvalto as fis_datbi)` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `HierarchyNodeText` |  | |  | `nodetxt` |  |  |
-| `ValidityStartDate` |  | |  | `cast (hrrp_nodet_n.hryvalfrom as fis_datab)` |  |  |
+| `CompanyCodeHierarchy` | ✓ | |  | `cast ( hrrp_nodet_n.hryid_42 as fis_hryid_ccode_42 preserving type )` | `CHAR(42)` | Company Code Hierarchy |
+| `HierarchyNode` | ✓ | |  | `hrynode` | `CHAR(50)` | Hierarchy node |
+| `ValidityEndDate` | ✓ | |  | `cast (hrrp_nodet_n.hryvalto as fis_datbi)` | `DATS(8)` | Validity End Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `HierarchyNodeText` |  | |  | `nodetxt` | `CHAR(50)` | Hierarchy node description |
+| `ValidityStartDate` |  | |  | `cast (hrrp_nodet_n.hryvalfrom as fis_datab)` | `DATS(8)` | Validity Start Date |
 | `_Language` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 

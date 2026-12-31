@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `FinancialServicesBranch` | ✓ | |  | `cast( _Source.FinancialServicesBranch as fincs_financialservicesbranch preserving type )` |  |  |
-| `FinancialServicesBranchName` |  | |  | `cast( _Source.FinancialServicesBranchName as fincs_finservicesbranchname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `FinancialServicesBranch` | ✓ | |  | `cast( _Source.FinancialServicesBranch as fincs_financialservicesbranch preserving type )` | `CHAR(10)` | Financial Services Branch |
+| `FinancialServicesBranchName` |  | |  | `cast( _Source.FinancialServicesBranchName as fincs_finservicesbranchname preserving type )` | `CHAR(50)` | Financial Services Branch Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_FinancialServicesBranch` | | ✓ | | | | |
 

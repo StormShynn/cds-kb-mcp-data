@@ -38,9 +38,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `EarmarkedFundsManualEditBlock` | ✓ | |  | `locktype` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `EmrkdFundsManualEditBlockText` |  | |  | `text` |  |  |
+| `EarmarkedFundsManualEditBlock` | ✓ | |  | `locktype` | `CHAR(2)` | Manual Processing Block |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `EmrkdFundsManualEditBlockText` |  | |  | `text` | `CHAR(50)` | Block Description |
 | `_Language` | | ✓ | | | | |
 | `_EarmarkedFundsMnlEditBlk` | | ✓ | | | | |
 

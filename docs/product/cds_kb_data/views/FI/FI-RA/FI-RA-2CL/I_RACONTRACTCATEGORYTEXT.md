@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `language` |  |  |
-| `RevnAcctgContractCategory` | ✓ | |  | `contract_cat` |  |  |
-| `RevnAcctgContrCategoryText` |  | |  | `cast(description as farr_contract_category_text preserving type)` |  |  |
+| `Language` | ✓ | |  | `language` | `LANG(1)` | Language Key |
+| `RevnAcctgContractCategory` | ✓ | |  | `contract_cat` | `CHAR(4)` | Contract Category |
+| `RevnAcctgContrCategoryText` |  | |  | `cast(description as farr_contract_category_text preserving type)` | `CHAR(60)` | Contract Category |
 | `_RAContractCategory` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

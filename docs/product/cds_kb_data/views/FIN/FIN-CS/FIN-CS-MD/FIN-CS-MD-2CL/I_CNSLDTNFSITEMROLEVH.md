@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemRole` | ✓ | | `_CnsldtnFSItemRole` | `CnsldtnFSItemRole` |  |  |
+| `CnsldtnFSItemRole` | ✓ | | `_CnsldtnFSItemRole` | `CnsldtnFSItemRole` | `CHAR(30)` | FS Item Role |
 
 ## Source Code
 

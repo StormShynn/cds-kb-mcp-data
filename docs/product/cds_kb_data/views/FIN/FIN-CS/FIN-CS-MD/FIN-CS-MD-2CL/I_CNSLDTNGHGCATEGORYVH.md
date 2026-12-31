@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GHGCategory` | ✓ | | `_Source` | `GHGCategory` |  |  |
+| `GHGCategory` | ✓ | | `_Source` | `GHGCategory` | `CHAR(10)` | Greenhouse Gas Category |
 
 ## Source Code
 

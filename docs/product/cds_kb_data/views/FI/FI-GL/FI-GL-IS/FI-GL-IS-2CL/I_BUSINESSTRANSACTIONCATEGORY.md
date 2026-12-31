@@ -52,10 +52,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessTransactionCategory` | ✓ | |  | `cast(finsc_bttype.bttype as fis_bttype preserving type )` |  |  |
-| `BusTransIsSubjToPerdControl` |  | |  | `xperiodcontrol` |  |  |
-| `PeriodControlIsLedgerSpecific` |  | |  | `xperiodbyledger` |  |  |
-| `PeriodIsCheckedByLeadingLedger` |  | |  | `xperiodbyleadingledger` |  |  |
+| `BusinessTransactionCategory` | ✓ | |  | `cast(finsc_bttype.bttype as fis_bttype preserving type )` | `CHAR(4)` | Business Transaction Category |
+| `BusTransIsSubjToPerdControl` |  | |  | `xperiodcontrol` | `CHAR(1)` | Indicator: Bus. Trnsctn. can be relevant for Period Control |
+| `PeriodControlIsLedgerSpecific` |  | |  | `xperiodbyledger` | `CHAR(1)` | Indicator : Update by Ledger |
+| `PeriodIsCheckedByLeadingLedger` |  | |  | `xperiodbyleadingledger` | `CHAR(1)` | Indicator (obsolete): Check Period by Leading/Given Ledger |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

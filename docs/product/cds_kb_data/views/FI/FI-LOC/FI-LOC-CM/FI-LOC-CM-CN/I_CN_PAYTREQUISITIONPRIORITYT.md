@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PaymentRequisitionPriority` | ✓ | |  | `cast(substring( domvalue_l, 1, 1 ) as payreqn_priority preserving type)` |  |  |
-| `Language` | ✓ | |  | `cast ( ddlanguage as spras preserving type)` |  |  |
-| `PaymentRequisitionPriorityName` |  | |  | `cast( ddtext as payreqn_priority_name preserving type )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `PaymentRequisitionPriority` | ✓ | |  | `cast(substring( domvalue_l, 1, 1 ) as payreqn_priority preserving type)` | `CHAR(1)` | Priority |
+| `Language` | ✓ | |  | `cast ( ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `PaymentRequisitionPriorityName` |  | |  | `cast( ddtext as payreqn_priority_name preserving type )` | `CHAR(60)` | Payment Requisition Priority Name |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Language` | | ✓ | | | | |
 | `_Priority` | | ✓ | | | | |
 

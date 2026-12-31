@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  | `ktopl` |  |  |
-| `FromGLAccount` | ✓ | |  | `cast( from_account as saknr_v )` |  |  |
-| `ToGLAccount` | ✓ | |  | `cast( to_account as saknr_b )` |  |  |
-| `CL_GLAccountGroup` |  | |  | `acct_code` |  |  |
-| `CL_GLAccountType` |  | |  | `acct_classification` |  |  |
+| `ChartOfAccounts` | ✓ | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `FromGLAccount` | ✓ | |  | `cast( from_account as saknr_v )` | `CHAR(10)` | Account From |
+| `ToGLAccount` | ✓ | |  | `cast( to_account as saknr_b )` | `CHAR(10)` | Account To |
+| `CL_GLAccountGroup` |  | |  | `acct_code` | `CHAR(16)` | SII Account Code |
+| `CL_GLAccountType` |  | |  | `acct_classification` | `CHAR(1)` | SII Account Classification |
 
 ## Source Code
 

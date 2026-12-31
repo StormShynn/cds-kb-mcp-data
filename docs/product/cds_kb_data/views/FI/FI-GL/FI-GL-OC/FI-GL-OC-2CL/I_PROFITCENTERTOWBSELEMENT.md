@@ -43,19 +43,19 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `WBSElementInternalID` | ✓ | |  | `cast (ps_psp_pnr as fis_wbsint_no_conv preserving type)` |  |  |
-| `ValidityStartDate` | ✓ | |  | `valid_from` |  |  |
-| `ValidityEndDate` |  | |  | `valid_to` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `CompanyCode` |  | |  | `bukrs` |  |  |
-| `ProfitCenterBeforeOrglChange` |  | |  | `prctr_old` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `OrganizationalChange` |  | |  | `orgl_change` |  |  |
-| `OrglChangeReassignmentStatus` |  | |  | `reassgmt_status` |  |  |
-| `ProfitCenterDerivationSrceType` |  | |  | `prctr_drvtn_source_type` |  |  |
-| `SourceWBSElementInternalID` |  | |  | `srce_ps_psp_pnr` |  |  |
-| `SourceProjectInternalID` |  | |  | `cast (srce_ps_prj_pnr as ps_s4_proj_pspnr preserving type)` |  |  |
-| `SourceWBSElementExternalID` |  | | `_SourceWBSElement` | `WBSElementExternalID` |  |  |
+| `WBSElementInternalID` | ✓ | |  | `cast (ps_psp_pnr as fis_wbsint_no_conv preserving type)` | `NUMC(8)` | WBS Element Internal ID |
+| `ValidityStartDate` | ✓ | |  | `valid_from` | `DATS(8)` | Valid from |
+| `ValidityEndDate` |  | |  | `valid_to` | `DATS(8)` | Valid to |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `CompanyCode` |  | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `ProfitCenterBeforeOrglChange` |  | |  | `prctr_old` | `CHAR(10)` | Old Profit Center |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | New Profit Center |
+| `OrganizationalChange` |  | |  | `orgl_change` | `CHAR(10)` | Orgl Change |
+| `OrglChangeReassignmentStatus` |  | |  | `reassgmt_status` | `CHAR(4)` | Reassgmt Status |
+| `ProfitCenterDerivationSrceType` |  | |  | `prctr_drvtn_source_type` | `CHAR(2)` | Profit Center Derivation Source |
+| `SourceWBSElementInternalID` |  | |  | `srce_ps_psp_pnr` | `NUMC(8)` | Source WBS Element |
+| `SourceProjectInternalID` |  | |  | `cast (srce_ps_prj_pnr as ps_s4_proj_pspnr preserving type)` | `NUMC(8)` | Project (internal) |
+| `SourceWBSElementExternalID` |  | | `_SourceWBSElement` | `WBSElementExternalID` | `CHAR(24)` | Work Breakdown Structure Element (WBS Element) Edited |
 | `_OrglChgReassignmentStatus` | | ✓ | | | | |
 | `_ProfitCtrDerivationSrceType` | | ✓ | | | | |
 | `_WBSElement` | | ✓ | | | | |

@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  |  |  |  |
-| `ConsolidationUnit` | ✓ | |  | `cast(ConsolidationUnit as fincs_elim_unit preserving type )` |  |  |
-| `ConsolidationUnitMdmText` |  | |  | `cast(ConsolidationUnitMdmText as fincs_description_text_50 preserving type )` |  |  |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `ConsolidationUnit` | ✓ | |  | `cast(ConsolidationUnit as fincs_elim_unit preserving type )` | `CHAR(25)` | Consolidation Unit for Elimination |
+| `ConsolidationUnitMdmText` |  | |  | `cast(ConsolidationUnitMdmText as fincs_description_text_50 preserving type )` | `CHAR(50)` | Description |
 | `_CnsldtnUnit` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

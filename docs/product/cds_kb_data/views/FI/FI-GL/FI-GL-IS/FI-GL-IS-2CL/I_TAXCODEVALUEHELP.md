@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `TaxCalculationProcedure` | ✓ | |  |  |  |  |
-| `TaxCode` | ✓ | |  |  |  |  |
+| `TaxCalculationProcedure` | ✓ | |  |  | `CHAR(6)` | Procedure (Pricing, Output Control, Acct. Det., Costing,...) |
+| `TaxCode` | ✓ | |  |  | `CHAR(2)` | Tax on Sales/Purchases Code |
 
 ## Source Code
 

@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemScope` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemscope preserving type )` |  |  |
+| `CnsldtnFSItemScope` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemscope preserving type )` | `CHAR(30)` | Scope Selection Attribute |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

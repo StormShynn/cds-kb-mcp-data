@@ -54,11 +54,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BOPRptgCntry` | ✓ | |  | `country` |  |  |
-| `BOPForm` | ✓ | |  | `form` |  |  |
-| `BOPFormItem` | ✓ | |  | `item` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `BOPFormItemDescription` |  | |  | `description` |  |  |
+| `BOPRptgCntry` | ✓ | |  | `country` | `CHAR(3)` | Reporting Country/Region |
+| `BOPForm` | ✓ | |  | `form` | `CHAR(6)` | Form |
+| `BOPFormItem` | ✓ | |  | `item` | `CHAR(10)` | Form Item |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `BOPFormItemDescription` |  | |  | `description` | `CHAR(60)` | Description |
 | `_BOPRptgCntry` | | ✓ | | | | |
 | `_BOPForm` | | ✓ | | | | |
 | `_BOPFormItem` | | ✓ | | | | |

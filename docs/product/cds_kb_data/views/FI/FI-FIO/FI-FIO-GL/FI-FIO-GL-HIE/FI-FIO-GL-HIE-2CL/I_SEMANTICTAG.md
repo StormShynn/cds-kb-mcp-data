@@ -37,9 +37,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SemanticTag` | ✓ | |  | `fins_sem_tag` |  |  |
-| `ParentSemanticTag` |  | |  | `fins_sem_tag_parent` |  |  |
-| `SemanticTagGroup` |  | |  | `fins_sem_tag_group` |  |  |
+| `SemanticTag` | ✓ | |  | `fins_sem_tag` | `CHAR(10)` | Semantic Tag of a Hierarchy Node |
+| `ParentSemanticTag` |  | |  | `fins_sem_tag_parent` | `CHAR(10)` | Parent Semantic Tag |
+| `SemanticTagGroup` |  | |  | `fins_sem_tag_group` | `CHAR(4)` | Semantic Tag Group |
 | `_Text` | | ✓ | | | | |
 | `_ParentSemanticTag` | | ✓ | | | | |
 | `_SemanticTagGroup` | | ✓ | | | | |

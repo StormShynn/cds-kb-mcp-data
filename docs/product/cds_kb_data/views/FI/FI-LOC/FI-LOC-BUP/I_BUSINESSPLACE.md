@@ -52,15 +52,15 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `BusinessPlace` | ✓ | |  | `branch` |  |  |
-| `AddressID` |  | |  | `adrnr` |  |  |
-| `BusinessPlaceStartDate` |  | |  | `validfrom` |  |  |
-| `BusinessPlaceEndDate` |  | |  | `validto` |  |  |
-| `TaxNumber1` |  | |  | `stcd1` |  |  |
-| `TaxNumber2` |  | |  | `stcd2` |  |  |
-| `TaxNumber5` |  | |  | `stcd5` |  |  |
-| `BusinessPlaceDescription` |  | |  | `name` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `BusinessPlace` | ✓ | |  | `branch` | `CHAR(4)` | Business Place |
+| `AddressID` |  | |  | `adrnr` | `CHAR(10)` | Address |
+| `BusinessPlaceStartDate` |  | |  | `validfrom` | `DATS(8)` | Business Place Valid From |
+| `BusinessPlaceEndDate` |  | |  | `validto` | `DATS(8)` | Business Place Valid To |
+| `TaxNumber1` |  | |  | `stcd1` | `CHAR(16)` | Tax Number 1 |
+| `TaxNumber2` |  | |  | `stcd2` | `CHAR(11)` | Tax Number 2 |
+| `TaxNumber5` |  | |  | `stcd5` | `CHAR(60)` | Tax Number 5 |
+| `BusinessPlaceDescription` |  | |  | `name` | `CHAR(30)` | Name |
 | `_Text` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_Address` | | ✓ | | | | |

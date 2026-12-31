@@ -39,8 +39,20 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `['ParentNode']` |  | |  | `parent: ['ParentNode']` |  |  |
-| `['HierarchyNode']` |  | |  | `child: ['HierarchyNode']` |  |  |
+| `ConsolidationSegmentHierarchy` | ✓ | |  | `cast(_HierNode.CnsldtnUniversalHierarchy as fincs_segmenthierarchy preserving type )` | `CHAR(42)` | Consolidation Segment Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierNode` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierNode` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ParentNode` |  | | `_HierNode` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierNode` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `ValidityStartDate` |  | | `_HierNode` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_SegmentForElim` | `I_CnsldtnSegmentForElim` | [0..1] |
+| `_Hierarchy` | `I_CnsldtnSegmentHierarchy` | [1..1] |
+| `_Text` | `I_CnsldtnSegmentHierNodeT` | [0..*] |
 
 ## Source Code
 

@@ -39,14 +39,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyNodeText` | `spras` |  |  |
-| `ConsolidationDocTypeHierarchy` | ✓ | |  | `cast(_HierarchyNodeText.hryid as fincs_doctypehierarchy preserving type )` |  |  |
-| `HierarchyNode` | ✓ | |  | `cast(_HierarchyNode.hrynode as fincs_hierarchynode preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(_HierarchyNodeText.hryvalto as fincs_validityenddate preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast(_HierarchyNodeText.hryvalfrom as fincs_validitystartdate preserving type )` |  |  |
-| `ParentNode` |  | |  | `cast(_HierarchyNodeText.parnode as fincs_parentnode preserving type )` |  |  |
-| `HierarchyVersion` |  | |  | `cast(_HierarchyNodeText.hryver as fincs_hierarchyversion preserving type )` |  |  |
-| `HierarchyNodeText` |  | |  | `cast(_HierarchyNodeText.nodetxt as fincs_hierarchynodetext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyNodeText` | `spras` | `LANG(1)` | Language Key |
+| `ConsolidationDocTypeHierarchy` | ✓ | |  | `cast(_HierarchyNodeText.hryid as fincs_doctypehierarchy preserving type )` | `CHAR(42)` | Consolidation Doc Type Hierarchy |
+| `HierarchyNode` | ✓ | |  | `cast(_HierarchyNode.hrynode as fincs_hierarchynode preserving type )` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | |  | `cast(_HierarchyNodeText.hryvalto as fincs_validityenddate preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `cast(_HierarchyNodeText.hryvalfrom as fincs_validitystartdate preserving type )` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | |  | `cast(_HierarchyNodeText.parnode as fincs_parentnode preserving type )` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | |  | `cast(_HierarchyNodeText.hryver as fincs_hierarchyversion preserving type )` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `HierarchyNodeText` |  | |  | `cast(_HierarchyNodeText.nodetxt as fincs_hierarchynodetext preserving type )` | `CHAR(50)` | Consolidation Hierarchy Node Description |
 | `_Language` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 

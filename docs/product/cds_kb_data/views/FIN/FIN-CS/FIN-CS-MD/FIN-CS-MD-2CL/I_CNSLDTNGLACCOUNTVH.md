@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  |  |  |  |
-| `GLAccount` | ✓ | |  |  |  |  |
+| `ChartOfAccounts` | ✓ | |  |  | `CHAR(4)` | G/L Chart of Accounts |
+| `GLAccount` | ✓ | |  |  | `CHAR(10)` | G/L Account |
 
 ## Source Code
 

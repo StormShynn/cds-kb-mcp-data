@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Segment` | ✓ | |  |  |  |  |
+| `Segment` | ✓ | |  |  | `CHAR(25)` | Consolidation Segment for Elimination |
 
 ## Source Code
 

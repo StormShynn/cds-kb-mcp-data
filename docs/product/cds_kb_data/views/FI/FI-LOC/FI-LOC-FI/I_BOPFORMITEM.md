@@ -52,9 +52,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BOPRptgCntry` | ✓ | |  | `country` |  |  |
-| `BOPForm` | ✓ | |  | `form` |  |  |
-| `BOPFormItem` | ✓ | |  | `item` |  |  |
+| `BOPRptgCntry` | ✓ | |  | `country` | `CHAR(3)` | Reporting Country/Region |
+| `BOPForm` | ✓ | |  | `form` | `CHAR(6)` | Form |
+| `BOPFormItem` | ✓ | |  | `item` | `CHAR(10)` | Form Item |
 | `_text` | | ✓ | | | | |
 | `_BOPRptgCntry` | | ✓ | | | | |
 | `_BOPForm` | | ✓ | | | | |

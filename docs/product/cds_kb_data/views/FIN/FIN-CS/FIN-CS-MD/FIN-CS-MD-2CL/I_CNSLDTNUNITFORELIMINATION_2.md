@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnit` | ✓ | |  | `cast(ConsolidationUnit as fincs_elim_unit preserving type )` |  |  |
+| `ConsolidationUnit` | ✓ | |  | `cast(ConsolidationUnit as fincs_elim_unit preserving type )` | `CHAR(25)` | Consolidation Unit for Elimination |
 | `_UnitHierNode` | | ✓ | | | | |
 | `_TmprlNde` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |

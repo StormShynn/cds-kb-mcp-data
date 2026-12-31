@@ -40,47 +40,47 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ProposalTaxPostingIdentifier` | ✓ | |  | `ptxnr` |  |  |
-| `CrossBorderTaxProposalCategory` |  | |  | `ptxtype` |  |  |
-| `CrossBorderTaxPrpslSubcategory` |  | |  | `ptxsubtype` |  |  |
-| `MaterialDocument` |  | |  | `mblnr` |  |  |
-| `MaterialDocumentYear` |  | |  | `mjahr` |  |  |
-| `NrOfMaterialDocumentHeaders` |  | |  | `hdr_counter` |  |  |
-| `OutboundDelivery` |  | |  | `vbeln` |  |  |
-| `TransactionCurrency` |  | |  | `waerk` |  |  |
-| `CompanyCode` |  | |  | `bukrs` |  |  |
-| `ReversedMaterialDocument` |  | |  | `smbln` |  |  |
-| `ReversedMaterialDocumentYear` |  | |  | `sjahr` |  |  |
-| `NrOfReversedMatlDocHeaders` |  | |  | `cr_counter` |  |  |
-| `MaterialDocPostgDate` |  | |  | `budat` |  |  |
-| `MaterialDocumentCreationDate` |  | |  | `cpudt` |  |  |
-| `MaterialDocCreationTime` |  | |  | `cputm` |  |  |
-| `Customer` |  | |  | `kunnr` |  |  |
-| `TaxDepartureCountry` |  | |  | `otaxcnty` |  |  |
-| `TaxDestinationCountry` |  | |  | `itaxcnty` |  |  |
-| `TaxPostingStatus` |  | |  | `taxstatus` |  |  |
-| `TaxPostingReverseCode` |  | |  | `reversecode` |  |  |
-| `TaxPostingCancelCode` |  | |  | `cancelcode` |  |  |
-| `JournalEntry` |  | |  | `belnr` |  |  |
-| `FiscalYear` |  | |  | `cast(TaxPropslHearder.gjahr as fis_gjahr_no_conv preserving type)` |  |  |
-| `PostingDate` |  | |  | `fibudat` |  |  |
-| `CustomerVATRegistration` |  | |  | `stceg` |  |  |
-| `DeptrCtryCoCodeVATRegnNumber` |  | |  | `ostceg` |  |  |
-| `DestCtryCoCodeVATRegnNumber` |  | |  | `istceg` |  |  |
-| `CreatedByUser` |  | |  | `ernam` |  |  |
-| `CreationDate` |  | |  | `erdat` |  |  |
-| `CreationTime` |  | |  | `erzet` |  |  |
-| `LastChangedByUser` |  | |  | `upnam` |  |  |
-| `LastChangeDate` |  | |  | `updat` |  |  |
-| `LastChangeTime` |  | |  | `uptim` |  |  |
-| `IncotermsPart1` |  | |  | `inco1` |  |  |
-| `AccountingExchangeRate` |  | |  | `cast( TaxPropslHearder.kurrf as kurrf_not_converted preserving type )` |  |  |
-| `DestinationCountry` |  | |  | `land1` |  |  |
-| `Region` |  | |  | `regio` |  |  |
-| `ForeignTradeStstclCurrency` |  | |  | `grwcu` |  |  |
-| `SalesOrganization` |  | |  | `vkorg` |  |  |
-| `IsIntrastatReportingRelevant` |  | |  | `intra_rel` |  |  |
-| `IsIntrastatReportingExcluded` |  | |  | `intra_excl` |  |  |
+| `ProposalTaxPostingIdentifier` | ✓ | |  | `ptxnr` | `CHAR(32)` | Proposal Tax Posting UUID |
+| `CrossBorderTaxProposalCategory` |  | |  | `ptxtype` | `CHAR(1)` | Process Type |
+| `CrossBorderTaxPrpslSubcategory` |  | |  | `ptxsubtype` | `CHAR(1)` | Consignment Type |
+| `MaterialDocument` |  | |  | `mblnr` | `CHAR(10)` | Number of Material Document |
+| `MaterialDocumentYear` |  | |  | `mjahr` | `NUMC(4)` | Material Document Year |
+| `NrOfMaterialDocumentHeaders` |  | |  | `hdr_counter` | `NUMC(6)` | Material Document Header Counter |
+| `OutboundDelivery` |  | |  | `vbeln` | `CHAR(10)` | Delivery |
+| `TransactionCurrency` |  | |  | `waerk` | `CUKY(5)` | SD Document Currency |
+| `CompanyCode` |  | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `ReversedMaterialDocument` |  | |  | `smbln` | `CHAR(10)` | Reversed Material Document |
+| `ReversedMaterialDocumentYear` |  | |  | `sjahr` | `NUMC(4)` | Reversed Material Document Year |
+| `NrOfReversedMatlDocHeaders` |  | |  | `cr_counter` | `NUMC(6)` | Canceled/Reversed Material Document Header Counter |
+| `MaterialDocPostgDate` |  | |  | `budat` | `DATS(8)` | Actual Goods Movement Date |
+| `MaterialDocumentCreationDate` |  | |  | `cpudt` | `DATS(8)` | Day On Which Accounting Document Was Entered |
+| `MaterialDocCreationTime` |  | |  | `cputm` | `TIMS(6)` | Time of Entry |
+| `Customer` |  | |  | `kunnr` | `CHAR(10)` | Customer Number |
+| `TaxDepartureCountry` |  | |  | `otaxcnty` | `CHAR(3)` | Tax Departure Country/Region |
+| `TaxDestinationCountry` |  | |  | `itaxcnty` | `CHAR(3)` | Tax Destination Country/Region |
+| `TaxPostingStatus` |  | |  | `taxstatus` | `CHAR(1)` | Tax Posting Status |
+| `TaxPostingReverseCode` |  | |  | `reversecode` | `CHAR(1)` | Reversal Code |
+| `TaxPostingCancelCode` |  | |  | `cancelcode` | `CHAR(1)` | Cancellation Code |
+| `JournalEntry` |  | |  | `belnr` | `CHAR(10)` | Document Number of an Accounting Document |
+| `FiscalYear` |  | |  | `cast(TaxPropslHearder.gjahr as fis_gjahr_no_conv preserving type)` | `NUMC(4)` | Fiscal Year |
+| `PostingDate` |  | |  | `fibudat` | `DATS(8)` | Posting Date in FI Document |
+| `CustomerVATRegistration` |  | |  | `stceg` | `CHAR(20)` | VAT Registration Number |
+| `DeptrCtryCoCodeVATRegnNumber` |  | |  | `ostceg` | `CHAR(20)` | CoCode VAT Registration Number in Tax Departure C/R |
+| `DestCtryCoCodeVATRegnNumber` |  | |  | `istceg` | `CHAR(20)` | CoCode VAT Registration Number in Tax Destination C/R |
+| `CreatedByUser` |  | |  | `ernam` | `CHAR(12)` | Name of Person Responsible for Creating the Object |
+| `CreationDate` |  | |  | `erdat` | `DATS(8)` | Record Creation Date |
+| `CreationTime` |  | |  | `erzet` | `TIMS(6)` | Entry time |
+| `LastChangedByUser` |  | |  | `upnam` | `CHAR(12)` | Last Changed By |
+| `LastChangeDate` |  | |  | `updat` | `DATS(8)` | Date on which object was last changed |
+| `LastChangeTime` |  | |  | `uptim` | `TIMS(6)` | Last Changed At |
+| `IncotermsPart1` |  | |  | `inco1` | `CHAR(3)` | Incoterms (Part 1) |
+| `AccountingExchangeRate` |  | |  | `cast( TaxPropslHearder.kurrf as kurrf_not_converted preserving type )` | `DEC(9)` | Exchange Rate for FI Postings |
+| `DestinationCountry` |  | |  | `land1` | `CHAR(3)` | Destination Country/Region |
+| `Region` |  | |  | `regio` | `CHAR(3)` | Region (State, Province, County) |
+| `ForeignTradeStstclCurrency` |  | |  | `grwcu` | `CUKY(5)` | Currency of statistical values for foreign trade |
+| `SalesOrganization` |  | |  | `vkorg` | `CHAR(4)` | Sales Organization |
+| `IsIntrastatReportingRelevant` |  | |  | `intra_rel` | `CHAR(1)` | Relevant for Intrastat Reporting |
+| `IsIntrastatReportingExcluded` |  | |  | `intra_excl` | `CHAR(1)` | Exclude from Intrastat Reporting |
 
 ## Source Code
 

@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CN_TaxInvcInptProcgSts` | ✓ | |  | `cast(dd07v.domvalue_l as ficntaxinvc_input_status)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
-| `Language` |  | |  | `ddlanguage` |  |  |
-| `DocumentStatusDesc` |  | |  | `ddtext` |  |  |
+| `CN_TaxInvcInptProcgSts` | ✓ | |  | `cast(dd07v.domvalue_l as ficntaxinvc_input_status)` | `CHAR(1)` | China Tax Invoice Incoming Invoice Processing Status |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
+| `Language` |  | |  | `ddlanguage` | `LANG(1)` | Language Key |
+| `DocumentStatusDesc` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

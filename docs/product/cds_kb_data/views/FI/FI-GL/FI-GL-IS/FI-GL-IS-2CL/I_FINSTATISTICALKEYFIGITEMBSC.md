@@ -40,44 +40,44 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `StatisticalKeyFigure` | ✓ | |  | `stagr` |  |  |
-| `StatisticalKeyFigureItem` | ✓ | |  | `recid` |  |  |
-| `ValidityStartDate` | ✓ | |  | `date_from` |  |  |
-| `StatisticalKeyFigureCategory` |  | |  | `grtyp` |  |  |
-| `StatisticalKeyFigQtyUnit` |  | |  | `runit` |  |  |
-| `StatisticalKeyFigureQuantity` |  | |  | `msl` |  |  |
-| `LastChangeDateTime` |  | |  | `timestamp` |  |  |
-| `CompanyCode` |  | |  | `rbukrs` |  |  |
-| `GLRecordType` |  | |  | `rrcty` |  |  |
-| `PlanningCategory` |  | |  | `category` |  |  |
-| `CostCenter` |  | |  | `rcntr` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `FunctionalArea` |  | |  | `rfarea` |  |  |
-| `BusinessArea` |  | |  | `rbusa` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `Segment` |  | |  | `segment` |  |  |
-| `ControllingBusTransacType` |  | |  | `vorgn` |  |  |
-| `AccountAssignmentType` |  | |  | `accasty` |  |  |
-| `LogicalSystem` |  | |  | `logsys` |  |  |
-| `ControllingObject` |  | |  | `objnr` |  |  |
-| `ControllingKeySubNumber` |  | |  | `hrkft` |  |  |
-| `ControllingObjectClass` |  | |  | `scope` |  |  |
-| `OrderID` |  | |  | `aufnr` |  |  |
-| `OrderCategory` |  | |  | `autyp` |  |  |
-| `WBSElementInternalID` |  | |  | `ps_psp_pnr` |  |  |
-| `WBSElement` |  | |  | `ps_posid` |  |  |
-| `ProjectInternalID` |  | |  | `ps_prj_pnr` |  |  |
-| `Project` |  | |  | `ps_pspid` |  |  |
-| `CostObject` |  | |  | `kstrg` |  |  |
-| `Fund` |  | |  | `rfund` |  |  |
-| `GrantID` |  | |  | `rgrant_nbr` |  |  |
-| `BudgetPeriod` |  | |  | `rbudget_pd` |  |  |
-| `SalesDocument` |  | |  | `kdauf` |  |  |
-| `SalesDocumentItem` |  | |  | `kdpos` |  |  |
-| `CostCtrActivityType` |  | |  | `lstar` |  |  |
-| `ServiceDocumentType` |  | |  | `service_doc_type` |  |  |
-| `ServiceDocument` |  | |  | `service_doc_id` |  |  |
-| `ServiceDocumentItem` |  | |  | `service_doc_item_id` |  |  |
+| `StatisticalKeyFigure` | ✓ | |  | `stagr` | `CHAR(6)` | Statistical Key Figure |
+| `StatisticalKeyFigureItem` | ✓ | |  | `recid` | `CHAR(22)` | Statistical Key Figure Item |
+| `ValidityStartDate` | ✓ | |  | `date_from` | `DATS(8)` | Valid From |
+| `StatisticalKeyFigureCategory` |  | |  | `grtyp` | `CHAR(1)` | Statistical Key Figure Category |
+| `StatisticalKeyFigQtyUnit` |  | |  | `runit` | `UNIT(3)` | Statistical Key Figure Quantity Unit |
+| `StatisticalKeyFigureQuantity` |  | |  | `msl` | `QUAN(23)` | Statistical Key Figure Quantity |
+| `LastChangeDateTime` |  | |  | `timestamp` | `DEC(15)` | UTC Time Stamp in Short Form (YYYYMMDDhhmmss) |
+| `CompanyCode` |  | |  | `rbukrs` | `CHAR(4)` | Company Code |
+| `GLRecordType` |  | |  | `rrcty` | `CHAR(1)` | Record Type |
+| `PlanningCategory` |  | |  | `category` | `CHAR(10)` | Plan Category |
+| `CostCenter` |  | |  | `rcntr` | `CHAR(10)` | Cost Center |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | Profit Center |
+| `FunctionalArea` |  | |  | `rfarea` | `CHAR(16)` | Functional Area |
+| `BusinessArea` |  | |  | `rbusa` | `CHAR(4)` | Business Area |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `Segment` |  | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `ControllingBusTransacType` |  | |  | `vorgn` | `CHAR(4)` | FI-SL Business Transaction |
+| `AccountAssignmentType` |  | |  | `accasty` | `CHAR(2)` | Object Type |
+| `LogicalSystem` |  | |  | `logsys` | `CHAR(10)` | Logical System |
+| `ControllingObject` |  | |  | `objnr` | `CHAR(22)` | Controlling Object |
+| `ControllingKeySubNumber` |  | |  | `hrkft` | `CHAR(14)` | CO key subnumber |
+| `ControllingObjectClass` |  | |  | `scope` | `CHAR(2)` | Controlling Object Class |
+| `OrderID` |  | |  | `aufnr` | `CHAR(12)` | Order ID |
+| `OrderCategory` |  | |  | `autyp` | `NUMC(2)` | Order Category |
+| `WBSElementInternalID` |  | |  | `ps_psp_pnr` | `NUMC(8)` | WBS Element Internal ID |
+| `WBSElement` |  | |  | `ps_posid` | `CHAR(24)` | WBS Element |
+| `ProjectInternalID` |  | |  | `ps_prj_pnr` | `NUMC(8)` | Project Internal ID |
+| `Project` |  | |  | `ps_pspid` | `CHAR(24)` | Project |
+| `CostObject` |  | |  | `kstrg` | `CHAR(12)` | Cost Object |
+| `Fund` |  | |  | `rfund` | `CHAR(10)` | Fund |
+| `GrantID` |  | |  | `rgrant_nbr` | `CHAR(20)` | Grant |
+| `BudgetPeriod` |  | |  | `rbudget_pd` | `CHAR(10)` | Budget Period |
+| `SalesDocument` |  | |  | `kdauf` | `CHAR(10)` | Sales Order Number |
+| `SalesDocumentItem` |  | |  | `kdpos` | `NUMC(6)` | Item Number in Sales Order |
+| `CostCtrActivityType` |  | |  | `lstar` | `CHAR(6)` | Activity Type |
+| `ServiceDocumentType` |  | |  | `service_doc_type` | `CHAR(4)` | Service Document Type |
+| `ServiceDocument` |  | |  | `service_doc_id` | `CHAR(10)` | Service Document ID |
+| `ServiceDocumentItem` |  | |  | `service_doc_item_id` | `NUMC(6)` | Service Document Item ID |
 | `_FiscalCalYearPeriodForLedger` | | ✓ | | | | |
 | `_ControllingArea` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |

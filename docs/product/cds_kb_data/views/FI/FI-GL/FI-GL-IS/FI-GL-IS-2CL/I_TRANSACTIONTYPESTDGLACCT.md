@@ -39,13 +39,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  | `cast (ktopl as fis_ktopl preserving type)` |  |  |
-| `TransactionTypeDetermination` | ✓ | |  | `cast (ktosl as fac_ktosl preserving type )` |  |  |
-| `ValuationAreaGroup` | ✓ | |  | `bwmod` |  |  |
-| `GLAcctDetnDifferentiation` | ✓ | |  | `komok` |  |  |
-| `ValuationClass` | ✓ | |  | `bklas` |  |  |
-| `DebitGLAccount` |  | |  | `cast (konts as ftr_gen_gl_account_debit preserving type)` |  |  |
-| `CreditGLAccount` |  | |  | `cast (case when konth is null then konts else konth end as ftr_gen_gl_account_credit preserving type )` |  |  |
+| `ChartOfAccounts` | ✓ | |  | `cast (ktopl as fis_ktopl preserving type)` | `CHAR(4)` | Chart of Accounts |
+| `TransactionTypeDetermination` | ✓ | |  | `cast (ktosl as fac_ktosl preserving type )` | `CHAR(3)` | Transaction Key |
+| `ValuationAreaGroup` | ✓ | |  | `bwmod` | `CHAR(4)` | Valuation Grouping Code |
+| `GLAcctDetnDifferentiation` | ✓ | |  | `komok` | `CHAR(3)` | Account Modification |
+| `ValuationClass` | ✓ | |  | `bklas` | `CHAR(4)` | Valuation Class |
+| `DebitGLAccount` |  | |  | `cast (konts as ftr_gen_gl_account_debit preserving type)` | `CHAR(10)` | G/L Account Number (Debit) |
+| `CreditGLAccount` |  | |  | `cast (case when konth is null then konts else konth end as ftr_gen_gl_account_credit preserving type )` | `CHAR(10)` | G/L Account Number (Credit) |
 | `_StandardGLAcctDetnRule` | | ✓ | | | | |
 
 ## Associations

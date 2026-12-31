@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras preserving type )` |  |  |
-| `InventorySpecialStockValnType` | ✓ | |  | `cast( dd07t.domvalue_l as fis_inventoryspclstockvalntype )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
-| `InventorySpclStkValnTypeName` |  | |  | `cast( dd07t.ddtext as fis_invtryspclstkvalntypename preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( dd07t.ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `InventorySpecialStockValnType` | ✓ | |  | `cast( dd07t.domvalue_l as fis_inventoryspclstockvalntype )` | `CHAR(1)` | Inventory Special Stock Valuation Type |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
+| `InventorySpclStkValnTypeName` |  | |  | `cast( dd07t.ddtext as fis_invtryspclstkvalntypename preserving type )` | `CHAR(60)` | Name for Valuation Type of Inventory Special Stock |
 | `_Language` | | ✓ | | | | |
 | `_InvtrySpecialStockValnType` | | ✓ | | | | |
 

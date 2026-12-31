@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnVersionRunMode` | ✓ | | `_CnsldtnVersionRunMode` | `CnsldtnVersionRunMode` |  |  |
-| `DomainValue` |  | | `_CnsldtnVersionRunMode` | `DomainValue` |  |  |
+| `CnsldtnVersionRunMode` | ✓ | | `_CnsldtnVersionRunMode` | `CnsldtnVersionRunMode` | `CHAR(1)` | Consolidation Version Run Mode |
+| `DomainValue` |  | | `_CnsldtnVersionRunMode` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 
 ## Source Code
 

@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_FSItemAttribValueTxt` | `Language` |  |  |
-| `CnsldtnFSItemScope` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemscope preserving type )` |  |  |
-| `CnsldtnFSItemScopeText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValueText` |  |  |
-| `CnsldtnFSItemScopeLongText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValLongText` |  |  |
+| `Language` | ✓ | | `_FSItemAttribValueTxt` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnFSItemScope` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemscope preserving type )` | `CHAR(30)` | Scope Selection Attribute |
+| `CnsldtnFSItemScopeText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValueText` | `CHAR(30)` | Description |
+| `CnsldtnFSItemScopeLongText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValLongText` | `CHAR(60)` | Long Description |
 | `_CnsldtnFSItemScope` | | ✓ | | | | |
 
 ## Associations

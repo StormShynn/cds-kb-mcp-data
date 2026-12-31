@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationTaskCategory` | ✓ | |  |  |  |  |
-| `DomainValue` |  | |  |  |  |  |
+| `ConsolidationTaskCategory` | ✓ | |  |  | `CHAR(2)` | Consolidation Task Category |
+| `DomainValue` |  | |  |  | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 
 ## Source Code
 

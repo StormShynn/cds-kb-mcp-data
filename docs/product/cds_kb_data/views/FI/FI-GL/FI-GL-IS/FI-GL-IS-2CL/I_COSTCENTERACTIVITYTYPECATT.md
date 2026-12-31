@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CostCtrActivityTypeCategory` | ✓ | |  | `cast( domvalue_l as latyp )` |  |  |
-| `Language` | ✓ | |  | `cast( ddlanguage as spras )` |  |  |
-| `CostCtrActivityTypeCatName` |  | |  | `cast(ddtext as fis_latyp_text)` |  |  |
+| `CostCtrActivityTypeCategory` | ✓ | |  | `cast( domvalue_l as latyp )` | `CHAR(1)` | Activity Type Category |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras )` | `LANG(1)` | Language Key |
+| `CostCtrActivityTypeCatName` |  | |  | `cast(ddtext as fis_latyp_text)` | `CHAR(60)` | Activity Type Category Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

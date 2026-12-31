@@ -41,13 +41,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CostAnalysisResource` | ✓ | |  | `cast( cskv.resrc as fis_co_resource preserving type )` |  |  |
-| `ControllingArea` | ✓ | |  | `cast( cskv.kokrs as fis_kokrs preserving type )` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast( cskv.datbi as fis_datbi preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast( _md.datab as fis_datab preserving type )` |  |  |
-| `CostAnalysisResourceName` |  | |  | `cast( cskv.ktext as fis_co_resrc_name preserving type )` |  |  |
-| `CostAnalysisResourceDesc` |  | |  | `cast( cskv.ltext as fis_co_resrc_desc preserving type )` |  |  |
+| `CostAnalysisResource` | ✓ | |  | `cast( cskv.resrc as fis_co_resource preserving type )` | `CHAR(10)` | Cost Analysis Resource |
+| `ControllingArea` | ✓ | |  | `cast( cskv.kokrs as fis_kokrs preserving type )` | `CHAR(4)` | Controlling Area |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ValidityEndDate` | ✓ | |  | `cast( cskv.datbi as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `cast( _md.datab as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `CostAnalysisResourceName` |  | |  | `cast( cskv.ktext as fis_co_resrc_name preserving type )` | `CHAR(20)` | Cost Analysis Resource Name |
+| `CostAnalysisResourceDesc` |  | |  | `cast( cskv.ltext as fis_co_resrc_desc preserving type )` | `CHAR(40)` | Cost Analysis Resource Description |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

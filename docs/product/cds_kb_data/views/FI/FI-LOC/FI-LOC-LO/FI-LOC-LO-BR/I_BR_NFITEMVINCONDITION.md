@@ -56,7 +56,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NFItemVINCondition` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_vehicleconditionvin preserving type )` |  |  |
+| `BR_NFItemVINCondition` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_vehicleconditionvin preserving type )` | `CHAR(1)` | Vehicle VIN Condition |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

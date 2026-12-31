@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemCustomerSpecific` | ✓ | | `_CnsldtnFSItemCustSpcfc` | `CnsldtnFSItemCustomerSpecific` |  |  |
+| `CnsldtnFSItemCustomerSpecific` | ✓ | | `_CnsldtnFSItemCustSpcfc` | `CnsldtnFSItemCustomerSpecific` | `CHAR(30)` | Other Selection Attribute |
 
 ## Source Code
 

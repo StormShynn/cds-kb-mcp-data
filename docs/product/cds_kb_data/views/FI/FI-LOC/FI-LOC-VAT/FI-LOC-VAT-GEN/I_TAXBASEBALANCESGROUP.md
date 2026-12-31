@@ -40,14 +40,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `cast(t007k.land1 as land1_gp)` |  |  |
-| `TaxItemGroupingVersion` | ✓ | |  | `version` |  |  |
-| `TaxCode` | ✓ | |  | `cast(t007k.mwskz as fis_mwskz)` |  |  |
-| `TransactionTypeDetermination` | ✓ | |  | `cast(t007k.ktosl as fac_ktosl)` |  |  |
-| `DebitCreditCode` | ✓ | |  | `cast(t007k.shkzg_umsv as fis_shkzg)` |  |  |
-| `TaxBaseAmountGroupNumber` | ✓ | |  | `cast(t007k.basgruno as fis_taxbasbalgrp)` |  |  |
-| `TaxGroupOperation` |  | |  | `cast(t007k.opera as txgrpgopera)` |  |  |
-| `HasNegativeSign` |  | |  | `case opera when '-' then cast ( 'X' as oper_type preserving type ) else cast ('' as oper_type preserving type ) end` |  |  |
+| `Country` | ✓ | |  | `cast(t007k.land1 as land1_gp)` | `CHAR(3)` | Country/Region Key |
+| `TaxItemGroupingVersion` | ✓ | |  | `version` | `CHAR(4)` | Grouping Version for Advance Return for Tax on Sales/Purch. |
+| `TaxCode` | ✓ | |  | `cast(t007k.mwskz as fis_mwskz)` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `TransactionTypeDetermination` | ✓ | |  | `cast(t007k.ktosl as fac_ktosl)` | `CHAR(3)` | Transaction Key |
+| `DebitCreditCode` | ✓ | |  | `cast(t007k.shkzg_umsv as fis_shkzg)` | `CHAR(1)` | Debit/Credit Code |
+| `TaxBaseAmountGroupNumber` | ✓ | |  | `cast(t007k.basgruno as fis_taxbasbalgrp)` | `CHAR(10)` | Group Number for Tax Base Amounts |
+| `TaxGroupOperation` |  | |  | `cast(t007k.opera as txgrpgopera)` | `CHAR(1)` | Tax Group Operation |
+| `HasNegativeSign` |  | |  | `case opera when '-' then cast ( 'X' as oper_type preserving type ) else cast ('' as oper_type preserving type ) end` | `CHAR(1)` | Type of Arithmetical Operation |
 
 ## Source Code
 

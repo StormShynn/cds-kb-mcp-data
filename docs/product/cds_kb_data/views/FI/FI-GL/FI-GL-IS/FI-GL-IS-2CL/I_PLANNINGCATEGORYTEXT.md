@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PlanningCategory` | ✓ | |  | `category` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `PlanningCategoryName` |  | |  | `cast(text as fcom_category_t preserving type )` |  |  |
+| `PlanningCategory` | ✓ | |  | `category` | `CHAR(10)` | Plan Category |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `PlanningCategoryName` |  | |  | `cast(text as fcom_category_t preserving type )` | `CHAR(40)` | Planning Category |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

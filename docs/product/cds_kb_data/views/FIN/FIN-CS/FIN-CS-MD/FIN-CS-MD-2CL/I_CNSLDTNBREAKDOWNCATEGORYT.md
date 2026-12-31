@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  |  |  |  |
-| `ConsolidationChartOfAccounts` | ✓ | |  |  |  |  |
-| `ConsolidationBreakdownCategory` | ✓ | |  | `cast(ConsolidationBreakdownCategory as fincs_breakdowncategory preserving type )` |  |  |
-| `CnsldtnBreakdownCategoryText` |  | |  | `cast(CnsldtnBreakdownCategoryText as fincs_breakdowncategory_text preserving type )` |  |  |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `ConsolidationChartOfAccounts` | ✓ | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationBreakdownCategory` | ✓ | |  | `cast(ConsolidationBreakdownCategory as fincs_breakdowncategory preserving type )` | `CHAR(4)` | Consolidation Breakdown Category |
+| `CnsldtnBreakdownCategoryText` |  | |  | `cast(CnsldtnBreakdownCategoryText as fincs_breakdowncategory_text preserving type )` | `CHAR(30)` | Consolidation Breakdown Category Description |
 | `_BreakdownCategory` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |

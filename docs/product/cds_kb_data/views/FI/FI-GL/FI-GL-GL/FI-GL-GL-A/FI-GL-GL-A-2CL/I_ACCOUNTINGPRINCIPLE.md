@@ -51,7 +51,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccountingPrinciple` | ✓ | |  | `acc_principle` |  |  |
+| `AccountingPrinciple` | ✓ | |  | `acc_principle` | `CHAR(4)` | Accounting Principle |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

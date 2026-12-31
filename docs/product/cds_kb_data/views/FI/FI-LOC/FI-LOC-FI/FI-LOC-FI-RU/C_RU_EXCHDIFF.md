@@ -54,38 +54,38 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | | `_Sum` | `CompanyCode` |  |  |
-| `AccountingDocument` | ✓ | | `_Sum` | `AccountingDocument` |  |  |
-| `FiscalYear` | ✓ | | `_Sum` | `FiscalYear` |  |  |
-| `AccountingDocumentItem` | ✓ | | `_Sum` | `AccountingDocumentItem` |  |  |
-| `ControllingAreaCurrencyRole` | ✓ | | `_Sum` | `ControllingAreaCurrencyRole` |  |  |
-| `ActiveValuationArea` | ✓ | | `_Sum` | `ActiveValuationArea` |  |  |
-| `StartingBalanceAmtInCoCodeCrcy` |  | |  | `case when _Sum.FrgnCrcyValnDeltaLogicIsActive = '' then case when _Sum.EvaluationKeyDate = $parameters.P_FromPostingDate then _Sum.ValuationDiffAmtInCoCodeCrcy else 0.0 end else sum(_Sum.ValuationDiffAmtInCoCodeCrcy) end` |  |  |
-| `EndingBalanceAmtInCoCodeCrcy` |  | |  | `0` |  |  |
-| `CompanyCodeCurrency` |  | | `_Sum` | `CompanyCodeCurrency` |  |  |
-| `FrgnCrcyValnDeltaLogicIsActive` |  | | `_Sum` | `FrgnCrcyValnDeltaLogicIsActive` |  |  |
-| `AssignmentReference` |  | | `_Sum` | `AssignmentReference` |  |  |
-| `Creditor` |  | | `_Sum` | `Creditor` |  |  |
-| `Debtor` |  | | `_Sum` | `Debtor` |  |  |
-| `BusinessPartner` |  | | `_Sum` | `BusinessPartner` |  |  |
-| `PostingDate` |  | | `_Sum` | `PostingDate` |  |  |
-| `CndnContrType` |  | | `_Sum` | `CndnContrType` |  |  |
-| `AuthorizationGroup` |  | | `_Sum` | `AuthorizationGroup` |  |  |
-| `SupplierFinsAuthorizationGrp` |  | | `_Sum` | `SupplierFinsAuthorizationGrp` |  |  |
-| `CustomerFinsAuthorizationGrp` |  | | `_Sum` | `CustomerFinsAuthorizationGrp` |  |  |
-| `SupplierCompanyAuthznGroup` |  | |  | `AuthorizationGroup` |  |  |
-| `CustomerCompanyAuthznGroup` |  | |  | `AuthorizationGroup` |  |  |
-| `DataControllerSet` |  | |  |  |  |  |
-| `DataController1` |  | |  |  |  |  |
-| `DataController2` |  | |  |  |  |  |
-| `DataController3` |  | |  |  |  |  |
-| `DataController4` |  | |  |  |  |  |
-| `DataController5` |  | |  |  |  |  |
-| `DataController6` |  | |  |  |  |  |
-| `DataController7` |  | |  |  |  |  |
-| `DataController8` |  | |  |  |  |  |
-| `DataController9` |  | |  |  |  |  |
-| `DataController10` |  | |  |  |  |  |
+| `CompanyCode` | ✓ | | `_Sum` | `CompanyCode` | `CHAR(4)` | Company Code |
+| `AccountingDocument` | ✓ | | `_Sum` | `AccountingDocument` | `CHAR(10)` | Document Number of an Accounting Document |
+| `FiscalYear` | ✓ | | `_Sum` | `FiscalYear` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocumentItem` | ✓ | | `_Sum` | `AccountingDocumentItem` | `NUMC(3)` | Number of Line Item Within Accounting Document |
+| `ControllingAreaCurrencyRole` | ✓ | | `_Sum` | `ControllingAreaCurrencyRole` | `CHAR(2)` | Currency Type |
+| `ActiveValuationArea` | ✓ | | `_Sum` | `ActiveValuationArea` | `CHAR(2)` | Valuation Area for FI Year-End Closing |
+| `StartingBalanceAmtInCoCodeCrcy` |  | |  | `case when _Sum.FrgnCrcyValnDeltaLogicIsActive = '' then case when _Sum.EvaluationKeyDate = $parameters.P_FromPostingDate then _Sum.ValuationDiffAmtInCoCodeCrcy else 0.0 end else sum(_Sum.ValuationDiffAmtInCoCodeCrcy) end` | `FLTP(16)` |  |
+| `EndingBalanceAmtInCoCodeCrcy` |  | |  | `0` | `FLTP(16)` |  |
+| `CompanyCodeCurrency` |  | | `_Sum` | `CompanyCodeCurrency` | `CUKY(5)` | Company Code Currency |
+| `FrgnCrcyValnDeltaLogicIsActive` |  | | `_Sum` | `FrgnCrcyValnDeltaLogicIsActive` | `CHAR(1)` | Delta Logic of Foreign Currency Valuation |
+| `AssignmentReference` |  | | `_Sum` | `AssignmentReference` | `CHAR(18)` |  |
+| `Creditor` |  | | `_Sum` | `Creditor` | `CHAR(10)` | Supplier |
+| `Debtor` |  | | `_Sum` | `Debtor` | `CHAR(10)` | Customer |
+| `BusinessPartner` |  | | `_Sum` | `BusinessPartner` | `CHAR(10)` |  |
+| `PostingDate` |  | | `_Sum` | `PostingDate` | `DATS(8)` | Posting Date |
+| `CndnContrType` |  | | `_Sum` | `CndnContrType` | `CHAR(2)` | Contract Type |
+| `AuthorizationGroup` |  | | `_Sum` | `AuthorizationGroup` | `CHAR(4)` |  |
+| `SupplierFinsAuthorizationGrp` |  | | `_Sum` | `SupplierFinsAuthorizationGrp` | `CHAR(4)` | Authorization Group |
+| `CustomerFinsAuthorizationGrp` |  | | `_Sum` | `CustomerFinsAuthorizationGrp` | `CHAR(4)` | Authorization Group |
+| `SupplierCompanyAuthznGroup` |  | |  | `AuthorizationGroup` | `CHAR(4)` | Authorization Group |
+| `CustomerCompanyAuthznGroup` |  | |  | `AuthorizationGroup` | `CHAR(4)` | Authorization Group |
+| `DataControllerSet` |  | |  |  | `CHAR(1)` | BP: Data Controller Set Flag |
+| `DataController1` |  | |  |  | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController2` |  | |  |  | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController3` |  | |  |  | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController4` |  | |  |  | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController5` |  | |  |  | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController6` |  | |  |  | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController7` |  | |  |  | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController8` |  | |  |  | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController9` |  | |  |  | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
+| `DataController10` |  | |  |  | `CHAR(30)` | BP: Data Controller (Internal Use Only) |
 
 ## Source Code
 

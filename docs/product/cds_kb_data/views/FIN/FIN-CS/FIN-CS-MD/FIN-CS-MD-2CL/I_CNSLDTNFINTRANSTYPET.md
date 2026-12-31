@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `FinancialTransactionType` | ✓ | |  | `cast( _Source.FinancialTransactionType as fincs_financialtransactiontype preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast ( _Source.FinancialTransactionTypeName as fincs_description_text_20 preserving type )` |  |  |
-| `FinancialTransactionTypeName` |  | |  | `cast( _Source.FinancialTransactionTypeName as fincs_financialtranstype_desc preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `FinancialTransactionType` | ✓ | |  | `cast( _Source.FinancialTransactionType as fincs_financialtransactiontype preserving type )` | `CHAR(3)` | Financial Transaction Type |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast ( _Source.FinancialTransactionTypeName as fincs_description_text_20 preserving type )` | `CHAR(20)` | Description |
+| `FinancialTransactionTypeName` |  | |  | `cast( _Source.FinancialTransactionTypeName as fincs_financialtranstype_desc preserving type )` | `CHAR(20)` | Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_FinTransType` | | ✓ | | | | |
 

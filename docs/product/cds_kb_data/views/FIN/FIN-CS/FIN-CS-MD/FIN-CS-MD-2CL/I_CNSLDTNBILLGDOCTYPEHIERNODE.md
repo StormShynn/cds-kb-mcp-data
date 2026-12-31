@@ -39,8 +39,27 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `['ParentNode']` |  | |  | `parent: ['ParentNode']` |  |  |
-| `['HierarchyNode']` |  | |  | `child: ['HierarchyNode']` |  |  |
+| `CnsldtnBillingDocTypeHierarchy` | ✓ | |  | `cast(_HierarchyNode.UniversalHierarchy as fincs_billingdoctypehierarchy preserving type )` | `CHAR(40)` | Billing Document Type Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNode` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierarchyNode` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyNode` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | | `_HierarchyNode` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNode` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `BillingDocumentType` |  | | `_HierarchyNode` | `BillingDocumentType` | `CHAR(4)` | Billing Document Type |
+| `HierarchyNodeSequence` |  | | `_HierarchyNode` | `HierarchyNodeSequence` | `NUMC(6)` | Consolidation Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | | `_HierarchyNode` | `HierarchyNodeLevel` | `NUMC(6)` | Consolidation Hierarchy Level |
+| `NodeType` |  | | `_HierarchyNode` | `NodeType` | `CHAR(1)` | Consolidation Hierarchy Node Type |
+| `_BillingDocumentType` | | ✓ | | | | |
+| `_Hierarchy` | | ✓ | | | | |
+| `_Text` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_BillingDocumentType` | `I_CnsldtnBillingDocumentType` | [0..1] |
+| `_Hierarchy` | `I_CnsldtnBillingDocTypeHier` | [1..1] |
+| `_Text` | `I_CnsldtnBillgDocTypeHierNodeT` | [0..*] |
 
 ## Source Code
 

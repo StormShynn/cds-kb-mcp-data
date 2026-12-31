@@ -43,11 +43,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CustomerGroupHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid as fis_hryid_customergroup preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dirt_n.hryvalto as fis_datbi preserving type )` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ValidityStartDate` |  | |  | `cast(hrrp_dirt_n.hryvalfrom as fis_datab preserving type )` |  |  |
-| `CustomerGroupHierarchyName` |  | |  | `hrytxt` |  |  |
+| `CustomerGroupHierarchy` | ✓ | |  | `cast(hrrp_dirt_n.hryid as fis_hryid_customergroup preserving type )` | `CHAR(40)` | Customer Group Hierarchy ID |
+| `ValidityEndDate` | ✓ | |  | `cast(hrrp_dirt_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ValidityStartDate` |  | |  | `cast(hrrp_dirt_n.hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `CustomerGroupHierarchyName` |  | |  | `hrytxt` | `CHAR(50)` | Hierarchy description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

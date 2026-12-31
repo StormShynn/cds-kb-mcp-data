@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  | `cast( ktopl as fis_ktopl preserving type)` |  |  |
-| `CorporateGroupChartOfAccounts` |  | |  | `kktpl` |  |  |
-| `ChartOfAcctsIsBlocked` |  | |  | `xsper` |  |  |
-| `MaintenanceLanguage` |  | |  | `dspra` |  |  |
+| `ChartOfAccounts` | ✓ | |  | `cast( ktopl as fis_ktopl preserving type)` | `CHAR(4)` | Chart of Accounts |
+| `CorporateGroupChartOfAccounts` |  | |  | `kktpl` | `CHAR(4)` | Group Chart of Accts |
+| `ChartOfAcctsIsBlocked` |  | |  | `xsper` | `CHAR(1)` | Indicator: Is the Chart of Accounts Blocked ? |
+| `MaintenanceLanguage` |  | |  | `dspra` | `LANG(1)` | Maintenance Language for the Chart of Accounts |
 | `_CorpGroupChartOfAccountsText` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |

@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `langu` |  |  |
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( itclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `CnsldtnFinancialStatementItem` | ✓ | |  | `cast ( item as fincs_consolidationfsitem preserving type )` |  |  |
-| `CnsldtnFSItemText` |  | |  | `cast ( txtsh as fincs_short_text_15 preserving type )` |  |  |
-| `CnsldtnFSItemMediumText` |  | |  | `cast ( txtmi as fincs_medium_text_50 preserving type )` |  |  |
-| `CnsldtnFSItemLongText` |  | |  | `cast ( txtlg as fincs_long_text_250 preserving type )` |  |  |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( itclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFinancialStatementItem` | ✓ | |  | `cast ( item as fincs_consolidationfsitem preserving type )` | `CHAR(10)` | Consolidation FS Item |
+| `CnsldtnFSItemText` |  | |  | `cast ( txtsh as fincs_short_text_15 preserving type )` | `CHAR(15)` | Description |
+| `CnsldtnFSItemMediumText` |  | |  | `cast ( txtmi as fincs_medium_text_50 preserving type )` | `CHAR(50)` | Medium Description |
+| `CnsldtnFSItemLongText` |  | |  | `cast ( txtlg as fincs_long_text_250 preserving type )` | `CHAR(250)` | Long Description |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_FSItem` | | ✓ | | | | |

@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationGroup` | ✓ | |  | `cast( _tf180.congr as fincs_md_congr preserving type )` |  |  |
+| `ConsolidationGroup` | ✓ | |  | `cast( _tf180.congr as fincs_md_congr preserving type )` | `CHAR(18)` | Consolidation Group |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

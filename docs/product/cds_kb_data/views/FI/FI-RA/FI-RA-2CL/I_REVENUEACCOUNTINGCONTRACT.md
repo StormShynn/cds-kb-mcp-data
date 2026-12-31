@@ -39,46 +39,46 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RevenueAccountingContract` | ✓ | |  | `cast(contract_id as farr_cds_contract_id preserving type)` |  |  |
-| `CompanyCode` |  | |  | `company_code` |  |  |
-| `RevnAcctgContractDescription` |  | |  | `description` |  |  |
-| `TotContractualPrcInSlsDocCrcy` |  | |  | `cast(trx_price as farr_cds_contractual_price preserving type)` |  |  |
-| `RevnAcctgContractCategory` |  | |  | `contract_cat` |  |  |
-| `RevnAcctgSalesOrganization` |  | |  | `sales_org` |  |  |
-| `AllocEffctAmountInSalesDocCrcy` |  | |  | `cast(alloc_differ as farr_corr_amt preserving type)` |  |  |
-| `AccountingPrinciple` |  | |  | `acct_principle` |  |  |
-| `NumberOfPerformanceObligations` |  | |  | `cast(num_of_pob as farr_cds_num_of_pobs preserving type)` |  |  |
-| `SalesDocumentCurrency` |  | |  | `cast(trx_price_curk as waerk preserving type)` |  |  |
-| `BusinessPartner` |  | |  | `partner` |  |  |
-| `Customer` |  | |  | `customer_id` |  |  |
-| `CustomerGroup` |  | |  | `customer_grp` |  |  |
-| `RAContractHasAllocationEffect` |  | |  | `cast(price_adjusted as farr_cds_has_alloc_effect preserving type)` |  |  |
-| `RAContrBalanceDerivationRule` |  | |  | `liab_method` |  |  |
-| `RAPostLevelOfContractBalance` |  | |  | `liability_post_mode` |  |  |
-| `RevnAcctgContractStatus` |  | |  | `status` |  |  |
-| `RAContractCompletionDate` |  | |  | `cast(completion_date as farr_cds_contr_completion_date preserving type)` |  |  |
-| `RevnContrAssetsImpairmentDate` |  | |  | `cast(asset_impairment_date as farr_cds_asset_impairment_date preserving type)` |  |  |
-| `RAContractHasAssetsImpairment` |  | |  | `cast(case asset_impairment_date when '00000000' then ' ' else 'X' end as farr_cds_has_impair_of_assets preserving type)` |  |  |
-| `RevnAcctgContractCreatedByUser` |  | |  | `cast(created_by as fis_cc_erfnm preserving type)` |  |  |
-| `RevnAcctgContractCreationDate` |  | |  | `cast(created_on as farr_cds_created_on preserving type)` |  |  |
-| `RAContractLastChangedByUsr` |  | |  | `cast(last_changed_by as fis_aufaenam preserving type)` |  |  |
-| `RAContractIsSoftDeleted` |  | |  | `soft_deleted` |  |  |
-| `RAContractLastChangeDate` |  | |  | `last_changed_on` |  |  |
-| `RAContractLastSavedDateTime` |  | |  | `last_saved_on` |  |  |
-| `RAContractReceivableAdjmtAcct` |  | |  | `recei_adj_account` |  |  |
-| `RAContractAssetAccount` |  | |  | `asset_account` |  |  |
-| `RAContractLiabilityAccount` |  | |  | `liability_account` |  |  |
-| `RAContractIsManuallyChanged` |  | |  | `manual_changed` |  |  |
-| `RAContractIsManuallyAllocated` |  | |  | `cast(manual_allocated as farr_cds_manual_price_alloc preserving type)` |  |  |
-| `RAContrHasMnlPrcAllocConflict` |  | |  | `cast(manual_price_alloc_conflict as farr_cds_has_alloc_conflict preserving type)` |  |  |
-| `FinancialValuationObjectType` |  | |  | `cast('RARC' as val_obj_type preserving type)` |  |  |
-| `FinancialValuationObject` |  | |  | `cast(contract_id as val_obj_id)` |  |  |
-| `FinancialValuationSubobject` |  | |  | `cast(' ' as val_subobj_id preserving type)` |  |  |
-| `RAContractIsCreatedByContrMgr` |  | |  | `rar_version_code` |  |  |
-| `IsBusinessPurposeCompleted` |  | |  | `is_blocked` |  |  |
-| `RAContractTransformRecnclnKey` |  | |  | `ccm_ocm_recon_key` |  |  |
-| `RAContractPostingMode` |  | |  | `posting_mode` |  |  |
-| `RAContractIsUniversal` |  | |  | `universal_rev_contr` |  |  |
+| `RevenueAccountingContract` | ✓ | |  | `cast(contract_id as farr_cds_contract_id preserving type)` | `CHAR(14)` | Revenue Contract |
+| `CompanyCode` |  | |  | `company_code` | `CHAR(4)` | Company Code |
+| `RevnAcctgContractDescription` |  | |  | `description` | `CHAR(60)` | Description of Revenue Accounting Items |
+| `TotContractualPrcInSlsDocCrcy` |  | |  | `cast(trx_price as farr_cds_contractual_price preserving type)` | `CURR(25)` | Contractual Price |
+| `RevnAcctgContractCategory` |  | |  | `contract_cat` | `CHAR(4)` | Contract Category |
+| `RevnAcctgSalesOrganization` |  | |  | `sales_org` | `CHAR(20)` | Sales Organization for Revenue Accounting |
+| `AllocEffctAmountInSalesDocCrcy` |  | |  | `cast(alloc_differ as farr_corr_amt preserving type)` | `CURR(23)` | Allocation Effect |
+| `AccountingPrinciple` |  | |  | `acct_principle` | `CHAR(4)` | Accounting Principle |
+| `NumberOfPerformanceObligations` |  | |  | `cast(num_of_pob as farr_cds_num_of_pobs preserving type)` | `INT4(10)` | Number of Performance Obligations |
+| `SalesDocumentCurrency` |  | |  | `cast(trx_price_curk as waerk preserving type)` | `CUKY(5)` | SD Document Currency |
+| `BusinessPartner` |  | |  | `partner` | `CHAR(10)` | Business Partner Number |
+| `Customer` |  | |  | `customer_id` | `CHAR(10)` | Customer Number |
+| `CustomerGroup` |  | |  | `customer_grp` | `CHAR(10)` | Group Key |
+| `RAContractHasAllocationEffect` |  | |  | `cast(price_adjusted as farr_cds_has_alloc_effect preserving type)` | `CHAR(1)` | Has Allocation Effect |
+| `RAContrBalanceDerivationRule` |  | |  | `liab_method` | `CHAR(1)` | Contract Balance Presentation |
+| `RAPostLevelOfContractBalance` |  | |  | `liability_post_mode` | `CHAR(1)` | Level for Posting Liabilities and Assets to Posting Table |
+| `RevnAcctgContractStatus` |  | |  | `status` | `CHAR(1)` | Contract Status |
+| `RAContractCompletionDate` |  | |  | `cast(completion_date as farr_cds_contr_completion_date preserving type)` | `DATS(8)` | Contract Completion Date |
+| `RevnContrAssetsImpairmentDate` |  | |  | `cast(asset_impairment_date as farr_cds_asset_impairment_date preserving type)` | `DATS(8)` | Date on which the Contract was Terminated Early |
+| `RAContractHasAssetsImpairment` |  | |  | `cast(case asset_impairment_date when '00000000' then ' ' else 'X' end as farr_cds_has_impair_of_assets preserving type)` | `CHAR(1)` | Contract was Terminated Early |
+| `RevnAcctgContractCreatedByUser` |  | |  | `cast(created_by as fis_cc_erfnm preserving type)` | `CHAR(12)` | Created By |
+| `RevnAcctgContractCreationDate` |  | |  | `cast(created_on as farr_cds_created_on preserving type)` | `DATS(8)` | Created On |
+| `RAContractLastChangedByUsr` |  | |  | `cast(last_changed_by as fis_aufaenam preserving type)` | `CHAR(12)` | Last Changed By |
+| `RAContractIsSoftDeleted` |  | |  | `soft_deleted` | `CHAR(1)` | Soft Deleted |
+| `RAContractLastChangeDate` |  | |  | `last_changed_on` | `DATS(8)` | Last Changed On |
+| `RAContractLastSavedDateTime` |  | |  | `last_saved_on` | `DEC(21)` | UTC Time Stamp in Long Form (YYYYMMDDhhmmssmmmuuun) |
+| `RAContractReceivableAdjmtAcct` |  | |  | `recei_adj_account` | `CHAR(10)` | Receivable Adjustment Account |
+| `RAContractAssetAccount` |  | |  | `asset_account` | `CHAR(10)` | Contract Asset Account |
+| `RAContractLiabilityAccount` |  | |  | `liability_account` | `CHAR(10)` | Contract Liability Account |
+| `RAContractIsManuallyChanged` |  | |  | `manual_changed` | `CHAR(1)` | Manually Changed |
+| `RAContractIsManuallyAllocated` |  | |  | `cast(manual_allocated as farr_cds_manual_price_alloc preserving type)` | `CHAR(1)` | Price was allocated manually on the Contract |
+| `RAContrHasMnlPrcAllocConflict` |  | |  | `cast(manual_price_alloc_conflict as farr_cds_has_alloc_conflict preserving type)` | `CHAR(1)` | Contract has a manual price allocation conflict |
+| `FinancialValuationObjectType` |  | |  | `cast('RARC' as val_obj_type preserving type)` | `CHAR(4)` | Type of the Financial Valuation Object |
+| `FinancialValuationObject` |  | |  | `cast(contract_id as val_obj_id)` | `CHAR(32)` | Identifier of the Financial Valuation Object |
+| `FinancialValuationSubobject` |  | |  | `cast(' ' as val_subobj_id preserving type)` | `CHAR(32)` | Identifier of the Financial Valuation Subobject |
+| `RAContractIsCreatedByContrMgr` |  | |  | `rar_version_code` | `CHAR(1)` | RAR version code |
+| `IsBusinessPurposeCompleted` |  | |  | `is_blocked` | `CHAR(1)` | Is Blocked |
+| `RAContractTransformRecnclnKey` |  | |  | `ccm_ocm_recon_key` | `CHAR(14)` | Reconciliation Key for a Contract in a Revenue Acctg. Period |
+| `RAContractPostingMode` |  | |  | `posting_mode` | `CHAR(1)` | Posting Mode |
+| `RAContractIsUniversal` |  | |  | `universal_rev_contr` | `CHAR(1)` | Universal Revenue Recognition Contract |
 | `_BusinessPartner` | | ✓ | | | | |
 | `_Customer` | | ✓ | | | | |
 | `_CustomerGroup` | | ✓ | | | | |

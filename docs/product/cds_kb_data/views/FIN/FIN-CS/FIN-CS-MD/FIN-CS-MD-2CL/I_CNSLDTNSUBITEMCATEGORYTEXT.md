@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SubItemCategory` | ✓ | |  | `cast(sityp as fincs_subitemcategory preserving type )` |  |  |
-| `Language` | ✓ | |  | `cast(langu as spras preserving type )` |  |  |
-| `SubItemCategoryText` |  | |  | `cast(txt as fincs_description_text_30 preserving type )` |  |  |
+| `SubItemCategory` | ✓ | |  | `cast(sityp as fincs_subitemcategory preserving type )` | `CHAR(3)` | Subitem Category |
+| `Language` | ✓ | |  | `cast(langu as spras preserving type )` | `LANG(1)` | Language Key |
+| `SubItemCategoryText` |  | |  | `cast(txt as fincs_description_text_30 preserving type )` | `CHAR(30)` | Description |
 | `_Language` | | ✓ | | | | |
 | `_SubItemCategory` | | ✓ | | | | |
 

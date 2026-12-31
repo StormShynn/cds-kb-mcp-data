@@ -39,30 +39,30 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `cast( bukrs as fis_bukrs )` |  |  |
-| `InvcSmmryMonthlyInvc` | ✓ | |  | `cast( invsumnr as isjp_minr )` |  |  |
-| `InvcSmmryPayer` |  | |  | `cast( invsumpayer as isjp_ispayer )` |  |  |
-| `InvcSmmryPayerInvcGrpgUnit` |  | |  | `cast( pigrunit as isjp_pigrunit )` |  |  |
-| `Currency` |  | |  | `cast ( waers as waers)` |  |  |
-| `InvcSmmryRecipient` |  | |  | `cast( invsumrecip as isjp_recipient )` |  |  |
-| `InvcSmmryGroupingUnit` |  | |  | `cast( grunit as isjp_grpunit )` |  |  |
-| `InvcSmmryClosingDate` |  | |  | `cast( closdate as isjp_closedate )` |  |  |
-| `InvcSmmryDueDate` |  | |  | `cast( netdt as isjp_duedate )` |  |  |
-| `InvcSmmryPayerInvc` |  | |  | `cast(pinr as isjp_pinr)` |  |  |
-| `InvcSmmryNetAmount` |  | |  | `cast( netamnt as isjp_netamnt )` |  |  |
-| `InvcSmmryTaxAmount` |  | |  | `cast( taxamnt as isjp_taxamnt )` |  |  |
-| `InvcSmmryAmountPaid` |  | |  | `cast( paidamnt as isjp_amntpaid )` |  |  |
-| `InvcSmmryPrevInvoicedAmt` |  | |  | `cast( previnvamnt as isjp_previnvamnt )` |  |  |
-| `InvcSmmryCarryForwardAmt` |  | |  | `cast( carfwdamnt as isjp_carfwdamnt )` |  |  |
-| `InvcSmmryPrevClosingDate` |  | |  | `cast( prevclosdate as isjp_preclosedate )` |  |  |
-| `InvcSmmryPrevDueDate` |  | |  | `cast( prevnetdt as isjp_preduedate )` |  |  |
-| `InvcSmmryPrevMonthlyInvoice` |  | |  | `cast( previnvsumnr as isjp_preminr )` |  |  |
-| `InvcSmmryNextMonthlyInvoice` |  | |  | `cast( nextinvsumnr as isjp_nextminr )` |  |  |
-| `InvcSmmryOpenAmt` |  | |  | `cast( openamnt as isjp_amntopen )` |  |  |
-| `InvcSmmryGrossAmount` |  | |  | `cast(netamnt + taxamnt as isjp_grossamnt )as InvcSmmryGrossAmount` |  |  |
-| `ClearingDate` |  | |  | `cast( cleardate as fis_augdt )` |  |  |
-| `InvcSmmryIsCancelled` |  | |  | `cast( cancelled as isjp_micancelled )` |  |  |
-| `NumberOfOpenItems` |  | |  | `cast( nropenitems as farp_number_of_open_items )` |  |  |
+| `CompanyCode` | ✓ | |  | `cast( bukrs as fis_bukrs )` | `CHAR(4)` | Company Code |
+| `InvcSmmryMonthlyInvc` | ✓ | |  | `cast( invsumnr as isjp_minr )` | `CHAR(10)` | Invoice Summary Number |
+| `InvcSmmryPayer` |  | |  | `cast( invsumpayer as isjp_ispayer )` | `CHAR(10)` | Invoice Summary Payer |
+| `InvcSmmryPayerInvcGrpgUnit` |  | |  | `cast( pigrunit as isjp_pigrunit )` | `CHAR(20)` | Payer Invoice Grouping Unit |
+| `Currency` |  | |  | `cast ( waers as waers)` | `CUKY(5)` | Currency Key |
+| `InvcSmmryRecipient` |  | |  | `cast( invsumrecip as isjp_recipient )` | `CHAR(10)` | Invoice Summary Recipient |
+| `InvcSmmryGroupingUnit` |  | |  | `cast( grunit as isjp_grpunit )` | `CHAR(20)` | Invoice Summary Grouping Unit |
+| `InvcSmmryClosingDate` |  | |  | `cast( closdate as isjp_closedate )` | `DATS(8)` | Invoice Summary Closing Date |
+| `InvcSmmryDueDate` |  | |  | `cast( netdt as isjp_duedate )` | `DATS(8)` | Due Date for Net Payment |
+| `InvcSmmryPayerInvc` |  | |  | `cast(pinr as isjp_pinr)` | `CHAR(10)` | Invoice Summary Payer Invoice |
+| `InvcSmmryNetAmount` |  | |  | `cast( netamnt as isjp_netamnt )` | `CURR(23)` | Invoice Summry Net Amount |
+| `InvcSmmryTaxAmount` |  | |  | `cast( taxamnt as isjp_taxamnt )` | `CURR(23)` | Invoice Summry Tax Amount |
+| `InvcSmmryAmountPaid` |  | |  | `cast( paidamnt as isjp_amntpaid )` | `CURR(23)` | Invoice Summary Amount Paid |
+| `InvcSmmryPrevInvoicedAmt` |  | |  | `cast( previnvamnt as isjp_previnvamnt )` | `CURR(23)` | Previous Invoiced Amount |
+| `InvcSmmryCarryForwardAmt` |  | |  | `cast( carfwdamnt as isjp_carfwdamnt )` | `CURR(23)` | Carry Forward Amount |
+| `InvcSmmryPrevClosingDate` |  | |  | `cast( prevclosdate as isjp_preclosedate )` | `DATS(8)` | Previous Closing Date |
+| `InvcSmmryPrevDueDate` |  | |  | `cast( prevnetdt as isjp_preduedate )` | `DATS(8)` | Previous Due Date |
+| `InvcSmmryPrevMonthlyInvoice` |  | |  | `cast( previnvsumnr as isjp_preminr )` | `CHAR(10)` | Previous Monthly Invoice |
+| `InvcSmmryNextMonthlyInvoice` |  | |  | `cast( nextinvsumnr as isjp_nextminr )` | `CHAR(10)` | Next Monthly Invoice |
+| `InvcSmmryOpenAmt` |  | |  | `cast( openamnt as isjp_amntopen )` | `CURR(23)` | Invoice Summary Open Amount |
+| `InvcSmmryGrossAmount` |  | |  | `cast(netamnt + taxamnt as isjp_grossamnt )as InvcSmmryGrossAmount` | `CURR(23)` | Invoice Summry Gross Amount |
+| `ClearingDate` |  | |  | `cast( cleardate as fis_augdt )` | `DATS(8)` | Clearing Date |
+| `InvcSmmryIsCancelled` |  | |  | `cast( cancelled as isjp_micancelled )` | `CHAR(1)` | Is Cancelled |
+| `NumberOfOpenItems` |  | |  | `cast( nropenitems as farp_number_of_open_items )` | `INT4(10)` | Number of Items |
 | `_CompanyCode` | | ✓ | | | | |
 
 ## Associations

@@ -54,8 +54,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_MaterialOrigin` | ✓ | |  | `cast ( domvalue_l as logbr_matorg )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `BR_MaterialOrigin` | ✓ | |  | `cast ( domvalue_l as logbr_matorg )` | `CHAR(1)` | Material Origin |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

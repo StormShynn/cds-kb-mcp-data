@@ -42,7 +42,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Material` | ✓ | |  |  |  |  |
+| `Material` | ✓ | |  |  | `CHAR(40)` | Material |
 
 ## Source Code
 

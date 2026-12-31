@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_Source.langu as spras preserving type )` |  |  |
-| `CnsldtnSubitemCategory` | ✓ | |  | `cast(_Source.sityp as fincs_subitemcategory preserving type )` |  |  |
-| `CnsldtnSubitemCategoryText` |  | |  | `cast(_Source.txt as fincs_subitemcategorytext preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast(_Source.langu as spras preserving type )` | `LANG(1)` | Language Key |
+| `CnsldtnSubitemCategory` | ✓ | |  | `cast(_Source.sityp as fincs_subitemcategory preserving type )` | `CHAR(3)` | Subitem Category |
+| `CnsldtnSubitemCategoryText` |  | |  | `cast(_Source.txt as fincs_subitemcategorytext preserving type )` | `CHAR(30)` | Subitem Category Description |
 | `_Language` | | ✓ | | | | |
 | `_SubitemCategory` | | ✓ | | | | |
 

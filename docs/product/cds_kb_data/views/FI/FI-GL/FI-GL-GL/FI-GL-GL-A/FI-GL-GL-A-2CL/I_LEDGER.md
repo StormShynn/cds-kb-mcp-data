@@ -39,15 +39,15 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Ledger` | ✓ | |  | `rldnr` |  |  |
-| `IsLeadingLedger` |  | |  | `xleading` |  |  |
-| `LedgerApplication` |  | |  | `appl` |  |  |
-| `LedgerSubApplication` |  | |  | `subappl` |  |  |
-| `AccountingValuationView` |  | |  | `valutyp` |  |  |
-| `LedgerType` |  | |  | `ledger_type` |  |  |
-| `ExtensionLedgerType` |  | |  | `ext_ledger_type` |  |  |
-| `ReferenceLedger` |  | |  | `fallback_ledger` |  |  |
-| `TechnicalLedger` |  | |  | `tech_ledger` |  |  |
+| `Ledger` | ✓ | |  | `rldnr` | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `IsLeadingLedger` |  | |  | `xleading` | `CHAR(1)` | Indicator: Leading Ledger |
+| `LedgerApplication` |  | |  | `appl` | `CHAR(2)` | Owner application |
+| `LedgerSubApplication` |  | |  | `subappl` | `CHAR(3)` | Subapplication |
+| `AccountingValuationView` |  | |  | `valutyp` | `CHAR(1)` | Valuation View |
+| `LedgerType` |  | |  | `ledger_type` | `CHAR(1)` | Ledger Type |
+| `ExtensionLedgerType` |  | |  | `ext_ledger_type` | `CHAR(1)` | Extension Ledger Type |
+| `ReferenceLedger` |  | |  | `fallback_ledger` | `CHAR(2)` | Fallback Ledger |
+| `TechnicalLedger` |  | |  | `tech_ledger` | `CHAR(2)` | Technical ledger |
 | `_PredictionLedger` | | ✓ | | | | |
 | `_LedgerType` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |

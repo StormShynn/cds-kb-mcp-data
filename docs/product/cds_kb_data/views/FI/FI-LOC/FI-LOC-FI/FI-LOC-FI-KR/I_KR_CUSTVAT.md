@@ -39,24 +39,24 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Customer` | ✓ | |  | `kunnr` |  |  |
-| `TaxInvcNmbrValidityStartDate` | ✓ | |  | `datab` |  |  |
-| `TaxNumber1` |  | |  | `stcd1` |  |  |
-| `TaxNumber2` |  | |  | `stcd2` |  |  |
-| `BusinessType` |  | |  | `gestyp` |  |  |
-| `IndustryType` |  | |  | `indtyp` |  |  |
-| `TaxInvoiceRepresentativeName` |  | |  | `repres` |  |  |
-| `CustomerBusinessPlace` |  | |  | `business_place` |  |  |
-| `ResponsibleDepartmentName1` |  | |  | `department_name` |  |  |
-| `ResponsibleDepartmentName2` |  | |  | `rdepname2` |  |  |
-| `ResponsiblePersonName1` |  | |  | `person_name` |  |  |
-| `ResponsiblePersonName2` |  | |  | `rpername2` |  |  |
-| `ResponsiblePersonEmailAddress1` |  | |  | `person_email1` |  |  |
-| `ResponsiblePersonEmailAddress2` |  | |  | `person_email2` |  |  |
-| `ResponsiblePersonPhoneNumber1` |  | |  | `person_phone1` |  |  |
-| `ResponsiblePersonPhoneNumber2` |  | |  | `person_phone2` |  |  |
-| `CustomerIsSelfBilling` |  | |  | `selfbilling` |  |  |
-| `CustomerIsMonthlyTaxInvcCust` |  | |  | `monthtax` |  |  |
+| `Customer` | ✓ | |  | `kunnr` | `CHAR(10)` | Customer Number |
+| `TaxInvcNmbrValidityStartDate` | ✓ | |  | `datab` | `DATS(8)` | Valid-From Date |
+| `TaxNumber1` |  | |  | `stcd1` | `CHAR(16)` | Tax Number 1 |
+| `TaxNumber2` |  | |  | `stcd2` | `CHAR(11)` | Tax Number 2 |
+| `BusinessType` |  | |  | `gestyp` | `CHAR(100)` | Type of Business |
+| `IndustryType` |  | |  | `indtyp` | `CHAR(100)` | Type of Industry |
+| `TaxInvoiceRepresentativeName` |  | |  | `repres` | `CHAR(100)` | Name of Representative |
+| `CustomerBusinessPlace` |  | |  | `business_place` | `CHAR(4)` | Business Place in VAT for South Korean Customers |
+| `ResponsibleDepartmentName1` |  | |  | `department_name` | `CHAR(100)` | Responsible Department Name for Electronic Tax Invoice |
+| `ResponsibleDepartmentName2` |  | |  | `rdepname2` | `CHAR(100)` | Department of Person Responsible 2 |
+| `ResponsiblePersonName1` |  | |  | `person_name` | `CHAR(100)` | Name of Person Responsible |
+| `ResponsiblePersonName2` |  | |  | `rpername2` | `CHAR(100)` | Name of Person Responsible 2 |
+| `ResponsiblePersonEmailAddress1` |  | |  | `person_email1` | `CHAR(100)` | Email Address of Person Responsible |
+| `ResponsiblePersonEmailAddress2` |  | |  | `person_email2` | `CHAR(100)` | Email Address of Person Responsible 2 |
+| `ResponsiblePersonPhoneNumber1` |  | |  | `person_phone1` | `CHAR(100)` | Telephone Number of Person Responsible |
+| `ResponsiblePersonPhoneNumber2` |  | |  | `person_phone2` | `CHAR(100)` | Telephone Number of Person Responsible 2 |
+| `CustomerIsSelfBilling` |  | |  | `selfbilling` | `CHAR(1)` | Self-Billing Customer |
+| `CustomerIsMonthlyTaxInvcCust` |  | |  | `monthtax` | `CHAR(1)` | Monthly Tax Invoice Customer |
 
 ## Source Code
 

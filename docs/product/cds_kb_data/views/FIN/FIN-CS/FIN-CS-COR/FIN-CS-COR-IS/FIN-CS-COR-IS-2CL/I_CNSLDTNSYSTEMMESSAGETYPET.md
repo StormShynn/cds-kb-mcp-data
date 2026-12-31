@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` |  |  |
-| `CnsldtnSystemMessageType` | ✓ | |  | `cast(left(_DomainT.DomainValue, 1) as fincs_msg_type preserving type )` |  |  |
-| `CnsldtnSystemMessageTypeText` |  | |  | `cast(_DomainT.DomainValueText as fincs_msg_type_text preserving type )` |  |  |
-| `DomainValue` |  | | `_DomainT` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `CnsldtnSystemMessageType` | ✓ | |  | `cast(left(_DomainT.DomainValue, 1) as fincs_msg_type preserving type )` | `CHAR(1)` | Message Type |
+| `CnsldtnSystemMessageTypeText` |  | |  | `cast(_DomainT.DomainValueText as fincs_msg_type_text preserving type )` | `CHAR(60)` | Message Type Description |
+| `DomainValue` |  | | `_DomainT` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_SystemMessageType` | | ✓ | | | | |
 
 ## Associations

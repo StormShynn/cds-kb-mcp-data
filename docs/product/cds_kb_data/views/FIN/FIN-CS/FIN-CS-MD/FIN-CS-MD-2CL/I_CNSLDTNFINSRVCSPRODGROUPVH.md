@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialServicesProductGroup` | ✓ | | `_Source` | `FinancialServicesProductGroup` |  |  |
+| `FinancialServicesProductGroup` | ✓ | | `_Source` | `FinancialServicesProductGroup` | `CHAR(10)` | Financial Services Product Group |
 
 ## Source Code
 

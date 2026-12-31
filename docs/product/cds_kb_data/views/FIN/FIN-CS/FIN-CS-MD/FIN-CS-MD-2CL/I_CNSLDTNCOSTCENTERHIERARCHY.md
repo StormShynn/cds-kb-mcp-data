@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  |  |  |  |
-| `CnsldtnCostCenterHierarchy` | ✓ | |  | `cast(_Hierarchy.CnsldtnUniversalHierarchy as fincs_costcenterhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_Hierarchy` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_Hierarchy` | `ValidityStartDate` |  |  |
-| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` |  |  |
-| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` |  |  |
+| `ControllingArea` | ✓ | |  |  | `CHAR(4)` | Controlling Area |
+| `CnsldtnCostCenterHierarchy` | ✓ | |  | `cast(_Hierarchy.CnsldtnUniversalHierarchy as fincs_costcenterhierarchy preserving type )` | `CHAR(42)` | Consolidation Cost Center Hierarchy |
+| `ValidityEndDate` | ✓ | | `_Hierarchy` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_Hierarchy` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` | `CHAR(12)` | Last Changed By |
+| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` | `DEC(15)` | Last Updated at (Timestamp) |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

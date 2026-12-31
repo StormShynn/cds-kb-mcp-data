@@ -40,57 +40,57 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Ledger` | ✓ | |  | `rldnr` |  |  |
-| `CompanyCode` | ✓ | |  | `rbukrs` |  |  |
-| `StatisticalKeyFigure` | ✓ | |  | `stagr` |  |  |
-| `FiscalYear` | ✓ | |  | `RYEAR` |  |  |
-| `FiscalPeriod` | ✓ | |  | `poper` |  |  |
-| `StatisticalKeyFigureItem` | ✓ | |  | `recid` |  |  |
-| `FiscalYearPeriod` |  | |  | `FISCYEARPER` |  |  |
-| `FiscalYearVariant` |  | |  | `periv` |  |  |
-| `IsSpecialPeriod` |  | |  |  |  |  |
-| `StatisticalKeyFigureCategory` |  | |  | `grtyp` |  |  |
-| `StatisticalKeyFigQtyUnit` |  | |  | `runit` |  |  |
-| `StatisticalKeyFigureQuantity` |  | |  | `cast( P_FinStatisticalKeyFigureItem.msl as fis_smexxx_long )` |  |  |
-| `StatisticalKeyFigFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_fixed_smexxx_long preserving type )` |  |  |
-| `StatisticalKeyFigSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_sum_smexxx_long preserving type )` |  |  |
-| `StatisticalKeyFigureActlQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.rrcty when '0' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_act_smexxx_long preserving type )` |  |  |
-| `StatisticalKeyFigurePlanQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.rrcty when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_pln_smexxx_long preserving type )` |  |  |
-| `StatisticalKeyFigActlFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then ( case P_FinStatisticalKeyFigureItem.rrcty when '0' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_act_fixed_smexxx_long preserving type )` |  |  |
-| `StatisticalKeyFigPlanFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then ( case P_FinStatisticalKeyFigureItem.rrcty when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_pln_fixed_smexxx_long preserving type )` |  |  |
-| `StatisticalKeyFigActlSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then ( case P_FinStatisticalKeyFigureItem.rrcty when '0' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_act_sum_smexxx_long preserving type )` |  |  |
-| `StatisticalKeyFigPlanSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then ( case P_FinStatisticalKeyFigureItem.rrcty when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_pln_sum_smexxx_long preserving type )` |  |  |
-| `IntmdStatisticalKeyFigFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_fixed_smexxx_long preserving type )` |  |  |
-| `IntmdStatisticalKeyFigSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_sum_smexxx_long preserving type )` |  |  |
-| `StstclKeyFigIntmdActlFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then ( case P_FinStatisticalKeyFigureItem.rrcty when '0' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_act_fixed_smexxx_long preserving type )` |  |  |
-| `StstclKeyFigIntmdPlanFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then ( case P_FinStatisticalKeyFigureItem.rrcty when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_pln_fixed_smexxx_long preserving type )` |  |  |
-| `StstclKeyFigIntmdActlSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then ( case P_FinStatisticalKeyFigureItem.rrcty when '0' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_act_sum_smexxx_long preserving type )` |  |  |
-| `StstclKeyFigIntmdPlanSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then ( case P_FinStatisticalKeyFigureItem.rrcty when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_pln_sum_smexxx_long preserving type )` |  |  |
-| `GLRecordType` |  | |  | `rrcty` |  |  |
-| `PlanningCategory` |  | |  | `category` |  |  |
-| `CostCenter` |  | |  | `rcntr` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `FunctionalArea` |  | |  | `rfarea` |  |  |
-| `BusinessArea` |  | |  | `rbusa` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `Segment` |  | |  | `segment` |  |  |
-| `ControllingBusTransacType` |  | |  | `vorgn` |  |  |
-| `AccountAssignmentType` |  | |  | `accasty` |  |  |
-| `ControllingObject` |  | |  | `objnr` |  |  |
-| `ControllingObjectClass` |  | |  | `scope` |  |  |
-| `OrderID` |  | |  | `aufnr` |  |  |
-| `OrderCategory` |  | |  | `autyp` |  |  |
-| `WBSElement` |  | |  | `cast( P_FinStatisticalKeyFigureItem.ps_posid as fis_wbs preserving type )` |  |  |
-| `WBSElementExternalID` |  | |  |  |  |  |
-| `Fund` |  | |  | `rfund` |  |  |
-| `GrantID` |  | |  | `rgrant_nbr` |  |  |
-| `BudgetPeriod` |  | |  | `rbudget_pd` |  |  |
-| `SalesOrder` |  | |  | `kdauf` |  |  |
-| `SalesOrderItem` |  | |  | `kdpos` |  |  |
-| `CostCtrActivityType` |  | |  | `lstar` |  |  |
-| `ServiceDocumentType` |  | |  | `service_doc_type` |  |  |
-| `ServiceDocument` |  | |  | `service_doc_id` |  |  |
-| `ServiceDocumentItem` |  | |  | `service_doc_item_id` |  |  |
+| `Ledger` | ✓ | |  | `rldnr` | `CHAR(2)` | Ledger |
+| `CompanyCode` | ✓ | |  | `rbukrs` | `CHAR(4)` | Company Code |
+| `StatisticalKeyFigure` | ✓ | |  | `stagr` | `CHAR(6)` | Statistical Key Figure |
+| `FiscalYear` | ✓ | |  | `RYEAR` | `NUMC(4)` | Fiscal Year |
+| `FiscalPeriod` | ✓ | |  | `poper` | `NUMC(3)` | Fiscal Period |
+| `StatisticalKeyFigureItem` | ✓ | |  | `recid` | `CHAR(22)` | Statistical Key Figure Item |
+| `FiscalYearPeriod` |  | |  | `FISCYEARPER` | `NUMC(7)` | Fiscal Year + Fiscal Period |
+| `FiscalYearVariant` |  | |  | `periv` | `CHAR(2)` | Fiscal Year Variant |
+| `IsSpecialPeriod` |  | |  |  | `CHAR(1)` | Indicator: Is Special Period |
+| `StatisticalKeyFigureCategory` |  | |  | `grtyp` | `CHAR(1)` | Statistical Key Figure Category |
+| `StatisticalKeyFigQtyUnit` |  | |  | `runit` | `UNIT(3)` | Statistical Key Figure Quantity Unit |
+| `StatisticalKeyFigureQuantity` |  | |  | `cast( P_FinStatisticalKeyFigureItem.msl as fis_smexxx_long )` | `QUAN(23)` | Statistical Key Figure Quantity |
+| `StatisticalKeyFigFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_fixed_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Fixed Quantity |
+| `StatisticalKeyFigSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_sum_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Sum Quantity |
+| `StatisticalKeyFigureActlQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.rrcty when '0' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_act_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Actual Quantity |
+| `StatisticalKeyFigurePlanQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.rrcty when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_pln_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Plan Quantity |
+| `StatisticalKeyFigActlFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then ( case P_FinStatisticalKeyFigureItem.rrcty when '0' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_act_fixed_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Actual Fixed Quantity |
+| `StatisticalKeyFigPlanFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then ( case P_FinStatisticalKeyFigureItem.rrcty when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_pln_fixed_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Plan Fixed Quantity |
+| `StatisticalKeyFigActlSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then ( case P_FinStatisticalKeyFigureItem.rrcty when '0' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_act_sum_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Actual Sum Quantity |
+| `StatisticalKeyFigPlanSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then ( case P_FinStatisticalKeyFigureItem.rrcty when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_pln_sum_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Plan Sum Quantity |
+| `IntmdStatisticalKeyFigFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_fixed_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Fixed Quantity |
+| `IntmdStatisticalKeyFigSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_sum_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Sum Quantity |
+| `StstclKeyFigIntmdActlFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then ( case P_FinStatisticalKeyFigureItem.rrcty when '0' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_act_fixed_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Actual Fixed Quantity |
+| `StstclKeyFigIntmdPlanFixedQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '1' then ( case P_FinStatisticalKeyFigureItem.rrcty when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_pln_fixed_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Plan Fixed Quantity |
+| `StstclKeyFigIntmdActlSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then ( case P_FinStatisticalKeyFigureItem.rrcty when '0' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_act_sum_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Actual Sum Quantity |
+| `StstclKeyFigIntmdPlanSumQty` |  | |  | `cast( case P_FinStatisticalKeyFigureItem.grtyp when '2' then ( case P_FinStatisticalKeyFigureItem.rrcty when '1' then P_FinStatisticalKeyFigureItem.msl else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end ) else cast( cast(0 as abap.quan(23,3)) as fis_smexxx_long ) end as fis_pln_sum_smexxx_long preserving type )` | `QUAN(23)` | Statistical Key Figure Plan Sum Quantity |
+| `GLRecordType` |  | |  | `rrcty` | `CHAR(1)` | Record Type |
+| `PlanningCategory` |  | |  | `category` | `CHAR(10)` | Plan Category |
+| `CostCenter` |  | |  | `rcntr` | `CHAR(10)` | Cost Center |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | Profit Center |
+| `FunctionalArea` |  | |  | `rfarea` | `CHAR(16)` | Functional Area |
+| `BusinessArea` |  | |  | `rbusa` | `CHAR(4)` | Business Area |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `Segment` |  | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `ControllingBusTransacType` |  | |  | `vorgn` | `CHAR(4)` | FI-SL Business Transaction |
+| `AccountAssignmentType` |  | |  | `accasty` | `CHAR(2)` | Object Type |
+| `ControllingObject` |  | |  | `objnr` | `CHAR(22)` | Controlling Object |
+| `ControllingObjectClass` |  | |  | `scope` | `CHAR(2)` | Controlling Object Class |
+| `OrderID` |  | |  | `aufnr` | `CHAR(12)` | Order ID |
+| `OrderCategory` |  | |  | `autyp` | `NUMC(2)` | Order Category |
+| `WBSElement` |  | |  | `cast( P_FinStatisticalKeyFigureItem.ps_posid as fis_wbs preserving type )` | `CHAR(24)` | WBS Element |
+| `WBSElementExternalID` |  | |  |  | `CHAR(24)` | WBS Element External ID |
+| `Fund` |  | |  | `rfund` | `CHAR(10)` | Fund |
+| `GrantID` |  | |  | `rgrant_nbr` | `CHAR(20)` | Grant |
+| `BudgetPeriod` |  | |  | `rbudget_pd` | `CHAR(10)` | Budget Period |
+| `SalesOrder` |  | |  | `kdauf` | `CHAR(10)` | Sales Order Number |
+| `SalesOrderItem` |  | |  | `kdpos` | `NUMC(6)` | Item Number in Sales Order |
+| `CostCtrActivityType` |  | |  | `lstar` | `CHAR(6)` | Activity Type |
+| `ServiceDocumentType` |  | |  | `service_doc_type` | `CHAR(4)` | Service Document Type |
+| `ServiceDocument` |  | |  | `service_doc_id` | `CHAR(10)` | Service Document ID |
+| `ServiceDocumentItem` |  | |  | `service_doc_item_id` | `NUMC(6)` | Service Document Item ID |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Ledger` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |

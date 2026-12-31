@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_Text.langu as fincs_language preserving type )` |  |  |
-| `ConsolidationMethod` | ✓ | |  | `cast(_Text.cmeth as fincs_method preserving type )` |  |  |
-| `ConsolidationMethodText` |  | |  | `cast (_Text.txt as fincs_methodtext preserving type)` |  |  |
-| `ConsolidationTaskCategory` |  | |  | `cast( _tf550.cactt as fincs_taskcategory preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast(_Text.langu as fincs_language preserving type )` | `LANG(1)` | Language |
+| `ConsolidationMethod` | ✓ | |  | `cast(_Text.cmeth as fincs_method preserving type )` | `CHAR(5)` | Method |
+| `ConsolidationMethodText` |  | |  | `cast (_Text.txt as fincs_methodtext preserving type)` | `CHAR(30)` | Method Description |
+| `ConsolidationTaskCategory` |  | |  | `cast( _tf550.cactt as fincs_taskcategory preserving type )` | `CHAR(2)` | Consolidation Task Category |
 | `_Language` | | ✓ | | | | |
 | `_Method` | | ✓ | | | | |
 

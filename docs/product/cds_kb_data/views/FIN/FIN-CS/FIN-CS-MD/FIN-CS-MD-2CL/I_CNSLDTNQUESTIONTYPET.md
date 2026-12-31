@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_Source.Language as spras preserving type )` |  |  |
-| `ConsolidationQuestionType` | ✓ | |  | `cast(left(_Source.DomainValue, 1) as fincs_questiontype preserving type )` |  |  |
-| `ConsolidationQuestionTypeText` |  | |  | `cast(_Source.DomainValueText as fincs_questiontypetext preserving type )` |  |  |
-| `DomainValue` |  | | `_Source` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `ConsolidationQuestionType` | ✓ | |  | `cast(left(_Source.DomainValue, 1) as fincs_questiontype preserving type )` | `CHAR(1)` | Question Type |
+| `ConsolidationQuestionTypeText` |  | |  | `cast(_Source.DomainValueText as fincs_questiontypetext preserving type )` | `CHAR(60)` | Question Type Description |
+| `DomainValue` |  | | `_Source` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_QuestionType` | | ✓ | | | | |
 
 ## Associations

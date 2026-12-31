@@ -43,12 +43,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccount` | ✓ | |  |  |  |  |
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `Language` | ✓ | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `GLAccountName` |  | |  | `cast(I_GLAccountText.GLAccountName as fin_glaccount_name preserving type )` |  |  |
-| `GLAccountLongName` |  | |  | `cast(I_GLAccountText.GLAccountLongName as fis_txt50_skat preserving type )` |  |  |
+| `GLAccount` | ✓ | |  |  | `CHAR(10)` | G/L Account Number |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `GLAccountName` |  | |  | `cast(I_GLAccountText.GLAccountName as fin_glaccount_name preserving type )` | `CHAR(20)` | G/L Account Name |
+| `GLAccountLongName` |  | |  | `cast(I_GLAccountText.GLAccountLongName as fis_txt50_skat preserving type )` | `CHAR(50)` | G/L Account Long Name |
 | `_Language` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |

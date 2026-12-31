@@ -41,8 +41,27 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `['ParentNode']` |  | |  | `parent: ['ParentNode']` |  |  |
-| `['HierarchyNode']` |  | |  | `child: ['HierarchyNode']` |  |  |
+| `ConsolidationCustomerHierarchy` | ✓ | |  | `cast(_HierarchyNode.UniversalHierarchy as fincs_customerhierarchy preserving type )` | `CHAR(40)` | Consolidation Customer Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNode` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierarchyNode` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyNode` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | | `_HierarchyNode` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNode` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `Customer` |  | |  |  | `CHAR(10)` | Customer |
+| `HierarchyNodeSequence` |  | | `_HierarchyNode` | `HierarchyNodeSequence` | `NUMC(6)` | Consolidation Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | | `_HierarchyNode` | `HierarchyNodeLevel` | `NUMC(6)` | Consolidation Hierarchy Level |
+| `NodeType` |  | | `_HierarchyNode` | `NodeType` | `CHAR(1)` | Consolidation Hierarchy Node Type |
+| `_Customer` | | ✓ | | | | |
+| `_Hierarchy` | | ✓ | | | | |
+| `_Text` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_Customer` | `I_CnsldtnCustomer` | [0..1] |
+| `_Hierarchy` | `I_CnsldtnCustomerHierarchy` | [1..1] |
+| `_Text` | `I_CnsldtnCustomerHierNodeT` | [0..*] |
 
 ## Source Code
 

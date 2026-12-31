@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainText.Language as spras preserving type )` |  |  |
-| `CnsldtnAdhocSetBrkdwnType` | ✓ | |  | `cast(left(_DomainText.DomainValue, 1) as fincs_adhocsetbrkdwntype preserving type )` |  |  |
-| `CnsldtnAdhocSetBrkdwnTypeText` |  | |  | `cast(_DomainText.DomainValueText as fincs_adhocsetbrkdwntype_desc preserving type )` |  |  |
-| `DomainValue` |  | | `_DomainText` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainText.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `CnsldtnAdhocSetBrkdwnType` | ✓ | |  | `cast(left(_DomainText.DomainValue, 1) as fincs_adhocsetbrkdwntype preserving type )` | `CHAR(1)` | Ad Hoc Set Breakdown Type |
+| `CnsldtnAdhocSetBrkdwnTypeText` |  | |  | `cast(_DomainText.DomainValueText as fincs_adhocsetbrkdwntype_desc preserving type )` | `CHAR(60)` | Ad Hoc Set Breakdown Type Description |
+| `DomainValue` |  | | `_DomainText` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_CnsldtnAdhocSetBrkdwnType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_NFeDestination` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_nfe_iddest preserving type )` |  |  |
-| `BR_NFeDestinationDesc` |  | |  | `cast( ddtext as logbr_nfe_iddest_description preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_NFeDestination` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_nfe_iddest preserving type )` | `CHAR(1)` | Destination |
+| `BR_NFeDestinationDesc` |  | |  | `cast( ddtext as logbr_nfe_iddest_description preserving type )` | `CHAR(60)` | Electronic Nota Fiscal Destination Description |
 | `_BR_NFeDestination` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

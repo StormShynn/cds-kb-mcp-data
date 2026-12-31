@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RevnAcctgPerfOblgnStatus` | ✓ | |  | `cast(dd07l.domvalue_l as farr_cds_pob_status)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `RevnAcctgPerfOblgnStatus` | ✓ | |  | `cast(dd07l.domvalue_l as farr_cds_pob_status)` | `CHAR(1)` | Performance Obligation Status |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

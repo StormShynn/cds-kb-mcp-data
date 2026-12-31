@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingObjectClass` | ✓ | |  | `cast( substring(dd07l.domvalue_l, 1, 2) as fis_scope_cv_conv_co )` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `ControllingObjectClass` | ✓ | |  | `cast( substring(dd07l.domvalue_l, 1, 2) as fis_scope_cv_conv_co )` | `CHAR(2)` | Controlling Object Class |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

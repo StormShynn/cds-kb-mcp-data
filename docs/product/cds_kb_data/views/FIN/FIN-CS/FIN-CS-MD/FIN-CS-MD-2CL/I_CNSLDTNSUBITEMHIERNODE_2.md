@@ -40,8 +40,30 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `['ParentNode']` |  | |  | `parent: ['ParentNode']` |  |  |
-| `['HierarchyNode']` |  | |  | `child: ['HierarchyNode']` |  |  |
+| `CnsldtnSubitemCategory` | ✓ | | `_HierarchyNode` | `CnsldtnSubitemCategory` | `CHAR(3)` | Subitem Category |
+| `ConsolidationSubitemHierarchy` | ✓ | |  | `cast( _HierarchyNode.CnsldtnUniversalHierarchy as fincs_subitemhierarchy preserving type )` | `CHAR(42)` | Consolidation Subitem Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNode` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierarchyNode` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyNode` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | | `_HierarchyNode` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNode` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `CnsldtnSubitem` |  | | `_HierarchyNode` | `CnsldtnSubitem` | `CHAR(10)` | Subitem |
+| `HierarchyNodeSequence` |  | | `_HierarchyNode` | `HierarchyNodeSequence` | `NUMC(6)` | Consolidation Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | | `_HierarchyNode` | `HierarchyNodeLevel` | `NUMC(6)` | Consolidation Hierarchy Level |
+| `NodeType` |  | | `_HierarchyNode` | `NodeType` | `CHAR(1)` | Consolidation Hierarchy Node Type |
+| `_SubitemCategory` | | ✓ | | | | |
+| `_Subitem` | | ✓ | | | | |
+| `_Hierarchy` | | ✓ | | | | |
+| `_Text` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_SubitemCategory` | `I_CnsldtnSubitemCategory_2` | [1..1] |
+| `_Subitem` | `I_CnsldtnSubitem_2` | [0..1] |
+| `_Hierarchy` | `I_CnsldtnSubitemHierarchy` | [1..1] |
+| `_Text` | `I_CnsldtnSubitemHierNodeT_2` | [0..*] |
 
 ## Source Code
 

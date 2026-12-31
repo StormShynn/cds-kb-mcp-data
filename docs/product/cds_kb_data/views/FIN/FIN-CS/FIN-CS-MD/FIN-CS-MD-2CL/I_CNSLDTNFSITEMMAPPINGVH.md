@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemMapping` | ✓ | | `_Source` | `CnsldtnFSItemMapping` |  |  |
-| `CnsldtnFSItemMappingText` |  | |  | `cast( _Source._Text[1: Language=$session.system_language].CnsldtnFSItemMappingText as fincs_description_text_60 preserving type )` |  |  |
+| `CnsldtnFSItemMapping` | ✓ | | `_Source` | `CnsldtnFSItemMapping` | `CHAR(10)` | Financial Statement Item Mapping |
+| `CnsldtnFSItemMappingText` |  | |  | `cast( _Source._Text[1: Language=$session.system_language].CnsldtnFSItemMappingText as fincs_description_text_60 preserving type )` | `CHAR(60)` | Description |
 
 ## Source Code
 

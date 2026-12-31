@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ReferenceDocumentType` | ✓ | |  | `cast(awtyp as fis_awtyp preserving type )` |  |  |
+| `ReferenceDocumentType` | ✓ | |  | `cast(awtyp as fis_awtyp preserving type )` | `CHAR(5)` | Reference Document Type |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

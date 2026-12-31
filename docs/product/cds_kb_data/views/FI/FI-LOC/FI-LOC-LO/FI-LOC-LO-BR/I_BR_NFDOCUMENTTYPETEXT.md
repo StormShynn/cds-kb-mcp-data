@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_BR_NFDocumentTypeText` | `spras` |  |  |
-| `BR_NFDocumentType` | ✓ | | `_BR_NFDocumentTypeText` | `doctyp` |  |  |
-| `BR_NFDocumentTypeDesc` |  | |  | `cast(_BR_NFDocumentTypeText.text as logbr_nf_doc_type_desc)` |  |  |
+| `Language` | ✓ | | `_BR_NFDocumentTypeText` | `spras` | `LANG(1)` | Language Key |
+| `BR_NFDocumentType` | ✓ | | `_BR_NFDocumentTypeText` | `doctyp` | `CHAR(1)` | Document type |
+| `BR_NFDocumentTypeDesc` |  | |  | `cast(_BR_NFDocumentTypeText.text as logbr_nf_doc_type_desc)` | `CHAR(65)` | Document Type |
 | `_BR_NFDocumentType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

@@ -39,26 +39,26 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `US_TaxPartnerTaxDocument` | ✓ | |  | `docnr` |  |  |
-| `US_TaxPartnerTaxDocumentItem` | ✓ | |  | `itemnr` |  |  |
-| `TaxJurisdictionLevel` | ✓ | |  | `cast(etxdcj.txjlv as txjcd_level preserving type)` |  |  |
-| `US_TaxState` |  | |  | `cast(etxdcj.tax_state as fis_externaltaxstate preserving type)` |  |  |
-| `UnitedStatesTaxSourcing` |  | |  | `cast(etxdcj.sourcing as fis_etxdc_sourcing preserving type)` |  |  |
-| `DebitCreditCode` |  | |  | `cast(etxdcj.gl_shkzg as fis_shkzg preserving type)` |  |  |
-| `TaxJurisdictionText` |  | |  | `cast(etxjcd.txjlvdesc as fot_txjcd_des preserving type)` |  |  |
-| `UserInputTaxRate` |  | |  | `cast(division(etxdcj.gl_taxpct,10,3)as fis_externaltgltaxrate)` |  |  |
-| `TaxAmountInCoCodeCrcy` |  | |  | `cast(etxdcj.gl_taxamt as fis_mwsts preserving type)` |  |  |
-| `TaxBaseAmountInCoCodeCrcy` |  | |  | `cast(etxdcj.gl_taxbas as hwbas_shl preserving type)` |  |  |
-| `TaxAmountInTransCrcy` |  | |  | `cast(etxdcj.taxamt as wmwst_shl preserving type)` |  |  |
-| `TaxBaseAmountInTransCrcy` |  | |  | `cast(etxdcj.taxbas as fwbas_shl preserving type)` |  |  |
-| `TaxRate` |  | |  | `cast(division(etxdcj.taxpct,10,3)as fis_externaltaxtaxrate)` |  |  |
-| `TaxJurisdiction` |  | |  | `cast(etxdcj.txjcd as fis_txjcd preserving type)` |  |  |
-| `GLAccount` |  | |  | `cast(etxdcj.hkont as fis_racct preserving type)` |  |  |
-| `TaxExemptionAmount` |  | |  | `cast(etxdcj.examt as idpt_a03amount preserving type)` |  |  |
-| `US_JxTxExtExmpRsnCode` |  | |  | `cast(etxdcj.excode as exdetcode preserving type)` |  |  |
-| `CompanyCodeCurrency` |  | | `_TaxDoc` | `CompanyCodeCurrency` |  |  |
-| `TransactionCurrency` |  | | `_TaxDoc` | `TransactionCurrency` |  |  |
-| `CompanyCode` |  | | `_TaxDoc` | `CompanyCode` |  |  |
+| `US_TaxPartnerTaxDocument` | ✓ | |  | `docnr` | `CHAR(12)` | External-tax Document Number |
+| `US_TaxPartnerTaxDocumentItem` | ✓ | |  | `itemnr` | `NUMC(6)` | External-tax Document Item Number |
+| `TaxJurisdictionLevel` | ✓ | |  | `cast(etxdcj.txjlv as txjcd_level preserving type)` | `CHAR(1)` | Tax jurisdiction code level |
+| `US_TaxState` |  | |  | `cast(etxdcj.tax_state as fis_externaltaxstate preserving type)` | `CHAR(2)` | External Tax State |
+| `UnitedStatesTaxSourcing` |  | |  | `cast(etxdcj.sourcing as fis_etxdc_sourcing preserving type)` | `CHAR(1)` | Tax Sourcing |
+| `DebitCreditCode` |  | |  | `cast(etxdcj.gl_shkzg as fis_shkzg preserving type)` | `CHAR(1)` | Debit/Credit Code |
+| `TaxJurisdictionText` |  | |  | `cast(etxjcd.txjlvdesc as fot_txjcd_des preserving type)` | `CHAR(200)` | Tax Jurisdiction Code Description |
+| `UserInputTaxRate` |  | |  | `cast(division(etxdcj.gl_taxpct,10,3)as fis_externaltgltaxrate)` | `DEC(23)` | GL Tax Rate |
+| `TaxAmountInCoCodeCrcy` |  | |  | `cast(etxdcj.gl_taxamt as fis_mwsts preserving type)` | `CURR(23)` | Signed Tax Amount in Company Code Currency |
+| `TaxBaseAmountInCoCodeCrcy` |  | |  | `cast(etxdcj.gl_taxbas as hwbas_shl preserving type)` | `CURR(23)` | Tax Base Amount in Company Code Currency |
+| `TaxAmountInTransCrcy` |  | |  | `cast(etxdcj.taxamt as wmwst_shl preserving type)` | `CURR(23)` | Tax Amount in Transaction Currency |
+| `TaxBaseAmountInTransCrcy` |  | |  | `cast(etxdcj.taxbas as fwbas_shl preserving type)` | `CURR(23)` | Tax Base Amount in Transaction Currency |
+| `TaxRate` |  | |  | `cast(division(etxdcj.taxpct,10,3)as fis_externaltaxtaxrate)` | `DEC(23)` | Tax Rate |
+| `TaxJurisdiction` |  | |  | `cast(etxdcj.txjcd as fis_txjcd preserving type)` | `CHAR(15)` | Tax Jurisdiction |
+| `GLAccount` |  | |  | `cast(etxdcj.hkont as fis_racct preserving type)` | `CHAR(10)` | G/L Account |
+| `TaxExemptionAmount` |  | |  | `cast(etxdcj.examt as idpt_a03amount preserving type)` | `CURR(23)` | Tax-Exempt Revaluation Amount |
+| `US_JxTxExtExmpRsnCode` |  | |  | `cast(etxdcj.excode as exdetcode preserving type)` | `CHAR(2)` | Tax Exemption Reason Code |
+| `CompanyCodeCurrency` |  | | `_TaxDoc` | `CompanyCodeCurrency` | `CUKY(5)` | Company Code Currency |
+| `TransactionCurrency` |  | | `_TaxDoc` | `TransactionCurrency` | `CUKY(5)` | Transaction Currency |
+| `CompanyCode` |  | | `_TaxDoc` | `CompanyCode` | `CHAR(4)` | Company Code |
 | `_TaxDoc` | | ✓ | | | | |
 | `_TaxDocItem` | | ✓ | | | | |
 | `_GLAccount` | | ✓ | | | | |

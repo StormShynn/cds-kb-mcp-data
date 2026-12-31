@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(langu as spras preserving type )` |  |  |
-| `ConsolidationDocumentType` | ✓ | |  | `cast(docty as fincs_documenttype preserving type )` |  |  |
-| `ConsolidationDocumentTypeText` |  | |  | `cast(txt as fincs_description_text_30 preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast(langu as spras preserving type )` | `LANG(1)` | Language Key |
+| `ConsolidationDocumentType` | ✓ | |  | `cast(docty as fincs_documenttype preserving type )` | `CHAR(2)` | Document Type |
+| `ConsolidationDocumentTypeText` |  | |  | `cast(txt as fincs_description_text_30 preserving type )` | `CHAR(30)` | Description |
 | `_Language` | | ✓ | | | | |
 | `_DocumentType` | | ✓ | | | | |
 

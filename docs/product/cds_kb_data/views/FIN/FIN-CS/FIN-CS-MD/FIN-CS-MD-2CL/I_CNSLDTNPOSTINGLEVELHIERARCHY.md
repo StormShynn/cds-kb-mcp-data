@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationPostgLevelHier` | ✓ | |  | `cast( _Hierarchy.UniversalHierarchy as fincs_postinglevelhierarchy preserving type )` |  |  |
-| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` |  |  |
-| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` |  |  |
+| `ConsolidationPostgLevelHier` | ✓ | |  | `cast( _Hierarchy.UniversalHierarchy as fincs_postinglevelhierarchy preserving type )` | `CHAR(40)` | Consolidation Posting Level Hierarchy |
+| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` | `CHAR(12)` | Last Changed By |
+| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` | `DEC(15)` | Last Updated at (Timestamp) |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

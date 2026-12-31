@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PriceDeterminationControl` | ✓ | |  |  |  |  |
-| `DomainValue` |  | |  |  |  |  |
+| `PriceDeterminationControl` | ✓ | |  |  | `CHAR(1)` | Price Determination |
+| `DomainValue` |  | |  |  | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

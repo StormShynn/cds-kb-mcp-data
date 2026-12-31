@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_CnsldtnFSItemText_2` | `Language` |  |  |
-| `ConsolidationChartOfAccounts` | ✓ | | `_CnsldtnFSItemText_2` | `ConsolidationChartOfAccounts` |  |  |
-| `ConsolidationReportingItem` | ✓ | |  | `cast ( _CnsldtnFSItemText_2.CnsldtnFinancialStatementItem as fincs_reportingitem preserving type )` |  |  |
-| `ConsolidationReportingItemText` |  | | `_CnsldtnFSItemText_2` | `CnsldtnFSItemText` |  |  |
-| `ConsolidationRptgItemMdmText` |  | | `_CnsldtnFSItemText_2` | `CnsldtnFSItemMediumText` |  |  |
-| `ConsolidationRptgItemLongText` |  | | `_CnsldtnFSItemText_2` | `CnsldtnFSItemLongText` |  |  |
+| `Language` | ✓ | | `_CnsldtnFSItemText_2` | `Language` | `LANG(1)` | Language Key |
+| `ConsolidationChartOfAccounts` | ✓ | | `_CnsldtnFSItemText_2` | `ConsolidationChartOfAccounts` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationReportingItem` | ✓ | |  | `cast ( _CnsldtnFSItemText_2.CnsldtnFinancialStatementItem as fincs_reportingitem preserving type )` | `CHAR(10)` | Reporting Item |
+| `ConsolidationReportingItemText` |  | | `_CnsldtnFSItemText_2` | `CnsldtnFSItemText` | `CHAR(15)` | Description |
+| `ConsolidationRptgItemMdmText` |  | | `_CnsldtnFSItemText_2` | `CnsldtnFSItemMediumText` | `CHAR(50)` | Medium Description |
+| `ConsolidationRptgItemLongText` |  | | `_CnsldtnFSItemText_2` | `CnsldtnFSItemLongText` | `CHAR(250)` | Long Description |
 
 ## Source Code
 

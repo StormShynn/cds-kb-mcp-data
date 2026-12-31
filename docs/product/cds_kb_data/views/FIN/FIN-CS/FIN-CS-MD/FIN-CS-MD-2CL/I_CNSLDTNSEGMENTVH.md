@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Segment` | ✓ | |  |  |  |  |
+| `Segment` | ✓ | |  |  | `CHAR(10)` | Segment |
 
 ## Source Code
 

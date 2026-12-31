@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( langu as spras)` |  |  |
-| `AccountingPrinciple` | ✓ | |  | `acc_principle` |  |  |
-| `AccountingPrincipleName` |  | |  | `acc_princtxt` |  |  |
+| `Language` | ✓ | |  | `cast( langu as spras)` | `LANG(1)` | Language Key |
+| `AccountingPrinciple` | ✓ | |  | `acc_principle` | `CHAR(4)` | Accounting Principle |
+| `AccountingPrincipleName` |  | |  | `acc_princtxt` | `CHAR(70)` | Name of Accounting Principle |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

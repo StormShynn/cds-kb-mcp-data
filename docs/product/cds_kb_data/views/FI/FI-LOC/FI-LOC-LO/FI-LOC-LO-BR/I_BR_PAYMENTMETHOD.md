@@ -53,7 +53,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PaymentMethod` | ✓ | |  | `cast ( t_pag as logbr_tpag preserving type )` |  |  |
+| `PaymentMethod` | ✓ | |  | `cast ( t_pag as logbr_tpag preserving type )` | `CHAR(2)` | Method |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

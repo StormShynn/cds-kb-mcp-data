@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `GHGCategory` | ✓ | |  | `cast( _Source.GHGCategory as fincs_ghgcategory preserving type )` |  |  |
-| `GHGCategoryName` |  | |  | `cast( _Source.GHGCategoryName as fincs_ghgcategoryname preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `GHGCategory` | ✓ | |  | `cast( _Source.GHGCategory as fincs_ghgcategory preserving type )` | `CHAR(10)` | Greenhouse Gas Category |
+| `GHGCategoryName` |  | |  | `cast( _Source.GHGCategoryName as fincs_ghgcategoryname preserving type )` | `CHAR(60)` | Greenhouse Gas Category Description |
 | `_Language` | | ✓ | | | | |
 | `_GHGCategory` | | ✓ | | | | |
 

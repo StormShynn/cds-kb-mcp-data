@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemScope` | ✓ | | `_CnsldtnFSItemScope` | `CnsldtnFSItemScope` |  |  |
+| `CnsldtnFSItemScope` | ✓ | | `_CnsldtnFSItemScope` | `CnsldtnFSItemScope` | `CHAR(30)` | Scope Selection Attribute |
 
 ## Source Code
 

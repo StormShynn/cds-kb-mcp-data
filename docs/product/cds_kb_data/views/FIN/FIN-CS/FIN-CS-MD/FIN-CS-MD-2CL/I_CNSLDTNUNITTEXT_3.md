@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_fincs_bunitt` | `langu` |  |  |
-| `ConsolidationUnit` | ✓ | | `_fincs_bunitt` | `bunit` |  |  |
-| `ConsolidationDimension` |  | | `_fincs_bunitt` | `dimen` |  |  |
-| `ConsolidationUnitText` |  | |  | `cast ( _fincs_bunitt.txtsh as fincs_bunit_short_text preserving type )` |  |  |
-| `ConsolidationUnitMdmText` |  | |  | `cast ( _fincs_bunitt.txtmi as fincs_bunit_medium_text preserving type )` |  |  |
-| `ConsolidationUnitLongText` |  | | `_fincs_bunitt` | `txtlg` |  |  |
+| `Language` | ✓ | | `_fincs_bunitt` | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationUnit` | ✓ | | `_fincs_bunitt` | `bunit` | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationDimension` |  | | `_fincs_bunitt` | `dimen` | `CHAR(2)` | Dimension |
+| `ConsolidationUnitText` |  | |  | `cast ( _fincs_bunitt.txtsh as fincs_bunit_short_text preserving type )` | `CHAR(15)` | Consolidation Unit Description |
+| `ConsolidationUnitMdmText` |  | |  | `cast ( _fincs_bunitt.txtmi as fincs_bunit_medium_text preserving type )` | `CHAR(30)` | Consolidation Unit Medium Description |
+| `ConsolidationUnitLongText` |  | | `_fincs_bunitt` | `txtlg` | `CHAR(60)` | Consolidation Unit Long Description |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnDimension` | | ✓ | | | | |
 

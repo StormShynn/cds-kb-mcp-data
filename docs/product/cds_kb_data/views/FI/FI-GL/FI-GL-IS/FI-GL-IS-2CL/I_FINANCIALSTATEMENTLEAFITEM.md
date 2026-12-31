@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialStatementLeafItem` | ✓ | |  |  |  |  |
-| `FinancialStmntLeafItemExtID` |  | |  |  |  |  |
+| `FinancialStatementLeafItem` | ✓ | |  |  | `CHAR(50)` | Hierarchy node |
+| `FinancialStmntLeafItemExtID` |  | |  |  | `CHAR(18)` | Financial Statement Leaf External ID |
 | `_FinancialStatementHierNode` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

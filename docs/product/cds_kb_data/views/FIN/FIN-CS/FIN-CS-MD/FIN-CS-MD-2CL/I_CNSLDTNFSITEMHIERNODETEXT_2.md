@@ -41,15 +41,15 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyNodeText` | `Language` |  |  |
-| `ConsolidationChartOfAccounts` | ✓ | |  |  |  |  |
-| `CnsldtnFSItemHierarchy` | ✓ | |  | `cast( substring(_HierarchyNodeText.UniversalHierarchy, 9, 10 ) as fincs_fsitemhierarchy preserving type )` |  |  |
-| `HierarchyNode` | ✓ | | `_HierarchyNodeText` | `HierarchyNode` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyNodeText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyNodeText` | `ValidityStartDate` |  |  |
-| `ParentNode` |  | | `_HierarchyNodeText` | `ParentNode` |  |  |
-| `HierarchyVersion` |  | | `_HierarchyNodeText` | `HierarchyVersion` |  |  |
-| `HierarchyNodeText` |  | | `_HierarchyNodeText` | `HierarchyNodeText` |  |  |
+| `Language` | ✓ | | `_HierarchyNodeText` | `Language` | `LANG(1)` | Language Key |
+| `ConsolidationChartOfAccounts` | ✓ | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFSItemHierarchy` | ✓ | |  | `cast( substring(_HierarchyNodeText.UniversalHierarchy, 9, 10 ) as fincs_fsitemhierarchy preserving type )` | `CHAR(10)` | Consolidation Financial Statement Item Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNodeText` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierarchyNodeText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyNodeText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | | `_HierarchyNodeText` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNodeText` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `HierarchyNodeText` |  | | `_HierarchyNodeText` | `HierarchyNodeText` | `CHAR(50)` | Consolidation Hierarchy Node Description |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |

@@ -55,9 +55,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccountingDocumentType` | ✓ | |  | `cast ( blart as farp_blart preserving type )` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `AccountingDocumentTypeName` |  | |  | `cast ( ltext as farp_ltext_003t preserving type )` |  |  |
+| `AccountingDocumentType` | ✓ | |  | `cast ( blart as farp_blart preserving type )` | `CHAR(2)` | Journal Entry Type |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `AccountingDocumentTypeName` |  | |  | `cast ( ltext as farp_ltext_003t preserving type )` | `CHAR(20)` | Document Type Name |
 | `_DocumentType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

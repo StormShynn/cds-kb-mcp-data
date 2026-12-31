@@ -39,18 +39,18 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationDimension` | ✓ | |  | `cast( coalesce(_CnsldtnGlobalParameter.dimen, 'Y1') as fc_dimen )` |  |  |
-| `ConsolidationChartOfAccounts` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.itclg, '') as fc_itclg )` |  |  |
-| `ConsolidationLedger` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.rldnr, 'Y1') as fc_rldnr )` |  |  |
-| `ConsolidationVersion` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.rvers, '') as fc_rvers )` |  |  |
-| `FiscalYear` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.ryear, '0000') as ryear )` |  |  |
-| `FiscalPeriod` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.perid, '000') as poper )` |  |  |
-| `UserName` |  | | `_CnsldtnGlobalParameter` | `uname` |  |  |
-| `ConsolidationGroup` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.congr, '') as fincs_consolidationgroup )` |  |  |
-| `ConsolidationUnit` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.bunit, '') as fincs_consolidationunit )` |  |  |
-| `FiscalYearVariant` |  | |  | `cast( coalesce(_CnsldtnVersion.FiscalYearVariant,'K4') as fis_periv)` |  |  |
-| `FiscalYearPeriod` |  | |  | `cast(concat( cast( coalesce(_CnsldtnGlobalParameter.ryear, '0000') as ryear ), cast( coalesce(_CnsldtnGlobalParameter.perid, '000') as poper )) as fins_fyearperiod)` |  |  |
-| `ConsolidationGroupHierarchy` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.cg_hry, '') as fincs_congr_hry )` |  |  |
+| `ConsolidationDimension` | ✓ | |  | `cast( coalesce(_CnsldtnGlobalParameter.dimen, 'Y1') as fc_dimen )` | `CHAR(2)` | Dimension |
+| `ConsolidationChartOfAccounts` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.itclg, '') as fc_itclg )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationLedger` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.rldnr, 'Y1') as fc_rldnr )` | `CHAR(2)` | Ledger |
+| `ConsolidationVersion` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.rvers, '') as fc_rvers )` | `CHAR(3)` | Consolidation Version |
+| `FiscalYear` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.ryear, '0000') as ryear )` | `NUMC(4)` | Fiscal Year |
+| `FiscalPeriod` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.perid, '000') as poper )` | `NUMC(3)` | Posting Period |
+| `UserName` |  | | `_CnsldtnGlobalParameter` | `uname` | `CHAR(12)` | User Name in User Master Record |
+| `ConsolidationGroup` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.congr, '') as fincs_consolidationgroup )` | `CHAR(18)` | Consolidation Group |
+| `ConsolidationUnit` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.bunit, '') as fincs_consolidationunit )` | `CHAR(18)` | Consolidation Unit |
+| `FiscalYearVariant` |  | |  | `cast( coalesce(_CnsldtnVersion.FiscalYearVariant,'K4') as fis_periv)` | `CHAR(2)` | Fiscal Year Variant |
+| `FiscalYearPeriod` |  | |  | `cast(concat( cast( coalesce(_CnsldtnGlobalParameter.ryear, '0000') as ryear ), cast( coalesce(_CnsldtnGlobalParameter.perid, '000') as poper )) as fins_fyearperiod)` | `NUMC(7)` | Fiscal Year + Fiscal Period |
+| `ConsolidationGroupHierarchy` |  | |  | `cast( coalesce(_CnsldtnGlobalParameter.cg_hry, '') as fincs_congr_hry )` | `CHAR(40)` | Consolidation Group Hierarchy |
 
 ## Source Code
 

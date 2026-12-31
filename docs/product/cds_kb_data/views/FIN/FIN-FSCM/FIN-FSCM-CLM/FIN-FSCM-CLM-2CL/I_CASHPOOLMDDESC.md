@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CashPoolName` | ✓ | |  | `pool_name` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `CashPoolDesc` |  | |  | `pool_desc` |  |  |
-| `CashPoolRefTxt` |  | |  | `ref_text` |  |  |
-| `LocalLastChangeDateTime` |  | |  | `local_last_changed_at` |  |  |
+| `CashPoolName` | ✓ | |  | `pool_name` | `CHAR(10)` | Cash Pool Name |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `CashPoolDesc` |  | |  | `pool_desc` | `CHAR(50)` | Cash Pool Description |
+| `CashPoolRefTxt` |  | |  | `ref_text` | `CHAR(255)` | Reference Text |
+| `LocalLastChangeDateTime` |  | |  | `local_last_changed_at` | `DEC(15)` | Change Timestamp |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

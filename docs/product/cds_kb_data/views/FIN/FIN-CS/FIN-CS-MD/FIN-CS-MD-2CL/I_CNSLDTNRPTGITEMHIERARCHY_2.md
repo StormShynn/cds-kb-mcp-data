@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( left( _Hierarchy.HierarchyClass, 2) as fincs_conschartofaccounts preserving type )` |  |  |
-| `ConsolidationReportingItemHier` | ✓ | |  | `cast( substring( _Hierarchy.UniversalHierHierarchyID, 9, 10 ) as fincs_reportingitemhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_Hierarchy` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_Hierarchy` | `ValidityStartDate` |  |  |
-| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` |  |  |
-| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( left( _Hierarchy.HierarchyClass, 2) as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationReportingItemHier` | ✓ | |  | `cast( substring( _Hierarchy.UniversalHierHierarchyID, 9, 10 ) as fincs_reportingitemhierarchy preserving type )` | `CHAR(10)` | Reporting Item Hierarchy |
+| `ValidityEndDate` | ✓ | | `_Hierarchy` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_Hierarchy` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` | `CHAR(12)` | Last Changed By |
+| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` | `DEC(15)` | Last Updated at (Timestamp) |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

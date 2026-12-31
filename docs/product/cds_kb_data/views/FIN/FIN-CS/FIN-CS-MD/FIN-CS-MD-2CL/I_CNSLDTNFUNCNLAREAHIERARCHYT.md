@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `CnsldtnFunctionalAreaHierarchy` | ✓ | |  | `cast(_HierarchyText.CnsldtnUniversalHierarchy as fincs_functionalareahierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `FunctionalAreaHierarchyName` |  | | `_HierarchyText` | `UniversalHierarchyText` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnFunctionalAreaHierarchy` | ✓ | |  | `cast(_HierarchyText.CnsldtnUniversalHierarchy as fincs_functionalareahierarchy preserving type )` | `CHAR(42)` | Consolidation Functional Area Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `FunctionalAreaHierarchyName` |  | | `_HierarchyText` | `UniversalHierarchyText` | `CHAR(50)` | Consolidation Hierarchy Description |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

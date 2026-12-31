@@ -53,133 +53,133 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `AccountingDocument` | ✓ | |  | `belnr` |  |  |
-| `FiscalYear` | ✓ | |  | `gjahr` |  |  |
-| `AccountingDocumentItem` | ✓ | |  | `buzei` |  |  |
-| `ChartOfAccounts` |  | |  | `ktopl` |  |  |
-| `ClearingDate` |  | |  | `augdt` |  |  |
-| `ClearingCreationDate` |  | |  | `augcp` |  |  |
-| `ClearingJournalEntryFiscalYear` |  | |  | `auggj` |  |  |
-| `ClearingDocFiscalYear` |  | |  | `cast( P_Bseg_Add_Com.auggj as fis_auggj_no_conv_depre preserving type )` |  |  |
-| `ClearingJournalEntry` |  | |  | `augbl` |  |  |
-| `ClearingAccountingDocument` |  | |  | `cast( P_Bseg_Add_Com.augbl as fis_augbl_depre preserving type )` |  |  |
-| `PostingKey` |  | |  | `bschl` |  |  |
-| `FinancialAccountType` |  | |  | `koart` |  |  |
-| `DebitCreditCode` |  | |  | `shkzg` |  |  |
-| `BusinessArea` |  | |  | `gsber` |  |  |
-| `PartnerBusinessArea` |  | |  | `pargb` |  |  |
-| `TaxCode` |  | |  | `mwskz` |  |  |
-| `WithholdingTaxCode` |  | |  | `qsskz` |  |  |
-| `TransactionTypeDetermination` |  | |  | `ktosl` |  |  |
-| `ValueDate` |  | |  | `valut` |  |  |
-| `AssignmentReference` |  | |  | `zuonr` |  |  |
-| `DocumentItemText` |  | |  | `sgtxt` |  |  |
-| `PartnerCompany` |  | |  | `vbund` |  |  |
-| `FinancialTransactionType` |  | |  | `bewar` |  |  |
-| `CorporateGroupAccount` |  | |  | `altkt` |  |  |
-| `ControllingArea` |  | |  | `kokrs` |  |  |
-| `CostCenter` |  | |  | `kostl` |  |  |
-| `Project` |  | |  | `projn` |  |  |
-| `OrderID` |  | |  | `aufnr` |  |  |
-| `MasterFixedAsset` |  | |  | `anln1` |  |  |
-| `FixedAsset` |  | |  | `anln2` |  |  |
-| `AssetTransactionType` |  | |  | `anbwa` |  |  |
-| `IsOpenItemManaged` |  | |  | `xopvw` |  |  |
-| `IsAutomaticallyCreated` |  | |  | `xauto` |  |  |
-| `GLAccount` |  | |  | `hkont` |  |  |
-| `IsBalanceSheetAccount` |  | |  | `xbilk` |  |  |
-| `ProfitLossAccountType` |  | |  | `gvtyp` |  |  |
-| `DueCalculationBaseDate` |  | |  | `zfbdt` |  |  |
-| `InvoiceReference` |  | |  | `rebzg` |  |  |
-| `InvoiceReferenceFiscalYear` |  | |  | `rebzj` |  |  |
-| `InvoiceItemReference` |  | |  | `rebzz` |  |  |
-| `FollowOnDocumentType` |  | |  | `rebzt` |  |  |
-| `BillOfExchangeUsage` |  | |  | `wverw` |  |  |
-| `Material` |  | |  | `matnr` |  |  |
-| `Product` |  | |  | `matnr` |  |  |
-| `Plant` |  | |  | `werks` |  |  |
-| `ValuationArea` |  | |  | `bwkey` |  |  |
-| `InventoryValuationType` |  | |  | `bwtar` |  |  |
-| `ProfitCenter` |  | |  | `prctr` |  |  |
-| `JointVenture` |  | |  | `vname` |  |  |
-| `JointVentureCostRecoveryCode` |  | |  | `recid` |  |  |
-| `JointVentureEquityGroup` |  | |  | `egrup` |  |  |
-| `TreasuryContractType` |  | |  | `vertt` |  |  |
-| `AssetContract` |  | |  | `vertn` |  |  |
-| `CashFlowType` |  | |  | `vbewa` |  |  |
-| `REInternalFinNumber` |  | |  | `cast( P_Bseg_Add_Com.imkey as recaimkeyfi preserving type )` |  |  |
-| `RealEstateObject` |  | |  | `imkey` |  |  |
-| `SettlementReferenceDate` |  | |  | `dabrz` |  |  |
-| `CommitmentItem` |  | |  | `fipos` |  |  |
-| `CommitmentItemShortID` |  | |  | `cast( P_Bseg_Add_Com.fipos as fis_fipos_shortid preserving type )` |  |  |
-| `CostObject` |  | |  | `kstrg` |  |  |
-| `ProjectNetwork` |  | |  | `nplnr` |  |  |
-| `OrderInternalBillOfOperations` |  | |  | `aufpl` |  |  |
-| `OrderIntBillOfOperationsItem` |  | |  | `aplzl` |  |  |
-| `WBSElementInternalID` |  | |  | `projk` |  |  |
-| `ProfitabilitySegment` |  | |  | `cast( case when P_Bseg_Add_Com.paobjnr > '9999999999' then '9999999999' else lpad( P_Bseg_Add_Com.paobjnr, 10, '0' ) end as rkeobjnr_numc )` |  |  |
-| `ProfitabilitySegment_2` |  | |  | `cast( P_Bseg_Add_Com.paobjnr as rkeobjnr_char )` |  |  |
-| `ClearingIsReversed` |  | |  | `xragl` |  |  |
-| `PaymentMethodSupplement` |  | |  | `uzawe` |  |  |
-| `AlternativeGLAccount` |  | |  | `lokkt` |  |  |
-| `FundsCenter` |  | |  | `fistl` |  |  |
-| `Fund` |  | |  | `geber` |  |  |
-| `PartnerProfitCenter` |  | |  | `pprct` |  |  |
-| `Reference1IDByBusinessPartner` |  | |  | `xref1` |  |  |
-| `Reference2IDByBusinessPartner` |  | |  | `xref2` |  |  |
-| `EarmarkedFundsDocument` |  | |  | `kblnr` |  |  |
-| `EarmarkedFundsDocumentItem` |  | |  | `kblpos` |  |  |
-| `FunctionalArea` |  | |  | `fkber` |  |  |
-| `PaymentCardItem` |  | |  | `rfzei` |  |  |
-| `PaymentCardPaymentSettlement` |  | |  | `ccbtc` |  |  |
-| `Reference3IDByBusinessPartner` |  | |  | `xref3` |  |  |
-| `ClearingItem` |  | |  | `agzei` |  |  |
-| `BusinessPlace` |  | |  | `bupla` |  |  |
-| `TaxSection` |  | |  | `secco` |  |  |
-| `CostCtrActivityType` |  | |  | `lstar` |  |  |
-| `BusinessProcess` |  | |  | `prznr` |  |  |
-| `GrantID` |  | |  | `grant_nbr` |  |  |
-| `FundedProgram` |  | |  | `measure` |  |  |
-| `Segment` |  | |  | `segment` |  |  |
-| `PartnerSegment` |  | |  | `psegment` |  |  |
-| `PartnerFunctionalArea` |  | |  | `pfkber` |  |  |
-| `CostElement` |  | |  | `kstar` |  |  |
-| `NetDueDate` |  | |  | `netdt` |  |  |
-| `OffsettingAccount` |  | |  | `gkont` |  |  |
-| `OffsettingAccountType` |  | |  | `gkart` |  |  |
-| `OffsettingChartOfAccounts` |  | |  | `cast( ( case P_Bseg_Add_Com.gkart when 'D' then ' ' when 'K' then ' ' else P_Bseg_Add_Com.ktopl end ) as ktopl)` |  |  |
-| `PartnerFund` |  | |  | `pgeber` |  |  |
-| `PartnerGrant` |  | |  | `pgrant_nbr` |  |  |
-| `BudgetPeriod` |  | |  | `budget_pd` |  |  |
-| `PartnerBudgetPeriod` |  | |  | `pbudget_pd` |  |  |
-| `AccountingDocumentCategory` |  | |  | `bstat` |  |  |
-| `CashLedgerCompanyCode` |  | |  | `re_bukrs` |  |  |
-| `CashLedgerAccount` |  | |  | `re_account` |  |  |
-| `PubSecBudgetAccountCoCode` |  | |  | `bdgt_account_cocode` |  |  |
-| `PubSecBudgetAccount` |  | |  | `bdgt_account` |  |  |
-| `CompanyCodeCurrency` |  | |  | `h_hwaer` |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `dmbtr_shl` |  |  |
-| `FunctionalCurrency` |  | |  | `rfccur` |  |  |
-| `AmountInFunctionalCurrency` |  | |  | `fcsl_shl` |  |  |
-| `TaxAmountInCoCodeCrcy` |  | |  | `mwsts_shl` |  |  |
-| `ValuationDiffAmtInCoCodeCrcy` |  | |  | `bdiff_shl` |  |  |
-| `TransactionCurrency` |  | |  | `h_waers` |  |  |
-| `AmountInTransactionCurrency` |  | |  | `wrbtr_shl` |  |  |
-| `TaxAmount` |  | |  | `wmwst_shl` |  |  |
-| `BalanceTransactionCurrency` |  | |  | `pswsl` |  |  |
-| `AmountInBalanceTransacCrcy` |  | |  | `pswbt_shl` |  |  |
-| `AdditionalCurrency1` |  | |  | `h_hwae2` |  |  |
-| `ValuationDiffAmtInAddlCrcy1` |  | |  | `bdif2_shl` |  |  |
-| `AmountInAdditionalCurrency1` |  | |  | `dmbe2_shl` |  |  |
-| `AdditionalCurrency2` |  | |  | `h_hwae3` |  |  |
-| `AmountInAdditionalCurrency2` |  | |  | `dmbe3_shl` |  |  |
-| `ValuationDiffAmtInAddlCrcy2` |  | |  | `bdif3_shl` |  |  |
-| `BaseUnit` |  | |  | `meins` |  |  |
-| `Quantity` |  | |  | `menge` |  |  |
-| `NumberOfItems` |  | |  | `nbritm` |  |  |
-| `EarmarkedFunds` |  | |  | `kblnr` |  |  |
-| `EarmarkedFundsItem` |  | |  | `kblpos` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `AccountingDocument` | ✓ | |  | `belnr` | `CHAR(10)` | Journal Entry |
+| `FiscalYear` | ✓ | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocumentItem` | ✓ | |  | `buzei` | `NUMC(6)` | Six-figure number of line item |
+| `ChartOfAccounts` |  | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `ClearingDate` |  | |  | `augdt` | `DATS(8)` | Clearing Date |
+| `ClearingCreationDate` |  | |  | `augcp` | `DATS(8)` | Clearing Creation Date |
+| `ClearingJournalEntryFiscalYear` |  | |  | `auggj` | `NUMC(4)` | Fiscal Year of Clearing Journal Entry |
+| `ClearingDocFiscalYear` |  | |  | `cast( P_Bseg_Add_Com.auggj as fis_auggj_no_conv_depre preserving type )` | `NUMC(4)` | Fiscal Year of Clearing Journal Entry (Deprecated) |
+| `ClearingJournalEntry` |  | |  | `augbl` | `CHAR(10)` | Clearing Journal Entry |
+| `ClearingAccountingDocument` |  | |  | `cast( P_Bseg_Add_Com.augbl as fis_augbl_depre preserving type )` | `CHAR(10)` | Clearing Journal Entry (Deprecated) |
+| `PostingKey` |  | |  | `bschl` | `CHAR(2)` | Posting Key |
+| `FinancialAccountType` |  | |  | `koart` | `CHAR(1)` | Account Type |
+| `DebitCreditCode` |  | |  | `shkzg` | `CHAR(1)` | Debit/Credit Code |
+| `BusinessArea` |  | |  | `gsber` | `CHAR(4)` | Business Area |
+| `PartnerBusinessArea` |  | |  | `pargb` | `CHAR(4)` | Partner Business Area |
+| `TaxCode` |  | |  | `mwskz` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `WithholdingTaxCode` |  | |  | `qsskz` | `CHAR(2)` | Withholding Tax Code |
+| `TransactionTypeDetermination` |  | |  | `ktosl` | `CHAR(3)` | Transaction Key |
+| `ValueDate` |  | |  | `valut` | `DATS(8)` | Value Date |
+| `AssignmentReference` |  | |  | `zuonr` | `CHAR(18)` | Assignment Reference |
+| `DocumentItemText` |  | |  | `sgtxt` | `CHAR(50)` | Item Text |
+| `PartnerCompany` |  | |  | `vbund` | `CHAR(6)` | Company ID of Trading Partner |
+| `FinancialTransactionType` |  | |  | `bewar` | `CHAR(3)` | Financial Transaction Type |
+| `CorporateGroupAccount` |  | |  | `altkt` | `CHAR(10)` | Corporate Group Account |
+| `ControllingArea` |  | |  | `kokrs` | `CHAR(4)` | Controlling Area |
+| `CostCenter` |  | |  | `kostl` | `CHAR(10)` | Cost Center |
+| `Project` |  | |  | `projn` | `CHAR(24)` | Project Definition |
+| `OrderID` |  | |  | `aufnr` | `CHAR(12)` | Order ID |
+| `MasterFixedAsset` |  | |  | `anln1` | `CHAR(12)` | Fixed Asset (Main Asset Number) |
+| `FixedAsset` |  | |  | `anln2` | `CHAR(4)` | Asset Subnumber |
+| `AssetTransactionType` |  | |  | `anbwa` | `CHAR(3)` | Asset Transaction Type |
+| `IsOpenItemManaged` |  | |  | `xopvw` | `CHAR(1)` | Managed on an Open Item Basis |
+| `IsAutomaticallyCreated` |  | |  | `xauto` | `CHAR(1)` | Is Automatically Created |
+| `GLAccount` |  | |  | `hkont` | `CHAR(10)` | G/L Account |
+| `IsBalanceSheetAccount` |  | |  | `xbilk` | `CHAR(1)` | Is Balance Sheet Account |
+| `ProfitLossAccountType` |  | |  | `gvtyp` | `CHAR(2)` | Profit Loss Account Type |
+| `DueCalculationBaseDate` |  | |  | `zfbdt` | `DATS(8)` | Due Calculation Base Date |
+| `InvoiceReference` |  | |  | `rebzg` | `CHAR(10)` | Invoice Reference |
+| `InvoiceReferenceFiscalYear` |  | |  | `rebzj` | `NUMC(4)` | Invoice Reference Fiscal Year |
+| `InvoiceItemReference` |  | |  | `rebzz` | `NUMC(3)` | Invoice Item Reference |
+| `FollowOnDocumentType` |  | |  | `rebzt` | `CHAR(1)` | Follow-On Document Type |
+| `BillOfExchangeUsage` |  | |  | `wverw` | `CHAR(1)` | Bill of Exchange Usage Type |
+| `Material` |  | |  | `matnr` | `CHAR(40)` | Material Number |
+| `Product` |  | |  | `matnr` | `CHAR(40)` | Material Number |
+| `Plant` |  | |  | `werks` | `CHAR(4)` | Plant |
+| `ValuationArea` |  | |  | `bwkey` | `CHAR(4)` | Valuation Area |
+| `InventoryValuationType` |  | |  | `bwtar` | `CHAR(10)` | Valuation Type |
+| `ProfitCenter` |  | |  | `prctr` | `CHAR(10)` | Profit Center |
+| `JointVenture` |  | |  | `vname` | `CHAR(6)` | Joint Venture |
+| `JointVentureCostRecoveryCode` |  | |  | `recid` | `CHAR(2)` | Recovery Indicator |
+| `JointVentureEquityGroup` |  | |  | `egrup` | `CHAR(3)` | Joint Venture Equity Group |
+| `TreasuryContractType` |  | |  | `vertt` | `CHAR(1)` | Treasury Contract Type |
+| `AssetContract` |  | |  | `vertn` | `CHAR(13)` | Asset Contract |
+| `CashFlowType` |  | |  | `vbewa` | `CHAR(4)` | Flow Type |
+| `REInternalFinNumber` |  | |  | `cast( P_Bseg_Add_Com.imkey as recaimkeyfi preserving type )` | `CHAR(8)` | Internal Key of Real Estate Object (FI) |
+| `RealEstateObject` |  | |  | `imkey` | `CHAR(8)` | Internal Key for Real Estate Object |
+| `SettlementReferenceDate` |  | |  | `dabrz` | `DATS(8)` | Reference Date for Settlement |
+| `CommitmentItem` |  | |  | `fipos` | `CHAR(14)` | Commitment Item |
+| `CommitmentItemShortID` |  | |  | `cast( P_Bseg_Add_Com.fipos as fis_fipos_shortid preserving type )` | `CHAR(14)` | Commitment Item ShortID |
+| `CostObject` |  | |  | `kstrg` | `CHAR(12)` | Cost Object |
+| `ProjectNetwork` |  | |  | `nplnr` | `CHAR(12)` | Network Number for Account Assignment |
+| `OrderInternalBillOfOperations` |  | |  | `aufpl` | `NUMC(10)` | Order Internal Bill of Operations ID |
+| `OrderIntBillOfOperationsItem` |  | |  | `aplzl` | `NUMC(8)` | Order Internal Bill of Operations Item |
+| `WBSElementInternalID` |  | |  | `projk` | `NUMC(8)` | WBS Element |
+| `ProfitabilitySegment` |  | |  | `cast( case when P_Bseg_Add_Com.paobjnr > '9999999999' then '9999999999' else lpad( P_Bseg_Add_Com.paobjnr, 10, '0' ) end as rkeobjnr_numc )` | `NUMC(10)` | Deprecated: Profitability Segment |
+| `ProfitabilitySegment_2` |  | |  | `cast( P_Bseg_Add_Com.paobjnr as rkeobjnr_char )` | `CHAR(10)` | Profitability Segment |
+| `ClearingIsReversed` |  | |  | `xragl` | `CHAR(1)` | Clearing Is Reversed |
+| `PaymentMethodSupplement` |  | |  | `uzawe` | `CHAR(2)` | Payment Method Supplement |
+| `AlternativeGLAccount` |  | |  | `lokkt` | `CHAR(10)` | Alternative G/L Account Number In Company Code |
+| `FundsCenter` |  | |  | `fistl` | `CHAR(16)` | Funds Management Center |
+| `Fund` |  | |  | `geber` | `CHAR(10)` | Fund |
+| `PartnerProfitCenter` |  | |  | `pprct` | `CHAR(10)` | Partner Profit Center |
+| `Reference1IDByBusinessPartner` |  | |  | `xref1` | `CHAR(12)` | ID of Reference 1 by Business Partner |
+| `Reference2IDByBusinessPartner` |  | |  | `xref2` | `CHAR(12)` | ID of Reference 2 by Business Partner |
+| `EarmarkedFundsDocument` |  | |  | `kblnr` | `CHAR(10)` | Document Number for Earmarked Funds |
+| `EarmarkedFundsDocumentItem` |  | |  | `kblpos` | `NUMC(3)` | Earmarked Funds: Document Item |
+| `FunctionalArea` |  | |  | `fkber` | `CHAR(16)` | Functional Area |
+| `PaymentCardItem` |  | |  | `rfzei` | `NUMC(3)` | Payment Card Item |
+| `PaymentCardPaymentSettlement` |  | |  | `ccbtc` | `CHAR(10)` | Payment Card Payment Settlement |
+| `Reference3IDByBusinessPartner` |  | |  | `xref3` | `CHAR(20)` | ID of Reference 3 by Business Partner |
+| `ClearingItem` |  | |  | `agzei` | `DEC(5)` | Clearing Item |
+| `BusinessPlace` |  | |  | `bupla` | `CHAR(4)` | Business Place |
+| `TaxSection` |  | |  | `secco` | `CHAR(4)` | Tax Section |
+| `CostCtrActivityType` |  | |  | `lstar` | `CHAR(6)` | Activity Type |
+| `BusinessProcess` |  | |  | `prznr` | `CHAR(12)` | Business Process |
+| `GrantID` |  | |  | `grant_nbr` | `CHAR(20)` | Grant |
+| `FundedProgram` |  | |  | `measure` | `CHAR(24)` | Funded Program |
+| `Segment` |  | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
+| `PartnerSegment` |  | |  | `psegment` | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `PartnerFunctionalArea` |  | |  | `pfkber` | `CHAR(16)` | Partner Functional Area |
+| `CostElement` |  | |  | `kstar` | `CHAR(10)` | Cost Element |
+| `NetDueDate` |  | |  | `netdt` | `DATS(8)` | Due Date for Net Payment |
+| `OffsettingAccount` |  | |  | `gkont` | `CHAR(10)` | Offsetting Account |
+| `OffsettingAccountType` |  | |  | `gkart` | `CHAR(1)` | Offsetting Account Type |
+| `OffsettingChartOfAccounts` |  | |  | `cast( ( case P_Bseg_Add_Com.gkart when 'D' then ' ' when 'K' then ' ' else P_Bseg_Add_Com.ktopl end ) as ktopl)` | `CHAR(4)` | Chart of Accounts |
+| `PartnerFund` |  | |  | `pgeber` | `CHAR(10)` | Partner Fund |
+| `PartnerGrant` |  | |  | `pgrant_nbr` | `CHAR(20)` | Partner Grant |
+| `BudgetPeriod` |  | |  | `budget_pd` | `CHAR(10)` | Budget Period |
+| `PartnerBudgetPeriod` |  | |  | `pbudget_pd` | `CHAR(10)` | FM: Partner Budget Period |
+| `AccountingDocumentCategory` |  | |  | `bstat` | `CHAR(1)` | Journal Entry Category |
+| `CashLedgerCompanyCode` |  | |  | `re_bukrs` | `CHAR(4)` | Cash Ledger: Company Code for Expense/Revenue |
+| `CashLedgerAccount` |  | |  | `re_account` | `CHAR(10)` | Cash Ledger: Expense or Revenue Account |
+| `PubSecBudgetAccountCoCode` |  | |  | `bdgt_account_cocode` | `CHAR(4)` | Budget Account Company Code |
+| `PubSecBudgetAccount` |  | |  | `bdgt_account` | `CHAR(10)` | Budget Account |
+| `CompanyCodeCurrency` |  | |  | `h_hwaer` | `CUKY(5)` | Company Code Currency |
+| `AmountInCompanyCodeCurrency` |  | |  | `dmbtr_shl` | `CURR(23)` | Amount in Company Code Currency |
+| `FunctionalCurrency` |  | |  | `rfccur` | `CUKY(5)` | Functional Currency |
+| `AmountInFunctionalCurrency` |  | |  | `fcsl_shl` | `CURR(23)` | Amount in Functional Currency |
+| `TaxAmountInCoCodeCrcy` |  | |  | `mwsts_shl` | `CURR(23)` | Signed Tax Amount in Company Code Currency |
+| `ValuationDiffAmtInCoCodeCrcy` |  | |  | `bdiff_shl` | `CURR(23)` | Valuation Difference Amount In Company Code Currency |
+| `TransactionCurrency` |  | |  | `h_waers` | `CUKY(5)` | Transaction Currency |
+| `AmountInTransactionCurrency` |  | |  | `wrbtr_shl` | `CURR(23)` | Amount in Transaction Currency |
+| `TaxAmount` |  | |  | `wmwst_shl` | `CURR(23)` | Tax Amount in Transaction Currency |
+| `BalanceTransactionCurrency` |  | |  | `pswsl` | `CUKY(5)` | Balance Transaction Currency |
+| `AmountInBalanceTransacCrcy` |  | |  | `pswbt_shl` | `CURR(23)` | Amount in Balance Transaction Currency |
+| `AdditionalCurrency1` |  | |  | `h_hwae2` | `CUKY(5)` | Additional Currency 1 |
+| `ValuationDiffAmtInAddlCrcy1` |  | |  | `bdif2_shl` | `CURR(23)` | Valuation Difference Amount in Additional Currency 1 |
+| `AmountInAdditionalCurrency1` |  | |  | `dmbe2_shl` | `CURR(23)` | Amount in Additional Currency 1 |
+| `AdditionalCurrency2` |  | |  | `h_hwae3` | `CUKY(5)` | Additional Currency 2 |
+| `AmountInAdditionalCurrency2` |  | |  | `dmbe3_shl` | `CURR(23)` | Amount in Additional Currency 2 |
+| `ValuationDiffAmtInAddlCrcy2` |  | |  | `bdif3_shl` | `CURR(23)` | Valuation Difference Amount in Additional Currency 2 |
+| `BaseUnit` |  | |  | `meins` | `UNIT(3)` | Base Unit of Measure |
+| `Quantity` |  | |  | `menge` | `QUAN(23)` | Quantity |
+| `NumberOfItems` |  | |  | `nbritm` | `DEC(12)` | Number of Items |
+| `EarmarkedFunds` |  | |  | `kblnr` | `CHAR(10)` | Document Number for Earmarked Funds |
+| `EarmarkedFundsItem` |  | |  | `kblpos` | `NUMC(3)` | Earmarked Funds: Document Item |
 | `_JournalEntry` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_FiscalYear` | | ✓ | | | | |

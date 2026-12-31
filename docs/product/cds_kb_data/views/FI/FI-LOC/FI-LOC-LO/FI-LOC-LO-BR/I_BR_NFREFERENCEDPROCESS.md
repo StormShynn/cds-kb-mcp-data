@@ -52,11 +52,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NFReferencedProcessSqncNmbr` | ✓ | |  | `counter` |  |  |
-| `BR_NFReferencedProcIdentifier` |  | |  | `cast(NFReferencedProcess.nproc as logbr_nf_process_id)` |  |  |
-| `BR_NFReferencedProcessOrigin` |  | |  | `indproc` |  |  |
-| `BR_NFTypeOfConcessionAct` |  | |  | `cast(NFReferencedProcess.tpato as logbr_type_concession_act preserving type )` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NFReferencedProcessSqncNmbr` | ✓ | |  | `counter` | `NUMC(4)` | Counter |
+| `BR_NFReferencedProcIdentifier` |  | |  | `cast(NFReferencedProcess.nproc as logbr_nf_process_id)` | `CHAR(60)` | Process/Concession Act |
+| `BR_NFReferencedProcessOrigin` |  | |  | `indproc` | `CHAR(1)` | Process Origin Indicator |
+| `BR_NFTypeOfConcessionAct` |  | |  | `cast(NFReferencedProcess.tpato as logbr_type_concession_act preserving type )` | `CHAR(2)` | Type Of Concession Act |
 | `_BR_NFReferencedProcOrign` | | ✓ | | | | |
 
 ## Associations

@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CN_TaxInvcBindgUUID` | ✓ | |  | `cast( _item.CN_TaxInvcBindgUUID as ficntaxinvc_bnd_uuid preserving type )` |  |  |
-| `CN_TaxInvcBindgItmUUID` | ✓ | | `_item` | `CN_TaxInvcBindgItmUUID` |  |  |
-| `CN_TaxInvcUUID` |  | |  | `cast( _item.CN_TaxInvcUUID as ficntaxinvc_uuid preserving type)` |  |  |
-| `CN_TaxEntityID` |  | | `_item` | `CN_TaxEntityID` |  |  |
-| `CN_TaxInvcBindgSrceBusObjType` |  | |  | `cast( _head.CN_TaxInvcBindgSrceBusObjType as ficntaxinvc_bnd_src_bo_type preserving type)` |  |  |
-| `CN_TaxInvcBindgSrceBusObjKey` |  | | `_head` | `CN_TaxInvcBindgSrceBusObjKey` |  |  |
+| `CN_TaxInvcBindgUUID` | ✓ | |  | `cast( _item.CN_TaxInvcBindgUUID as ficntaxinvc_bnd_uuid preserving type )` | `CHAR(32)` | China Tax Invoice Binding UUID |
+| `CN_TaxInvcBindgItmUUID` | ✓ | | `_item` | `CN_TaxInvcBindgItmUUID` | `CHAR(32)` | China Tax Invoice Binding Item UUID |
+| `CN_TaxInvcUUID` |  | |  | `cast( _item.CN_TaxInvcUUID as ficntaxinvc_uuid preserving type)` | `CHAR(32)` | China Tax Invoice UUID |
+| `CN_TaxEntityID` |  | | `_item` | `CN_TaxEntityID` | `CHAR(6)` | China Tax Invoice Tax Entity ID |
+| `CN_TaxInvcBindgSrceBusObjType` |  | |  | `cast( _head.CN_TaxInvcBindgSrceBusObjType as ficntaxinvc_bnd_src_bo_type preserving type)` | `CHAR(10)` | China Tax Invoice Binding Source BO Type |
+| `CN_TaxInvcBindgSrceBusObjKey` |  | | `_head` | `CN_TaxInvcBindgSrceBusObjKey` | `CHAR(40)` | China Tax Invoice Binding Source BO Key |
 
 ## Source Code
 

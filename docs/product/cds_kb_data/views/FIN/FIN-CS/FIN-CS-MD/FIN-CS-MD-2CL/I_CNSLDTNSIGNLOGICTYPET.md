@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` |  |  |
-| `ConsolidationSignLogicType` | ✓ | |  | `cast(left(_DomainT.DomainValue, 1) as fincs_signlogictype preserving type )` |  |  |
-| `ConsolidationSignLogicTypeText` |  | |  | `cast(_DomainT.DomainValueText as fincs_signlogictypetext preserving type )` |  |  |
-| `DomainValue` |  | | `_DomainT` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `ConsolidationSignLogicType` | ✓ | |  | `cast(left(_DomainT.DomainValue, 1) as fincs_signlogictype preserving type )` | `CHAR(1)` | Sign Convention |
+| `ConsolidationSignLogicTypeText` |  | |  | `cast(_DomainT.DomainValueText as fincs_signlogictypetext preserving type )` | `CHAR(60)` | Sign Convention Description |
+| `DomainValue` |  | | `_DomainT` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_SignLogicType` | | ✓ | | | | |
 
 ## Associations

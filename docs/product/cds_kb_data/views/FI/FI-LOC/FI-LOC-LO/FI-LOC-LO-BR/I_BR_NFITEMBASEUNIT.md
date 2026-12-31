@@ -55,9 +55,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` |  |  |
-| `BaseUnit` |  | |  | `meins` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` | `NUMC(6)` | Document Item Number |
+| `BaseUnit` |  | |  | `meins` | `UNIT(3)` | Base unit of measure |
 | `_BaseUnit` | | ✓ | | | | |
 
 ## Associations

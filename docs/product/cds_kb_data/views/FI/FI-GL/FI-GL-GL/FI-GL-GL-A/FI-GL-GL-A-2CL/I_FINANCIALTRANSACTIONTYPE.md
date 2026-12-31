@@ -39,15 +39,15 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialTransactionType` | ✓ | |  | `cast( trtyp as fis_rmvct preserving type )` |  |  |
-| `FinancialTransactionTypeGroup` |  | |  | `cast( ttgrp as fis_rmvct_grp preserving type )` |  |  |
-| `CarryForwardTransactionType` |  | |  | `ttcfo` |  |  |
-| `TransactionTypeIsDerived` |  | |  | `toind` |  |  |
-| `TransacTypeTotalsFormulaText` |  | |  | `sumru` |  |  |
-| `BalanceCarryForwardIsFixed` |  | |  | `cfind` |  |  |
-| `AcquisitionIsCurrentYearOnly` |  | |  | `cyind` |  |  |
-| `BrkdwnByYearsIsNotApplicable` |  | |  | `cydbi` |  |  |
-| `RetirementTransactionType` |  | |  | `ttret` |  |  |
+| `FinancialTransactionType` | ✓ | |  | `cast( trtyp as fis_rmvct preserving type )` | `CHAR(3)` | Financial Transaction Type |
+| `FinancialTransactionTypeGroup` |  | |  | `cast( ttgrp as fis_rmvct_grp preserving type )` | `CHAR(3)` | Financial Transaction Type Group |
+| `CarryForwardTransactionType` |  | |  | `ttcfo` | `CHAR(3)` | Carryforward Transaction Type |
+| `TransactionTypeIsDerived` |  | |  | `toind` | `CHAR(1)` | Indicator: Totals transaction type |
+| `TransacTypeTotalsFormulaText` |  | |  | `sumru` | `CHAR(75)` | Totals formula for transaction types |
+| `BalanceCarryForwardIsFixed` |  | |  | `cfind` | `CHAR(1)` | Indicator: No changes to balance carry-forward |
+| `AcquisitionIsCurrentYearOnly` |  | |  | `cyind` | `CHAR(1)` | Indicator: Years of acquisition entry only for current year |
+| `BrkdwnByYearsIsNotApplicable` |  | |  | `cydbi` | `CHAR(1)` | Indicator: not saved by years of acquisition |
+| `RetirementTransactionType` |  | |  | `ttret` | `CHAR(3)` | Transaction type: Retirement |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

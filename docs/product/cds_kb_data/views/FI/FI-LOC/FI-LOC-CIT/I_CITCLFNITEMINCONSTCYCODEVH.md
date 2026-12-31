@@ -41,8 +41,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CITClassfctnItemInconstcyCode` | ✓ | |  | `cast(dd07l.domvalue_l as ficite_amnt_inconsistency)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `CITClassfctnItemInconstcyCode` | ✓ | |  | `cast(dd07l.domvalue_l as ficite_amnt_inconsistency)` | `CHAR(1)` | CIT Amount Inconsistency |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

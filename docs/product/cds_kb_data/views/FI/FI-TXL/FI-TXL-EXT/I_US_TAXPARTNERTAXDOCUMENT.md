@@ -42,24 +42,24 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `US_TaxPartnerTaxDocument` | ✓ | |  | `cast(etxdch.docnr as fis_externaltaxdocument preserving type)` |  |  |
-| `ReferenceDocument` |  | |  | `awref` |  |  |
-| `ReferenceDocumentContext` |  | |  | `cast(etxdch.aworg as fis_aworg preserving type)` |  |  |
-| `US_TxPartnerTxDocumentSentDate` |  | |  | `cast(etxdch.docstatuschanged as fis_externaltaxdatesent preserving type)` |  |  |
-| `US_TaxPartnerTaxTransaction` |  | |  | `cast(etxdch.tid as fis_etxdc_ukey preserving type)` |  |  |
-| `ReferenceDocumentType` |  | |  | `cast(etxdch.awtyp as fis_awtyp preserving type)` |  |  |
-| `CompanyCode` |  | |  | `cast(etxdch.comp_code as fis_bukrs preserving type)` |  |  |
-| `AccountingDocument` |  | |  | `cast(etxdcf.belnr as farp_belnr_d preserving type)` |  |  |
-| `FiscalYear` |  | |  | `cast(etxdcf.gjahr as fis_gjahr_no_conv preserving type)` |  |  |
-| `TransactionCurrency` |  | |  | `cast(etxdch.currency as fis_rwcur preserving type)` |  |  |
-| `CompanyCodeCurrency` |  | |  | `cast(etxdch.gl_currency as fis_hwaer preserving type)` |  |  |
-| `DefaultTaxDate` |  | |  | `cast(etxdch.rep_date as fis_etxtaxdefaulttaxdate preserving type)` |  |  |
-| `TaxCalculationProcedure` |  | |  | `cast(etxdch.tax_procedure as kalsm_d preserving type)` |  |  |
-| `US_TaxPartTaxDocUpdateType` |  | |  | `cast(etxdch.uflag as fis_etxdc_upd_type preserving type)` |  |  |
-| `US_TaxPartTaxDocUpdateStatus` |  | |  | `cast( '' as fis_etxdc_upd_status preserving type)` |  |  |
-| `US_TxPartnerTxDocSentByUsr` |  | |  | `cast(etxdch.usnam as fis_update_user preserving type)` |  |  |
-| `PostingDate` |  | | `_AccountingDocument` | `PostingDate` |  |  |
-| `DocumentDate` |  | | `_AccountingDocument` | `DocumentDate` |  |  |
+| `US_TaxPartnerTaxDocument` | ✓ | |  | `cast(etxdch.docnr as fis_externaltaxdocument preserving type)` | `CHAR(12)` | External Tax Document |
+| `ReferenceDocument` |  | |  | `awref` | `CHAR(10)` | Reference Doc. Number |
+| `ReferenceDocumentContext` |  | |  | `cast(etxdch.aworg as fis_aworg preserving type)` | `CHAR(10)` | Reference Document Context |
+| `US_TxPartnerTxDocumentSentDate` |  | |  | `cast(etxdch.docstatuschanged as fis_externaltaxdatesent preserving type)` | `DATS(8)` | the date on which user sent external tax document to partner |
+| `US_TaxPartnerTaxTransaction` |  | |  | `cast(etxdch.tid as fis_etxdc_ukey preserving type)` | `CHAR(24)` | Unique Key |
+| `ReferenceDocumentType` |  | |  | `cast(etxdch.awtyp as fis_awtyp preserving type)` | `CHAR(5)` | Reference Document Type |
+| `CompanyCode` |  | |  | `cast(etxdch.comp_code as fis_bukrs preserving type)` | `CHAR(4)` | Company Code |
+| `AccountingDocument` |  | |  | `cast(etxdcf.belnr as farp_belnr_d preserving type)` | `CHAR(10)` | Journal Entry |
+| `FiscalYear` |  | |  | `cast(etxdcf.gjahr as fis_gjahr_no_conv preserving type)` | `NUMC(4)` | Fiscal Year |
+| `TransactionCurrency` |  | |  | `cast(etxdch.currency as fis_rwcur preserving type)` | `CUKY(5)` | Transaction Currency |
+| `CompanyCodeCurrency` |  | |  | `cast(etxdch.gl_currency as fis_hwaer preserving type)` | `CUKY(5)` | Company Code Currency |
+| `DefaultTaxDate` |  | |  | `cast(etxdch.rep_date as fis_etxtaxdefaulttaxdate preserving type)` | `DATS(8)` | Default Tax Date |
+| `TaxCalculationProcedure` |  | |  | `cast(etxdch.tax_procedure as kalsm_d preserving type)` | `CHAR(6)` | Procedure (Pricing, Output Control, Acct. Det., Costing,...) |
+| `US_TaxPartTaxDocUpdateType` |  | |  | `cast(etxdch.uflag as fis_etxdc_upd_type preserving type)` | `CHAR(1)` | External Tax Document: Update Type |
+| `US_TaxPartTaxDocUpdateStatus` |  | |  | `cast( '' as fis_etxdc_upd_status preserving type)` | `CHAR(1)` | External Tax Document: Update Status |
+| `US_TxPartnerTxDocSentByUsr` |  | |  | `cast(etxdch.usnam as fis_update_user preserving type)` | `CHAR(12)` | User Sent |
+| `PostingDate` |  | | `_AccountingDocument` | `PostingDate` | `DATS(8)` | Posting Date |
+| `DocumentDate` |  | | `_AccountingDocument` | `DocumentDate` | `DATS(8)` | Journal Entry Date |
 | `_CompanyCode` | | ✓ | | | | |
 | `_Type` | | ✓ | | | | |
 | `_TaxDocItem` | | ✓ | | | | |

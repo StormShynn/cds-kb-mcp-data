@@ -41,13 +41,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `ProfitCenter` | ✓ | |  | `cast( _Source.ProfitCenter as fincs_profitcenter preserving type )` |  |  |
-| `ControllingArea` | ✓ | |  | `cast( _Source.ControllingArea as fincs_controllingarea preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.ProfitCenterName as fincs_description_text_20 preserving type )` |  |  |
-| `ProfitCenterName` |  | |  | `cast( _Source.ProfitCenterName as fincs_profitcenter_name preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | |  | `cast( _Source.CnsldtnIsAdditionalMasterData as fincs_isadditionalmasterdata preserving type )` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `ProfitCenter` | ✓ | |  | `cast( _Source.ProfitCenter as fincs_profitcenter preserving type )` | `CHAR(10)` | Profit Center |
+| `ControllingArea` | ✓ | |  | `cast( _Source.ControllingArea as fincs_controllingarea preserving type )` | `CHAR(4)` | Controlling Area |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.ProfitCenterName as fincs_description_text_20 preserving type )` | `CHAR(20)` | Description |
+| `ProfitCenterName` |  | |  | `cast( _Source.ProfitCenterName as fincs_profitcenter_name preserving type )` | `CHAR(20)` | Profit Center Name |
+| `CnsldtnIsAdditionalMasterData` |  | |  | `cast( _Source.CnsldtnIsAdditionalMasterData as fincs_isadditionalmasterdata preserving type )` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_ControllingArea` | | ✓ | | | | |
 | `_ProfitCenter` | | ✓ | | | | |

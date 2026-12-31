@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationTask` | ✓ | |  | `cast( cacti as fincs_tsk preserving type )` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `ConsolidationTaskText` |  | |  | `cast(txt as fincs_task_txt preserving type )` |  |  |
+| `ConsolidationTask` | ✓ | |  | `cast( cacti as fincs_tsk preserving type )` | `CHAR(10)` | Consolidation Task |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationTaskText` |  | |  | `cast(txt as fincs_task_txt preserving type )` | `CHAR(30)` | Consolidation Task Text |
 | `_CnsldtnTask` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

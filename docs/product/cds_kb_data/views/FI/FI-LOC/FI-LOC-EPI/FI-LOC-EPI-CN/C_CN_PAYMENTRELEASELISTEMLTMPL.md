@@ -55,20 +55,20 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `WorkflowTaskInternalID` | ✓ | | `_WorkflowTask` | `WorkflowTaskInternalID` |  |  |
-| `PaymentReleaseList` |  | |  |  |  |  |
-| `Currency` |  | |  |  |  |  |
-| `TotActualAmtInDisplayCurrency` |  | |  |  |  |  |
-| `CreatedByUserFullName` |  | |  |  |  |  |
-| `IncgPaytFileTotalNumberOfItems` |  | |  |  |  |  |
-| `CompanyCode` |  | |  |  |  |  |
-| `PaymentReleaseListItemIsClosed` |  | |  |  |  |  |
-| `PaymentReleaseListDescription` |  | |  |  |  |  |
-| `Processor` |  | |  |  |  |  |
-| `CreatedByUser` |  | |  |  |  |  |
-| `LastChangedByUser` |  | |  |  |  |  |
-| `PaymentReleaseListApplication` |  | |  |  |  |  |
-| `WorkflowTaskURL` |  | | `_WorkflowTaskURL` | `WorkflowTaskURL` |  |  |
+| `WorkflowTaskInternalID` | ✓ | | `_WorkflowTask` | `WorkflowTaskInternalID` | `NUMC(12)` | Work item ID |
+| `PaymentReleaseList` |  | |  |  | `NUMC(10)` | Payment Release List ID |
+| `Currency` |  | |  |  | `CUKY(5)` | Currency Key |
+| `TotActualAmtInDisplayCurrency` |  | |  |  | `CURR(31)` |  |
+| `CreatedByUserFullName` |  | |  |  | `CHAR(80)` | User Description |
+| `IncgPaytFileTotalNumberOfItems` |  | |  |  | `CHAR(255)` |  |
+| `CompanyCode` |  | |  |  | `CHAR(4)` | Company Code |
+| `PaymentReleaseListItemIsClosed` |  | |  |  | `CHAR(1)` | Payment Release List Status |
+| `PaymentReleaseListDescription` |  | |  |  | `CHAR(80)` | Payment Release List |
+| `Processor` |  | |  |  | `CHAR(12)` | Processor |
+| `CreatedByUser` |  | |  |  | `CHAR(12)` | Created By |
+| `LastChangedByUser` |  | |  |  | `CHAR(12)` | Last Changed By |
+| `PaymentReleaseListApplication` |  | |  |  | `CHAR(10)` | Payment Release List Application ID |
+| `WorkflowTaskURL` |  | | `_WorkflowTaskURL` | `WorkflowTaskURL` | `SSTR(1333)` | Workflow: Workflow Task URL |
 
 ## Associations
 

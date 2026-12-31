@@ -40,14 +40,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `BusinessPlace` | ✓ | |  |  |  |  |
-| `BusinessPlaceDescription` |  | |  |  |  |  |
-| `AddressID` |  | |  |  |  |  |
-| `IN_GSTIdentificationNumber` |  | |  |  |  |  |
-| `IN_IsBizPlaceGSTSpclEconomicZn` |  | |  |  |  |  |
-| `IN_GSTTxDdctdAtSrceRegn` |  | |  |  |  |  |
-| `IN_GSTBizPlaceClassfctn` |  | |  |  |  |  |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `BusinessPlace` | ✓ | |  |  | `CHAR(4)` | Business Place |
+| `BusinessPlaceDescription` |  | |  |  | `CHAR(30)` | Name |
+| `AddressID` |  | |  |  | `CHAR(10)` | Address |
+| `IN_GSTIdentificationNumber` |  | |  |  | `CHAR(18)` | Tax Number 3 |
+| `IN_IsBizPlaceGSTSpclEconomicZn` |  | |  |  | `CHAR(1)` | SEZ Indicator |
+| `IN_GSTTxDdctdAtSrceRegn` |  | |  |  | `CHAR(18)` | GST TDS Registration |
+| `IN_GSTBizPlaceClassfctn` |  | |  |  | `CHAR(3)` | Business Place Classification |
 | `_CompanyCode` | | ✓ | | | | |
 | `_Address` | | ✓ | | | | |
 

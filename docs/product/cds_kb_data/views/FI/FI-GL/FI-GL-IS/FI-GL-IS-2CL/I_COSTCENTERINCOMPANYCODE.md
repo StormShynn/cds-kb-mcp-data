@@ -43,23 +43,23 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `CostCenter` | ✓ | |  |  |  |  |
-| `ValidityEndDate` | ✓ | |  |  |  |  |
-| `ValidityStartDate` |  | |  |  |  |  |
-| `CostCenterOID` |  | |  | `cast( case length( I_CostCenter.CompanyCode ) when 1 then concat( I_SAPClient.LogicalSystem , concat(':', concat( concat_with_space(I_CostCenter.CompanyCode, ':', 3 ) , I_CostCenter.CostCenter ) ) ) when 2 then concat( I_SAPClient.LogicalSystem , concat(':', concat( concat_with_space(I_CostCenter.CompanyCode, ':', 2 ) , I_CostCenter.CostCenter ) ) ) when 3 then concat( I_SAPClient.LogicalSystem , concat(':', concat( concat_with_space(I_CostCenter.CompanyCode, ':', 1 ) , I_CostCenter.CostCenter ) ) ) when 4 then concat( I_SAPClient.LogicalSystem , concat(':', concat( concat(I_CostCenter.CompanyCode, ':' ) , I_CostCenter.CostCenter ) ) ) end as fis_costcenter_oid )` |  |  |
-| `ControllingArea` |  | |  |  |  |  |
-| `IsBlkdForPrimaryCostsPosting` |  | |  |  |  |  |
-| `IsBlockedForPlanPrimaryCosts` |  | |  |  |  |  |
-| `CostCenterCategory` |  | |  |  |  |  |
-| `CostCtrResponsibleUser` |  | |  |  |  |  |
-| `CostCenterCreationDate` |  | |  |  |  |  |
-| `CostCenterCreatedByUser` |  | |  |  |  |  |
-| `IsBlkdForSecondaryCostsPosting` |  | |  |  |  |  |
-| `IsBlockedForRevenuePosting` |  | |  |  |  |  |
-| `IsBlockedForCommitmentPosting` |  | |  |  |  |  |
-| `IsBlockedForPlanSecondaryCosts` |  | |  |  |  |  |
-| `IsBlockedForPlanRevenues` |  | |  |  |  |  |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `CostCenter` | ✓ | |  |  | `CHAR(10)` | Cost Center |
+| `ValidityEndDate` | ✓ | |  |  | `DATS(8)` | Valid To Date |
+| `ValidityStartDate` |  | |  |  | `DATS(8)` | Valid-From Date |
+| `CostCenterOID` |  | |  | `cast( case length( I_CostCenter.CompanyCode ) when 1 then concat( I_SAPClient.LogicalSystem , concat(':', concat( concat_with_space(I_CostCenter.CompanyCode, ':', 3 ) , I_CostCenter.CostCenter ) ) ) when 2 then concat( I_SAPClient.LogicalSystem , concat(':', concat( concat_with_space(I_CostCenter.CompanyCode, ':', 2 ) , I_CostCenter.CostCenter ) ) ) when 3 then concat( I_SAPClient.LogicalSystem , concat(':', concat( concat_with_space(I_CostCenter.CompanyCode, ':', 1 ) , I_CostCenter.CostCenter ) ) ) when 4 then concat( I_SAPClient.LogicalSystem , concat(':', concat( concat(I_CostCenter.CompanyCode, ':' ) , I_CostCenter.CostCenter ) ) ) end as fis_costcenter_oid )` | `CHAR(128)` | Cost Center in SAP One Domain Model ID |
+| `ControllingArea` |  | |  |  | `CHAR(4)` | Controlling Area |
+| `IsBlkdForPrimaryCostsPosting` |  | |  |  | `CHAR(1)` | Lock Indicator for Actual Primary Postings |
+| `IsBlockedForPlanPrimaryCosts` |  | |  |  | `CHAR(1)` | Lock Indicator for Plan Primary Costs |
+| `CostCenterCategory` |  | |  |  | `CHAR(1)` | Cost Center Category |
+| `CostCtrResponsibleUser` |  | |  |  | `CHAR(12)` | User Responsible |
+| `CostCenterCreationDate` |  | |  |  | `DATS(8)` | Entered On |
+| `CostCenterCreatedByUser` |  | |  |  | `CHAR(12)` | Entered By |
+| `IsBlkdForSecondaryCostsPosting` |  | |  |  | `CHAR(1)` | Lock Indicator for Actual Secondary Costs |
+| `IsBlockedForRevenuePosting` |  | |  |  | `CHAR(1)` | Lock Indicator for Actual Revenue Postings |
+| `IsBlockedForCommitmentPosting` |  | |  |  | `CHAR(1)` | Lock Indicator for Commitment Update |
+| `IsBlockedForPlanSecondaryCosts` |  | |  |  | `CHAR(1)` | Lock Indicator for Plan Secondary Costs |
+| `IsBlockedForPlanRevenues` |  | |  |  | `CHAR(1)` | Lock Indicator for Planning Revenues |
 
 ## Source Code
 

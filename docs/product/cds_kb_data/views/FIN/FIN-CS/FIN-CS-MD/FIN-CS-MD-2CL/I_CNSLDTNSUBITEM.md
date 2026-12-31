@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `SubItemCategory` | ✓ | |  | `cast(sityp as fincs_subitemcategory preserving type )` |  |  |
-| `SubItem` | ✓ | |  | `cast(sitem as fincs_subitem preserving type )` |  |  |
+| `SubItemCategory` | ✓ | |  | `cast(sityp as fincs_subitemcategory preserving type )` | `CHAR(3)` | Subitem Category |
+| `SubItem` | ✓ | |  | `cast(sitem as fincs_subitem preserving type )` | `CHAR(10)` | Subitem |
 | `_Text` | | ✓ | | | | |
 | `_SubItemCategory` | | ✓ | | | | |
 | `_SubitemHierNode` | | ✓ | | | | |

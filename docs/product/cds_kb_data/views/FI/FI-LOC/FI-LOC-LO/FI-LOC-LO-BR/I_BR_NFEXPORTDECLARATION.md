@@ -50,14 +50,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_DUE` |  | |  | `due_number` |  |  |
-| `BR_DUEIssuedDate` |  | |  | `due_issued_date` |  |  |
-| `BR_DUEType` |  | |  | `due_type` |  |  |
-| `BR_BillOfLading` |  | |  | `bill_lading_number` |  |  |
-| `BR_BillOfLadingDate` |  | |  | `bill_lading_date` |  |  |
-| `BR_BillOfLadingType` |  | |  | `bill_lading_type` |  |  |
-| `BR_DUEExportConfirmationDate` |  | |  | `export_confirmation_date` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_DUE` |  | |  | `due_number` | `CHAR(14)` | Export Declaration Number |
+| `BR_DUEIssuedDate` |  | |  | `due_issued_date` | `DATS(8)` | Export Declaration Issued Date |
+| `BR_DUEType` |  | |  | `due_type` | `CHAR(1)` | Export Declaration Type |
+| `BR_BillOfLading` |  | |  | `bill_lading_number` | `NUMC(18)` | Bill of Lading Number |
+| `BR_BillOfLadingDate` |  | |  | `bill_lading_date` | `DATS(8)` | Bill of Lading Date |
+| `BR_BillOfLadingType` |  | |  | `bill_lading_type` | `NUMC(2)` | Bill of Lading Type |
+| `BR_DUEExportConfirmationDate` |  | |  | `export_confirmation_date` | `DATS(8)` | Export Confirmation Date |
 | `_BR_DUEType` | | ✓ | | | | |
 | `_BR_BillOfLadingType` | | ✓ | | | | |
 

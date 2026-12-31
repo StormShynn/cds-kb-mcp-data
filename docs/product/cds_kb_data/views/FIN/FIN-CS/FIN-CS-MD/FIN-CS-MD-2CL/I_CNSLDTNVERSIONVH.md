@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationVersion` | ✓ | | `_CnsldtnVersion` | `ConsolidationVersion` |  |  |
-| `ConsolidationVersionText` |  | |  | `cast(_CnsldtnVersion._Text[1: Language=$session.system_language].ConsolidationVersionText as fincs_description_text_30 preserving type )` |  |  |
+| `ConsolidationVersion` | ✓ | | `_CnsldtnVersion` | `ConsolidationVersion` | `CHAR(3)` | Consolidation Version |
+| `ConsolidationVersionText` |  | |  | `cast(_CnsldtnVersion._Text[1: Language=$session.system_language].ConsolidationVersionText as fincs_description_text_30 preserving type )` | `CHAR(30)` | Description |
 
 ## Source Code
 

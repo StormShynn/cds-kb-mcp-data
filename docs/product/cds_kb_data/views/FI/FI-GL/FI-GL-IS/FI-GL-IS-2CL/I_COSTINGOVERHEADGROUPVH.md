@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CostingOverheadGroup` | ✓ | |  |  |  |  |
-| `ValuationArea` | ✓ | |  |  |  |  |
-| `CostingOverhead` | ✓ | |  | `OverheadCode` |  |  |
+| `CostingOverheadGroup` | ✓ | |  |  | `CHAR(10)` | Costing Overhead Group |
+| `ValuationArea` | ✓ | |  |  | `CHAR(4)` | Valuation Area |
+| `CostingOverhead` | ✓ | |  | `OverheadCode` | `CHAR(6)` | Overhead key |
 | `_ValuationArea` | | ✓ | | | | |
 
 ## Source Code

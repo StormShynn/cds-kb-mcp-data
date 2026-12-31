@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _FSItemAttribValueTxt.Language as spras preserving type )` |  |  |
-| `CnsldtnFSItemCashFlow` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemcashflow preserving type )` |  |  |
-| `CnsldtnFSItemCashFlowText` |  | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttribValueText as fincs_short_text_30 preserving type )` |  |  |
-| `CnsldtnFSItemCashFlowLongText` |  | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttribValLongText as fincs_long_text_60 preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( _FSItemAttribValueTxt.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `CnsldtnFSItemCashFlow` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemcashflow preserving type )` | `CHAR(30)` | Cash Flow Selection Attribute |
+| `CnsldtnFSItemCashFlowText` |  | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttribValueText as fincs_short_text_30 preserving type )` | `CHAR(30)` | Description |
+| `CnsldtnFSItemCashFlowLongText` |  | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttribValLongText as fincs_long_text_60 preserving type )` | `CHAR(60)` | Long Description |
 | `_CnsldtnFSItemCashFlow` | | ✓ | | | | |
 
 ## Associations

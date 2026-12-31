@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `Ledger` |  | |  | `rldnr` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `Ledger` |  | |  | `rldnr` | `CHAR(2)` | Ledger in General Ledger Accounting |
 | `_CompanyCode` | | ✓ | | | | |
 
 ## Associations

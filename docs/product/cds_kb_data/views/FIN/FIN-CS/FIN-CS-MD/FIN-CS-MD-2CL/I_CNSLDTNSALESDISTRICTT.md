@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `SalesDistrict` | ✓ | |  | `cast( _Source.SalesDistrict as fincs_salesdistrict preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.SalesDistrictName as fincs_description_text_20 preserving type )` |  |  |
-| `SalesDistrictName` |  | |  | `cast( _Source.SalesDistrictName as fincs_salesdistrictname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `SalesDistrict` | ✓ | |  | `cast( _Source.SalesDistrict as fincs_salesdistrict preserving type )` | `CHAR(6)` | Sales District |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.SalesDistrictName as fincs_description_text_20 preserving type )` | `CHAR(20)` | Description |
+| `SalesDistrictName` |  | |  | `cast( _Source.SalesDistrictName as fincs_salesdistrictname preserving type )` | `CHAR(20)` | Sales District Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_SalesDistrict` | | ✓ | | | | |
 

@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `CnsldtnDivisionHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_divisionhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnDivisionHierarchyText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_divisionhierarchytext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnDivisionHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_divisionhierarchy preserving type )` | `CHAR(40)` | Division Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnDivisionHierarchyText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_divisionhierarchytext preserving type )` | `CHAR(50)` | Division Hierarchy Text |
 | `_Hierarchy` | | ✓ | | | | |
 
 ## Associations

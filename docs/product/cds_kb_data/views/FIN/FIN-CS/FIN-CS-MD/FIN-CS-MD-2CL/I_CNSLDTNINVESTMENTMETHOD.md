@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationInvestmentMethod` | ✓ | |  | `cast(_Source.coimeth as fincs_investmentmethod preserving type )` |  |  |
-| `AccountingTechnique` |  | |  | `cast(_Source.coitp as fincs_accountingtechnique preserving type )` |  |  |
+| `ConsolidationInvestmentMethod` | ✓ | |  | `cast(_Source.coimeth as fincs_investmentmethod preserving type )` | `CHAR(5)` | Consolidation Method |
+| `AccountingTechnique` |  | |  | `cast(_Source.coitp as fincs_accountingtechnique preserving type )` | `CHAR(1)` | Accounting Technique |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

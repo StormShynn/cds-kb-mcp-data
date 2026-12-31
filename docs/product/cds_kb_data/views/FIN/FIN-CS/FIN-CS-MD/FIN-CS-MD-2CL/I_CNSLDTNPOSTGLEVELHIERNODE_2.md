@@ -39,8 +39,27 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `['ParentNode']` |  | |  | `parent: ['ParentNode']` |  |  |
-| `['HierarchyNode']` |  | |  | `child: ['HierarchyNode']` |  |  |
+| `ConsolidationPostgLevelHier` | ✓ | |  | `cast( _HierarchyNode.UniversalHierarchy as fincs_postinglevelhierarchy preserving type )` | `CHAR(40)` | Consolidation Posting Level Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNode` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ParentNode` |  | | `_HierarchyNode` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNode` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `ConsolidationPostingLevel` |  | |  | `cast( case when _HierarchyNode.ConsolidationPostingLevel = '#' then '' else _HierarchyNode.ConsolidationPostingLevel end as fc_plevl preserving type )` | `CHAR(2)` | Posting Level |
+| `HierarchyNodeSequence` |  | | `_HierarchyNode` | `HierarchyNodeSequence` | `NUMC(6)` | Consolidation Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | | `_HierarchyNode` | `HierarchyNodeLevel` | `NUMC(6)` | Consolidation Hierarchy Level |
+| `NodeType` |  | | `_HierarchyNode` | `NodeType` | `CHAR(1)` | Consolidation Hierarchy Node Type |
+| `_PostingLevel` | | ✓ | | | | |
+| `_Hierarchy` | | ✓ | | | | |
+| `_Text` | | ✓ | | | | |
+| `_Text_2` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_PostingLevel` | `I_CnsldtnPostingLevel_2` | [0..1] |
+| `_Hierarchy` | `I_CnsldtnPostingLevelHierarchy` | [1..1] |
+| `_Text` | `I_CnsldtnPostingLevelHierNodeT` | [0..*] |
+| `_Text_2` | `I_CnsldtnPostingLevelHierNodeT` | [0..*] |
 
 ## Source Code
 

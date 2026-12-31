@@ -54,9 +54,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `langu` |  |  |
-| `BusinessTransactionCategory` | ✓ | |  | `cast(finsc_bttype_t.bttype as fis_bttype preserving type )` |  |  |
-| `BusTransactionCategoryName` |  | |  | `cast(finsc_bttype_t.txt as fins_bttype_txt preserving type )` |  |  |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `BusinessTransactionCategory` | ✓ | |  | `cast(finsc_bttype_t.bttype as fis_bttype preserving type )` | `CHAR(4)` | Business Transaction Category |
+| `BusTransactionCategoryName` |  | |  | `cast(finsc_bttype_t.txt as fins_bttype_txt preserving type )` | `CHAR(30)` | Business Transaction Category Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

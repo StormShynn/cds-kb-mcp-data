@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` |  |  |
-| `ConsolidationReportingLevel` | ✓ | |  | `cast(left(_DomainT.DomainValue, 2) as fincs_reportinglevel preserving type )` |  |  |
-| `ConsolidationReportingLevelTxt` |  | | `_DomainT` | `DomainValueText` |  |  |
-| `DomainValue` |  | | `_DomainT` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `ConsolidationReportingLevel` | ✓ | |  | `cast(left(_DomainT.DomainValue, 2) as fincs_reportinglevel preserving type )` | `CHAR(2)` | Reporting Level |
+| `ConsolidationReportingLevelTxt` |  | | `_DomainT` | `DomainValueText` | `CHAR(60)` | Description |
+| `DomainValue` |  | | `_DomainT` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_ReportingLevel` | | ✓ | | | | |
 
 ## Associations

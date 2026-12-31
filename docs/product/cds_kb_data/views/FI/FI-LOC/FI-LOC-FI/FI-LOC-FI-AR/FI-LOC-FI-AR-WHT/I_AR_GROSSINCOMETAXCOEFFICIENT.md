@@ -54,11 +54,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `FiscalYear` | ✓ | |  | `gjahr` |  |  |
-| `Region` | ✓ | |  | `regio` |  |  |
-| `EmploymentTaxDistributionType` | ✓ | |  | `j_1adtyp` |  |  |
-| `AR_GrossIncomeCoefficientRate` |  | |  | `j_1amacoef` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `FiscalYear` | ✓ | |  | `gjahr` | `NUMC(4)` | Fiscal Year |
+| `Region` | ✓ | |  | `regio` | `CHAR(3)` | Region (State, Province, County) |
+| `EmploymentTaxDistributionType` | ✓ | |  | `j_1adtyp` | `CHAR(2)` | Distribution Type for Employment Tax |
+| `AR_GrossIncomeCoefficientRate` |  | |  | `j_1amacoef` | `DEC(6)` | Gross Income Tax coefficient |
 
 ## Source Code
 

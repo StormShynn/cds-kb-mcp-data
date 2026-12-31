@@ -43,13 +43,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialAccountType` | ✓ | |  | `bptype` |  |  |
-| `BusinessPartner` | ✓ | |  | `bpnum` |  |  |
-| `ValidFrom` | ✓ | |  | `valid_fr` |  |  |
-| `ValidTo` | ✓ | |  | `valid_to` |  |  |
-| `BusinessPartnerIsSAFTRelevant` | ✓ | |  | `saft` |  |  |
-| `VATRegistration` |  | |  | `stceg` |  |  |
-| `TaxType` |  | |  | `taxtype` |  |  |
+| `FinancialAccountType` | ✓ | |  | `bptype` | `CHAR(1)` | Business Partner Type |
+| `BusinessPartner` | ✓ | |  | `bpnum` | `CHAR(10)` | Account Number of Supplier |
+| `ValidFrom` | ✓ | |  | `valid_fr` | `DATS(8)` | VAT Number Valid From Date |
+| `ValidTo` | ✓ | |  | `valid_to` | `DATS(8)` | VAT Number Valid To Date |
+| `BusinessPartnerIsSAFTRelevant` | ✓ | |  | `saft` | `CHAR(1)` | Relevant for SAF-T Reporting |
+| `VATRegistration` |  | |  | `stceg` | `CHAR(20)` | VAT Registration Number |
+| `TaxType` |  | |  | `taxtype` | `NUMC(1)` | Tax Type |
 
 ## Source Code
 

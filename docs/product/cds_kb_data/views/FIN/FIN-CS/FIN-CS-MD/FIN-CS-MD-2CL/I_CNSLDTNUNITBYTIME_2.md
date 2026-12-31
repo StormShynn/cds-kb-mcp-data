@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnit` | ✓ | |  | `cast(ConsolidationUnit as fincs_consolidationunit preserving type )` |  |  |
-| `FromFiscalYearPeriod` | ✓ | |  | `cast(FromFiscalYearPeriod as fincs_fromfiscalyearperiod)` |  |  |
-| `ToFiscalYearPeriod` |  | |  | `cast(ToFiscalYearPeriod as fincs_tofiscalyearperiod)` |  |  |
-| `ConsolidationUnitLocalCurrency` |  | |  | `cast(ConsolidationUnitLocalCurrency as fincs_unitlocalcurrency preserving type )` |  |  |
-| `Company` |  | |  | `cast(Company as fincs_company preserving type )` |  |  |
+| `ConsolidationUnit` | ✓ | |  | `cast(ConsolidationUnit as fincs_consolidationunit preserving type )` | `CHAR(18)` | Consolidation Unit |
+| `FromFiscalYearPeriod` | ✓ | |  | `cast(FromFiscalYearPeriod as fincs_fromfiscalyearperiod)` | `NUMC(7)` | From Fiscal Year Period |
+| `ToFiscalYearPeriod` |  | |  | `cast(ToFiscalYearPeriod as fincs_tofiscalyearperiod)` | `NUMC(7)` | To Fiscal Year Period |
+| `ConsolidationUnitLocalCurrency` |  | |  | `cast(ConsolidationUnitLocalCurrency as fincs_unitlocalcurrency preserving type )` | `CUKY(5)` | Consolidation Local Currency |
+| `Company` |  | |  | `cast(Company as fincs_company preserving type )` | `CHAR(6)` | Company |
 | `_Currency` | | ✓ | | | | |
 | `_Company` | | ✓ | | | | |
 

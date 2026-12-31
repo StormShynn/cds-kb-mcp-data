@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GHGEnergySourcingType` | ✓ | | `_Source` | `GHGEnergySourcingType` |  |  |
+| `GHGEnergySourcingType` | ✓ | | `_Source` | `GHGEnergySourcingType` | `CHAR(10)` | Greenhouse Gas Energy Sourcing Type |
 
 ## Source Code
 

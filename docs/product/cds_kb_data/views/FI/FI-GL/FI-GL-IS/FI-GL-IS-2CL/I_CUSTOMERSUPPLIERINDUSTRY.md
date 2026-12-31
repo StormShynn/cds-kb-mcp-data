@@ -43,7 +43,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Industry` | ✓ | |  | `cast(brsch as fis_brsch preserving type )` |  |  |
+| `Industry` | ✓ | |  | `cast(brsch as fis_brsch preserving type )` | `CHAR(4)` | Customer Supplier Industry |
 | `_Text` | | ✓ | | | | |
 | `_IndustryHierarchyNode` | | ✓ | | | | |
 

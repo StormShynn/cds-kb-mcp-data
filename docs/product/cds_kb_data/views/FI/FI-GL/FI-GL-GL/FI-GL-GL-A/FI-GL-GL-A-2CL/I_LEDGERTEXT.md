@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Ledger` | ✓ | |  | `rldnr` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `LedgerName` |  | |  | `name` |  |  |
+| `Ledger` | ✓ | |  | `rldnr` | `CHAR(2)` | Ledger in General Ledger Accounting |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `LedgerName` |  | |  | `name` | `CHAR(30)` | Ledger Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

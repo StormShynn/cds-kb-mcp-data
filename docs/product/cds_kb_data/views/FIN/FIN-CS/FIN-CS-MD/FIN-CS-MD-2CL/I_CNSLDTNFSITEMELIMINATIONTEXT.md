@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_FSItemAttribValueTxt` | `Language` |  |  |
-| `CnsldtnFSItemElimination` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemelimination preserving type )` |  |  |
-| `CnsldtnFSItemEliminationText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValueText` |  |  |
-| `CnsldtnFSItemElimLongText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValLongText` |  |  |
+| `Language` | ✓ | | `_FSItemAttribValueTxt` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnFSItemElimination` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemelimination preserving type )` | `CHAR(30)` | Elimination Selection Attribute |
+| `CnsldtnFSItemEliminationText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValueText` | `CHAR(30)` | Description |
+| `CnsldtnFSItemElimLongText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValLongText` | `CHAR(60)` | Long Description |
 | `_CnsldtnFSItemElimination` | | ✓ | | | | |
 
 ## Associations

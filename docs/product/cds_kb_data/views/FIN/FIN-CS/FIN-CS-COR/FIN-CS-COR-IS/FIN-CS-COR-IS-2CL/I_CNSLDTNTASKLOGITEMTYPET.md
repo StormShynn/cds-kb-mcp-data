@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` |  |  |
-| `CnsldtnTaskLogItemType` | ✓ | |  | `cast(left(_DomainT.DomainValue, 2) as fincs_lineitemtype preserving type )` |  |  |
-| `CnsldtnTaskLogItemTypeText` |  | |  | `cast(_DomainT.DomainValueText as fincs_logitemtype_text preserving type )` |  |  |
-| `DomainValue` |  | | `_DomainT` | `DomainValue` |  |  |
+| `Language` | ✓ | |  | `cast(_DomainT.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `CnsldtnTaskLogItemType` | ✓ | |  | `cast(left(_DomainT.DomainValue, 2) as fincs_lineitemtype preserving type )` | `CHAR(2)` | Log Line Item Type |
+| `CnsldtnTaskLogItemTypeText` |  | |  | `cast(_DomainT.DomainValueText as fincs_logitemtype_text preserving type )` | `CHAR(60)` | Task Log Item Type Description |
+| `DomainValue` |  | | `_DomainT` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_TaskLogItemType` | | ✓ | | | | |
 
 ## Associations

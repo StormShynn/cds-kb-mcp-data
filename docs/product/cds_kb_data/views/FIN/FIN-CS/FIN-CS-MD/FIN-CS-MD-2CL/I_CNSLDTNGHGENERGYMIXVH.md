@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GHGEnergyMix` | ✓ | | `_Source` | `GHGEnergyMix` |  |  |
+| `GHGEnergyMix` | ✓ | | `_Source` | `GHGEnergyMix` | `CHAR(9)` | Greenhouse Gas Energy Mix |
 
 ## Source Code
 

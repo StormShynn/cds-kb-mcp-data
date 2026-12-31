@@ -55,8 +55,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `SalesDocumentCurrency` |  | |  | `waerk` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `SalesDocumentCurrency` |  | |  | `waerk` | `CUKY(5)` | SD Document Currency |
 | `_SalesDocumentCurrency` | | ✓ | | | | |
 
 ## Associations

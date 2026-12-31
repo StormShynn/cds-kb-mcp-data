@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `GLAccount` | ✓ | |  | `saknr` |  |  |
-| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` |  |  |
-| `CN_CADESubsidiaryAcctgItem` | ✓ | |  | `cade_archive_code` |  |  |
-| `DebitCreditCode` |  | |  | `bldir` |  |  |
-| `CN_CADEGeneralLedgerAcctType` |  | |  | `accty` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `GLAccount` | ✓ | |  | `saknr` | `CHAR(10)` | G/L Account Number |
+| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` | `CHAR(10)` | National Standard Release Version for CADE |
+| `CN_CADESubsidiaryAcctgItem` | ✓ | |  | `cade_archive_code` | `CHAR(60)` | Subsidiary Item Code for CADE |
+| `DebitCreditCode` |  | |  | `bldir` | `CHAR(1)` | Debit/Credit Indicator |
+| `CN_CADEGeneralLedgerAcctType` |  | |  | `accty` | `CHAR(20)` | General Ledger Account Type for CADE |
 
 ## Source Code
 

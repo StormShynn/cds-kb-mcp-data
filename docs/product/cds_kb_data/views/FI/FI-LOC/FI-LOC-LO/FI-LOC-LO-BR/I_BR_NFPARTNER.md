@@ -53,34 +53,34 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NFPartnerFunction` | ✓ | |  | `cast(NFPartner.parvw as logbr_parvw preserving type)` |  |  |
-| `BR_NFPartner` |  | |  | `parid` |  |  |
-| `BR_NFPartnerTitle` |  | |  | `cast(NFPartner.anred as logbr_anred preserving type)` |  |  |
-| `BR_NFPartnerName1` |  | |  | `name1` |  |  |
-| `BR_NFPartnerName2` |  | |  | `name2` |  |  |
-| `BR_NFPartnerName3` |  | |  | `name3` |  |  |
-| `BR_NFPartnerName4` |  | |  | `name4` |  |  |
-| `BR_NFPartnerType` |  | |  | `cast(NFPartner.partyp as logbr_nfpartnertype preserving type)` |  |  |
-| `BR_NFPartnerStreetName` |  | |  | `stras` |  |  |
-| `BR_NFPartnerCityName` |  | |  | `ort01` |  |  |
-| `BR_NFPartnerRegionCode` |  | |  | `regio` |  |  |
-| `BR_NFPartnerDistrictName` |  | |  | `ort02` |  |  |
-| `BR_NFPartnerCountryCode` |  | |  | `land1` |  |  |
-| `BR_NFPartnerPostalCode` |  | |  | `pstlz` |  |  |
-| `BR_NFPartnerCFOPCategory` |  | |  | `cast(NFPartner.indust as logbr_indus1 preserving type)` |  |  |
-| `BR_NFPartnerIsNaturalPerson` |  | |  | `stkzn` |  |  |
-| `BR_NFPartnerCNPJ` |  | |  | `cast(case when NFPartner.cgc > '99999999999999' then '00000000000000' else NFPartner.cgc end as logbr_cnpj_numc )` |  |  |
-| `BR_NFPartnerCNPJ_2` |  | |  | `cast(NFPartner.cgc as logbr_cnpj preserving type)` |  |  |
-| `BR_NFPartnerCPF` |  | |  | `cast(NFPartner.cpf as logbr_cpf preserving type)` |  |  |
-| `PhoneNumber` |  | |  | `telf1` |  |  |
-| `BR_NFPartnerStateTaxNumber` |  | |  | `stains` |  |  |
-| `BR_NFPartnerMunicipalTaxNumber` |  | |  | `cast(NFPartner.munins as logbr_munins preserving type)` |  |  |
-| `TaxJurisdiction` |  | |  | `cast(NFPartner.txjcd as logbr_txjcd preserving type)` |  |  |
-| `BR_CTeFiscalDocumentPartner` |  | |  | `cte_partner` |  |  |
-| `BR_NFPartnerPlaceType` |  | |  | `cast(NFPartner.partner_role as logbr_part_role preserving type )` |  |  |
-| `IsBusinessPurposeCompleted` |  | |  | `case when _Supplier.IsBusinessPurposeCompleted = 'X' or _Customer.IsBusinessPurposeCompleted = 'X' then 'X' else '' end` |  |  |
-| `CountryShortName` |  | | `_CountryText` | `CountryShortName` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NFPartnerFunction` | ✓ | |  | `cast(NFPartner.parvw as logbr_parvw preserving type)` | `CHAR(2)` | Partner Function |
+| `BR_NFPartner` |  | |  | `parid` | `CHAR(10)` | Partner ID (Customer, Vendor, Business Place) |
+| `BR_NFPartnerTitle` |  | |  | `cast(NFPartner.anred as logbr_anred preserving type)` | `CHAR(15)` | Title |
+| `BR_NFPartnerName1` |  | |  | `name1` | `CHAR(35)` | Name |
+| `BR_NFPartnerName2` |  | |  | `name2` | `CHAR(35)` | Name 2 |
+| `BR_NFPartnerName3` |  | |  | `name3` | `CHAR(35)` | Name 3 |
+| `BR_NFPartnerName4` |  | |  | `name4` | `CHAR(35)` | Name 4 |
+| `BR_NFPartnerType` |  | |  | `cast(NFPartner.partyp as logbr_nfpartnertype preserving type)` | `CHAR(1)` | Type |
+| `BR_NFPartnerStreetName` |  | |  | `stras` | `CHAR(35)` | Street and House Number |
+| `BR_NFPartnerCityName` |  | |  | `ort01` | `CHAR(35)` | City |
+| `BR_NFPartnerRegionCode` |  | |  | `regio` | `CHAR(3)` | Region (State, Province, County) |
+| `BR_NFPartnerDistrictName` |  | |  | `ort02` | `CHAR(35)` | District |
+| `BR_NFPartnerCountryCode` |  | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `BR_NFPartnerPostalCode` |  | |  | `pstlz` | `CHAR(10)` | Postal Code |
+| `BR_NFPartnerCFOPCategory` |  | |  | `cast(NFPartner.indust as logbr_indus1 preserving type)` | `CHAR(2)` | CFOP Category |
+| `BR_NFPartnerIsNaturalPerson` |  | |  | `stkzn` | `CHAR(1)` | Natural Person |
+| `BR_NFPartnerCNPJ` |  | |  | `cast(case when NFPartner.cgc > '99999999999999' then '00000000000000' else NFPartner.cgc end as logbr_cnpj_numc )` | `NUMC(14)` | [DEPRECATED] CNPJ Numeric |
+| `BR_NFPartnerCNPJ_2` |  | |  | `cast(NFPartner.cgc as logbr_cnpj preserving type)` | `CHAR(14)` | National Registry of Legal Entities (CNPJ) |
+| `BR_NFPartnerCPF` |  | |  | `cast(NFPartner.cpf as logbr_cpf preserving type)` | `NUMC(11)` | CPF |
+| `PhoneNumber` |  | |  | `telf1` | `CHAR(30)` | Addresses: telephone no. |
+| `BR_NFPartnerStateTaxNumber` |  | |  | `stains` | `CHAR(18)` | State Tax Number |
+| `BR_NFPartnerMunicipalTaxNumber` |  | |  | `cast(NFPartner.munins as logbr_munins preserving type)` | `CHAR(20)` | Municipal Tax Number |
+| `TaxJurisdiction` |  | |  | `cast(NFPartner.txjcd as logbr_txjcd preserving type)` | `CHAR(15)` | Tax Jurisdiction |
+| `BR_CTeFiscalDocumentPartner` |  | |  | `cte_partner` | `CHAR(1)` | CT-e Partner in Fiscal Document |
+| `BR_NFPartnerPlaceType` |  | |  | `cast(NFPartner.partner_role as logbr_part_role preserving type )` | `CHAR(1)` | Nota Fiscal Partner Place Type |
+| `IsBusinessPurposeCompleted` |  | |  | `case when _Supplier.IsBusinessPurposeCompleted = 'X' or _Customer.IsBusinessPurposeCompleted = 'X' then 'X' else '' end` | `CHAR(1)` |  |
+| `CountryShortName` |  | | `_CountryText` | `CountryShortName` | `CHAR(15)` | Name of Country/Region (Short) |
 | `_BR_NFPartnerType` | | ✓ | | | | |
 | `_BR_PartnerPlaceType` | | ✓ | | | | |
 | `_BR_CTeFiscalDocPartner` | | ✓ | | | | |

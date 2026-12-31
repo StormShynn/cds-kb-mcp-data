@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_FSItemAttribValueTxt` | `Language` |  |  |
-| `CnsldtnFSItemCustomerSpecific` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemcustomerspecific preserving type )` |  |  |
-| `CnsldtnFSItemCustSpcfcText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValueText` |  |  |
-| `CnsldtnFSItemCustSpcfcLongText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValLongText` |  |  |
+| `Language` | ✓ | | `_FSItemAttribValueTxt` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnFSItemCustomerSpecific` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemcustomerspecific preserving type )` | `CHAR(30)` | Other Selection Attribute |
+| `CnsldtnFSItemCustSpcfcText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValueText` | `CHAR(30)` | Description |
+| `CnsldtnFSItemCustSpcfcLongText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValLongText` | `CHAR(60)` | Long Description |
 | `_CnsldtnFSItemCustSpcfc` | | ✓ | | | | |
 
 ## Associations

@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `ControllingArea` | ✓ | |  | `cast(_Source.ControllingArea as fincs_controllingarea preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast(_Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast(_Source.ControllingAreaName as fincs_description_text_25 preserving type )` |  |  |
-| `ControllingAreaName` |  | |  | `cast(_Source.ControllingAreaName as fincs_controllingareaname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `ControllingArea` | ✓ | |  | `cast(_Source.ControllingArea as fincs_controllingarea preserving type )` | `CHAR(4)` | Controlling Area |
+| `AdditionalMasterDataSource` |  | |  | `cast(_Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast(_Source.ControllingAreaName as fincs_description_text_25 preserving type )` | `CHAR(25)` | Description |
+| `ControllingAreaName` |  | |  | `cast(_Source.ControllingAreaName as fincs_controllingareaname preserving type )` | `CHAR(25)` | Controlling Area Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_ControllingArea` | | ✓ | | | | |
 

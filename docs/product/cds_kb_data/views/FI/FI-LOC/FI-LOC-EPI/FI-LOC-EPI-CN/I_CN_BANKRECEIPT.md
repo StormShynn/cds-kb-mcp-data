@@ -41,47 +41,47 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `HouseBank` | ✓ | |  |  |  |  |
-| `HouseBankAccount` | ✓ | |  |  |  |  |
-| `BankReceiptNumber` | ✓ | |  | `ebr_no` |  |  |
-| `BankReceiptStatus` |  | |  | `status` |  |  |
-| `BankReceiptEnterDate` |  | |  | `ebr_date` |  |  |
-| `BankReceiptSource` |  | |  | `source` |  |  |
-| `BankReceiptUsageText` |  | |  | `ebr_use` |  |  |
-| `BankReceiptSummaryText` |  | |  | `summary` |  |  |
-| `BankReceiptSerialNumber` |  | |  | `srl_no` |  |  |
-| `BankReceiptBankDateTime` |  | |  | `bank_timestamp` |  |  |
-| `BankReceiptBankBranchText` |  | |  | `bank_branch` |  |  |
-| `BankReceiptBankTellerText` |  | |  | `bank_teller` |  |  |
-| `BankReceiptBankRemarkText` |  | |  | `bank_remark` |  |  |
-| `CN_BankReceiptIsFoundInDoc` |  | |  | `fdflg` |  |  |
-| `BankReceiptIsReversal` |  | |  | `xreversal` |  |  |
-| `BankReceiptReferenceText` |  | |  | `reference` |  |  |
-| `ClsgBalAmtInBkAcctCrcy` |  | |  | `balance` |  |  |
-| `BankReceiptTransTime` |  | |  | `bank_time` |  |  |
-| `BankCountry` |  | |  | `part_bank_ctry` |  |  |
-| `BankInternalID` |  | |  | `part_bank_key` |  |  |
-| `BankName` |  | |  | `part_bank_name` |  |  |
-| `BusinessPartnerName` |  | |  |  |  |  |
-| `PartnerBankIBAN` |  | |  |  |  |  |
-| `ExchangeRate` |  | |  | `cast ( BankStmtItem.ExchangeRate as fis_exchange_rate )` |  |  |
-| `PaymentAdviceAccountType` |  | |  |  |  |  |
-| `PaymentAdviceAccount` |  | |  |  |  |  |
-| `BankStatementPostingRule` |  | |  | `PostingRule` |  |  |
-| `SubledgerDocument` |  | |  |  |  |  |
-| `PostingDate` |  | |  |  |  |  |
-| `CostCenter` |  | |  |  |  |  |
-| `ProfitCenter` |  | |  |  |  |  |
-| `BankPostingDate` |  | |  |  |  |  |
-| `DebitCreditCode` |  | |  |  |  |  |
-| `AmountInAccountCurrency` |  | |  |  |  |  |
-| `TransactionCurrency` |  | |  |  |  |  |
-| `AmountInOriginalCurrency` |  | |  | `ForeignCurrencyAmount` |  |  |
-| `OriginalCurrency` |  | |  |  |  |  |
-| `PaymentExternalTransacType` |  | |  |  |  |  |
-| `BankAccountHolderName` |  | |  |  |  |  |
-| `IBAN` |  | |  |  |  |  |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `HouseBank` | ✓ | |  |  | `CHAR(5)` | Short Key for a House Bank |
+| `HouseBankAccount` | ✓ | |  |  | `CHAR(5)` | ID for Account Details |
+| `BankReceiptNumber` | ✓ | |  | `ebr_no` | `CHAR(40)` | Bank Receipt Number |
+| `BankReceiptStatus` |  | |  | `status` | `CHAR(3)` | Status of Bank Receipt |
+| `BankReceiptEnterDate` |  | |  | `ebr_date` | `DATS(8)` | Date When Bank Receipt Was Entered in System |
+| `BankReceiptSource` |  | |  | `source` | `CHAR(1)` | Entry Type for Bank Receipt |
+| `BankReceiptUsageText` |  | |  | `ebr_use` | `CHAR(50)` | Usage of Bank Receipt |
+| `BankReceiptSummaryText` |  | |  | `summary` | `CHAR(50)` | Summary of Bank Receipt |
+| `BankReceiptSerialNumber` |  | |  | `srl_no` | `CHAR(80)` | Serial Number of Bank Receipt |
+| `BankReceiptBankDateTime` |  | |  | `bank_timestamp` | `DEC(21)` | Time Stamp on Bank Receipt |
+| `BankReceiptBankBranchText` |  | |  | `bank_branch` | `CHAR(20)` | Bank Branch |
+| `BankReceiptBankTellerText` |  | |  | `bank_teller` | `CHAR(20)` | Bank Teller on Bank Receipt |
+| `BankReceiptBankRemarkText` |  | |  | `bank_remark` | `CHAR(255)` | Bank's Remark on Bank Receipt |
+| `CN_BankReceiptIsFoundInDoc` |  | |  | `fdflg` | `CHAR(1)` | Find outgoing payment flag |
+| `BankReceiptIsReversal` |  | |  | `xreversal` | `CHAR(1)` | Reversal Transaction |
+| `BankReceiptReferenceText` |  | |  | `reference` | `CHAR(40)` | Reference Key on Bank Receipt |
+| `ClsgBalAmtInBkAcctCrcy` |  | |  | `balance` | `CURR(23)` | Bank Account Balance |
+| `BankReceiptTransTime` |  | |  | `bank_time` | `TIMS(6)` | Transaction Time on Bank Receipt |
+| `BankCountry` |  | |  | `part_bank_ctry` | `CHAR(3)` | Partner Bank Country/Region |
+| `BankInternalID` |  | |  | `part_bank_key` | `CHAR(15)` | Bank Key of Partner Involved in Bank Receipt Transaction |
+| `BankName` |  | |  | `part_bank_name` | `CHAR(60)` | Bank of Partner/Account Involved in Bank Receipt Transaction |
+| `BusinessPartnerName` |  | |  |  | `CHAR(55)` | Business Partner |
+| `PartnerBankIBAN` |  | |  |  | `CHAR(34)` | Partner Bank Account: IBAN |
+| `ExchangeRate` |  | |  | `cast ( BankStmtItem.ExchangeRate as fis_exchange_rate )` | `DEC(9)` | Exchange Rate |
+| `PaymentAdviceAccountType` |  | |  |  | `CHAR(1)` | Payment Advice Account Type |
+| `PaymentAdviceAccount` |  | |  |  | `CHAR(10)` | Account Number |
+| `BankStatementPostingRule` |  | |  | `PostingRule` | `CHAR(4)` | Posting Rule |
+| `SubledgerDocument` |  | |  |  | `CHAR(10)` | Subledger Document Number |
+| `PostingDate` |  | |  |  | `DATS(8)` | Posting Date in the Document |
+| `CostCenter` |  | |  |  | `CHAR(10)` | Cost Center |
+| `ProfitCenter` |  | |  |  | `CHAR(10)` | Profit Center |
+| `BankPostingDate` |  | |  |  | `DATS(8)` | Posting Date at the Bank |
+| `DebitCreditCode` |  | |  |  | `CHAR(1)` | Debit/Credit Key for Line Items (for Bank Purposes) |
+| `AmountInAccountCurrency` |  | |  |  | `CURR(23)` | Amount in Account Currency |
+| `TransactionCurrency` |  | |  |  | `CUKY(5)` | Account Currency Key |
+| `AmountInOriginalCurrency` |  | |  | `ForeignCurrencyAmount` | `CURR(23)` | Foreign Currency Amount (Different from Account Currency) |
+| `OriginalCurrency` |  | |  |  | `CUKY(5)` | Foreign Currency Key (Not Account Currency) |
+| `PaymentExternalTransacType` |  | |  |  | `CHAR(27)` | External Business Transaction |
+| `BankAccountHolderName` |  | |  |  | `CHAR(35)` | Bank Account Holder |
+| `IBAN` |  | |  |  | `CHAR(34)` | Sender Bank Account: IBAN |
 
 ## Source Code
 

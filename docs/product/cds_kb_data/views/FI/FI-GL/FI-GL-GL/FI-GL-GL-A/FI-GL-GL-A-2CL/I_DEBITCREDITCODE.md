@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `DebitCreditCode` | ✓ | |  | `cast( domvalue_l as fis_shkzg )` |  |  |
+| `DebitCreditCode` | ✓ | |  | `cast( domvalue_l as fis_shkzg )` | `CHAR(1)` | Debit/Credit Code |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

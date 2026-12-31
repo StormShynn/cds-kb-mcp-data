@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GHGCategory` | ✓ | |  | `cast( _Source.GHGCategory as fincs_ghgcategory preserving type )` |  |  |
-| `GHGScope` |  | |  | `cast( _Source.GHGScope as fincs_ghgscope preserving type )` |  |  |
+| `GHGCategory` | ✓ | |  | `cast( _Source.GHGCategory as fincs_ghgcategory preserving type )` | `CHAR(10)` | Greenhouse Gas Category |
+| `GHGScope` |  | |  | `cast( _Source.GHGScope as fincs_ghgscope preserving type )` | `CHAR(1)` | Greenhouse Gas Scope |
 | `_Text` | | ✓ | | | | |
 | `_GHGScope` | | ✓ | | | | |
 

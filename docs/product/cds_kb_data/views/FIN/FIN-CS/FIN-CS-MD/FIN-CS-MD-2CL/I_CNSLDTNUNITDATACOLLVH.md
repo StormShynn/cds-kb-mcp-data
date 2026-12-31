@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnUnitDataCollection` | ✓ | | `_CnsldtnUnitDataColl` | `CnsldtnUnitDataCollection` |  |  |
+| `CnsldtnUnitDataCollection` | ✓ | | `_CnsldtnUnitDataColl` | `CnsldtnUnitDataCollection` | `CHAR(30)` | Data Collection Selection Attribute |
 
 ## Source Code
 

@@ -52,12 +52,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` |  |  |
-| `BR_NFTextType` | ✓ | |  | `type` |  |  |
-| `BR_NFTextSequenceNumber` | ✓ | |  | `counter` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NotaFiscalItem` | ✓ | |  | `itmnum` | `NUMC(6)` | Document Item Number |
+| `BR_NFTextType` | ✓ | |  | `type` | `CHAR(1)` | NF text type |
+| `BR_NFTextSequenceNumber` | ✓ | |  | `counter` | `NUMC(4)` | Counter |
 | `BR_NFText` |  | |  | `text` |  |  |
-| `BR_NFTaxPartnerTextID` |  | |  | `textid` |  |  |
+| `BR_NFTaxPartnerTextID` |  | |  | `textid` | `CHAR(45)` | Text ID from SAP Tax Partner |
 | `_BR_NFTextType` | | ✓ | | | | |
 
 ## Associations

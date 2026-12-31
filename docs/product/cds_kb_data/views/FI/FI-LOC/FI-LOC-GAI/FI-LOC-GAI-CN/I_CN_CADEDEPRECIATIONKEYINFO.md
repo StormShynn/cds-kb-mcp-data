@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` |  |  |
-| `ChartOfDepreciation` | ✓ | |  | `afapl` |  |  |
-| `DepreciationKey` | ✓ | |  | `afasl` |  |  |
-| `CN_CADEDepreciationFormulaText` |  | |  | `cade_depr_fmla` |  |  |
-| `DepreciationKeyName` |  | | `_DeprKeyText` | `DepreciationKeyName` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CN_CADENatlStdRelVersion` | ✓ | |  | `cade_natl_std_rel_ver` | `CHAR(10)` | National Standard Release Version for CADE |
+| `ChartOfDepreciation` | ✓ | |  | `afapl` | `CHAR(4)` | Chart of Depreciaton for Asset Valuation |
+| `DepreciationKey` | ✓ | |  | `afasl` | `CHAR(4)` | Depreciation Key |
+| `CN_CADEDepreciationFormulaText` |  | |  | `cade_depr_fmla` | `CHAR(200)` | Depreciation Formula |
+| `DepreciationKeyName` |  | | `_DeprKeyText` | `DepreciationKeyName` | `CHAR(50)` | Depreciation Key Name |
 
 ## Associations
 

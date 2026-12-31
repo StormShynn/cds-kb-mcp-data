@@ -39,17 +39,17 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingObject` | ✓ | |  | `objnr` |  |  |
-| `OrderID` |  | |  | `aufnr` |  |  |
-| `BusinessProcess` |  | |  | `prznr` |  |  |
-| `CostCtrActivityType` |  | |  | `lstar` |  |  |
-| `SalesDocument` |  | |  | `vbeln` |  |  |
-| `SalesDocumentItem` |  | |  | `posnr` |  |  |
-| `ControllingArea` |  | |  | `cast ( COALESCE ( COALESCE( COALESCE(onrks.kokrs, onrbp.kokrs ), onrkl.kokrs), '') as fis_kokrs )` |  |  |
-| `CostCenter` |  | |  | `cast( COALESCE(onrks.kostl, onrkl.kostl) as fis_kostl )` |  |  |
-| `WBSElementInternalID` |  | |  | `cast( onrpr.pspnr as fis_wbsint_no_conv preserving type )` |  |  |
-| `ProjectInternalID` |  | |  | `cast( onrpd.pspnr as fis_projectint_no_conv preserving type)` |  |  |
-| `ControllingObjectType` |  | |  | `cast ( SUBSTRING( onr00.objnr, 1, 2) as j_obart)` |  |  |
+| `ControllingObject` | ✓ | |  | `objnr` | `CHAR(22)` | Object Number |
+| `OrderID` |  | |  | `aufnr` | `CHAR(12)` | Order Number |
+| `BusinessProcess` |  | |  | `prznr` | `CHAR(12)` | Business Process |
+| `CostCtrActivityType` |  | |  | `lstar` | `CHAR(6)` | Activity Type |
+| `SalesDocument` |  | |  | `vbeln` | `CHAR(10)` | Sales Document |
+| `SalesDocumentItem` |  | |  | `posnr` | `NUMC(6)` | Sales Document Item |
+| `ControllingArea` |  | |  | `cast ( COALESCE ( COALESCE( COALESCE(onrks.kokrs, onrbp.kokrs ), onrkl.kokrs), '') as fis_kokrs )` | `CHAR(4)` | Controlling Area |
+| `CostCenter` |  | |  | `cast( COALESCE(onrks.kostl, onrkl.kostl) as fis_kostl )` | `CHAR(10)` | Cost Center |
+| `WBSElementInternalID` |  | |  | `cast( onrpr.pspnr as fis_wbsint_no_conv preserving type )` | `NUMC(8)` | WBS Element Internal ID |
+| `ProjectInternalID` |  | |  | `cast( onrpd.pspnr as fis_projectint_no_conv preserving type)` | `NUMC(8)` | Project Internal ID |
+| `ControllingObjectType` |  | |  | `cast ( SUBSTRING( onr00.objnr, 1, 2) as j_obart)` | `CHAR(2)` | Object Type |
 | `_ControllingArea` | | ✓ | | | | |
 | `_CostCenter` | | ✓ | | | | |
 | `_CostCtrActivityType` | | ✓ | | | | |

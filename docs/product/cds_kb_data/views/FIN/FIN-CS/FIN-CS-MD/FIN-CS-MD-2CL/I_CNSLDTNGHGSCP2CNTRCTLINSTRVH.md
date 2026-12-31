@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GHGScope2ContractualInstrument` | ✓ | | `_Source` | `GHGScope2ContractualInstrument` |  |  |
+| `GHGScope2ContractualInstrument` | ✓ | | `_Source` | `GHGScope2ContractualInstrument` | `CHAR(5)` | Greenhouse Gas Scope 2 Contractual Instrument |
 
 ## Source Code
 

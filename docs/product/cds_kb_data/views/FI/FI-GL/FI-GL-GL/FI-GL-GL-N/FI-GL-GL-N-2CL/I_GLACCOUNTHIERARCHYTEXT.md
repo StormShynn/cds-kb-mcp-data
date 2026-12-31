@@ -42,11 +42,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccountHierarchy` | ✓ | |  | `cast ( hrrp_dirt_n.hryid_42 as fis_glaccthier preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `hryvalto` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ValidityStartDate` |  | |  | `hryvalfrom` |  |  |
-| `GLAccountHierarchyName` |  | |  | `hrytxt` |  |  |
+| `GLAccountHierarchy` | ✓ | |  | `cast ( hrrp_dirt_n.hryid_42 as fis_glaccthier preserving type )` | `CHAR(42)` | G/L Account Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `hryvalto` | `DATS(8)` | Valid To Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ValidityStartDate` |  | |  | `hryvalfrom` | `DATS(8)` | Valid-From Date |
+| `GLAccountHierarchyName` |  | |  | `hrytxt` | `CHAR(50)` | Hierarchy description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationTaskGroup` | ✓ | |  | `cast( acgr as fincs_taskgroup preserving type )` |  |  |
-| `ConsolidationTask` | ✓ | |  | `cast( cacti as fincs_tsk preserving type )` |  |  |
-| `CnsldtnTskIsBlkdAutomatically` |  | |  | `cast( lockind as fincs_task_blockauto preserving type )` |  |  |
-| `ConsolidationTaskIsMilestone` |  | |  | `cast( mstoneind as fincs_task_milestone preserving type )` |  |  |
-| `ConsolidationTaskSequenceValue` |  | |  | `cast( seqnr as fincs_task_sequence preserving type )` |  |  |
+| `ConsolidationTaskGroup` | ✓ | |  | `cast( acgr as fincs_taskgroup preserving type )` | `CHAR(5)` | Consolidation Task Group |
+| `ConsolidationTask` | ✓ | |  | `cast( cacti as fincs_tsk preserving type )` | `CHAR(10)` | Consolidation Task |
+| `CnsldtnTskIsBlkdAutomatically` |  | |  | `cast( lockind as fincs_task_blockauto preserving type )` | `CHAR(1)` | Consolidation Task Automatically Blocked |
+| `ConsolidationTaskIsMilestone` |  | |  | `cast( mstoneind as fincs_task_milestone preserving type )` | `CHAR(1)` | Consolidation Task Is Milestone |
+| `ConsolidationTaskSequenceValue` |  | |  | `cast( seqnr as fincs_task_sequence preserving type )` | `NUMC(3)` | Consolidation Task Sequence |
 | `_CnsldtnTaskGroup` | | ✓ | | | | |
 | `_CnsldtnTask` | | ✓ | | | | |
 

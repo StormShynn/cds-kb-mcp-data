@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `language` |  |  |
-| `PerfOblgnEventType` | ✓ | |  | `event_type` |  |  |
-| `PerfOblgnEventTypeText` |  | |  | `cast(description as farr_cds_event_type_name preserving type)` |  |  |
+| `Language` | ✓ | |  | `language` | `LANG(1)` | Language Key |
+| `PerfOblgnEventType` | ✓ | |  | `event_type` | `CHAR(2)` | Event Type |
+| `PerfOblgnEventTypeText` |  | |  | `cast(description as farr_cds_event_type_name preserving type)` | `CHAR(60)` | Event Type Name |
 | `_RAPerfOblgnEventType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

@@ -40,16 +40,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationSelection` | ✓ | |  | `cast(left(_Source.FinancialSelection, 20) as fincs_consolidationselection preserving type)` |  |  |
-| `FinSelectionConditionSequence` | ✓ | | `_Source` | `FinSelectionConditionSequence` |  |  |
-| `FinSelectionConditionDimension` |  | | `_Source` | `FinSelectionConditionDimension` |  |  |
-| `FinSelCndnDimensionAccessPath` |  | | `_Source` | `FinSelCndnDimensionAccessPath` |  |  |
-| `FinSelCndnDimensionAccessType` |  | | `_Source` | `FinSelCndnDimensionAccessType` |  |  |
-| `FinSelectionConditionRangeSign` |  | | `_Source` | `FinSelectionConditionRangeSign` |  |  |
-| `FinSelConditionRangeOption` |  | | `_Source` | `FinSelConditionRangeOption` |  |  |
-| `FinSelConditionRangeLowValue` |  | | `_Source` | `FinSelConditionRangeLowValue` |  |  |
-| `FinSelConditionRangeHighValue` |  | | `_Source` | `FinSelConditionRangeHighValue` |  |  |
-| `FinancialSelection` |  | | `_Source` | `FinancialSelection` |  |  |
+| `ConsolidationSelection` | ✓ | |  | `cast(left(_Source.FinancialSelection, 20) as fincs_consolidationselection preserving type)` | `CHAR(20)` | Consolidation Selection |
+| `FinSelectionConditionSequence` | ✓ | | `_Source` | `FinSelectionConditionSequence` | `NUMC(4)` | Selection Condition Sequence |
+| `FinSelectionConditionDimension` |  | | `_Source` | `FinSelectionConditionDimension` | `CHAR(30)` | Selection Condition Dimension |
+| `FinSelCndnDimensionAccessPath` |  | | `_Source` | `FinSelCndnDimensionAccessPath` | `CHAR(255)` | Selection Condition Dimension Access Path |
+| `FinSelCndnDimensionAccessType` |  | | `_Source` | `FinSelCndnDimensionAccessType` | `CHAR(1)` | Selection Condition Dimension Access Type |
+| `FinSelectionConditionRangeSign` |  | | `_Source` | `FinSelectionConditionRangeSign` | `CHAR(1)` | Selection Condition Range Sign |
+| `FinSelConditionRangeOption` |  | | `_Source` | `FinSelConditionRangeOption` | `CHAR(2)` | Selection Condition Range Option |
+| `FinSelConditionRangeLowValue` |  | | `_Source` | `FinSelConditionRangeLowValue` | `CHAR(100)` | Selection Condition Range Low Value |
+| `FinSelConditionRangeHighValue` |  | | `_Source` | `FinSelConditionRangeHighValue` | `CHAR(100)` | Selection Condition Range High Value |
+| `FinancialSelection` |  | | `_Source` | `FinancialSelection` | `CHAR(32)` | Selection |
 | `_Selection` | | ✓ | | | | |
 
 ## Associations

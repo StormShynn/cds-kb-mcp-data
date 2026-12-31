@@ -53,9 +53,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `cast( country as land1 preserving type )` |  |  |
-| `TaxJurisdiction` | ✓ | |  | `taxjurcode` |  |  |
-| `TaxJurisdictionName` |  | | `_BR_TaxJurisdictionText` | `TaxJurisdictionName` |  |  |
+| `Country` | ✓ | |  | `cast( country as land1 preserving type )` | `CHAR(3)` | Country/Region Key |
+| `TaxJurisdiction` | ✓ | |  | `taxjurcode` | `CHAR(15)` | Tax Jurisdiction Code For Brazilian Tax Calculation |
+| `TaxJurisdictionName` |  | | `_BR_TaxJurisdictionText` | `TaxJurisdictionName` | `CHAR(60)` | Text Field of Length 60 |
 | `_Country` | | ✓ | | | | |
 
 ## Associations

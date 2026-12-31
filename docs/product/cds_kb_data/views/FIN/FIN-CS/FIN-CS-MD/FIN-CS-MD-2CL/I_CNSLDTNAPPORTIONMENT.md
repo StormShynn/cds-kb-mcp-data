@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationApportionment` | ✓ | |  | `cast(left(_Domain.DomainValue, 1) as fincs_apportionment)` |  |  |
-| `DomainValue` |  | | `_Domain` | `DomainValue` |  |  |
+| `ConsolidationApportionment` | ✓ | |  | `cast(left(_Domain.DomainValue, 1) as fincs_apportionment)` | `NUMC(1)` | Apportionment |
+| `DomainValue` |  | | `_Domain` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 | `_Text_2` | | ✓ | | | | |
 

@@ -53,9 +53,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AvailabilityControlProfile` | ✓ | |  | `profile` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `AvailabilityControlProfileName` |  | |  | `txt` |  |  |
+| `AvailabilityControlProfile` | ✓ | |  | `profile` | `CHAR(6)` | Budget Availability Control: Profile |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `AvailabilityControlProfileName` |  | |  | `txt` | `CHAR(30)` | Budget Availability Control: Profile Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

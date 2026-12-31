@@ -40,113 +40,113 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnTaskLogUUID` | ✓ | |  |  |  |  |
-| `CnsldtnTaskLogItemUUID` | ✓ | |  |  |  |  |
-| `CnsldtnTaskLogItemType` |  | |  |  |  |  |
-| `AssignmentReference` |  | |  |  |  |  |
-| `PostingFiscalYear` |  | |  |  |  |  |
-| `ConsolidationDocumentNumber` |  | |  |  |  |  |
-| `ConsolidationVersion` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtTransCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInTransCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryQtyBaseUnit` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryQtyInBsUnt` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtInLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtInGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtTransCrcy` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtInTC` |  | |  |  |  |  |
-| `CnsldtnTriggeringQtyBaseUnit` |  | |  |  |  |  |
-| `CnsldtnTriggeringQtyInBsUnt` |  | |  |  |  |  |
-| `ConsolidationUnit` |  | |  |  |  |  |
-| `ConsolidationChartOfAccounts` |  | |  |  |  |  |
-| `CnsldtnFinancialStatementItem` |  | |  |  |  |  |
-| `PartnerConsolidationUnit` |  | |  |  |  |  |
-| `ConsolidationGroup` |  | |  |  |  |  |
-| `CompanyCode` |  | |  |  |  |  |
-| `SubItemCategory` |  | |  |  |  |  |
-| `SubItem` |  | |  |  |  |  |
-| `PostingLevel` |  | |  |  |  |  |
-| `ConsolidationApportionment` |  | |  |  |  |  |
-| `CurrencyConversionsDiffType` |  | |  |  |  |  |
-| `ConsolidationDocumentType` |  | |  |  |  |  |
-| `InvesteeConsolidationUnit` |  | |  |  |  |  |
-| `InvestmentActivityType` |  | |  |  |  |  |
-| `InvestmentActivity` |  | |  |  |  |  |
-| `PostingDate` |  | |  |  |  |  |
-| `PartnerCostCenter` |  | |  |  |  |  |
-| `FinancialTransactionType` |  | |  |  |  |  |
-| `CustomerGroup` |  | |  |  |  |  |
-| `CnsldtnTskLgItmRowNmbr` |  | |  |  |  |  |
-| `FiscalPeriod` |  | |  |  |  |  |
-| `FinancialServicesBranch` |  | |  |  |  |  |
-| `GHGScope2CalculationMethod` |  | |  |  |  |  |
-| `CashLedgerAccount` |  | |  |  |  |  |
-| `CnsldtnCashLedgerChartOfAccts` |  | |  |  |  |  |
-| `GHGScope2ContractualInstrument` |  | |  |  |  |  |
-| `CustomerSupplierCountry` |  | |  |  |  |  |
-| `FinancialDataSource` |  | |  |  |  |  |
-| `CnsldtnLogHeaderDateTime` |  | |  |  |  |  |
-| `Fund` |  | |  |  |  |  |
-| `GHGCategory` |  | |  |  |  |  |
-| `GHGScope` |  | |  |  |  |  |
-| `GrantID` |  | |  |  |  |  |
-| `SustainabilityModeOfTransport` |  | |  |  |  |  |
-| `FinancialServicesProductGroup` |  | |  |  |  |  |
-| `SoldProduct` |  | |  |  |  |  |
-| `SoldProductGroup` |  | |  |  |  |  |
-| `WBSElementExternalID` |  | |  |  |  |  |
-| `ConsolidationLedger` |  | |  |  |  |  |
-| `BillingDocumentType` |  | |  |  |  |  |
-| `BillToParty` |  | |  |  |  |  |
-| `BusinessArea` |  | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `Customer` |  | |  |  |  |  |
-| `Material` |  | |  |  |  |  |
-| `Plant` |  | |  |  |  |  |
-| `Segment` |  | |  |  |  |  |
-| `CnsldtnTaskLogItemLatestRecord` |  | |  |  |  |  |
-| `CnsldtnTskLgNode` |  | |  |  |  |  |
-| `CnsldtnTskLgParNode` |  | |  |  |  |  |
-| `ConsolidationAcquisitionPeriod` |  | |  |  |  |  |
-| `ConsolidationAcquisitionYear` |  | |  |  |  |  |
-| `ConsolidationDimension` |  | |  |  |  |  |
-| `ControllingArea` |  | |  |  |  |  |
-| `CostCenter` |  | |  |  |  |  |
-| `CustomerSupplierCorporateGroup` |  | |  |  |  |  |
-| `CustomerSupplierIndustry` |  | |  |  |  |  |
-| `DistributionChannel` |  | |  |  |  |  |
-| `FinancialManagementArea` |  | |  |  |  |  |
-| `FunctionalArea` |  | |  |  |  |  |
-| `GLAccount` |  | |  |  |  |  |
-| `MaterialGroup` |  | |  |  |  |  |
-| `OrderID` |  | |  |  |  |  |
-| `Division` |  | |  |  |  |  |
-| `PartnerBusinessArea` |  | |  |  |  |  |
-| `PartnerCompany` |  | |  |  |  |  |
-| `PartnerFunctionalArea` |  | |  |  |  |  |
-| `PartnerProfitCenter` |  | |  |  |  |  |
-| `PartnerSegment` |  | |  |  |  |  |
-| `PartnerWBSElementExternalID` |  | |  |  |  |  |
-| `ProfitCenter` |  | |  |  |  |  |
-| `SalesDistrict` |  | |  |  |  |  |
-| `SalesOrganization` |  | |  |  |  |  |
-| `ShipToParty` |  | |  |  |  |  |
-| `Supplier` |  | |  |  |  |  |
-| `GHGDataQualityCharacteristic` |  | |  |  |  |  |
-| `GHGEnergyClassification` |  | |  |  |  |  |
-| `GHGEnergyMix` |  | |  |  |  |  |
-| `GHGEnergySourcingType` |  | |  |  |  |  |
-| `WBSElementInternalID` |  | |  |  |  |  |
-| `ProjectExternalID` |  | |  |  |  |  |
-| `CnsldtnAdhocItem` |  | |  |  |  |  |
-| `CnsldtnAdhocSet` |  | |  |  |  |  |
-| `CnsldtnAdhocSetItem` |  | |  |  |  |  |
+| `CnsldtnTaskLogUUID` | ✓ | |  |  | `CHAR(32)` | Consolidation Log GUID |
+| `CnsldtnTaskLogItemUUID` | ✓ | |  |  | `CHAR(32)` | Consolidation Log Item GUID |
+| `CnsldtnTaskLogItemType` |  | |  |  | `CHAR(2)` | Log Line Item Type |
+| `AssignmentReference` |  | |  |  | `CHAR(18)` | Assignment Number |
+| `PostingFiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year |
+| `ConsolidationDocumentNumber` |  | |  |  | `CHAR(10)` | Consolidation Document Number |
+| `ConsolidationVersion` |  | |  |  | `CHAR(3)` | Version |
+| `CnsldtnJrnlEntryAmtLoclCrcy` |  | |  |  | `CUKY(5)` | Local Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInLoclCrcy` |  | |  |  | `CURR(23)` | Journal Entry Amount in LC |
+| `CnsldtnJrnlEntryAmtGrpCrcy` |  | |  |  | `CUKY(5)` | Group Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInGrpCrcy` |  | |  |  | `CURR(23)` | Journal Entry Amount in GC |
+| `CnsldtnJrnlEntryAmtTransCrcy` |  | |  |  | `CUKY(5)` | Transaction Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInTransCrcy` |  | |  |  | `CURR(23)` | Journal Entry Amount in TC |
+| `CnsldtnJrnlEntryQtyBaseUnit` |  | |  |  | `UNIT(3)` | Base Unit of Measure on Journal Entry |
+| `CnsldtnJrnlEntryQtyInBsUnt` |  | |  |  | `QUAN(29)` | Quantity on Journal Entry |
+| `CnsldtnTriggeringAmtLoclCrcy` |  | |  |  | `CUKY(5)` | Local Currency Key on Triggering Item |
+| `CnsldtnTriggeringAmtInLoclCrcy` |  | |  |  | `CURR(23)` | Triggering Amount in LC |
+| `CnsldtnTriggeringAmtGrpCrcy` |  | |  |  | `CUKY(5)` | Group Currency Key on Triggering Item |
+| `CnsldtnTriggeringAmtInGrpCrcy` |  | |  |  | `CURR(23)` | Triggering Amount in GC |
+| `CnsldtnTriggeringAmtTransCrcy` |  | |  |  | `CUKY(5)` | Transaction Currency Key on Triggering Item |
+| `CnsldtnTriggeringAmtInTC` |  | |  |  | `CURR(23)` | Triggering Amount in TC |
+| `CnsldtnTriggeringQtyBaseUnit` |  | |  |  | `UNIT(3)` | Base Unit of Measure on Triggering Item |
+| `CnsldtnTriggeringQtyInBsUnt` |  | |  |  | `QUAN(29)` | Quantity on Triggering Item |
+| `ConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationChartOfAccounts` |  | |  |  | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFinancialStatementItem` |  | |  |  | `CHAR(10)` | Consolidation Financial Statement Item |
+| `PartnerConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationGroup` |  | |  |  | `CHAR(18)` | Consolidation Group |
+| `CompanyCode` |  | |  |  | `CHAR(4)` | Original company code |
+| `SubItemCategory` |  | |  |  | `CHAR(3)` | Subitem Category |
+| `SubItem` |  | |  |  | `CHAR(10)` | Subitem |
+| `PostingLevel` |  | |  |  | `CHAR(2)` | Posting Level |
+| `ConsolidationApportionment` |  | |  |  | `NUMC(1)` | Apportionment |
+| `CurrencyConversionsDiffType` |  | |  |  | `NUMC(1)` | Currency Translation Indicator |
+| `ConsolidationDocumentType` |  | |  |  | `CHAR(2)` | Document Type |
+| `InvesteeConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `InvestmentActivityType` |  | |  |  | `CHAR(2)` | Consolidation of Investments Activity |
+| `InvestmentActivity` |  | |  |  | `CHAR(10)` | Consolidation of Investments Activity Number |
+| `PostingDate` |  | |  |  | `DATS(8)` | Posting Date in the Document |
+| `PartnerCostCenter` |  | |  |  | `CHAR(10)` | Partner Cost Center |
+| `FinancialTransactionType` |  | |  |  | `CHAR(3)` | Financial Transaction Type |
+| `CustomerGroup` |  | |  |  | `CHAR(2)` | Customer Group |
+| `CnsldtnTskLgItmRowNmbr` |  | |  |  | `NUMC(6)` | Row Number |
+| `FiscalPeriod` |  | |  |  | `NUMC(3)` | Posting Period |
+| `FinancialServicesBranch` |  | |  |  | `CHAR(10)` | Financial Services Branch |
+| `GHGScope2CalculationMethod` |  | |  |  | `CHAR(2)` | Greenhouse Gas Scope 2 Calculation Method |
+| `CashLedgerAccount` |  | |  |  | `CHAR(10)` | Cash Origin Account |
+| `CnsldtnCashLedgerChartOfAccts` |  | |  |  | `CHAR(4)` | Cash Origin Chart of Accounts |
+| `GHGScope2ContractualInstrument` |  | |  |  | `CHAR(5)` | Greenhouse Gas Scope 2 Contractual Instrument |
+| `CustomerSupplierCountry` |  | |  |  | `CHAR(3)` | Country/Region Key |
+| `FinancialDataSource` |  | |  |  | `CHAR(10)` | Financial Data Source |
+| `CnsldtnLogHeaderDateTime` |  | |  |  | `DEC(21)` | Date |
+| `Fund` |  | |  |  | `CHAR(10)` | Fund |
+| `GHGCategory` |  | |  |  | `CHAR(10)` | Greenhouse Gas Category |
+| `GHGScope` |  | |  |  | `CHAR(1)` | Greenhouse Gas Scope |
+| `GrantID` |  | |  |  | `CHAR(20)` | Grant |
+| `SustainabilityModeOfTransport` |  | |  |  | `CHAR(3)` | Sustainability Mode of Transport |
+| `FinancialServicesProductGroup` |  | |  |  | `CHAR(10)` | Product Group (Financial Services) |
+| `SoldProduct` |  | |  |  | `CHAR(40)` | Product Sold |
+| `SoldProductGroup` |  | |  |  | `CHAR(9)` | Product Sold Group |
+| `WBSElementExternalID` |  | |  |  | `CHAR(24)` | Work Breakdown Structure Element (WBS Element) Edited |
+| `ConsolidationLedger` |  | |  |  | `CHAR(2)` | Ledger |
+| `BillingDocumentType` |  | |  |  | `CHAR(4)` | Billing Document Type |
+| `BillToParty` |  | |  |  | `CHAR(10)` | Bill-to Party |
+| `BusinessArea` |  | |  |  | `CHAR(4)` | Business Area |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `Customer` |  | |  |  | `CHAR(10)` | Customer |
+| `Material` |  | |  |  | `CHAR(40)` | Material |
+| `Plant` |  | |  |  | `CHAR(4)` | Plant |
+| `Segment` |  | |  |  | `CHAR(10)` | Segment |
+| `CnsldtnTaskLogItemLatestRecord` |  | |  |  | `CHAR(1)` | Latest Record Indicator |
+| `CnsldtnTskLgNode` |  | |  |  | `CHAR(32)` | Node |
+| `CnsldtnTskLgParNode` |  | |  |  | `CHAR(32)` | Node |
+| `ConsolidationAcquisitionPeriod` |  | |  |  | `NUMC(3)` | Period of Acquisition |
+| `ConsolidationAcquisitionYear` |  | |  |  | `NUMC(4)` | Year of Acquisition |
+| `ConsolidationDimension` |  | |  |  | `CHAR(2)` | Dimension |
+| `ControllingArea` |  | |  |  | `CHAR(4)` | Controlling Area |
+| `CostCenter` |  | |  |  | `CHAR(10)` | Cost Center |
+| `CustomerSupplierCorporateGroup` |  | |  |  | `CHAR(10)` | Group Key |
+| `CustomerSupplierIndustry` |  | |  |  | `CHAR(4)` | Industry Key |
+| `DistributionChannel` |  | |  |  | `CHAR(2)` | Distribution Channel |
+| `FinancialManagementArea` |  | |  |  | `CHAR(4)` | Financial Management Area |
+| `FunctionalArea` |  | |  |  | `CHAR(16)` | Functional Area |
+| `GLAccount` |  | |  |  | `CHAR(10)` | Account Number |
+| `MaterialGroup` |  | |  |  | `CHAR(9)` | Material Group |
+| `OrderID` |  | |  |  | `CHAR(12)` | Order |
+| `Division` |  | |  |  | `CHAR(2)` | Division |
+| `PartnerBusinessArea` |  | |  |  | `CHAR(4)` | Business Area |
+| `PartnerCompany` |  | |  |  | `CHAR(6)` | Company ID of Trading Partner |
+| `PartnerFunctionalArea` |  | |  |  | `CHAR(16)` | Partner Functional Area |
+| `PartnerProfitCenter` |  | |  |  | `CHAR(10)` | Partner Profit Center |
+| `PartnerSegment` |  | |  |  | `CHAR(10)` | Partner Segment |
+| `PartnerWBSElementExternalID` |  | |  |  | `CHAR(24)` | Partner Work Breakdown Structure Element (external ID) |
+| `ProfitCenter` |  | |  |  | `CHAR(10)` | Profit Center |
+| `SalesDistrict` |  | |  |  | `CHAR(6)` | Sales District |
+| `SalesOrganization` |  | |  |  | `CHAR(4)` | Sales Organization |
+| `ShipToParty` |  | |  |  | `CHAR(10)` | Ship-to Party |
+| `Supplier` |  | |  |  | `CHAR(10)` | Supplier |
+| `GHGDataQualityCharacteristic` |  | |  |  | `CHAR(4)` | Greenhouse Gas Data Quality Characteristic |
+| `GHGEnergyClassification` |  | |  |  | `CHAR(4)` | Greenhouse Gas Energy Classification |
+| `GHGEnergyMix` |  | |  |  | `CHAR(9)` | Greenhouse Gas Energy Mix |
+| `GHGEnergySourcingType` |  | |  |  | `CHAR(10)` | Greenhouse Gas Energy Sourcing Type |
+| `WBSElementInternalID` |  | |  |  | `NUMC(8)` | WBS Element |
+| `ProjectExternalID` |  | |  |  | `CHAR(24)` | Project Number (External) Edited |
+| `CnsldtnAdhocItem` |  | |  |  | `CHAR(30)` | Ad Hoc Item |
+| `CnsldtnAdhocSet` |  | |  |  | `CHAR(30)` | Ad Hoc Set |
+| `CnsldtnAdhocSetItem` |  | |  |  | `NUMC(8)` | Ad Hoc Set Item |
 | `_ConsolidationTaskLog` | | ✓ | | | | |
 | `_ConsolidationTaskLogMessage` | | ✓ | | | | |
 | `_CnsldtnVersion` | | ✓ | | | | |

@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialStatementLeafItem` | ✓ | |  |  |  |  |
-| `Language` | ✓ | |  |  |  |  |
-| `FinancialStatementLeafItemName` |  | |  |  |  |  |
-| `FinStmntLeafItmLongName` |  | |  |  |  |  |
+| `FinancialStatementLeafItem` | ✓ | |  |  | `CHAR(50)` | Hierarchy node |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `FinancialStatementLeafItemName` |  | |  |  | `CHAR(20)` | G/L Account Short Text |
+| `FinStmntLeafItmLongName` |  | |  |  | `CHAR(50)` | G/L Account Long Text |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

@@ -58,9 +58,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` |  |  |
-| `BR_NFItemVINCondition` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_vehicleconditionvin preserving type )` |  |  |
-| `BR_NFItemVINConditionDesc` |  | |  | `cast( ddtext as logbr_vehicleconditionvindesc preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `BR_NFItemVINCondition` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_vehicleconditionvin preserving type )` | `CHAR(1)` | Vehicle VIN Condition |
+| `BR_NFItemVINConditionDesc` |  | |  | `cast( ddtext as logbr_vehicleconditionvindesc preserving type )` | `CHAR(60)` | Vehicle VIN Condition Description |
 | `_BR_NFItemVINCondition` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

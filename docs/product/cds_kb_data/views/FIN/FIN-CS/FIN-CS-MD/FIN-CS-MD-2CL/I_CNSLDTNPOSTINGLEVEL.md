@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PostingLevel` | ✓ | |  | `cast(left(_Domain.DomainValue, 2) as fincs_postinglevel)` |  |  |
-| `ConsolidationReportingLevel` |  | |  | `cast( case left(_Domain.DomainValue, 2) when '' then 'CO' when '00' then 'CO' when '01' then 'CO' when '0C' then 'CO' when '10' then 'CO' when '02' then 'GR' when '12' then 'GR' when '22' then 'GR' when '30' then 'GR' when '20' then 'PA' else '' end as fincs_reportinglevel preserving type )` |  |  |
-| `DomainValue` |  | | `_Domain` | `DomainValue` |  |  |
+| `PostingLevel` | ✓ | |  | `cast(left(_Domain.DomainValue, 2) as fincs_postinglevel)` | `CHAR(2)` | Posting Level |
+| `ConsolidationReportingLevel` |  | |  | `cast( case left(_Domain.DomainValue, 2) when '' then 'CO' when '00' then 'CO' when '01' then 'CO' when '0C' then 'CO' when '10' then 'CO' when '02' then 'GR' when '12' then 'GR' when '22' then 'GR' when '30' then 'GR' when '20' then 'PA' else '' end as fincs_reportinglevel preserving type )` | `CHAR(2)` | Reporting Level |
+| `DomainValue` |  | | `_Domain` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 | `_Text_2` | | ✓ | | | | |
 | `_ReportingLevel` | | ✓ | | | | |

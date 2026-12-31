@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnVersionType` | ✓ | | `_CnsldtnVersionType` | `CnsldtnVersionType` |  |  |
-| `DomainValue` |  | | `_CnsldtnVersionType` | `DomainValue` |  |  |
+| `CnsldtnVersionType` | ✓ | | `_CnsldtnVersionType` | `CnsldtnVersionType` | `CHAR(1)` | Consolidation Version Type |
+| `DomainValue` |  | | `_CnsldtnVersionType` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 
 ## Source Code
 

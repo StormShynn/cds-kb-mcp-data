@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  |  |  |  |
+| `Country` | ✓ | |  |  | `CHAR(3)` | Country/Region |
 
 ## Source Code
 

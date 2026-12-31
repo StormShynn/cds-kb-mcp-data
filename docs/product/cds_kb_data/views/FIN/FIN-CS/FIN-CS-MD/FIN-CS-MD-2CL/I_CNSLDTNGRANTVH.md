@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GrantID` | ✓ | | `_Source` | `GrantID` |  |  |
+| `GrantID` | ✓ | | `_Source` | `GrantID` | `CHAR(20)` | Grant |
 
 ## Source Code
 

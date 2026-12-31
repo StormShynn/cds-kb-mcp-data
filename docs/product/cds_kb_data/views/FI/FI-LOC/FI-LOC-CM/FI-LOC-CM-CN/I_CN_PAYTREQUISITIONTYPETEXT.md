@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PaymentRequisitionType` | ✓ | |  | `cast(substring( domvalue_l, 1, 1 ) as payreqn_reqn_type preserving type)` |  |  |
-| `Language` | ✓ | |  | `cast ( ddlanguage as spras preserving type)` |  |  |
-| `PaymentRequisitionTypeName` |  | |  | `cast( ddtext as payreqn_reqn_type_name preserving type)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `PaymentRequisitionType` | ✓ | |  | `cast(substring( domvalue_l, 1, 1 ) as payreqn_reqn_type preserving type)` | `CHAR(1)` | Payment Requisition Type |
+| `Language` | ✓ | |  | `cast ( ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `PaymentRequisitionTypeName` |  | |  | `cast( ddtext as payreqn_reqn_type_name preserving type)` | `CHAR(60)` | Payment Requisition Type Name |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Language` | | ✓ | | | | |
 | `_RequisitionType` | | ✓ | | | | |
 

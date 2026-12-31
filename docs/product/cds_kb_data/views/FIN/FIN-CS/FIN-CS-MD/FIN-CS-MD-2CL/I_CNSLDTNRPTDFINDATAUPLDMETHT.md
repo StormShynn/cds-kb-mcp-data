@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `langu` |  |  |
-| `CnsldtnRptdFinDataUploadMethod` | ✓ | |  | `cast ( _Source.meth as fincs_rptdfindatauploadmethod preserving type )` |  |  |
-| `CnsldtnRptdFinDataUpldMethText` |  | |  | `cast ( _Source.txt as fincs_rptdfindatauploadmethtxt preserving type )` |  |  |
+| `Language` | ✓ | | `_Source` | `langu` | `LANG(1)` | Language Key |
+| `CnsldtnRptdFinDataUploadMethod` | ✓ | |  | `cast ( _Source.meth as fincs_rptdfindatauploadmethod preserving type )` | `CHAR(5)` | Reported Financial Data Upload Method |
+| `CnsldtnRptdFinDataUpldMethText` |  | |  | `cast ( _Source.txt as fincs_rptdfindatauploadmethtxt preserving type )` | `CHAR(30)` | Reported Financial Data Upload Method Desc |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnRptdFinDataUpldMeth` | | ✓ | | | | |
 

@@ -54,7 +54,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessType` | ✓ | |  | `gestyp` |  |  |
+| `BusinessType` | ✓ | |  | `gestyp` | `CHAR(30)` | Type of Business |
 
 ## Source Code
 

@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_FSItemAttribValueTxt` | `Language` |  |  |
-| `CnsldtnFSItemCrcyTranslation` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemcrcytranslation preserving type )` |  |  |
-| `CnsldtnFSItemCrcyTrnsltnText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValueText` |  |  |
-| `CnsldtnFSItmCrcyTrnsltnLongTxt` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValLongText` |  |  |
+| `Language` | ✓ | | `_FSItemAttribValueTxt` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnFSItemCrcyTranslation` | ✓ | |  | `cast( _FSItemAttribValueTxt.CnsldtnFSItemAttributeValue as fincs_fsitemcrcytranslation preserving type )` | `CHAR(30)` | Currency Translation Selection Attribute |
+| `CnsldtnFSItemCrcyTrnsltnText` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValueText` | `CHAR(30)` | Description |
+| `CnsldtnFSItmCrcyTrnsltnLongTxt` |  | | `_FSItemAttribValueTxt` | `CnsldtnFSItemAttribValLongText` | `CHAR(60)` | Long Description |
 | `_CnsldtnFSItemCrcyTranslation` | | ✓ | | | | |
 
 ## Associations

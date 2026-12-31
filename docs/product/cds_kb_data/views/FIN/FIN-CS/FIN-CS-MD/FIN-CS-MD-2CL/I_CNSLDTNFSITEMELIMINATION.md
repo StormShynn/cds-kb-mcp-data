@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemElimination` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemelimination preserving type )` |  |  |
+| `CnsldtnFSItemElimination` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemelimination preserving type )` | `CHAR(30)` | Elimination Selection Attribute |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

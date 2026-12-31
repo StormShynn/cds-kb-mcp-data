@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationSegmentHierarchy` | ✓ | |  | `cast ( _Source.hryid as fincs_hryid_segment )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast ( _Source.hryvalto as fincs_validityenddate preserving type )` |  |  |
-| `Segment` | ✓ | |  | `cast ( _Source.segment as fincs_segment preserving type )` |  |  |
-| `PartnerSegment` | ✓ | |  | `cast ( _Source.psegment as fincs_partnersegment preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast ( _Source.hryvalfrom as fincs_validitystartdate preserving type )` |  |  |
-| `ConsolidationSegmentForElim` |  | |  | `cast ( _Source.segment_eliminated as fincs_segmentforelim preserving type )` |  |  |
+| `ConsolidationSegmentHierarchy` | ✓ | |  | `cast ( _Source.hryid as fincs_hryid_segment )` | `CHAR(40)` | Segment Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `cast ( _Source.hryvalto as fincs_validityenddate preserving type )` | `DATS(8)` | Validity End Date |
+| `Segment` | ✓ | |  | `cast ( _Source.segment as fincs_segment preserving type )` | `CHAR(10)` | Segment |
+| `PartnerSegment` | ✓ | |  | `cast ( _Source.psegment as fincs_partnersegment preserving type )` | `CHAR(10)` | Partner Segment |
+| `ValidityStartDate` |  | |  | `cast ( _Source.hryvalfrom as fincs_validitystartdate preserving type )` | `DATS(8)` | Validity Start Date |
+| `ConsolidationSegmentForElim` |  | |  | `cast ( _Source.segment_eliminated as fincs_segmentforelim preserving type )` | `CHAR(25)` | Consolidation Segment For Elimination |
 
 ## Source Code
 

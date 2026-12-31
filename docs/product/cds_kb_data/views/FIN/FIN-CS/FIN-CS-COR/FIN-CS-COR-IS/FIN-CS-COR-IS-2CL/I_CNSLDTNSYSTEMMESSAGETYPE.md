@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnSystemMessageType` | ✓ | |  | `cast(left(_Domain.DomainValue, 1) as fincs_msg_type preserving type )` |  |  |
-| `DomainValue` |  | | `_Domain` | `DomainValue` |  |  |
+| `CnsldtnSystemMessageType` | ✓ | |  | `cast(left(_Domain.DomainValue, 1) as fincs_msg_type preserving type )` | `CHAR(1)` | Message Type |
+| `DomainValue` |  | | `_Domain` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

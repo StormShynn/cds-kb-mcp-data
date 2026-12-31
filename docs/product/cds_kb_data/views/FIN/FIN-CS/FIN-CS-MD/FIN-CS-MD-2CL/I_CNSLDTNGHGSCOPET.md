@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `GHGScope` | ✓ | |  | `cast( _Source.GHGScope as fincs_ghgscope preserving type )` |  |  |
-| `GHGScopeName` |  | |  | `cast( _Source.GHGScopeName as fincs_ghgscopename preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `GHGScope` | ✓ | |  | `cast( _Source.GHGScope as fincs_ghgscope preserving type )` | `CHAR(1)` | Greenhouse Gas Scope |
+| `GHGScopeName` |  | |  | `cast( _Source.GHGScopeName as fincs_ghgscopename preserving type )` | `CHAR(60)` | Greenhouse Gas Scope Description |
 | `_Language` | | ✓ | | | | |
 | `_GHGScope` | | ✓ | | | | |
 

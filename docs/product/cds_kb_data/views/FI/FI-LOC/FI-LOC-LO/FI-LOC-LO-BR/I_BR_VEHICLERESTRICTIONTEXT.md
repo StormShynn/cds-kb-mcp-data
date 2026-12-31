@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras )` |  |  |
-| `VehicleRestriction` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_vehiclerestriction preserving type )` |  |  |
-| `VehicleRestrictionDesc` |  | |  | `cast( ddtext as logbr_vehiclerestrictiondesc preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras )` | `LANG(1)` | Language Key |
+| `VehicleRestriction` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_vehiclerestriction preserving type )` | `CHAR(1)` | Vehicle Restriction |
+| `VehicleRestrictionDesc` |  | |  | `cast( ddtext as logbr_vehiclerestrictiondesc preserving type )` | `CHAR(60)` | Vehicle Restriction Description |
 | `_VehicleRestriction` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

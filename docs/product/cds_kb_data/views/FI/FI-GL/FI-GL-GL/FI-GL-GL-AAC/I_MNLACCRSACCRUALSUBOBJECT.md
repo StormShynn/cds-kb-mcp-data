@@ -39,30 +39,30 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccrualEngineAccrualObjectType` | ✓ | | `_Accrual` | `AccrualEngineAccrualObjectType` |  |  |
-| `AccrualObjectLogicalSystem` | ✓ | | `_Accrual` | `AccrualObjectLogicalSystem` |  |  |
-| `CompanyCode` | ✓ | | `_Accrual` | `CompanyCode` |  |  |
-| `AccrualObject` | ✓ | | `_Accrual` | `AccrualObject` |  |  |
-| `AccrualSubobject` | ✓ | | `_ManualAccrual` | `ref_subkey` |  |  |
-| `ManualAccrualsAccrObjectType` |  | |  | `acac_objtype` |  |  |
-| `ManualAccrualsAccrSubobjType` |  | |  | `acac_subobjtype` |  |  |
-| `ManualAccrualsAccrObject` |  | |  | `acac_objnumber` |  |  |
-| `AccrualObjectDescription` |  | |  | `text` |  |  |
-| `PersonResponsible` |  | |  | `acac_resperson` |  |  |
-| `PersonResponsibleName` |  | |  | `acac_resperson` |  |  |
-| `AccrualObjectInternalID` |  | | `_Accrual` | `AccrualObjectInternalID` |  |  |
-| `AccrualSubobjectInternalID` |  | | `_Accrual` | `AccrualSubobjectInternalID` |  |  |
-| `AccrSubobjPrematureFinishDate` |  | | `_Accrual` | `AccrSubobjPrematureFinishDate` |  |  |
-| `AccrSubobjPauseDate` |  | | `_Accrual` | `AccrSubobjPauseDate` |  |  |
-| `AccrSubobjSuspensionDate` |  | | `_Accrual` | `AccrSubobjSuspensionDate` |  |  |
-| `AccrSubobjectLifeCycleStatus` |  | | `_Accrual` | `AccrSubobjectLifeCycleStatus` |  |  |
-| `AccrualSubobjectCreatedByUser` |  | | `_Accrual` | `AccrualSubobjectCreatedByUser` |  |  |
-| `AccrualSubobjectCreationDate` |  | | `_Accrual` | `AccrualSubobjectCreationDate` |  |  |
-| `AccrualSubobjectCreationTime` |  | | `_Accrual` | `AccrualSubobjectCreationTime` |  |  |
-| `AccrSubobjLastChangedByUser` |  | | `_Accrual` | `AccrSubobjLastChangedByUser` |  |  |
-| `AccrualSubobjectLastChangeDate` |  | | `_Accrual` | `AccrualSubobjectLastChangeDate` |  |  |
-| `AccrualSubobjectLastChangeTime` |  | | `_Accrual` | `AccrualSubobjectLastChangeTime` |  |  |
-| `AccrSubobjLastChangeDateTime` |  | | `_Accrual` | `AccrSubobjLastChangeDateTime` |  |  |
+| `AccrualEngineAccrualObjectType` | ✓ | | `_Accrual` | `AccrualEngineAccrualObjectType` | `CHAR(4)` | Accrual Engine Application Component |
+| `AccrualObjectLogicalSystem` | ✓ | | `_Accrual` | `AccrualObjectLogicalSystem` | `CHAR(10)` | Logical System of Accrual Object |
+| `CompanyCode` | ✓ | | `_Accrual` | `CompanyCode` | `CHAR(4)` | Company Code |
+| `AccrualObject` | ✓ | | `_Accrual` | `AccrualObject` | `CHAR(32)` | Identifier of the Accrual Object |
+| `AccrualSubobject` | ✓ | | `_ManualAccrual` | `ref_subkey` | `CHAR(32)` | Unique Reference for an Accrual Subobject |
+| `ManualAccrualsAccrObjectType` |  | |  | `acac_objtype` | `CHAR(10)` | Accrual Object Category for Manual Accruals |
+| `ManualAccrualsAccrSubobjType` |  | |  | `acac_subobjtype` | `CHAR(10)` | Accrual Object Subcategory for Manual Accruals |
+| `ManualAccrualsAccrObject` |  | |  | `acac_objnumber` | `CHAR(22)` | Object Number of an Accrual Object |
+| `AccrualObjectDescription` |  | |  | `text` | `CHAR(75)` | Descriptive Text for Accrual Objects |
+| `PersonResponsible` |  | |  | `acac_resperson` | `CHAR(12)` | Person Responsible for Accrual Object |
+| `PersonResponsibleName` |  | |  | `acac_resperson` | `CHAR(12)` | Person Responsible for Accrual Object |
+| `AccrualObjectInternalID` |  | | `_Accrual` | `AccrualObjectInternalID` | `RAW(16)` | Accrual Object (Internal Display in Form of a GUID) |
+| `AccrualSubobjectInternalID` |  | | `_Accrual` | `AccrualSubobjectInternalID` | `NUMC(5)` | Accrual Subobject (Internal Display, Sequence Number) |
+| `AccrSubobjPrematureFinishDate` |  | | `_Accrual` | `AccrSubobjPrematureFinishDate` | `DATS(8)` | Premature Finish Date |
+| `AccrSubobjPauseDate` |  | | `_Accrual` | `AccrSubobjPauseDate` | `DATS(8)` | Pause Date |
+| `AccrSubobjSuspensionDate` |  | | `_Accrual` | `AccrSubobjSuspensionDate` | `DATS(8)` | Suspension Date |
+| `AccrSubobjectLifeCycleStatus` |  | | `_Accrual` | `AccrSubobjectLifeCycleStatus` | `CHAR(1)` | Lifecycle Status of an Accrual Subobject |
+| `AccrualSubobjectCreatedByUser` |  | | `_Accrual` | `AccrualSubobjectCreatedByUser` | `CHAR(12)` | Created By |
+| `AccrualSubobjectCreationDate` |  | | `_Accrual` | `AccrualSubobjectCreationDate` | `DATS(8)` | Created On |
+| `AccrualSubobjectCreationTime` |  | | `_Accrual` | `AccrualSubobjectCreationTime` | `TIMS(6)` | Created At |
+| `AccrSubobjLastChangedByUser` |  | | `_Accrual` | `AccrSubobjLastChangedByUser` | `CHAR(12)` | Changed By |
+| `AccrualSubobjectLastChangeDate` |  | | `_Accrual` | `AccrualSubobjectLastChangeDate` | `DATS(8)` | Changed On |
+| `AccrualSubobjectLastChangeTime` |  | | `_Accrual` | `AccrualSubobjectLastChangeTime` | `TIMS(6)` | Changed At |
+| `AccrSubobjLastChangeDateTime` |  | | `_Accrual` | `AccrSubobjLastChangeDateTime` | `DEC(15)` | Subobject Last Changed Time Stamp |
 
 ## Source Code
 

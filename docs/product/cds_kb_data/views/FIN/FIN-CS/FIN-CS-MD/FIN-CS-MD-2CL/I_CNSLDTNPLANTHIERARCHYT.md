@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `CnsldtnPlantHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_planthierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnPlantHierarchyText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_planthierarchytext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnPlantHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_planthierarchy preserving type )` | `CHAR(40)` | Plant Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnPlantHierarchyText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_planthierarchytext preserving type )` | `CHAR(50)` | Plant Hierarchy Text |
 | `_Hierarchy` | | ✓ | | | | |
 
 ## Associations

@@ -41,54 +41,54 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CN_TaxInvcUUID` | ✓ | |  |  |  |  |
-| `CN_TaxInvcCode` |  | |  |  |  |  |
-| `CN_TaxInvcNmbr` |  | |  |  |  |  |
-| `CN_TaxInvcType` |  | |  | `cast( hdr.CN_TaxInvcType as ficntaxinvc_type preserving type)` |  |  |
-| `CN_TaxInvcDate` |  | |  |  |  |  |
-| `CN_TaxSellerRegnNmbr` |  | |  |  |  |  |
-| `CN_TaxSellerName` |  | |  |  |  |  |
-| `CN_TaxInvcCrcy` |  | |  |  |  |  |
-| `CN_TaxInvcNetAmtInInvcCrcy` |  | |  |  |  |  |
-| `CN_TaxInvcTaxAmtInInvcCrcy` |  | |  |  |  |  |
-| `CreatedByUser` |  | |  |  |  |  |
-| `CompanyCode` |  | |  | `cast( hdr.CompanyCode as fis_bukrs preserving type)` |  |  |
-| `Supplier` |  | |  | `cast( hdr.Supplier as elifn preserving type)` |  |  |
-| `CN_TaxEntityID` |  | |  |  |  |  |
-| `CN_TaxBuyerRegnNmbr` |  | |  |  |  |  |
-| `CN_TaxInvcDeductAmtInInvcCrcy` |  | |  |  |  |  |
-| `CN_TaxInvcDiscNetAmtInInvcCrcy` |  | |  |  |  |  |
-| `CN_TaxInvcDiscTaxAmtInInvcCrcy` |  | |  |  |  |  |
-| `TaxRate` |  | |  |  |  |  |
-| `CN_TaxInvcGldnTxSystSts` |  | |  |  |  |  |
-| `CN_TaxInvcInptProcgSts` |  | |  |  |  |  |
-| `CN_TaxInvcDeductionType` |  | |  | `cast( hdr.CN_TaxInvcDeductionType as ficntaxinvc_deduct_type preserving type)` |  |  |
-| `CN_TaxInvcComment` |  | |  |  |  |  |
-| `CN_TaxInvoiceUsage` |  | |  |  |  |  |
-| `CN_TaxInvoiceDataSource` |  | |  |  |  |  |
-| `CN_TaxInvoiceExpenseReportNmbr` |  | |  |  |  |  |
-| `IsPostedOnAccount` |  | |  |  |  |  |
-| `TaxCategory` |  | |  | `cast( hdr.TaxCategory as ficntax_input_vat_cat preserving type)` |  |  |
-| `CN_TaxDeclnYear` |  | |  |  |  |  |
-| `CN_TaxDeclnMonth` |  | |  |  |  |  |
-| `TaxInvoiceBuyerAddressPhone` |  | |  |  |  |  |
-| `TaxInvoiceBuyerBankAccount` |  | |  |  |  |  |
-| `TaxInvoiceSellerAddressPhone` |  | |  |  |  |  |
-| `TaxInvoiceSellerBankAccount` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehicleType` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehFactoryModel` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehicleProdnPlace` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehicleCertNumber` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehImportCertNmbr` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehicleInspNumber` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehicleEngineNmbr` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehicleNumber` |  | |  |  |  |  |
-| `CN_TaxInvcVehTotAmtInInvcCrcy` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehTxnRecordNmbr` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehicleTonnage` |  | |  |  |  |  |
-| `CN_TaxInvoiceVehPassengerLimit` |  | |  |  |  |  |
-| `PurchasingOrganization` |  | |  | `cast( hdr.PurchasingOrganization as ekorg preserving type)` |  |  |
-| `PurchasingGroup` |  | |  | `cast( hdr.PurchasingGroup as ekgrp preserving type)` |  |  |
+| `CN_TaxInvcUUID` | ✓ | |  |  | `CHAR(32)` | China Tax Invoice UUID |
+| `CN_TaxInvcCode` |  | |  |  | `CHAR(20)` | China Tax Invoice Code |
+| `CN_TaxInvcNmbr` |  | |  |  | `CHAR(30)` | China Tax Invoice Number |
+| `CN_TaxInvcType` |  | |  | `cast( hdr.CN_TaxInvcType as ficntaxinvc_type preserving type)` | `CHAR(1)` | China Tax Invoice Type |
+| `CN_TaxInvcDate` |  | |  |  | `DATS(8)` | China Tax Invoice Date |
+| `CN_TaxSellerRegnNmbr` |  | |  |  | `CHAR(20)` | China Seller Unified Social Credit Code |
+| `CN_TaxSellerName` |  | |  |  | `CHAR(100)` | China Tax Invoice Seller Name |
+| `CN_TaxInvcCrcy` |  | |  |  | `CUKY(5)` | Currency Key |
+| `CN_TaxInvcNetAmtInInvcCrcy` |  | |  |  | `CURR(23)` | China Tax Invoice Net Amount in Invoice Currency |
+| `CN_TaxInvcTaxAmtInInvcCrcy` |  | |  |  | `CURR(23)` | China Tax Invoice Tax Amount in Invoice Currency |
+| `CreatedByUser` |  | |  |  | `CHAR(12)` | China Tax Invoice Administration Data Creation User |
+| `CompanyCode` |  | |  | `cast( hdr.CompanyCode as fis_bukrs preserving type)` | `CHAR(4)` | Company Code |
+| `Supplier` |  | |  | `cast( hdr.Supplier as elifn preserving type)` | `CHAR(10)` | Supplier's Account Number |
+| `CN_TaxEntityID` |  | |  |  | `CHAR(6)` | China Tax Invoice Tax Entity ID |
+| `CN_TaxBuyerRegnNmbr` |  | |  |  | `CHAR(20)` | China Buyer Unified Social Credit Code |
+| `CN_TaxInvcDeductAmtInInvcCrcy` |  | |  |  | `CURR(23)` | China Tax Invoice Deductive Tax Amount in Invoice Currency |
+| `CN_TaxInvcDiscNetAmtInInvcCrcy` |  | |  |  | `CURR(23)` | China Tax Invoice Net Amount in Invoice Currency |
+| `CN_TaxInvcDiscTaxAmtInInvcCrcy` |  | |  |  | `CURR(23)` | China Tax Invoice Tax Amount in Invoice Currency |
+| `TaxRate` |  | |  |  | `DEC(9)` | VAT Tax Rate |
+| `CN_TaxInvcGldnTxSystSts` |  | |  |  | `CHAR(2)` | China Tax Invoice Status in Golden Tax System |
+| `CN_TaxInvcInptProcgSts` |  | |  |  | `CHAR(1)` | China Tax Invoice Incoming Invoice Processing Status |
+| `CN_TaxInvcDeductionType` |  | |  | `cast( hdr.CN_TaxInvcDeductionType as ficntaxinvc_deduct_type preserving type)` | `CHAR(1)` | China Tax Invoice Deduction Type |
+| `CN_TaxInvcComment` |  | |  |  | `CHAR(1333)` | China Tax Invoice Comment |
+| `CN_TaxInvoiceUsage` |  | |  |  | `CHAR(50)` | China Tax Invoice Usage |
+| `CN_TaxInvoiceDataSource` |  | |  |  | `CHAR(50)` | China Tax Invoice Data Source |
+| `CN_TaxInvoiceExpenseReportNmbr` |  | |  |  | `CHAR(30)` | China Tax Invoice Expense Report Number |
+| `IsPostedOnAccount` |  | |  |  | `CHAR(1)` | China Tax Invoice Posted Indicator |
+| `TaxCategory` |  | |  | `cast( hdr.TaxCategory as ficntax_input_vat_cat preserving type)` | `CHAR(2)` | China Tax Input VAT Category |
+| `CN_TaxDeclnYear` |  | |  |  | `NUMC(4)` | China Tax Declaration Year |
+| `CN_TaxDeclnMonth` |  | |  |  | `NUMC(2)` | China Tax Declaration Month |
+| `TaxInvoiceBuyerAddressPhone` |  | |  |  | `CHAR(100)` | China Tax Invoice Buyer Address, Phone |
+| `TaxInvoiceBuyerBankAccount` |  | |  |  | `CHAR(100)` | China Tax Invoice Buyer Bank Account Info |
+| `TaxInvoiceSellerAddressPhone` |  | |  |  | `CHAR(100)` | China Tax Invoice Seller Address, Phone |
+| `TaxInvoiceSellerBankAccount` |  | |  |  | `CHAR(100)` | China Tax Invoice Seller Bank Account Info |
+| `CN_TaxInvoiceVehicleType` |  | |  |  | `CHAR(80)` | China Tax Invoice Vehicle Type |
+| `CN_TaxInvoiceVehFactoryModel` |  | |  |  | `CHAR(100)` | Tax Invoice Vehicle Factory Model |
+| `CN_TaxInvoiceVehicleProdnPlace` |  | |  |  | `CHAR(80)` | China Tax Invoice Vehicle Place of Production |
+| `CN_TaxInvoiceVehicleCertNumber` |  | |  |  | `CHAR(100)` | China Tax Invoice Vehicle Certification Number |
+| `CN_TaxInvoiceVehImportCertNmbr` |  | |  |  | `CHAR(80)` | China Tax Invoice Vehicle Import Certification Number |
+| `CN_TaxInvoiceVehicleInspNumber` |  | |  |  | `CHAR(80)` | China Tax Invoice Vehicle Inspection Number |
+| `CN_TaxInvoiceVehicleEngineNmbr` |  | |  |  | `CHAR(120)` | China Tax Invoice Vehicle Engine Number |
+| `CN_TaxInvoiceVehicleNumber` |  | |  |  | `CHAR(40)` | China Tax Invoice Vehicle Number |
+| `CN_TaxInvcVehTotAmtInInvcCrcy` |  | |  |  | `CURR(13)` | China Tax Invoice Vehicle Total Amount |
+| `CN_TaxInvoiceVehTxnRecordNmbr` |  | |  |  | `CHAR(100)` | China Tax Invoice Vehicle Taxation Record Number |
+| `CN_TaxInvoiceVehicleTonnage` |  | |  |  | `CHAR(40)` | China Tax Invoice Vehicle Tonnage |
+| `CN_TaxInvoiceVehPassengerLimit` |  | |  |  | `CHAR(40)` | China Tax Invoice Vehicle Limitation on Passengers |
+| `PurchasingOrganization` |  | |  | `cast( hdr.PurchasingOrganization as ekorg preserving type)` | `CHAR(4)` | Purchasing Organization |
+| `PurchasingGroup` |  | |  | `cast( hdr.PurchasingGroup as ekgrp preserving type)` | `CHAR(3)` | Purchasing Group |
 | `_InvoiceType` | | ✓ | | | | |
 | `_Supplier` | | ✓ | | | | |
 

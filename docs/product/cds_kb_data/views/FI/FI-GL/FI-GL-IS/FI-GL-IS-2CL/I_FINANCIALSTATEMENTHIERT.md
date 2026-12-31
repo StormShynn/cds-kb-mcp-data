@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialStatementHierarchy` | ✓ | |  | `hryid_42` |  |  |
-| `ValidityEndDate` | ✓ | |  | `hryvalto` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ValidityStartDate` |  | |  | `hryvalfrom` |  |  |
-| `FinancialStmntHierarchyName` |  | |  | `hrytxt` |  |  |
+| `FinancialStatementHierarchy` | ✓ | |  | `hryid_42` | `CHAR(42)` | Hierarchy ID |
+| `ValidityEndDate` | ✓ | |  | `hryvalto` | `DATS(8)` | Valid To Date |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ValidityStartDate` |  | |  | `hryvalfrom` | `DATS(8)` | Valid-From Date |
+| `FinancialStmntHierarchyName` |  | |  | `hrytxt` | `CHAR(50)` | Hierarchy description |
 | `_Language` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 

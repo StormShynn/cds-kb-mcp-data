@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_nodet` | `spras` |  |  |
-| `ConsolidationUnit` | ✓ | |  | `cast(left(_nodet.nodevalue, 25) as fincs_elim_unit preserving type )` |  |  |
-| `ConsolidationUnitMdmText` |  | |  | `cast(left(_nodet.nodetxt, 50) as fincs_description_text_50 preserving type )` |  |  |
+| `Language` | ✓ | | `_nodet` | `spras` | `LANG(1)` | Language Key |
+| `ConsolidationUnit` | ✓ | |  | `cast(left(_nodet.nodevalue, 25) as fincs_elim_unit preserving type )` | `CHAR(25)` | Consolidation Unit for Elimination |
+| `ConsolidationUnitMdmText` |  | |  | `cast(left(_nodet.nodetxt, 50) as fincs_description_text_50 preserving type )` | `CHAR(50)` | Description |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnUnit` | | ✓ | | | | |
 

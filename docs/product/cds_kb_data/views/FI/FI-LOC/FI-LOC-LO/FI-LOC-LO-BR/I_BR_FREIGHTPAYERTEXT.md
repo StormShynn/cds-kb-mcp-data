@@ -56,9 +56,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `FreightPayer` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_freight_mode preserving type )` |  |  |
-| `FreightPayerDesc` |  | |  | `cast(ddtext as logbr_freightmode preserving type)` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `FreightPayer` | ✓ | |  | `cast ( substring( domvalue_l, 1, 1 ) as logbr_freight_mode preserving type )` | `CHAR(1)` | Freight Mode |
+| `FreightPayerDesc` |  | |  | `cast(ddtext as logbr_freightmode preserving type)` | `CHAR(60)` | Freight Mode |
 | `_FreightPayer` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

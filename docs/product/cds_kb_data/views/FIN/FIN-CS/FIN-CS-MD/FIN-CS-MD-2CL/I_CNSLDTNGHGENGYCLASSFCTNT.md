@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `GHGEnergyClassification` | ✓ | |  | `cast( _Source.GHGEnergyClassification as fincs_ghgenergyclassification preserving type )` |  |  |
-| `GHGEnergyClassificationName` |  | |  | `cast( _Source.GHGEnergyClassificationName as fincs_ghgenergyclassifctnname preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `GHGEnergyClassification` | ✓ | |  | `cast( _Source.GHGEnergyClassification as fincs_ghgenergyclassification preserving type )` | `CHAR(4)` | Greenhouse Gas Energy Classification |
+| `GHGEnergyClassificationName` |  | |  | `cast( _Source.GHGEnergyClassificationName as fincs_ghgenergyclassifctnname preserving type )` | `CHAR(60)` | Greenhouse Gas Energy Classification Description |
 | `_Language` | | ✓ | | | | |
 | `_GHGEnergyClassification` | | ✓ | | | | |
 

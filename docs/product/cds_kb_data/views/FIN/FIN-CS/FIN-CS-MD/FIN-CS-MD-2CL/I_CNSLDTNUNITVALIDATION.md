@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnitValidation` | ✓ | |  | `cast( _UnitAttributeValue.CnsldtnUnitAttributeValue as fincs_unitvalidation preserving type )` |  |  |
+| `ConsolidationUnitValidation` | ✓ | |  | `cast( _UnitAttributeValue.CnsldtnUnitAttributeValue as fincs_unitvalidation preserving type )` | `CHAR(30)` | Validation Selection Attribute |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -42,12 +42,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `langu` |  |  |
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( _Source.ritclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `ChartOfAccounts` | ✓ | |  | `cast( _Source.ktopl as fincs_chartofaccounts preserving type )` |  |  |
-| `CnsldtnFSItemMapping` | ✓ | |  | `cast( _Source.mapping_id as fincs_fsitemmapping preserving type )` |  |  |
-| `CnsldtnFSItemMappingRevision` | ✓ | |  | `cast( _Source.revision as fincs_fsitemmappingrevision preserving type )` |  |  |
-| `CnsldtnFSItemMappgRevisionText` |  | |  | `cast ( _Source.revision_text as fincs_fsitemmappgrevisiontext preserving type )` |  |  |
+| `Language` | ✓ | | `_Source` | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( _Source.ritclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ChartOfAccounts` | ✓ | |  | `cast( _Source.ktopl as fincs_chartofaccounts preserving type )` | `CHAR(4)` | G/L Chart of Accounts |
+| `CnsldtnFSItemMapping` | ✓ | |  | `cast( _Source.mapping_id as fincs_fsitemmapping preserving type )` | `CHAR(10)` | Financial Statement Item Mapping |
+| `CnsldtnFSItemMappingRevision` | ✓ | |  | `cast( _Source.revision as fincs_fsitemmappingrevision preserving type )` | `CHAR(10)` | Financial Statement Item Mapping Revision |
+| `CnsldtnFSItemMappgRevisionText` |  | |  | `cast ( _Source.revision_text as fincs_fsitemmappgrevisiontext preserving type )` | `CHAR(60)` | Financial Statement Item Mapping Revision Description |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |

@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(_AdhocSet.itclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `CnsldtnAdhocSet` | ✓ | | `_AdhocSet` | `adhocset` |  |  |
-| `CnsldtnAdhocSetBrkdwnType` |  | | `_AdhocSet` | `adhocsetbrkdwntype` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(_AdhocSet.itclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnAdhocSet` | ✓ | | `_AdhocSet` | `adhocset` | `CHAR(30)` | Ad Hoc Set |
+| `CnsldtnAdhocSetBrkdwnType` |  | | `_AdhocSet` | `adhocsetbrkdwntype` | `CHAR(1)` | Ad Hoc Set Breakdown Type |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_CnsldtnAdhocSetBrkdwnType` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |

@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `PostingKey` | ✓ | |  | `cast(tbslt.bschl as fis_bschl preserving type)` |  |  |
-| `SpecialGLCode` | ✓ | |  | `cast(tbslt.umskz as fac_umskz preserving type )` |  |  |
-| `PostingKeyName` |  | |  | `cast (tbslt.ltext as fis_bschl_name preserving type )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `PostingKey` | ✓ | |  | `cast(tbslt.bschl as fis_bschl preserving type)` | `CHAR(2)` | Posting Key |
+| `SpecialGLCode` | ✓ | |  | `cast(tbslt.umskz as fac_umskz preserving type )` | `CHAR(1)` | Special G/L Indicator |
+| `PostingKeyName` |  | |  | `cast (tbslt.ltext as fis_bschl_name preserving type )` | `CHAR(20)` | Posting Key Name |
 | `_Language` | | ✓ | | | | |
 | `_PostingKey` | | ✓ | | | | |
 

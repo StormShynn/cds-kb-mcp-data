@@ -39,13 +39,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  | `cast ( _Source.kokrs as fincs_controllingarea preserving type )` |  |  |
-| `ConsolidationPrftCtrHierarchy` | ✓ | |  | `cast ( _Source.hryid as fincs_hryid_profitcenter )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast ( _Source.hryvalto as fincs_validityenddate preserving type )` |  |  |
-| `ProfitCenter` | ✓ | |  | `cast ( _Source.prctr as fincs_profitcenter preserving type )` |  |  |
-| `PartnerProfitCenter` | ✓ | |  | `cast ( _Source.pprctr as fincs_partnerprofitcenter preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast ( _Source.hryvalfrom as fincs_validitystartdate preserving type )` |  |  |
-| `ConsolidationPrftCtrForElim` |  | |  | `cast ( _Source.prctr_eliminated as fincs_prftctrforelim preserving type )` |  |  |
+| `ControllingArea` | ✓ | |  | `cast ( _Source.kokrs as fincs_controllingarea preserving type )` | `CHAR(4)` | Controlling Area |
+| `ConsolidationPrftCtrHierarchy` | ✓ | |  | `cast ( _Source.hryid as fincs_hryid_profitcenter )` | `CHAR(40)` | Profit Center Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `cast ( _Source.hryvalto as fincs_validityenddate preserving type )` | `DATS(8)` | Validity End Date |
+| `ProfitCenter` | ✓ | |  | `cast ( _Source.prctr as fincs_profitcenter preserving type )` | `CHAR(10)` | Profit Center |
+| `PartnerProfitCenter` | ✓ | |  | `cast ( _Source.pprctr as fincs_partnerprofitcenter preserving type )` | `CHAR(10)` | Partner Profit Center |
+| `ValidityStartDate` |  | |  | `cast ( _Source.hryvalfrom as fincs_validitystartdate preserving type )` | `DATS(8)` | Validity Start Date |
+| `ConsolidationPrftCtrForElim` |  | |  | `cast ( _Source.prctr_eliminated as fincs_prftctrforelim preserving type )` | `CHAR(25)` | Consolidation Profit Center For Elimination |
 
 ## Source Code
 

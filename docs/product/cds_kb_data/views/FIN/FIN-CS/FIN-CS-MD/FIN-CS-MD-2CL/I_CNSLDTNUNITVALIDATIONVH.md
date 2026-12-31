@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnitValidation` | ✓ | | `_CnsldtnUnitValidation` | `ConsolidationUnitValidation` |  |  |
+| `ConsolidationUnitValidation` | ✓ | | `_CnsldtnUnitValidation` | `ConsolidationUnitValidation` | `CHAR(30)` | Validation Selection Attribute |
 
 ## Source Code
 

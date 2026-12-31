@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Segment` | ✓ | |  | `segment` |  |  |
+| `Segment` | ✓ | |  | `segment` | `CHAR(10)` | Segment for Segmental Reporting |
 | `_Text` | | ✓ | | | | |
 | `_SegmentHierNode` | | ✓ | | | | |
 

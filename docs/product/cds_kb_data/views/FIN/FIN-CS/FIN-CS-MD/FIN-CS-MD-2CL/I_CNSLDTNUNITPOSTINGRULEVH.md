@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnitPostingRule` | ✓ | | `_CnsldtnUnitPostingRule` | `ConsolidationUnitPostingRule` |  |  |
+| `ConsolidationUnitPostingRule` | ✓ | | `_CnsldtnUnitPostingRule` | `ConsolidationUnitPostingRule` | `CHAR(30)` | Posting Rule Selection Attribute |
 
 ## Source Code
 

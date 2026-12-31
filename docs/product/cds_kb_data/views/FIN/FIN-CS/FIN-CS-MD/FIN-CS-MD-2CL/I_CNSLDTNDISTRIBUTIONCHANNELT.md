@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `DistributionChannel` | ✓ | |  | `cast( _Source.DistributionChannel as fincs_distributionchannel preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.DistributionChannelName as fincs_description_text_20 preserving type )` |  |  |
-| `DistributionChannelName` |  | |  | `cast( _Source.DistributionChannelName as fincs_distributionchannelname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `DistributionChannel` | ✓ | |  | `cast( _Source.DistributionChannel as fincs_distributionchannel preserving type )` | `CHAR(2)` | Distribution Channel |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.DistributionChannelName as fincs_description_text_20 preserving type )` | `CHAR(20)` | Description |
+| `DistributionChannelName` |  | |  | `cast( _Source.DistributionChannelName as fincs_distributionchannelname preserving type )` | `CHAR(20)` | Distribution Channel Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_DistributionChannel` | | ✓ | | | | |
 

@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `itclg` |  |  |
-| `ConsolidationReportingItem` | ✓ | |  | `cast( fincs_fsitemt.item as fc_item)` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `ConsolidationReportingItemText` |  | |  | `txtsh` |  |  |
-| `ConsolidationRptgItemMdmText` |  | |  | `txtmi` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `itclg` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationReportingItem` | ✓ | |  | `cast( fincs_fsitemt.item as fc_item)` | `CHAR(10)` | Financial Statement Item |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationReportingItemText` |  | |  | `txtsh` | `CHAR(15)` | Financial Statement Item Description |
+| `ConsolidationRptgItemMdmText` |  | |  | `txtmi` | `CHAR(50)` | Financial Statement Item Medium Description |
 | `_Language` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 

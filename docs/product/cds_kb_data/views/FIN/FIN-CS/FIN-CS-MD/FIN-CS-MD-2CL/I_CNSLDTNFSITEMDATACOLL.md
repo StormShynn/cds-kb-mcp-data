@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemDataCollection` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemdatacollection preserving type )` |  |  |
+| `CnsldtnFSItemDataCollection` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemdatacollection preserving type )` | `CHAR(30)` | Data Collection Selection Attribute |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

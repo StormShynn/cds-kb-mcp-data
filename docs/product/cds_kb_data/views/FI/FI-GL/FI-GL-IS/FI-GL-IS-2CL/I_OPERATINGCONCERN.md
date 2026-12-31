@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `OperatingConcern` | ✓ | |  | `erkrs` |  |  |
-| `OperatingConcernName` |  | |  | `_Text[1:Language = $session.system_language].OperatingConcernName` |  |  |
+| `OperatingConcern` | ✓ | |  | `erkrs` | `CHAR(4)` | Operating Concern |
+| `OperatingConcernName` |  | |  | `_Text[1:Language = $session.system_language].OperatingConcernName` | `CHAR(30)` | Description of operating concern |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

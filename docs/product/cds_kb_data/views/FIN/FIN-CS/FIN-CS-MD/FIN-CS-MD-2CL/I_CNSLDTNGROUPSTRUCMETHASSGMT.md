@@ -39,15 +39,15 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationGroup` | ✓ | | `_Source` | `ConsolidationGroup` |  |  |
-| `ConsolidationUnit` | ✓ | | `_Source` | `ConsolidationUnit` |  |  |
-| `ConsolidationVersion` | ✓ | | `_Source` | `ConsolidationVersion` |  |  |
-| `GroupStrucFromFiscalYearPeriod` | ✓ | | `_Source` | `GroupStrucFromFiscalYearPeriod` |  |  |
-| `MethAssgmtFromFiscalYearPeriod` | ✓ | | `_Source` | `MethAssgmtFromFiscalYearPeriod` |  |  |
-| `MethAssgmtToFiscalYearPeriod` |  | | `_Source` | `MethAssgmtToFiscalYearPeriod` |  |  |
-| `ConsolidationInvestmentMethod` |  | | `_Source` | `ConsolidationInvestmentMethod` |  |  |
-| `AccountingTechnique` |  | | `_Source` | `AccountingTechnique` |  |  |
-| `MethChangeIsAtBeginOfPeriod` |  | | `_Source` | `MethChangeIsAtBeginOfPeriod` |  |  |
+| `ConsolidationGroup` | ✓ | | `_Source` | `ConsolidationGroup` | `CHAR(18)` | Consolidation Group |
+| `ConsolidationUnit` | ✓ | | `_Source` | `ConsolidationUnit` | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationVersion` | ✓ | | `_Source` | `ConsolidationVersion` | `CHAR(3)` | Consolidation Version |
+| `GroupStrucFromFiscalYearPeriod` | ✓ | | `_Source` | `GroupStrucFromFiscalYearPeriod` | `NUMC(7)` | Start of Assignment |
+| `MethAssgmtFromFiscalYearPeriod` | ✓ | | `_Source` | `MethAssgmtFromFiscalYearPeriod` | `NUMC(7)` | Start of Consolidation Method Assignment |
+| `MethAssgmtToFiscalYearPeriod` |  | | `_Source` | `MethAssgmtToFiscalYearPeriod` | `NUMC(7)` | End of Consolidation Method Assignment |
+| `ConsolidationInvestmentMethod` |  | | `_Source` | `ConsolidationInvestmentMethod` | `CHAR(5)` | Consolidation Method |
+| `AccountingTechnique` |  | | `_Source` | `AccountingTechnique` | `CHAR(1)` | Accounting Technique |
+| `MethChangeIsAtBeginOfPeriod` |  | | `_Source` | `MethChangeIsAtBeginOfPeriod` | `CHAR(1)` | Method Change at Beginning of Period |
 | `_CnsldtnVersion` | | ✓ | | | | |
 | `_CnsldtnGroup` | | ✓ | | | | |
 | `_CnsldtnUnit` | | ✓ | | | | |

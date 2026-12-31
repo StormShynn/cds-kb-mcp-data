@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnUnitDataCollection` | ✓ | |  | `cast( _UnitAttributeValue.CnsldtnUnitAttributeValue as fincs_unitdatacollection preserving type )` |  |  |
+| `CnsldtnUnitDataCollection` | ✓ | |  | `cast( _UnitAttributeValue.CnsldtnUnitAttributeValue as fincs_unitdatacollection preserving type )` | `CHAR(30)` | Data Collection Selection Attribute |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

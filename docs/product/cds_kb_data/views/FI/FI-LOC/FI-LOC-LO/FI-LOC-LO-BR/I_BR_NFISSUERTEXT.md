@@ -55,9 +55,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_NFIssuedBy` | ✓ | |  | `cast( substring(domvalue_l, 1, 1 ) as logbr_nfissuer preserving type )` |  |  |
-| `BR_NFIssuerDesc` |  | |  | `cast( ddtext as logbr_nfissuerdescription preserving type )` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_NFIssuedBy` | ✓ | |  | `cast( substring(domvalue_l, 1, 1 ) as logbr_nfissuer preserving type )` | `CHAR(1)` | Nota Fiscal Issued By |
+| `BR_NFIssuerDesc` |  | |  | `cast( ddtext as logbr_nfissuerdescription preserving type )` | `CHAR(60)` | Nota Fiscal Issuer Description |
 | `_BR_NFIssuer` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

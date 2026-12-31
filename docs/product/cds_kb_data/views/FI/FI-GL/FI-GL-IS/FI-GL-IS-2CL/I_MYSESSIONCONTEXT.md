@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `UserID` | ✓ | |  | `$session.user` |  |  |
-| `UserLocalDate` |  | |  | `tstmp_to_dats(tstmp_current_utctimestamp(), abap_user_timezone($session.user, $session.client, 'NULL'), $session.client, 'NULL')` |  |  |
-| `UserLocalTime` |  | |  | `tstmp_to_tims(tstmp_current_utctimestamp(), abap_user_timezone($session.user, $session.client, 'NULL'), $session.client, 'NULL')` |  |  |
+| `UserID` | ✓ | |  | `$session.user` | `CHAR(12)` |  |
+| `UserLocalDate` |  | |  | `tstmp_to_dats(tstmp_current_utctimestamp(), abap_user_timezone($session.user, $session.client, 'NULL'), $session.client, 'NULL')` | `DATS(8)` |  |
+| `UserLocalTime` |  | |  | `tstmp_to_tims(tstmp_current_utctimestamp(), abap_user_timezone($session.user, $session.client, 'NULL'), $session.client, 'NULL')` | `TIMS(6)` |  |
 
 ## Source Code
 

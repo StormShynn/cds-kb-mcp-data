@@ -42,48 +42,48 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccount` | ✓ | |  | `saknr` |  |  |
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `AuthorizationGroup` |  | |  | `begru` |  |  |
-| `AccountingClerk` |  | |  | `busab` |  |  |
-| `LastInterestCalcRunDate` |  | |  | `datlz` |  |  |
-| `CreationDate` |  | |  | `erdat` |  |  |
-| `CreatedByUser` |  | |  | `ernam` |  |  |
-| `LastChangeDateTime` |  | |  | `cast(case when skb1.last_changed_ts = 0 then cast( '19700101010101' as timestamp ) else skb1.last_changed_ts end as timestamp)` |  |  |
-| `PlanningLevel` |  | |  | `fdlev` |  |  |
-| `HouseBank` |  | |  | `hbkid` |  |  |
-| `HouseBankAccount` |  | |  | `hktid` |  |  |
-| `ExchRateDifferencesAccountDetn` |  | |  | `kdfsl` |  |  |
-| `ReconciliationAccountType` |  | |  | `mitkz` |  |  |
-| `TaxCategory` |  | |  | `mwskz` |  |  |
-| `InterestCalculationCode` |  | |  | `vzskz` |  |  |
-| `GLAccountCurrency` |  | |  | `waers` |  |  |
-| `ReconciliationAcctIsChangeable` |  | |  | `xmitk` |  |  |
-| `IsManagedExternally` |  | |  | `cast( substring(skb1.wmeth, 1, 1) as fac_gl_acct_extern_ind )` |  |  |
-| `IsAutomaticallyPosted` |  | |  | `xintb` |  |  |
-| `LineItemDisplayIsEnabled` |  | |  | `xkres` |  |  |
-| `SupplementIsAllowed` |  | |  | `xnkon` |  |  |
-| `IsOpenItemManaged` |  | |  | `xopvw` |  |  |
-| `InterestCalculationDate` |  | |  | `zindt` |  |  |
-| `IntrstCalcFrequencyInMonths` |  | |  | `zinrt` |  |  |
-| `AcctgDocItmDisplaySequenceRule` |  | |  | `zuawa` |  |  |
-| `AlternativeGLAccount` |  | |  | `cast(skb1.altkt as fis_alternativeglaccount preserving type )` |  |  |
-| `JointVentureRecoveryCode` |  | |  | `recid` |  |  |
-| `CommitmentItem` |  | |  | `fipos` |  |  |
-| `CommitmentItemShortID` |  | |  | `cast(skb1.fipos as fmis_ci_internalname preserving type)` |  |  |
-| `TaxCodeIsRequired` |  | |  | `xmwno` |  |  |
-| `BalanceHasLocalCurrency` |  | |  | `xsalh` |  |  |
-| `ValuationGroup` |  | |  | `bewgp` |  |  |
-| `APARToleranceGroup` |  | |  | `togru` |  |  |
-| `AccountIsBlockedForPosting` |  | |  | `xspeb` |  |  |
-| `AccountIsMarkedForDeletion` |  | |  | `xloeb` |  |  |
-| `ClearingIsLedgerGroupSpecific` |  | |  | `xlgclr` |  |  |
-| `CashPlanningGroup` |  | |  | `fdgrv` |  |  |
-| `IsCashFlowAccount` |  | |  | `xgkon` |  |  |
-| `GLAcctInflationKey` |  | |  | `infky` |  |  |
-| `FieldStatusGroup` |  | |  | `fstag` |  |  |
-| `MultiCurrencyAccountingCode` |  | |  | `mcakey` |  |  |
-| `IsExtendedOpenItemManaged` |  | |  | `x_uj_clr` |  |  |
+| `GLAccount` | ✓ | |  | `saknr` | `CHAR(10)` | G/L Account Number |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `AuthorizationGroup` |  | |  | `begru` | `CHAR(4)` | Authorization Group |
+| `AccountingClerk` |  | |  | `busab` | `CHAR(2)` | Accounting Clerk Abbreviation |
+| `LastInterestCalcRunDate` |  | |  | `datlz` | `DATS(8)` | Date of Last Interest Calculation Run |
+| `CreationDate` |  | |  | `erdat` | `DATS(8)` | Record Created On |
+| `CreatedByUser` |  | |  | `ernam` | `CHAR(12)` | Name of Person who Created the Object |
+| `LastChangeDateTime` |  | |  | `cast(case when skb1.last_changed_ts = 0 then cast( '19700101010101' as timestamp ) else skb1.last_changed_ts end as timestamp)` | `DEC(15)` | UTC Time Stamp in Short Form (YYYYMMDDhhmmss) |
+| `PlanningLevel` |  | |  | `fdlev` | `CHAR(2)` | Planning Level |
+| `HouseBank` |  | |  | `hbkid` | `CHAR(5)` | Short Key for a House Bank |
+| `HouseBankAccount` |  | |  | `hktid` | `CHAR(5)` | ID for Account Details |
+| `ExchRateDifferencesAccountDetn` |  | |  | `kdfsl` | `CHAR(4)` | Key for Exchange Rate Differences in Foreign Currency Accts |
+| `ReconciliationAccountType` |  | |  | `mitkz` | `CHAR(1)` | Account Is Reconciliation Account |
+| `TaxCategory` |  | |  | `mwskz` | `CHAR(2)` | Tax Category in Account Master Record |
+| `InterestCalculationCode` |  | |  | `vzskz` | `CHAR(2)` | Interest Indicator |
+| `GLAccountCurrency` |  | |  | `waers` | `CUKY(5)` | Account Currency |
+| `ReconciliationAcctIsChangeable` |  | |  | `xmitk` | `CHAR(1)` | Indicator: Reconcil.Acct Ready for Input at Time of Posting? |
+| `IsManagedExternally` |  | |  | `cast( substring(skb1.wmeth, 1, 1) as fac_gl_acct_extern_ind )` | `CHAR(1)` | Indicator: account managed in external system |
+| `IsAutomaticallyPosted` |  | |  | `xintb` | `CHAR(1)` | Indicator: Is Account only Posted to Automatically? |
+| `LineItemDisplayIsEnabled` |  | |  | `xkres` | `CHAR(1)` | Indicator: Can Line Items Be Displayed by Account? |
+| `SupplementIsAllowed` |  | |  | `xnkon` | `CHAR(1)` | Indicator: Supplement for Automatic Postings ? |
+| `IsOpenItemManaged` |  | |  | `xopvw` | `CHAR(1)` | Indicator: Open Item Management? |
+| `InterestCalculationDate` |  | |  | `zindt` | `DATS(8)` | Key Date of Last Interest Calculation |
+| `IntrstCalcFrequencyInMonths` |  | |  | `zinrt` | `NUMC(2)` | Interest Calculation Frequency in Months |
+| `AcctgDocItmDisplaySequenceRule` |  | |  | `zuawa` | `CHAR(3)` | Key for sorting according to assignment numbers |
+| `AlternativeGLAccount` |  | |  | `cast(skb1.altkt as fis_alternativeglaccount preserving type )` | `CHAR(10)` | Alternative G/L Account Number In Company Code |
+| `JointVentureRecoveryCode` |  | |  | `recid` | `CHAR(2)` | Recovery Indicator |
+| `CommitmentItem` |  | |  | `fipos` | `CHAR(14)` | Commitment Item |
+| `CommitmentItemShortID` |  | |  | `cast(skb1.fipos as fmis_ci_internalname preserving type)` | `CHAR(14)` | Commitment Item Short ID |
+| `TaxCodeIsRequired` |  | |  | `xmwno` | `CHAR(1)` | Indicator: Tax code is not a required field |
+| `BalanceHasLocalCurrency` |  | |  | `xsalh` | `CHAR(1)` | Indicator: Manage Balances in Local Currency Only |
+| `ValuationGroup` |  | |  | `bewgp` | `CHAR(10)` | Valuation Group |
+| `APARToleranceGroup` |  | |  | `togru` | `CHAR(4)` | Tolerance Group for G/L Accounts |
+| `AccountIsBlockedForPosting` |  | |  | `xspeb` | `CHAR(1)` | Indicator: Is Account Blocked for Posting? |
+| `AccountIsMarkedForDeletion` |  | |  | `xloeb` | `CHAR(1)` | Indicator: Account Marked for Deletion? |
+| `ClearingIsLedgerGroupSpecific` |  | |  | `xlgclr` | `CHAR(1)` | Open Item Management by Ledger Group |
+| `CashPlanningGroup` |  | |  | `fdgrv` | `CHAR(10)` | Planning Group |
+| `IsCashFlowAccount` |  | |  | `xgkon` | `CHAR(1)` | Cash Receipt Account / Cash Disbursement Account |
+| `GLAcctInflationKey` |  | |  | `infky` | `CHAR(8)` | Inflation Key |
+| `FieldStatusGroup` |  | |  | `fstag` | `CHAR(4)` | Field status group |
+| `MultiCurrencyAccountingCode` |  | |  | `mcakey` | `CHAR(5)` | MCA Key |
+| `IsExtendedOpenItemManaged` |  | |  | `x_uj_clr` | `CHAR(1)` | Extended Open Item Management |
 | `_CompanyCode` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 | `_User` | | ✓ | | | | |

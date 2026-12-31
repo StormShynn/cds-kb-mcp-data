@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RevnAcctgContractCategory` | ✓ | |  | `contract_cat` |  |  |
+| `RevnAcctgContractCategory` | ✓ | |  | `contract_cat` | `CHAR(4)` | Contract Category |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -54,17 +54,17 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NFSourceDocumentNumber` | ✓ | | `_BR_NFItem` | `BR_NFSourceDocumentNumber` |  |  |
-| `BR_NotaFiscal` |  | | `_BR_NFDocument` | `BR_NotaFiscal` |  |  |
-| `BR_NFType` |  | | `_BR_NFDocument` | `BR_NFType` |  |  |
-| `BR_NFSNumber` |  | | `_BR_NFDocument` | `BR_NFSNumber` |  |  |
-| `BR_NFSVerificationCode` |  | | `_BR_NFDocument` | `BR_NFSVerificationCode` |  |  |
-| `BR_NFAuthznProtocolNumber` |  | | `_BR_NFDocument` | `BR_NFAuthznProtocolNumber` |  |  |
-| `BR_NFAuthznProtocolNumber16` |  | | `_BR_NFDocument` | `BR_NFAuthznProtocolNumber16` |  |  |
-| `BR_NFAuthenticationDate` |  | | `_BR_NFDocument` | `BR_NFAuthenticationDate` |  |  |
-| `BR_NFAuthenticationTime` |  | | `_BR_NFDocument` | `BR_NFAuthenticationTime` |  |  |
-| `BR_NFeRandomNumber` |  | | `_BR_NFeActive` | `BR_NFeRandomNumber` |  |  |
-| `IssuingType` |  | | `_BR_NFeActive` | `IssuingType` |  |  |
+| `BR_NFSourceDocumentNumber` | ✓ | | `_BR_NFItem` | `BR_NFSourceDocumentNumber` | `CHAR(35)` | Source Document Key |
+| `BR_NotaFiscal` |  | | `_BR_NFDocument` | `BR_NotaFiscal` | `NUMC(10)` | Document Number |
+| `BR_NFType` |  | | `_BR_NFDocument` | `BR_NFType` | `CHAR(2)` | Nota Fiscal Type |
+| `BR_NFSNumber` |  | | `_BR_NFDocument` | `BR_NFSNumber` | `CHAR(20)` | Service NF-e Number |
+| `BR_NFSVerificationCode` |  | | `_BR_NFDocument` | `BR_NFSVerificationCode` | `CHAR(20)` | Verification Code |
+| `BR_NFAuthznProtocolNumber` |  | | `_BR_NFDocument` | `BR_NFAuthznProtocolNumber` | `CHAR(15)` | Protocol Number |
+| `BR_NFAuthznProtocolNumber16` |  | | `_BR_NFDocument` | `BR_NFAuthznProtocolNumber16` | `CHAR(16)` | Protocol Number |
+| `BR_NFAuthenticationDate` |  | | `_BR_NFDocument` | `BR_NFAuthenticationDate` | `DATS(8)` | Processing Date |
+| `BR_NFAuthenticationTime` |  | | `_BR_NFDocument` | `BR_NFAuthenticationTime` | `TIMS(6)` | Processing Time |
+| `BR_NFeRandomNumber` |  | | `_BR_NFeActive` | `BR_NFeRandomNumber` | `CHAR(9)` | Random Number |
+| `IssuingType` |  | | `_BR_NFeActive` | `IssuingType` | `CHAR(1)` | Issuing Type |
 
 ## Source Code
 

@@ -41,25 +41,25 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `AccountingDocument` | ✓ | |  |  |  |  |
-| `FiscalYear` | ✓ | |  |  |  |  |
-| `TaxItem` | ✓ | |  |  |  |  |
-| `TaxItemUUID` | ✓ | |  |  |  |  |
-| `TaxCode` |  | |  |  |  |  |
-| `TaxBaseAmountInCoCodeCrcy` |  | |  | `cast( TaxBaseAmountInCoCodeCrcy as hwbas_shl)` |  |  |
-| `TaxBaseAmountInTransCrcy` |  | |  | `cast( TaxBaseAmountInTransCrcy as fwbas_shl )` |  |  |
-| `TaxAmountInCoCodeCrcy` |  | |  | `cast( TaxAmountInCoCodeCrcy as fis_mwsts )` |  |  |
-| `TaxAmountInTransCrcy` |  | |  | `cast( TaxAmountInTransCrcy as wmwst_shl )` |  |  |
-| `TransactionTypeDetermination` |  | |  |  |  |  |
-| `TaxAmountInRptgCrcy` |  | |  | `cast ( case when TaxDataSource = '2' then TaxAmountInRptgCrcy else case when CompanyCodeCountry = ReportingCountry and CompanyCodeCurrency = ReportingCurrency then TaxAmountInCoCodeCrcy else TaxAmountInRptgCrcy end end as glo_tax_amount_rptg_crcy )` |  |  |
-| `TaxBaseAmountInRptgCrcy` |  | |  | `cast ( case when TaxDataSource = '2' then TaxBaseAmountInRptgCrcy else case when CompanyCodeCountry = ReportingCountry and CompanyCodeCurrency = ReportingCurrency then TaxBaseAmountInCoCodeCrcy else TaxBaseAmountInRptgCrcy end end as glo_taxbase_amount_rptg_crcy )` |  |  |
-| `ReportingCountry` |  | |  |  |  |  |
-| `ReportingCurrency` |  | |  |  |  |  |
-| `CompanyCodeCurrency` |  | |  |  |  |  |
-| `TransactionCurrency` |  | |  |  |  |  |
-| `TaxDataSource` |  | |  |  |  |  |
-| `DebitCreditCode` |  | |  |  |  |  |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `AccountingDocument` | ✓ | |  |  | `CHAR(10)` | Document Number of an Accounting Document |
+| `FiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `TaxItem` | ✓ | |  |  | `NUMC(3)` | Number of Tax Line Item |
+| `TaxItemUUID` | ✓ | |  |  | `RAW(16)` | Tax Item UUID in Tax Register |
+| `TaxCode` |  | |  |  | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `TaxBaseAmountInCoCodeCrcy` |  | |  | `cast( TaxBaseAmountInCoCodeCrcy as hwbas_shl)` | `CURR(23)` | Tax Base Amount in Company Code Currency |
+| `TaxBaseAmountInTransCrcy` |  | |  | `cast( TaxBaseAmountInTransCrcy as fwbas_shl )` | `CURR(23)` | Tax Base Amount in Transaction Currency |
+| `TaxAmountInCoCodeCrcy` |  | |  | `cast( TaxAmountInCoCodeCrcy as fis_mwsts )` | `CURR(23)` | Signed Tax Amount in Company Code Currency |
+| `TaxAmountInTransCrcy` |  | |  | `cast( TaxAmountInTransCrcy as wmwst_shl )` | `CURR(23)` | Tax Amount in Transaction Currency |
+| `TransactionTypeDetermination` |  | |  |  | `CHAR(3)` | Transaction Key |
+| `TaxAmountInRptgCrcy` |  | |  | `cast ( case when TaxDataSource = '2' then TaxAmountInRptgCrcy else case when CompanyCodeCountry = ReportingCountry and CompanyCodeCurrency = ReportingCurrency then TaxAmountInCoCodeCrcy else TaxAmountInRptgCrcy end end as glo_tax_amount_rptg_crcy )` | `CURR(23)` | Tax Amount in Reporting Currency |
+| `TaxBaseAmountInRptgCrcy` |  | |  | `cast ( case when TaxDataSource = '2' then TaxBaseAmountInRptgCrcy else case when CompanyCodeCountry = ReportingCountry and CompanyCodeCurrency = ReportingCurrency then TaxBaseAmountInCoCodeCrcy else TaxBaseAmountInRptgCrcy end end as glo_taxbase_amount_rptg_crcy )` | `CURR(23)` | Tax Base Amount in Reporting Currency |
+| `ReportingCountry` |  | |  |  | `CHAR(3)` | Tax Reporting Country/Region |
+| `ReportingCurrency` |  | |  |  | `CUKY(5)` | Reporting Currency |
+| `CompanyCodeCurrency` |  | |  |  | `CUKY(5)` | Company Code Currency |
+| `TransactionCurrency` |  | |  |  | `CUKY(5)` | Transaction Currency |
+| `TaxDataSource` |  | |  |  | `NUMC(1)` | Source of Tax Data |
+| `DebitCreditCode` |  | |  |  | `CHAR(1)` | Debit/Credit Indicator |
 | `_CompanyCode` | | ✓ | | | | |
 | `_JournalEntry` | | ✓ | | | | |
 | `_OperationalAcctgDocItem` | | ✓ | | | | |

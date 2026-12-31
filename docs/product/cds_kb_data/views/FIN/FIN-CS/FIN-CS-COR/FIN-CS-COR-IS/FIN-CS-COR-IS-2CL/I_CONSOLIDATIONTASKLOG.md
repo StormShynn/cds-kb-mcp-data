@@ -40,29 +40,29 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnTaskLogUUID` | ✓ | |  | `cnsldtnlognumber` |  |  |
-| `ConsolidationChartOfAccounts` |  | |  | `cast(cnsldtnchartofaccounts as fincs_conschartofaccounts preserving type)` |  |  |
-| `ConsolidationGroup` |  | |  | `cast(cnsldtngroup as fincs_md_congr preserving type)` |  |  |
-| `ConsolidationUnit` |  | |  | `cast(cnsldtnunit as fincs_consolidationunit preserving type)` |  |  |
-| `ConsolidationVersion` |  | |  | `cast(cnsldtnversion as fincs_consolidationversion preserving type)` |  |  |
-| `ConsolidationTaskCategory` |  | |  | `cast(cnsldtntasktype as fincs_taskcategory preserving type)` |  |  |
-| `CnsldtnTaskLogExternalId` |  | |  | `cast(externalid as fincs_extid preserving type)` |  |  |
-| `CnsldtnTskRunBackgroundJobName` |  | |  | `cast(applicationjobname as fincs_taskrun_jobname_id preserving type)` |  |  |
-| `CnsldtnTaskRunBackgroundJob` |  | |  | `cast(applicationjobcount as fincs_taskrun_job_id preserving type)` |  |  |
-| `FiscalPeriod` |  | |  | `cast(fiscalperiod as fins_fiscalperiod preserving type)` |  |  |
-| `FiscalYear` |  | |  | `cast(fiscalyear as fis_gjahr_no_conv preserving type)` |  |  |
-| `CnsldtnTaskLogCreatedByUser` |  | |  | `cast(userid as fincs_tasklog_created_by preserving type)` |  |  |
-| `ConsolidationTask` |  | |  | `cast(cnsldtntask as fincs_tsk preserving type)` |  |  |
-| `ConsolidationDocumentType` |  | |  | `cast(cnsldtndocumenttype as fincs_documenttype preserving type)` |  |  |
-| `ConsolidationGroupCurrency` |  | |  | `cast(cnsldtngroupcurrency as fincs_groupcurrency preserving type)` |  |  |
-| `ConsolidationTaskStatus` |  | |  | `cast(status as fincs_taskrun_sts)` |  |  |
-| `CnsldtnTaskLogMessageType` |  | |  | `cast(status as fincs_msg_type preserving type)` |  |  |
-| `ConsolidationMethod` |  | |  | `cast(cnsldtnmethod as fincs_method preserving type)` |  |  |
-| `CnsldtnIsCumulative` |  | |  | `cast(is_cumulative as fincs_cum_indi preserving type)` |  |  |
-| `CnsldtnRptdDataUpdateMode` |  | |  | `cast(update_mode as fincs_rptdata_updmode preserving type)` |  |  |
-| `CnsldtnTskLgCreatedDateTime` |  | |  | `cast(createddatetime as fincs_tasklog_created_at preserving type)` |  |  |
-| `CnsldtnTaskLogHeaderDateTime` |  | |  | `cast(timestamp as fincs_timestamp preserving type)` |  |  |
-| `ConsolidationTaskRunIsTest` |  | |  | `cast(iscnsldtntestrun as fincs_taskrun_is_test preserving type)` |  |  |
+| `CnsldtnTaskLogUUID` | ✓ | |  | `cnsldtnlognumber` | `CHAR(32)` | Consolidation Log GUID |
+| `ConsolidationChartOfAccounts` |  | |  | `cast(cnsldtnchartofaccounts as fincs_conschartofaccounts preserving type)` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationGroup` |  | |  | `cast(cnsldtngroup as fincs_md_congr preserving type)` | `CHAR(18)` | Consolidation Group |
+| `ConsolidationUnit` |  | |  | `cast(cnsldtnunit as fincs_consolidationunit preserving type)` | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationVersion` |  | |  | `cast(cnsldtnversion as fincs_consolidationversion preserving type)` | `CHAR(3)` | Consolidation Version |
+| `ConsolidationTaskCategory` |  | |  | `cast(cnsldtntasktype as fincs_taskcategory preserving type)` | `CHAR(2)` | Consolidation Task Category |
+| `CnsldtnTaskLogExternalId` |  | |  | `cast(externalid as fincs_extid preserving type)` | `CHAR(60)` | External Reference ID |
+| `CnsldtnTskRunBackgroundJobName` |  | |  | `cast(applicationjobname as fincs_taskrun_jobname_id preserving type)` | `CHAR(32)` | Cnsldtn Task Run Background Job Name ID |
+| `CnsldtnTaskRunBackgroundJob` |  | |  | `cast(applicationjobcount as fincs_taskrun_job_id preserving type)` | `CHAR(8)` | Consolidation Task Run Background Job ID |
+| `FiscalPeriod` |  | |  | `cast(fiscalperiod as fins_fiscalperiod preserving type)` | `NUMC(3)` | Fiscal Period |
+| `FiscalYear` |  | |  | `cast(fiscalyear as fis_gjahr_no_conv preserving type)` | `NUMC(4)` | Fiscal Year |
+| `CnsldtnTaskLogCreatedByUser` |  | |  | `cast(userid as fincs_tasklog_created_by preserving type)` | `CHAR(12)` | Consolidation task log created by user |
+| `ConsolidationTask` |  | |  | `cast(cnsldtntask as fincs_tsk preserving type)` | `CHAR(10)` | Consolidation Task |
+| `ConsolidationDocumentType` |  | |  | `cast(cnsldtndocumenttype as fincs_documenttype preserving type)` | `CHAR(2)` | Document Type |
+| `ConsolidationGroupCurrency` |  | |  | `cast(cnsldtngroupcurrency as fincs_groupcurrency preserving type)` | `CUKY(5)` | Group Currency |
+| `ConsolidationTaskStatus` |  | |  | `cast(status as fincs_taskrun_sts)` | `CHAR(2)` | Consolidation Task Run Status |
+| `CnsldtnTaskLogMessageType` |  | |  | `cast(status as fincs_msg_type preserving type)` | `CHAR(1)` | Message Type |
+| `ConsolidationMethod` |  | |  | `cast(cnsldtnmethod as fincs_method preserving type)` | `CHAR(5)` | Method |
+| `CnsldtnIsCumulative` |  | |  | `cast(is_cumulative as fincs_cum_indi preserving type)` | `CHAR(1)` | Is Cumulative |
+| `CnsldtnRptdDataUpdateMode` |  | |  | `cast(update_mode as fincs_rptdata_updmode preserving type)` | `CHAR(1)` | Update Mode |
+| `CnsldtnTskLgCreatedDateTime` |  | |  | `cast(createddatetime as fincs_tasklog_created_at preserving type)` | `DEC(15)` | Consolidation Task log created on |
+| `CnsldtnTaskLogHeaderDateTime` |  | |  | `cast(timestamp as fincs_timestamp preserving type)` | `DEC(15)` | Timestamp |
+| `ConsolidationTaskRunIsTest` |  | |  | `cast(iscnsldtntestrun as fincs_taskrun_is_test preserving type)` | `CHAR(1)` | Consolidation Task Run Is Test |
 | `_ConsolidationTaskLogMessage` | | ✓ | | | | |
 | `_CnsldtnTskLgItmRclassfctn` | | ✓ | | | | |
 | `_CnsldtnTskLgItmCrcyTrnsltn` | | ✓ | | | | |

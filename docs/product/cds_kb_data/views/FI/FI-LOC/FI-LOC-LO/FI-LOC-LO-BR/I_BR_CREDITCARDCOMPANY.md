@@ -51,7 +51,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CreditCardBrand` | ✓ | |  | `cast (t_band as logbr_tband preserving type )` |  |  |
+| `CreditCardBrand` | ✓ | |  | `cast (t_band as logbr_tband preserving type )` | `CHAR(2)` | Credit Card Company |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

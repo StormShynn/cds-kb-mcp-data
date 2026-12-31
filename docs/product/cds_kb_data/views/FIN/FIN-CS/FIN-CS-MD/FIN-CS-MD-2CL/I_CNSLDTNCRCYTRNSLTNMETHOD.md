@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnCrcyTranslationMethod` | ✓ | |  | `cast ( ConsolidationMethod as fincs_crcy_trnsltn_method preserving type )` |  |  |
+| `CnsldtnCrcyTranslationMethod` | ✓ | |  | `cast ( ConsolidationMethod as fincs_crcy_trnsltn_method preserving type )` | `CHAR(5)` | Currency Translation Method |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

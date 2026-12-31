@@ -42,8 +42,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  |  |  |  |
-| `CostCenter` | ✓ | |  |  |  |  |
+| `ControllingArea` | ✓ | |  |  | `CHAR(4)` | Controlling Area |
+| `CostCenter` | ✓ | |  |  | `CHAR(10)` | Cost Center |
 
 ## Source Code
 

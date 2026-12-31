@@ -39,24 +39,24 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CashPoolAssignment` | ✓ | |  |  |  |  |
-| `CashPoolAssignmentText` |  | |  |  |  |  |
-| `CashPool` |  | |  |  |  |  |
-| `CashPoolAssgmtIsHeadBkAcct` |  | |  |  |  |  |
-| `CashPoolAssgmtIsDeleted` |  | |  |  |  |  |
-| `CashPoolAssgmtValdtyStrtDte` |  | |  |  |  |  |
-| `CashPoolAssgmtValdtyEndDte` |  | |  |  |  |  |
-| `BankAccountInternalID` |  | |  |  |  |  |
-| `PaymentMethod` |  | |  |  |  |  |
-| `TargetBalanceAmount` |  | |  |  |  |  |
-| `MinTransferAmount` |  | |  |  |  |  |
-| `MaxTransferAmount` |  | |  |  |  |  |
-| `Note` |  | |  |  |  |  |
-| `CreatedByUser` |  | |  | `CashPoolCreatedByUser` |  |  |
-| `LastChangedByUser` |  | |  | `CashPoolLastChangedByUser` |  |  |
-| `CreationDateTime` |  | |  | `CashPoolCreationDateTime` |  |  |
-| `LocalLastChangeDateTime` |  | |  | `CashPoolLastChangeDateTime` |  |  |
-| `BankAccountCurrency` |  | | `_BankAccount` | `BankAccountCurrency` |  |  |
+| `CashPoolAssignment` | ✓ | |  |  | `NUMC(10)` | Cash Pool Assignment ID |
+| `CashPoolAssignmentText` |  | |  |  | `CHAR(60)` | Text of Cash Pool Assignment |
+| `CashPool` |  | |  |  | `CHAR(10)` | Cash Pool Name |
+| `CashPoolAssgmtIsHeadBkAcct` |  | |  |  | `CHAR(1)` | Bank Account Assigned as Header Account |
+| `CashPoolAssgmtIsDeleted` |  | |  |  | `CHAR(1)` | Marked for Deletion |
+| `CashPoolAssgmtValdtyStrtDte` |  | |  |  | `DATS(8)` | Validity Start Date |
+| `CashPoolAssgmtValdtyEndDte` |  | |  |  | `DATS(8)` | Validity End Date |
+| `BankAccountInternalID` |  | |  |  | `NUMC(10)` | Bank Account Technical ID |
+| `PaymentMethod` |  | |  |  | `CHAR(1)` | Payment Method |
+| `TargetBalanceAmount` |  | |  |  | `CURR(23)` | Target Balance Amount for Subaccount |
+| `MinTransferAmount` |  | |  |  | `CURR(23)` | Minimum Transfer Amount for Subaccount |
+| `MaxTransferAmount` |  | |  |  | `CURR(23)` | Maximum Transfer Amount for Subaccount |
+| `Note` |  | |  |  | `CHAR(50)` | Reference Text for Subaccount |
+| `CreatedByUser` |  | |  | `CashPoolCreatedByUser` | `CHAR(12)` | Cash Pool Created By |
+| `LastChangedByUser` |  | |  | `CashPoolLastChangedByUser` | `CHAR(12)` | Cash Pool Changed By |
+| `CreationDateTime` |  | |  | `CashPoolCreationDateTime` | `DEC(21)` | Cash Pool Created At |
+| `LocalLastChangeDateTime` |  | |  | `CashPoolLastChangeDateTime` | `DEC(21)` | Cash Pool Changed At |
+| `BankAccountCurrency` |  | | `_BankAccount` | `BankAccountCurrency` | `CUKY(5)` | Currency Key |
 | `_BankAccount` | | ✓ | | | | |
 | `_IsDeletedText` | | ✓ | | | | |
 

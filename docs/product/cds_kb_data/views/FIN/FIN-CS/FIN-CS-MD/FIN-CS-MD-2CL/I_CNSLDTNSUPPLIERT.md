@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `Supplier` | ✓ | |  | `cast( _Source.Supplier as fincs_supplier preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.SupplierName as fincs_description_text_80 preserving type )` |  |  |
-| `SupplierName` |  | |  | `cast( _Source.SupplierName as fincs_suppliername preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `Supplier` | ✓ | |  | `cast( _Source.Supplier as fincs_supplier preserving type )` | `CHAR(10)` | Supplier |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.SupplierName as fincs_description_text_80 preserving type )` | `CHAR(80)` | Description |
+| `SupplierName` |  | |  | `cast( _Source.SupplierName as fincs_suppliername preserving type )` | `CHAR(80)` | Supplier Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_Supplier` | | ✓ | | | | |
 

@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessTransactionType` | ✓ | |  | `vrgng` |  |  |
-| `ControllingValueClassification` |  | |  | `psikz` |  |  |
-| `ControllingValueCategory` |  | |  | `wtkat` |  |  |
+| `BusinessTransactionType` | ✓ | |  | `vrgng` | `CHAR(4)` | Business Transaction |
+| `ControllingValueClassification` |  | |  | `psikz` | `CHAR(1)` | Classification By Primary (P) / Secondary (S) / Int.Act.A(I) |
+| `ControllingValueCategory` |  | |  | `wtkat` | `CHAR(1)` | Value Cat.: Actual(A) /Plan(P) /Budget(B) / Commitment(C) |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

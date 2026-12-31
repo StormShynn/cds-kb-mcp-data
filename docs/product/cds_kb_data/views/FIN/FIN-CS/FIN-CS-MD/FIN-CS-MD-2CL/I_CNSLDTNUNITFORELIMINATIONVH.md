@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnit` | ✓ | |  |  |  |  |
+| `ConsolidationUnit` | ✓ | |  |  | `CHAR(25)` | Consolidation Unit for Elimination |
 
 ## Source Code
 

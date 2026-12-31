@@ -39,9 +39,27 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `}` |  | |  | `recurse: { parent: ['ParentNode'], child: ['HierarchyNode'] }` |  |  |
-| `}]` |  | |  | `siblingsOrder: [{ by: 'HierarchyNodeSequence' }]` |  |  |
-| `'_Hierarchy'` |  | |  | `directory: '_Hierarchy'` |  |  |
+| `DivisionHierarchy` | ✓ | |  | `cast(hrrp_node_n.hryid as fis_hryid_division preserving type )` | `CHAR(40)` | Division Hierarchy |
+| `HierarchyNode` | ✓ | |  | `hrynode` | `CHAR(50)` | Hierarchy node |
+| `ValidityEndDate` | ✓ | |  | `cast(hrrp_node_n.hryvalto as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `cast(hrrp_node_n.hryvalfrom as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | |  | `parnode` | `CHAR(50)` | Hierarchy parent node |
+| `Division` |  | |  | `spart` | `CHAR(2)` | Division |
+| `HierarchyNodeSequence` |  | |  | `hryseqnbr` | `NUMC(6)` | Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | |  | `hrylevel` | `NUMC(6)` | Hierarchy Level |
+| `NodeType` |  | |  | `nodetype` | `CHAR(1)` | Hierarchy node type |
+| `HierarchyNodeVal` |  | |  | `nodevalue` | `CHAR(40)` | Node value |
+| `_Text` | | ✓ | | | | |
+| `_Division` | | ✓ | | | | |
+| `_Hierarchy` | | ✓ | | | | |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_Text` | `I_DivisionHierarchyNodeText` | [0..*] |
+| `_Division` | `I_Division` | [0..1] |
+| `_Hierarchy` | `I_DivisionHierarchy` | [1..1] |
 
 ## Source Code
 

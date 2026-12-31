@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `ReversalReason` | ✓ | |  | `stgrd` |  |  |
-| `ReversalReasonName` |  | |  | `cast ( t041ct.txt40 as fac_rvsl_rsn_name preserving type )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `ReversalReason` | ✓ | |  | `stgrd` | `CHAR(2)` | Reason for Reversal or Inverse Posting |
+| `ReversalReasonName` |  | |  | `cast ( t041ct.txt40 as fac_rvsl_rsn_name preserving type )` | `CHAR(40)` | Reversal Reason Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

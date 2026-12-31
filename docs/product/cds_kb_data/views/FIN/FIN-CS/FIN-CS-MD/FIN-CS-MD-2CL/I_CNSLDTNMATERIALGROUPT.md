@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` |  |  |
-| `MaterialGroup` | ✓ | |  | `cast ( _Source.MaterialGroup as fincs_materialgroup preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.MaterialGroupName as fincs_description_text_20 preserving type )` |  |  |
-| `MaterialGroupName` |  | |  | `cast( _Source.MaterialGroupName as fincs_materialgroupname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | |  | `cast( _Source.Language as spras preserving type )` | `LANG(1)` | Language Key |
+| `MaterialGroup` | ✓ | |  | `cast ( _Source.MaterialGroup as fincs_materialgroup preserving type )` | `CHAR(9)` | Material Group |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.MaterialGroupName as fincs_description_text_20 preserving type )` | `CHAR(20)` | Description |
+| `MaterialGroupName` |  | |  | `cast( _Source.MaterialGroupName as fincs_materialgroupname preserving type )` | `CHAR(20)` | Material Group Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_MaterialGroup` | | ✓ | | | | |
 

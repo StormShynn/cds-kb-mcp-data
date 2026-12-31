@@ -53,31 +53,31 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `AccountingDocument` | ✓ | |  |  |  |  |
-| `FiscalYear` | ✓ | |  |  |  |  |
-| `AccountingDocumentItem` | ✓ | |  |  |  |  |
-| `Cheque` |  | |  |  |  |  |
-| `BillOfExchangeIssueDate` |  | |  |  |  |  |
-| `BillOfExchangeUsageDate` |  | |  |  |  |  |
-| `PlannedBillOfExchangeUsage` |  | |  |  |  |  |
-| `BillOfExchangeDrawer` |  | |  |  |  |  |
-| `BillOfExchangeDrawerCityName` |  | |  |  |  |  |
-| `BillOfExchangeDrawee` |  | |  |  |  |  |
-| `BillOfExchangeDraweeCityName` |  | |  |  |  |  |
-| `BillOfExchangeIsAccepted` |  | |  |  |  |  |
-| `Region` |  | |  |  |  |  |
-| `BillOfExchangeDocumentStatus` |  | |  |  |  |  |
-| `BillOfExchangeProtest` |  | |  |  |  |  |
-| `BillOfExchangeIsOnDemand` |  | |  |  |  |  |
-| `BusinessPlace` |  | |  |  |  |  |
-| `BusinessSectionCode` |  | |  |  |  |  |
-| `BillOfExchangePortfolio` |  | |  |  |  |  |
-| `BillOfExchangeDataAgingDate` |  | |  |  |  |  |
-| `IsBusinessPurposeCompleted` |  | |  | `cast ( IsBusinessPurposeCompleted as cvp_xblck preserving type )` |  |  |
-| `AuthorizationGroup` |  | |  | `cast ( AuthorizationGroup as brgru preserving type )` |  |  |
-| `BillOfExchangeUsageDocument` |  | | `_OperationalAcctgDocItem` | `BillOfExchangeUsageDocument` |  |  |
-| `BillOfExchangeUsage` |  | | `_OperationalAcctgDocItem` | `BillOfExchangeUsage` |  |  |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `AccountingDocument` | ✓ | |  |  | `CHAR(10)` | Document Number of an Accounting Document |
+| `FiscalYear` | ✓ | |  |  | `NUMC(4)` | Fiscal Year |
+| `AccountingDocumentItem` | ✓ | |  |  | `NUMC(3)` | Number of Line Item Within Accounting Document |
+| `Cheque` |  | |  |  | `CHAR(13)` | Check number |
+| `BillOfExchangeIssueDate` |  | |  |  | `DATS(8)` | Bill of Exchange Issue Date |
+| `BillOfExchangeUsageDate` |  | |  |  | `DATS(8)` | Date of Bill of Exchange Usage |
+| `PlannedBillOfExchangeUsage` |  | |  |  | `CHAR(1)` | Planned Usage of the Bill of Exchange |
+| `BillOfExchangeDrawer` |  | |  |  | `CHAR(30)` | Name of Bill of Exchange Drawer |
+| `BillOfExchangeDrawerCityName` |  | |  |  | `CHAR(30)` | City of Bill of Exchange Drawer |
+| `BillOfExchangeDrawee` |  | |  |  | `CHAR(30)` | Bill of Exchange Drawee |
+| `BillOfExchangeDraweeCityName` |  | |  |  | `CHAR(30)` | City of Bill of Exchange Drawee |
+| `BillOfExchangeIsAccepted` |  | |  |  | `CHAR(1)` | Indicator: Bill of Exchange Was Accepted |
+| `Region` |  | |  |  | `CHAR(3)` | Region (State, Province, County) |
+| `BillOfExchangeDocumentStatus` |  | |  |  | `CHAR(1)` | Bill of Exchange Status |
+| `BillOfExchangeProtest` |  | |  |  | `CHAR(1)` | Indicator for the Bill of Exchange Protest |
+| `BillOfExchangeIsOnDemand` |  | |  |  | `CHAR(1)` | Indicator: Bill on Demand |
+| `BusinessPlace` |  | |  |  | `CHAR(4)` | Business Place |
+| `BusinessSectionCode` |  | |  |  | `CHAR(4)` | Section Code |
+| `BillOfExchangePortfolio` |  | |  |  | `CHAR(10)` | Bill of Exchange Portfolio |
+| `BillOfExchangeDataAgingDate` |  | |  |  | `DATS(8)` | Data Filter Value for Data Aging |
+| `IsBusinessPurposeCompleted` |  | |  | `cast ( IsBusinessPurposeCompleted as cvp_xblck preserving type )` | `CHAR(1)` | Business Purpose Completed Flag |
+| `AuthorizationGroup` |  | |  | `cast ( AuthorizationGroup as brgru preserving type )` | `CHAR(4)` | Authorization Group |
+| `BillOfExchangeUsageDocument` |  | | `_OperationalAcctgDocItem` | `BillOfExchangeUsageDocument` | `CHAR(10)` | Bill of Exchange Usage Document |
+| `BillOfExchangeUsage` |  | | `_OperationalAcctgDocItem` | `BillOfExchangeUsage` | `CHAR(1)` | Bill of Exchange Usage Type |
 | `_OperationalAcctgDocItem` | | ✓ | | | | |
 
 ## Source Code

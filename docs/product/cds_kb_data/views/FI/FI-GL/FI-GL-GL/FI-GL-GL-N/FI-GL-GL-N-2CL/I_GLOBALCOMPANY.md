@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Company` | ✓ | |  | `rcomp` |  |  |
-| `CompanyName` |  | |  | `cast(name1 as fis_company_name preserving type )` |  |  |
-| `CompanyCurrency` |  | |  | `curr` |  |  |
-| `CompanyLanguage` |  | |  | `langu` |  |  |
+| `Company` | ✓ | |  | `rcomp` | `CHAR(6)` | Company |
+| `CompanyName` |  | |  | `cast(name1 as fis_company_name preserving type )` | `CHAR(30)` | Company Name |
+| `CompanyCurrency` |  | |  | `curr` | `CUKY(5)` | Local Currency |
+| `CompanyLanguage` |  | |  | `langu` | `LANG(1)` | Language Key |
 
 ## Source Code
 

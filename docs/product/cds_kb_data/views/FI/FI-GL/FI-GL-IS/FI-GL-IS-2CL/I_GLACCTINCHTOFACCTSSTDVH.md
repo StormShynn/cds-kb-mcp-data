@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  |  |  |  |
-| `GLAccount` | ✓ | |  |  |  |  |
-| `GLAccountExternal` |  | |  | `cast( GLAccountExternal as fac_sakan )` |  |  |
+| `ChartOfAccounts` | ✓ | |  |  | `CHAR(4)` | Chart of Accounts |
+| `GLAccount` | ✓ | |  |  | `CHAR(10)` | G/L Account Number |
+| `GLAccountExternal` |  | |  | `cast( GLAccountExternal as fac_sakan )` | `CHAR(10)` | G/L Account Number |
 | `_Text` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 

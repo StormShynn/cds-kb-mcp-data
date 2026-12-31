@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ProfitCenterDerivationSrceType` | ✓ | |  |  |  |  |
-| `ProfitCenterDrvtnSrceTypeName` | ✓ | |  | `case when _Text[1:Language=$session.system_language].ProfitCenterDrvtnSrceTypeName is null then _Text[1:Language='E'].ProfitCenterDrvtnSrceTypeName else _Text[1:Language=$session.system_language].ProfitCenterDrvtnSrceTypeName end` |  |  |
+| `ProfitCenterDerivationSrceType` | ✓ | |  |  | `CHAR(2)` | Profit Center Derivation Source |
+| `ProfitCenterDrvtnSrceTypeName` | ✓ | |  | `case when _Text[1:Language=$session.system_language].ProfitCenterDrvtnSrceTypeName is null then _Text[1:Language='E'].ProfitCenterDrvtnSrceTypeName else _Text[1:Language=$session.system_language].ProfitCenterDrvtnSrceTypeName end` | `CHAR(60)` | Short Text for Fixed Values |
 
 ## Source Code
 

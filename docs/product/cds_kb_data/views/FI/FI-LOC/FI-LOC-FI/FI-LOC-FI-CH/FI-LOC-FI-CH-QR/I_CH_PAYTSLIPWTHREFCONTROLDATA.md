@@ -39,21 +39,21 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PaytSlipWthRefSubscriber` | ✓ | |  | `teiln` |  |  |
-| `Customer` | ✓ | |  | `kunid` |  |  |
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `IsLeadingCompanyCode` |  | |  | `buflg` |  |  |
-| `AcctDetnFreeDefinedAttribute` |  | |  | `sakoz` |  |  |
-| `AccountingDocumentNumberOffset` |  | |  | `ofset` |  |  |
-| `AccountingDocumentNumberLength` |  | |  | `lblnr` |  |  |
-| `CustomerNumberOffset` |  | |  | `ofknd` |  |  |
-| `CustomerNumberLength` |  | |  | `lkdnr` |  |  |
-| `SalesOrganization` |  | |  | `vkorg` |  |  |
-| `Bank` |  | |  | `bankl` |  |  |
-| `PaytSlipWthRefIsNotPrinted` |  | |  | `notakt` |  |  |
-| `PaytSlipWthRefProcedure` |  | |  | `verfa` |  |  |
-| `DunningNoticeIsPrinted` |  | |  | `xmesr` |  |  |
-| `OriginApplication` |  | |  | `applk` |  |  |
+| `PaytSlipWthRefSubscriber` | ✓ | |  | `teiln` | `NUMC(9)` | ISR Subscriber Number |
+| `Customer` | ✓ | |  | `kunid` | `CHAR(15)` | Customer ID Number |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code of ISR Subscriber |
+| `IsLeadingCompanyCode` |  | |  | `buflg` | `CHAR(1)` | Leading Company Code |
+| `AcctDetnFreeDefinedAttribute` |  | |  | `sakoz` | `CHAR(10)` | Bank Statement: Account Modification |
+| `AccountingDocumentNumberOffset` |  | |  | `ofset` | `NUMC(2)` | Offset of Document Number in the ISR Reference Number |
+| `AccountingDocumentNumberLength` |  | |  | `lblnr` | `NUMC(2)` | Document Number Length |
+| `CustomerNumberOffset` |  | |  | `ofknd` | `NUMC(2)` | Offset of Customer Number in the ISR Reference Number |
+| `CustomerNumberLength` |  | |  | `lkdnr` | `NUMC(2)` | Length of Customer Number |
+| `SalesOrganization` |  | |  | `vkorg` | `CHAR(4)` | Sales Organization |
+| `Bank` |  | |  | `bankl` | `CHAR(15)` | Bank No.for Billing Document and Dunning Printout with ISR |
+| `PaytSlipWthRefIsNotPrinted` |  | |  | `notakt` | `CHAR(1)` | Indicator: Do Not Print ISR |
+| `PaytSlipWthRefProcedure` |  | |  | `verfa` | `NUMC(2)` | ISR Procedure |
+| `DunningNoticeIsPrinted` |  | |  | `xmesr` | `CHAR(1)` | Indicator: Printing of Dunning Notices with ISR |
+| `OriginApplication` |  | |  | `applk` | `CHAR(6)` | Application Indicator |
 | `_Customer` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_SalesOrganization` | | ✓ | | | | |

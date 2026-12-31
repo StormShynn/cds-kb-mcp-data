@@ -38,7 +38,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PerfOblgnEventType` | ✓ | |  | `event_type` |  |  |
+| `PerfOblgnEventType` | ✓ | |  | `event_type` | `CHAR(2)` | Event Type |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

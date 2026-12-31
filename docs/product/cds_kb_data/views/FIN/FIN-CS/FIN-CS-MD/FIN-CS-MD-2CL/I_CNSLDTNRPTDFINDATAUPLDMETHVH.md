@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnRptdFinDataUploadMethod` | ✓ | | `_Source` | `CnsldtnRptdFinDataUploadMethod` |  |  |
-| `CnsldtnRptdFinDataUpldMethText` |  | |  | `cast(_Source._Text[1: Language=$session.system_language].CnsldtnRptdFinDataUpldMethText as fincs_description_text_30 preserving type )` |  |  |
+| `CnsldtnRptdFinDataUploadMethod` | ✓ | | `_Source` | `CnsldtnRptdFinDataUploadMethod` | `CHAR(5)` | Reported Financial Data Upload Method |
+| `CnsldtnRptdFinDataUpldMethText` |  | |  | `cast(_Source._Text[1: Language=$session.system_language].CnsldtnRptdFinDataUpldMethText as fincs_description_text_30 preserving type )` | `CHAR(30)` | Description |
 
 ## Source Code
 

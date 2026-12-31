@@ -39,15 +39,15 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyNodeText` | `Language` |  |  |
-| `FinancialManagementArea` | ✓ | |  | `cast (left(_HierarchyNodeText.HierarchyNodeClass, 4 ) as fincs_financialmanagementarea preserving type )` |  |  |
-| `CnsldtnFundHierarchy` | ✓ | |  | `cast(_HierarchyNodeText.UniversalHierarchy as fincs_fundhierarchy preserving type )` |  |  |
-| `HierarchyNode` | ✓ | | `_HierarchyNodeText` | `HierarchyNode` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyNodeText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyNodeText` | `ValidityStartDate` |  |  |
-| `ParentNode` |  | | `_HierarchyNodeText` | `ParentNode` |  |  |
-| `HierarchyVersion` |  | | `_HierarchyNodeText` | `HierarchyVersion` |  |  |
-| `HierarchyNodeText` |  | | `_HierarchyNodeText` | `HierarchyNodeText` |  |  |
+| `Language` | ✓ | | `_HierarchyNodeText` | `Language` | `LANG(1)` | Language Key |
+| `FinancialManagementArea` | ✓ | |  | `cast (left(_HierarchyNodeText.HierarchyNodeClass, 4 ) as fincs_financialmanagementarea preserving type )` | `CHAR(4)` | Financial Management Area |
+| `CnsldtnFundHierarchy` | ✓ | |  | `cast(_HierarchyNodeText.UniversalHierarchy as fincs_fundhierarchy preserving type )` | `CHAR(40)` | Fund Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNodeText` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierarchyNodeText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyNodeText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | | `_HierarchyNodeText` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNodeText` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `HierarchyNodeText` |  | | `_HierarchyNodeText` | `HierarchyNodeText` | `CHAR(50)` | Consolidation Hierarchy Node Description |
 | `_FinancialManagementArea` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 

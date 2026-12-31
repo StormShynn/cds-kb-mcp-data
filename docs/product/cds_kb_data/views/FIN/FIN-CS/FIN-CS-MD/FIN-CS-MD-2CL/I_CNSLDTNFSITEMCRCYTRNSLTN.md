@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemCrcyTranslation` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemcrcytranslation preserving type )` |  |  |
+| `CnsldtnFSItemCrcyTranslation` | ✓ | |  | `cast( _FSItemAttribValue.CnsldtnFSItemAttributeValue as fincs_fsitemcrcytranslation preserving type )` | `CHAR(30)` | Currency Translation Selection Attribute |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

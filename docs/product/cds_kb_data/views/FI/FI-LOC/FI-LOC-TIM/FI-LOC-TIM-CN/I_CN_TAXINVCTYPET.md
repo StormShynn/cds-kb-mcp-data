@@ -40,9 +40,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CN_TaxInvcType` | ✓ | |  |  |  |  |
-| `Language` | ✓ | |  |  |  |  |
-| `CN_TaxInvcTypeTxt` |  | |  |  |  |  |
+| `CN_TaxInvcType` | ✓ | |  |  | `CHAR(1)` | China Tax Invoice Type |
+| `Language` | ✓ | |  |  | `LANG(1)` | Language Key |
+| `CN_TaxInvcTypeTxt` |  | |  |  | `CHAR(100)` | China Tax Invoice Type Description |
 | `_Language` | | ✓ | | | | |
 | `_TaxInvcType` | | ✓ | | | | |
 

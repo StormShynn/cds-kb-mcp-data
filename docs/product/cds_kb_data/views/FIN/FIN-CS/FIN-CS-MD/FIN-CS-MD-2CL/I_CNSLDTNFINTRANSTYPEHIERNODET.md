@@ -39,14 +39,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `CnsldtnFinTransTypeHierarchy` | ✓ | |  | `cast(_Source.CnsldtnUniversalHierarchy as fincs_fintransactiontypehier preserving type )` |  |  |
-| `HierarchyNode` | ✓ | | `_Source` | `HierarchyNode` |  |  |
-| `ValidityEndDate` | ✓ | | `_Source` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_Source` | `ValidityStartDate` |  |  |
-| `ParentNode` |  | | `_Source` | `ParentNode` |  |  |
-| `HierarchyVersion` |  | | `_Source` | `HierarchyVersion` |  |  |
-| `HierarchyNodeText` |  | | `_Source` | `HierarchyNodeText` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnFinTransTypeHierarchy` | ✓ | |  | `cast(_Source.CnsldtnUniversalHierarchy as fincs_fintransactiontypehier preserving type )` | `CHAR(42)` | Consolidation Transaction Type Hierarchy |
+| `HierarchyNode` | ✓ | | `_Source` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_Source` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_Source` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | | `_Source` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_Source` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `HierarchyNodeText` |  | | `_Source` | `HierarchyNodeText` | `CHAR(50)` | Consolidation Hierarchy Node Description |
 | `_Hierarchy` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

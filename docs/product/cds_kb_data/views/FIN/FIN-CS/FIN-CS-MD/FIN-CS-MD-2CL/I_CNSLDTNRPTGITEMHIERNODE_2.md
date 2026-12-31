@@ -40,17 +40,17 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( left( _HierarchyNode.HierarchyNodeClass, 2) as fincs_conschartofaccounts preserving type )` |  |  |
-| `ConsolidationReportingItemHier` | ✓ | |  | `cast( substring( _HierarchyNode.UniversalHierHierarchyID, 9, 10 ) as fincs_reportingitemhierarchy preserving type )` |  |  |
-| `HierarchyNode` | ✓ | | `_HierarchyNode` | `HierarchyNode` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyNode` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyNode` | `ValidityStartDate` |  |  |
-| `ParentNode` |  | | `_HierarchyNode` | `ParentNode` |  |  |
-| `HierarchyVersion` |  | | `_HierarchyNode` | `HierarchyVersion` |  |  |
-| `ConsolidationReportingItem` |  | |  | `cast( left(_HierarchyNode.UniversalHierarchyLeafValue, 10) as fincs_reportingitem preserving type )` |  |  |
-| `HierarchyNodeSequence` |  | | `_HierarchyNode` | `HierarchyNodeSequence` |  |  |
-| `HierarchyNodeLevel` |  | | `_HierarchyNode` | `HierarchyNodeLevel` |  |  |
-| `NodeType` |  | | `_HierarchyNode` | `NodeType` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( left( _HierarchyNode.HierarchyNodeClass, 2) as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `ConsolidationReportingItemHier` | ✓ | |  | `cast( substring( _HierarchyNode.UniversalHierHierarchyID, 9, 10 ) as fincs_reportingitemhierarchy preserving type )` | `CHAR(10)` | Reporting Item Hierarchy |
+| `HierarchyNode` | ✓ | | `_HierarchyNode` | `HierarchyNode` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | | `_HierarchyNode` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyNode` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | | `_HierarchyNode` | `ParentNode` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `HierarchyVersion` |  | | `_HierarchyNode` | `HierarchyVersion` | `NUMC(15)` | Consolidation Hierarchy Version |
+| `ConsolidationReportingItem` |  | |  | `cast( left(_HierarchyNode.UniversalHierarchyLeafValue, 10) as fincs_reportingitem preserving type )` | `CHAR(10)` | Reporting Item |
+| `HierarchyNodeSequence` |  | | `_HierarchyNode` | `HierarchyNodeSequence` | `NUMC(6)` | Consolidation Hierarchy Sequence Number |
+| `HierarchyNodeLevel` |  | | `_HierarchyNode` | `HierarchyNodeLevel` | `NUMC(6)` | Consolidation Hierarchy Level |
+| `NodeType` |  | | `_HierarchyNode` | `NodeType` | `CHAR(1)` | Consolidation Hierarchy Node Type |
 | `_ReportingItem` | | ✓ | | | | |
 | `_Hierarchy` | | ✓ | | | | |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |

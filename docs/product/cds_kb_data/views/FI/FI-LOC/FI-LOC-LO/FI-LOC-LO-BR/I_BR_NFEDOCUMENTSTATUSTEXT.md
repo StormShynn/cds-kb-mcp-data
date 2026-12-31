@@ -58,9 +58,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` |  |  |
-| `BR_NFeDocumentStatus` | ✓ | |  | `cast( substring( domvalue_l, 1, 1 ) as logbr_nfedocstatus preserving type )` |  |  |
-| `BR_NFeDocumentStatusDesc` |  | |  | `ddtext` |  |  |
+| `Language` | ✓ | |  | `cast( ddlanguage as spras preserving type )` | `LANG(1)` | Language Key |
+| `BR_NFeDocumentStatus` | ✓ | |  | `cast( substring( domvalue_l, 1, 1 ) as logbr_nfedocstatus preserving type )` | `CHAR(1)` | Document Status |
+| `BR_NFeDocumentStatusDesc` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_BR_NFeDocumentStatus` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

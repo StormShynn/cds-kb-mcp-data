@@ -53,9 +53,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `VehicleFuelType` | ✓ | |  | `cast ( tpcomb as logbr_vehiclefueltype preserving type )` |  |  |
-| `VehicleFuelTypeDesc` |  | |  | `cast( tpcombt as logbr_vehiclefueldescription preserving type )` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `VehicleFuelType` | ✓ | |  | `cast ( tpcomb as logbr_vehiclefueltype preserving type )` | `CHAR(2)` | Vehicle Fuel Type |
+| `VehicleFuelTypeDesc` |  | |  | `cast( tpcombt as logbr_vehiclefueldescription preserving type )` | `CHAR(60)` | Vehicle Fuel Description |
 | `_VehicleFuelType` | | ✓ | | | | |
 | `_Language` | | ✓ | | | | |
 

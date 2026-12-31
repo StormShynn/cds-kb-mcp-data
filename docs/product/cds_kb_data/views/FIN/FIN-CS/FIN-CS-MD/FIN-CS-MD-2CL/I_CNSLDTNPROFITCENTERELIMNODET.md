@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_nodet` | `spras` |  |  |
-| `ControllingArea` | ✓ | |  | `cast(_nodet.kokrs as fincs_controllingarea preserving type )` |  |  |
-| `ProfitCenter` | ✓ | |  | `cast(left(_nodet.nodevalue, 25) as fincs_elim_profitcenter preserving type )` |  |  |
-| `ProfitCenterName` |  | |  | `cast(left(_nodet.nodetxt, 50) as fincs_profitcenter_desc preserving type )` |  |  |
+| `Language` | ✓ | | `_nodet` | `spras` | `LANG(1)` | Language Key |
+| `ControllingArea` | ✓ | |  | `cast(_nodet.kokrs as fincs_controllingarea preserving type )` | `CHAR(4)` | Controlling Area |
+| `ProfitCenter` | ✓ | |  | `cast(left(_nodet.nodevalue, 25) as fincs_elim_profitcenter preserving type )` | `CHAR(25)` | Consolidation Profit Center for Elimination |
+| `ProfitCenterName` |  | |  | `cast(left(_nodet.nodetxt, 50) as fincs_profitcenter_desc preserving type )` | `CHAR(50)` | Profit Center Description |
 | `_Language` | | ✓ | | | | |
 | `_ControllingArea` | | ✓ | | | | |
 | `_ProfitCenter` | | ✓ | | | | |

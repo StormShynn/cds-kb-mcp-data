@@ -54,25 +54,25 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BR_NotaFiscal` | ✓ | |  | `docnum` |  |  |
-| `BR_NFeDocumentStatus` |  | |  | `docsta` |  |  |
-| `BR_NFIsCanceled` |  | |  | `cancel` |  |  |
-| `Region` |  | |  | `regio` |  |  |
-| `BR_NFeIssueYear` |  | |  | `cast(NFeActive.nfyear as logbr_year preserving type)` |  |  |
-| `BR_NFeIssueMonth` |  | |  | `nfmonth` |  |  |
-| `BR_NFeAccessKeyCNPJOrCPF` |  | |  | `stcd1` |  |  |
-| `BR_NFeModel` |  | |  | `cast(NFeActive.model as logbr_model preserving type)` |  |  |
-| `BR_NFeSeries` |  | |  | `cast(NFeActive.serie as logbr_nf_series preserving type)` |  |  |
-| `BR_NFeNumber` |  | |  | `cast(NFeActive.nfnum9 as logbr_nfnum9 preserving type)` |  |  |
-| `BR_NFeRandomNumber` |  | |  | `cast(ltrim(NFeActive.docnum9, '0') as logbr_docnum9 preserving type)` |  |  |
-| `BR_NFeCheckDigit` |  | |  | `cast(NFeActive.cdv as logbr_checkdigit preserving type)` |  |  |
-| `BR_NFAuthznProtocolNumber` |  | |  | `authcod` |  |  |
-| `BR_NFAuthznProtocolNumber16` |  | |  | `authcod16` |  |  |
-| `BR_NFActionRequestedCode` |  | |  | `action_requ` |  |  |
-| `BR_NFEnvironmentType` |  | |  | `tpamb` |  |  |
-| `BR_NFAuthenticationDate` |  | |  | `cast(NFeActive.authdate as logbr_authdate preserving type )` |  |  |
-| `BR_NFAuthenticationTime` |  | |  | `cast(NFeActive.authtime as logbr_authtime preserving type )` |  |  |
-| `IssuingType` |  | |  | `cast(NFeActive.tpemis as logbr_nfe_tpemis preserving type)` |  |  |
+| `BR_NotaFiscal` | ✓ | |  | `docnum` | `NUMC(10)` | Document Number |
+| `BR_NFeDocumentStatus` |  | |  | `docsta` | `CHAR(1)` | Document Status |
+| `BR_NFIsCanceled` |  | |  | `cancel` | `CHAR(1)` | Canceled |
+| `Region` |  | |  | `regio` | `CHAR(2)` | Region of Document Issuer |
+| `BR_NFeIssueYear` |  | |  | `cast(NFeActive.nfyear as logbr_year preserving type)` | `CHAR(2)` | Year |
+| `BR_NFeIssueMonth` |  | |  | `nfmonth` | `CHAR(2)` | Month of Document Date |
+| `BR_NFeAccessKeyCNPJOrCPF` |  | |  | `stcd1` | `CHAR(14)` | CNPJ/CPF Number of Document Issuer |
+| `BR_NFeModel` |  | |  | `cast(NFeActive.model as logbr_model preserving type)` | `NUMC(2)` | Nota Fiscal Model |
+| `BR_NFeSeries` |  | |  | `cast(NFeActive.serie as logbr_nf_series preserving type)` | `CHAR(3)` | Nota Fiscal Series |
+| `BR_NFeNumber` |  | |  | `cast(NFeActive.nfnum9 as logbr_nfnum9 preserving type)` | `CHAR(9)` | Nine-Digit Number |
+| `BR_NFeRandomNumber` |  | |  | `cast(ltrim(NFeActive.docnum9, '0') as logbr_docnum9 preserving type)` | `CHAR(9)` | Random Number |
+| `BR_NFeCheckDigit` |  | |  | `cast(NFeActive.cdv as logbr_checkdigit preserving type)` | `CHAR(1)` | Check Digit |
+| `BR_NFAuthznProtocolNumber` |  | |  | `authcod` | `CHAR(15)` | Protocol Number |
+| `BR_NFAuthznProtocolNumber16` |  | |  | `authcod16` | `CHAR(16)` | Protocol Number |
+| `BR_NFActionRequestedCode` |  | |  | `action_requ` | `CHAR(1)` | Required Process Step |
+| `BR_NFEnvironmentType` |  | |  | `tpamb` | `CHAR(1)` | Type of Environment (Test or Production) |
+| `BR_NFAuthenticationDate` |  | |  | `cast(NFeActive.authdate as logbr_authdate preserving type )` | `DATS(8)` | Processing Date |
+| `BR_NFAuthenticationTime` |  | |  | `cast(NFeActive.authtime as logbr_authtime preserving type )` | `TIMS(6)` | Processing Time |
+| `IssuingType` |  | |  | `cast(NFeActive.tpemis as logbr_nfe_tpemis preserving type)` | `CHAR(1)` | Issuing Type |
 | `_BR_IssuingType` | | ✓ | | | | |
 | `_BR_NFeModel` | | ✓ | | | | |
 

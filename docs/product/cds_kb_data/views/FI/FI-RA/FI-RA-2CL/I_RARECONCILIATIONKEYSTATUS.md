@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RevnAcctgRecnclnKeyStatus` | ✓ | |  | `cast(dd07l.domvalue_l as farr_recon_key_status)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `RevnAcctgRecnclnKeyStatus` | ✓ | |  | `cast(dd07l.domvalue_l as farr_recon_key_status)` | `CHAR(1)` | Status of Revenue Reconciliation Key |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

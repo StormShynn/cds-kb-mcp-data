@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(dd07t.ddlanguage as spras preserving type)` |  |  |
-| `RAPerfOblgnDistinctType` | ✓ | |  | `cast(dd07t.domvalue_l as farr_distinct)` |  |  |
-| `RAPerfOblgnDistinctTypeName` |  | |  | `ddtext` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `Language` | ✓ | |  | `cast(dd07t.ddlanguage as spras preserving type)` | `LANG(1)` | Language Key |
+| `RAPerfOblgnDistinctType` | ✓ | |  | `cast(dd07t.domvalue_l as farr_distinct)` | `CHAR(1)` | Performance Obligation Composition |
+| `RAPerfOblgnDistinctTypeName` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Language` | | ✓ | | | | |
 | `_RAPerfOblgnDistinctType` | | ✓ | | | | |
 

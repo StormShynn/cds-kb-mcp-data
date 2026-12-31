@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnCrcyTranslationMethod` | ✓ | |  |  |  |  |
-| `CnsldtnCrcyTrnsltnMethodText` |  | |  | `cast(_Text[1: Language=$session.system_language].CnsldtnCrcyTrnsltnMethodText as fincs_description_text_30 preserving type )` |  |  |
+| `CnsldtnCrcyTranslationMethod` | ✓ | |  |  | `CHAR(5)` | Currency Translation Method |
+| `CnsldtnCrcyTrnsltnMethodText` |  | |  | `cast(_Text[1: Language=$session.system_language].CnsldtnCrcyTrnsltnMethodText as fincs_description_text_30 preserving type )` | `CHAR(30)` | Description |
 
 ## Source Code
 

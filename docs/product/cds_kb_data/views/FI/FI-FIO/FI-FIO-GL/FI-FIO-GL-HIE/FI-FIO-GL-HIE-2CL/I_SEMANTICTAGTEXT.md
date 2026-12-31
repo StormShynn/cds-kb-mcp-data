@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `SemanticTag` | ✓ | |  | `fins_sem_tag` |  |  |
-| `SemanticTagName` |  | |  | `fins_sem_tag_name` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `SemanticTag` | ✓ | |  | `fins_sem_tag` | `CHAR(10)` | Semantic Tag of a Hierarchy Node |
+| `SemanticTagName` |  | |  | `fins_sem_tag_name` | `CHAR(20)` | Name of Semantic Tag of Hierarchy Node |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

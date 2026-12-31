@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  | `ktopl` |  |  |
-| `GLAccountGroup` | ✓ | |  | `ktoks` |  |  |
+| `ChartOfAccounts` | ✓ | |  | `ktopl` | `CHAR(4)` | Chart of Accounts |
+| `GLAccountGroup` | ✓ | |  | `ktoks` | `CHAR(4)` | G/L Account Group |
 | `_GLAccountGroupText` | | ✓ | | | | |
 | `_ChartOfAccounts` | | ✓ | | | | |
 | `_ChartOfAccountsText` | | ✓ | | | | |

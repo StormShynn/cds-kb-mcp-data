@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `DistributionChannel` | ✓ | |  |  |  |  |
+| `DistributionChannel` | ✓ | |  |  | `CHAR(2)` | Distribution Channel |
 
 ## Source Code
 

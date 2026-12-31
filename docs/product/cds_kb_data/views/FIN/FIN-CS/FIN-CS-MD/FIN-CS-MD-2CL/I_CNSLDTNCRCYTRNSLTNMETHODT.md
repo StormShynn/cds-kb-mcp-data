@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_MethodText` | `Language` |  |  |
-| `CnsldtnCrcyTranslationMethod` | ✓ | |  | `cast ( _MethodText.ConsolidationMethod as fincs_crcy_trnsltn_method preserving type )` |  |  |
-| `CnsldtnCrcyTrnsltnMethodText` |  | |  | `cast ( _MethodText.ConsolidationMethodText as fincs_crcy_trnsltn_method_text preserving type )` |  |  |
+| `Language` | ✓ | | `_MethodText` | `Language` | `LANG(1)` | Language |
+| `CnsldtnCrcyTranslationMethod` | ✓ | |  | `cast ( _MethodText.ConsolidationMethod as fincs_crcy_trnsltn_method preserving type )` | `CHAR(5)` | Currency Translation Method |
+| `CnsldtnCrcyTrnsltnMethodText` |  | |  | `cast ( _MethodText.ConsolidationMethodText as fincs_crcy_trnsltn_method_text preserving type )` | `CHAR(30)` | Currency Translation Method Description |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnCrcyTrnsltnMethod` | | ✓ | | | | |
 

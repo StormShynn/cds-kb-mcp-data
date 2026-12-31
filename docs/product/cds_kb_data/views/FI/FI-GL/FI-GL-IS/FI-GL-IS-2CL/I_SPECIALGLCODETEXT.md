@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialAccountType` | ✓ | |  | `koart` |  |  |
-| `SpecialGLCode` | ✓ | |  | `shbkz` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `SpecialGLCodeName` |  | |  | `ktext` |  |  |
-| `SpecialGLCodeLongName` |  | |  | `ltext` |  |  |
+| `FinancialAccountType` | ✓ | |  | `koart` | `CHAR(1)` | Account Type |
+| `SpecialGLCode` | ✓ | |  | `shbkz` | `CHAR(1)` | Special G/L Indicator |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `SpecialGLCodeName` |  | |  | `ktext` | `CHAR(7)` | Short Text for Special G/L Indicator |
+| `SpecialGLCodeLongName` |  | |  | `ltext` | `CHAR(30)` | Long Text for Special G/L Indicators |
 | `_Language` | | ✓ | | | | |
 | `_FinancialAccountType` | | ✓ | | | | |
 

@@ -39,22 +39,22 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `IN_DocumentNumber` | ✓ | |  | `docno` |  |  |
-| `FiscalYear` | ✓ | |  | `doc_year` |  |  |
-| `IN_DocumentType` | ✓ | |  | `doc_type` |  |  |
-| `IN_OfficialDocumentNumber` | ✓ | |  | `ltrim( odn, '0')` |  |  |
-| `IN_InvoiceReferenceNumber` | ✓ | |  | `irn` |  |  |
-| `IN_Version` | ✓ | |  | `version` |  |  |
-| `BusinessPlace` |  | |  | `bupla` |  |  |
-| `IN_OfficialDocumentNumberDate` |  | |  | `odn_date` |  |  |
-| `IN_AcknowledgmentNumber` |  | |  | `ack_no` |  |  |
-| `IN_AcknowledgmentDateTimeValue` |  | |  | `ack_date` |  |  |
-| `IN_InvcRefNmbrStatus` |  | |  | `irn_status` |  |  |
-| `IN_CancellationDateTimeValue` |  | |  | `cancel_date` |  |  |
-| `CreatedByUser` |  | |  | `ernam` |  |  |
-| `CreatedAtDate` |  | |  | `erdat` |  |  |
-| `TimeEntry` |  | |  | `erzet` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `IN_DocumentNumber` | ✓ | |  | `docno` | `CHAR(10)` | Document Number |
+| `FiscalYear` | ✓ | |  | `doc_year` | `NUMC(4)` | Document Fiscal Year |
+| `IN_DocumentType` | ✓ | |  | `doc_type` | `CHAR(4)` | Document Type |
+| `IN_OfficialDocumentNumber` | ✓ | |  | `ltrim( odn, '0')` | `CHAR(26)` |  |
+| `IN_InvoiceReferenceNumber` | ✓ | |  | `irn` | `CHAR(64)` | Invoice Reference Number |
+| `IN_Version` | ✓ | |  | `version` | `NUMC(3)` | Version |
+| `BusinessPlace` |  | |  | `bupla` | `CHAR(4)` | Business Place |
+| `IN_OfficialDocumentNumberDate` |  | |  | `odn_date` | `DATS(8)` | ODN Date |
+| `IN_AcknowledgmentNumber` |  | |  | `ack_no` | `CHAR(20)` | Acknowledgement Number |
+| `IN_AcknowledgmentDateTimeValue` |  | |  | `ack_date` | `CHAR(21)` | Acknowledgement Date |
+| `IN_InvcRefNmbrStatus` |  | |  | `irn_status` | `CHAR(3)` | IRN Status |
+| `IN_CancellationDateTimeValue` |  | |  | `cancel_date` | `CHAR(21)` | Cancelled Date |
+| `CreatedByUser` |  | |  | `ernam` | `CHAR(12)` | Name of Person Responsible for Creating the Object |
+| `CreatedAtDate` |  | |  | `erdat` | `DATS(8)` | Record Creation Date |
+| `TimeEntry` |  | |  | `erzet` | `TIMS(6)` | Entry time |
 | `IN_SignedInvoiceValue` |  | |  | `signed_inv` |  |  |
 | `IN_SignedQRCodeValue` |  | |  | `signed_qrcode` |  |  |
 

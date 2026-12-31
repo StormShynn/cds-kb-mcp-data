@@ -40,27 +40,27 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ClearingCompanyCode` | ✓ | |  | `cast( bukrs_clr as fis_bukrs_clr preserving type )` |  |  |
-| `ClearingAccountingDocument` | ✓ | |  | `cast( belnr_clr as fis_belnr_clr preserving type )` |  |  |
-| `ClearingFiscalYear` | ✓ | |  | `cast( gjahr_clr as fis_gjahr_clr preserving type )` |  |  |
-| `ClearingIndex` | ✓ | |  | `cast( index_clr as fis_index_clr preserving type )` |  |  |
-| `ClearedCompanyCode` |  | |  | `cast( bukrs as fis_bukrs_clrd preserving type )` |  |  |
-| `ClearedAccountingDocument` |  | |  | `cast( belnr as fis_belnr_clrd preserving type )` |  |  |
-| `ClearedFiscalYear` |  | |  | `cast( gjahr as fis_gjahr_clrd preserving type )` |  |  |
-| `ClearedAccountingDocumentItem` |  | |  | `cast( buzei as fis_buzei_clrd preserving type )` |  |  |
-| `ClearingItem` |  | |  | `agzei` |  |  |
-| `ClearingDownPaymentItem` |  | |  | `cast( agbuz as fis_agbuz preserving type )` |  |  |
-| `ClearingType` |  | |  | `cast( clrin as fis_clrin preserving type )` |  |  |
-| `ClearingTransactionCurrency` |  | |  | `cast( waers as fis_waers_clr preserving type )` |  |  |
-| `ClearingCompanyCodeCurrency` |  | |  | `cast( _ClearingCompanyCode.Currency as fis_hwaer_clr preserving type )` |  |  |
-| `FinancialAccountType` |  | |  | `cast( koart as farp_koart preserving type )` |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  | `cast(dmbtr as fis_hsl preserving type )` |  |  |
-| `AmountInInClrgTransCrcy` |  | |  | `cast( wrbtr as fis_wrbtr_clr preserving type )` |  |  |
-| `DifferenceAmtInCoCodeCrcy` |  | |  | `cast( difhw as fis_diff_amt_hsl preserving type )` |  |  |
-| `DifferenceAmtInClrgTransCrcy` |  | |  | `cast( diffw as fis_diffw_clr preserving type )` |  |  |
-| `CashDiscountAmtInCoCodeCrcy` |  | |  | `cast( sknto as fis_sknto preserving type )` |  |  |
-| `CashDiscountAmtInClrgTransCrcy` |  | |  | `cast( wskto as fis_wskto_clr preserving type )` |  |  |
-| `ExchRateDiffAmtInCoCodeCrcy` |  | |  | `rdiff` |  |  |
+| `ClearingCompanyCode` | ✓ | |  | `cast( bukrs_clr as fis_bukrs_clr preserving type )` | `CHAR(4)` | Clearing Company Code |
+| `ClearingAccountingDocument` | ✓ | |  | `cast( belnr_clr as fis_belnr_clr preserving type )` | `CHAR(10)` | Clearing Accounting Document |
+| `ClearingFiscalYear` | ✓ | |  | `cast( gjahr_clr as fis_gjahr_clr preserving type )` | `NUMC(4)` | Clearing Fiscal Year |
+| `ClearingIndex` | ✓ | |  | `cast( index_clr as fis_index_clr preserving type )` | `NUMC(6)` | Sequential Number for Clearing Information |
+| `ClearedCompanyCode` |  | |  | `cast( bukrs as fis_bukrs_clrd preserving type )` | `CHAR(4)` | Cleared Company Code |
+| `ClearedAccountingDocument` |  | |  | `cast( belnr as fis_belnr_clrd preserving type )` | `CHAR(10)` | Cleared Accounting Document |
+| `ClearedFiscalYear` |  | |  | `cast( gjahr as fis_gjahr_clrd preserving type )` | `NUMC(4)` | Cleared Fiscal Year |
+| `ClearedAccountingDocumentItem` |  | |  | `cast( buzei as fis_buzei_clrd preserving type )` | `NUMC(3)` | Cleared Accounting Document Item |
+| `ClearingItem` |  | |  | `agzei` | `DEC(5)` | Clearing Item |
+| `ClearingDownPaymentItem` |  | |  | `cast( agbuz as fis_agbuz preserving type )` | `NUMC(3)` | Item Number of Down Payment in Clearing Document |
+| `ClearingType` |  | |  | `cast( clrin as fis_clrin preserving type )` | `CHAR(1)` | Type of Clearing |
+| `ClearingTransactionCurrency` |  | |  | `cast( waers as fis_waers_clr preserving type )` | `CUKY(5)` | Transaction Currency of Clearing Document |
+| `ClearingCompanyCodeCurrency` |  | |  | `cast( _ClearingCompanyCode.Currency as fis_hwaer_clr preserving type )` | `CUKY(5)` | Company Code Currency of Clearing Document |
+| `FinancialAccountType` |  | |  | `cast( koart as farp_koart preserving type )` | `CHAR(1)` | Account Type |
+| `AmountInCompanyCodeCurrency` |  | |  | `cast(dmbtr as fis_hsl preserving type )` | `CURR(23)` | Amount in Company Code Currency |
+| `AmountInInClrgTransCrcy` |  | |  | `cast( wrbtr as fis_wrbtr_clr preserving type )` | `CURR(23)` | Amount in Clearing Transaction Currency |
+| `DifferenceAmtInCoCodeCrcy` |  | |  | `cast( difhw as fis_diff_amt_hsl preserving type )` | `CURR(23)` | Difference Amount In Company Code Currency |
+| `DifferenceAmtInClrgTransCrcy` |  | |  | `cast( diffw as fis_diffw_clr preserving type )` | `CURR(23)` | Amount Difference in Clearing Transaction Currency |
+| `CashDiscountAmtInCoCodeCrcy` |  | |  | `cast( sknto as fis_sknto preserving type )` | `CURR(23)` | Cash Discount Amount in Company Code Currency |
+| `CashDiscountAmtInClrgTransCrcy` |  | |  | `cast( wskto as fis_wskto_clr preserving type )` | `CURR(23)` | Cash Discount Amount in Clearing Transaction Currency |
+| `ExchRateDiffAmtInCoCodeCrcy` |  | |  | `rdiff` | `CURR(23)` | Exchange Rate Gain/Loss Realized |
 | `_ClearingCompanyCode` | | ✓ | | | | |
 | `_ClearedCompanyCode` | | ✓ | | | | |
 | `_ClearingDocument` | | ✓ | | | | |

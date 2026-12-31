@@ -39,8 +39,21 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `['ParentNode']` |  | |  | `parent: ['ParentNode']` |  |  |
-| `['HierarchyNode']` |  | |  | `child: ['HierarchyNode']` |  |  |
+| `ControllingArea` | ✓ | |  |  | `CHAR(4)` | Controlling Area |
+| `ConsolidationPrftCtrHierarchy` | ✓ | |  | `cast( CnsldtnUniversalHierarchy as fincs_profitcenterhierarchy preserving type )` | `CHAR(42)` | Consolidation Profit Center Hierarchy |
+| `HierarchyNode` | ✓ | |  |  | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ValidityEndDate` | ✓ | |  |  | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  |  | `DATS(8)` | Validity Start Date |
+| `ParentNode` |  | |  |  | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+
+## Associations
+
+| Alias | Target View | Cardinality |
+|---|---|---|
+| `_ControllingArea` | `I_CnsldtnControllingArea` | [0..1] |
+| `_ProfitCenterForElim` | `I_CnsldtnProfitCenterForElim` | [0..1] |
+| `_Hierarchy` | `I_CnsldtnProfitCenterHierarchy` | [1..1] |
+| `_Text` | `I_CnsldtnProfitCenterHierNodeT` | [0..*] |
 
 ## Source Code
 

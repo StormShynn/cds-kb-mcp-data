@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `UnitedStatesTaxCategory` | ✓ | |  | `cast(domvalue_l as txind_007a)` |  |  |
-| `Language` | ✓ | |  | `cast(ddlanguage as spras)` |  |  |
-| `UnitedStatesTaxCategoryName` |  | |  | `ddtext` |  |  |
+| `UnitedStatesTaxCategory` | ✓ | |  | `cast(domvalue_l as txind_007a)` | `CHAR(1)` | Tax Category for US Taxes |
+| `Language` | ✓ | |  | `cast(ddlanguage as spras)` | `LANG(1)` | Language Key |
+| `UnitedStatesTaxCategoryName` |  | |  | `ddtext` | `CHAR(60)` | Short Text for Fixed Values |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

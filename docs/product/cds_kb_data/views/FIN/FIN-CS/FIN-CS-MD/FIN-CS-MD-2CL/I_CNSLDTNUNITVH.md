@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnit` | ✓ | | `_CnsldtnUnit` | `ConsolidationUnit` |  |  |
+| `ConsolidationUnit` | ✓ | | `_CnsldtnUnit` | `ConsolidationUnit` | `CHAR(18)` | Consolidation Unit |
 
 ## Source Code
 

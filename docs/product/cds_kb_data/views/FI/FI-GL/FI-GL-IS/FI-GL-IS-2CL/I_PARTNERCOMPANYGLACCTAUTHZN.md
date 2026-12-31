@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PartnerCompany` | ✓ | |  |  |  |  |
-| `GLAccount` | ✓ | |  | `cast ( 'F_BKPF_BES' as fis_racct preserving type )` |  |  |
-| `AuthorizationGroup` | ✓ | |  |  |  |  |
-| `AuthorizationObject` |  | |  | `'F_BKPF_BES'` |  |  |
+| `PartnerCompany` | ✓ | |  |  | `CHAR(6)` | Company ID of Trading Partner |
+| `GLAccount` | ✓ | |  | `cast ( 'F_BKPF_BES' as fis_racct preserving type )` | `CHAR(10)` | G/L Account |
+| `AuthorizationGroup` | ✓ | |  |  | `CHAR(4)` | Authorization Group |
+| `AuthorizationObject` |  | |  | `'F_BKPF_BES'` | `CHAR(10)` |  |
 
 ## Source Code
 

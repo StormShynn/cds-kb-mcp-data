@@ -40,36 +40,36 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `cast(bukrs as fis_bukrs)` |  |  |
-| `AccountingDocument` | ✓ | |  | `cast(belnr as farp_belnr_d)` |  |  |
-| `FiscalYear` | ✓ | |  | `cast(gjahr as fis_gjahr)` |  |  |
-| `AccountingDocumentItem` | ✓ | |  | `cast(buzei as farp_buzei)` |  |  |
-| `AccountingDocumentCategory` |  | |  | `cast(bstat as farp_bstat_d)` |  |  |
-| `InvcSmmryPayer` |  | |  | `cast(invsumpayer as isjp_ispayer)` |  |  |
-| `InvcSmmryPayerInvcGrpgUnit` |  | |  | `cast(pigrunit as isjp_pigrunit)` |  |  |
-| `Currency` |  | |  | `cast(waers as waers)` |  |  |
-| `InvcSmmryRecipient` |  | |  | `cast(invsumrecip as isjp_recipient)` |  |  |
-| `InvcSmmryGroupingUnit` |  | |  | `cast(grunit as isjp_grpunit )as InvcSmmryGroupingUnit` |  |  |
-| `InvcSmmryClosingDate` |  | |  | `cast(closdate as isjp_closedate)` |  |  |
-| `InvcSmmryDueDate` |  | |  | `cast(netdt as isjp_duedate)` |  |  |
-| `InvcSmmryMonthlyInvc` |  | |  | `cast(minr as isjp_minr)` |  |  |
-| `InvcSmmryIsNotInMonthlyInvc` |  | |  | `cast(notincl as isjp_notincl)` |  |  |
-| `InvcSmmryMonthlyInvcIsBlock` |  | |  | `cast(miblock as isjp_miblock)` |  |  |
-| `InvcSmmryNetAmount` |  | |  | `cast(netamnt as isjp_netamnt)` |  |  |
-| `InvcSmmryTaxAmount` |  | |  | `cast(taxamnt as isjp_taxamnt)` |  |  |
-| `InvcSmmryGrossAmount` |  | |  | `cast(netamnt + taxamnt as isjp_grossamnt )as InvcSmmryGrossAmount` |  |  |
-| `TaxCode` |  | |  | `cast(mwskz as fis_mwskz)` |  |  |
-| `InvcSmmryItemCategory` |  | |  | `cast(itemcat as isjp_itemcat)` |  |  |
-| `ClearingDate` |  | |  | `cast(cleardate as fis_augdt )` |  |  |
-| `InvcSmmryAddlNetAmount1` |  | |  | `cast(netamnt1 as isjp_netamnt1)` |  |  |
-| `InvcSmmryAddlTaxAmount1` |  | |  | `cast(taxamnt1 as isjp_taxamnt1)` |  |  |
-| `InvcSmmryAddlTaxCode1` |  | |  | `cast(mwsk1 as isjp_mwskz1)` |  |  |
-| `InvcSmmryAddlNetAmount2` |  | |  | `cast(netamnt2 as isjp_netamnt2)` |  |  |
-| `InvcSmmryAddlTaxAmount2` |  | |  | `cast(taxamnt2 as isjp_taxamnt2)` |  |  |
-| `InvcSmmryAddlTaxCode2` |  | |  | `cast(mwsk2 as isjp_mwskz2)` |  |  |
-| `InvcSmmryAddlNetAmount3` |  | |  | `cast(netamnt3 as isjp_netamnt3)` |  |  |
-| `InvcSmmryAddlTaxAmount3` |  | |  | `cast(taxamnt3 as isjp_taxamnt3)` |  |  |
-| `InvcSmmryAddlTaxCode3` |  | |  | `cast(mwsk3 as isjp_mwskz3)` |  |  |
+| `CompanyCode` | ✓ | |  | `cast(bukrs as fis_bukrs)` | `CHAR(4)` | Company Code |
+| `AccountingDocument` | ✓ | |  | `cast(belnr as farp_belnr_d)` | `CHAR(10)` | Journal Entry |
+| `FiscalYear` | ✓ | |  | `cast(gjahr as fis_gjahr)` | `NUMC(4)` | Fiscal Year |
+| `AccountingDocumentItem` | ✓ | |  | `cast(buzei as farp_buzei)` | `NUMC(3)` | Posting View Item |
+| `AccountingDocumentCategory` |  | |  | `cast(bstat as farp_bstat_d)` | `CHAR(1)` | Document Status |
+| `InvcSmmryPayer` |  | |  | `cast(invsumpayer as isjp_ispayer)` | `CHAR(10)` | Invoice Summary Payer |
+| `InvcSmmryPayerInvcGrpgUnit` |  | |  | `cast(pigrunit as isjp_pigrunit)` | `CHAR(20)` | Payer Invoice Grouping Unit |
+| `Currency` |  | |  | `cast(waers as waers)` | `CUKY(5)` | Currency Key |
+| `InvcSmmryRecipient` |  | |  | `cast(invsumrecip as isjp_recipient)` | `CHAR(10)` | Invoice Summary Recipient |
+| `InvcSmmryGroupingUnit` |  | |  | `cast(grunit as isjp_grpunit )as InvcSmmryGroupingUnit` | `CHAR(20)` | Invoice Summary Grouping Unit |
+| `InvcSmmryClosingDate` |  | |  | `cast(closdate as isjp_closedate)` | `DATS(8)` | Invoice Summary Closing Date |
+| `InvcSmmryDueDate` |  | |  | `cast(netdt as isjp_duedate)` | `DATS(8)` | Due Date for Net Payment |
+| `InvcSmmryMonthlyInvc` |  | |  | `cast(minr as isjp_minr)` | `CHAR(10)` | Invoice Summary Number |
+| `InvcSmmryIsNotInMonthlyInvc` |  | |  | `cast(notincl as isjp_notincl)` | `CHAR(1)` | Is Not Included in Monthly Invoice |
+| `InvcSmmryMonthlyInvcIsBlock` |  | |  | `cast(miblock as isjp_miblock)` | `CHAR(1)` | Monthly Invoice Is Blocked |
+| `InvcSmmryNetAmount` |  | |  | `cast(netamnt as isjp_netamnt)` | `CURR(23)` | Invoice Summry Net Amount |
+| `InvcSmmryTaxAmount` |  | |  | `cast(taxamnt as isjp_taxamnt)` | `CURR(23)` | Invoice Summry Tax Amount |
+| `InvcSmmryGrossAmount` |  | |  | `cast(netamnt + taxamnt as isjp_grossamnt )as InvcSmmryGrossAmount` | `CURR(23)` | Invoice Summry Gross Amount |
+| `TaxCode` |  | |  | `cast(mwskz as fis_mwskz)` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `InvcSmmryItemCategory` |  | |  | `cast(itemcat as isjp_itemcat)` | `CHAR(2)` | Invoice Summary Item Category |
+| `ClearingDate` |  | |  | `cast(cleardate as fis_augdt )` | `DATS(8)` | Clearing Date |
+| `InvcSmmryAddlNetAmount1` |  | |  | `cast(netamnt1 as isjp_netamnt1)` | `CURR(23)` | Additional Net Amount 1 |
+| `InvcSmmryAddlTaxAmount1` |  | |  | `cast(taxamnt1 as isjp_taxamnt1)` | `CURR(23)` | Additional Tax Amount 1 |
+| `InvcSmmryAddlTaxCode1` |  | |  | `cast(mwsk1 as isjp_mwskz1)` | `CHAR(2)` | Additional Tax Code 1 |
+| `InvcSmmryAddlNetAmount2` |  | |  | `cast(netamnt2 as isjp_netamnt2)` | `CURR(23)` | Additional Net Amount 2 |
+| `InvcSmmryAddlTaxAmount2` |  | |  | `cast(taxamnt2 as isjp_taxamnt2)` | `CURR(23)` | Additinal Tax Amount 2 |
+| `InvcSmmryAddlTaxCode2` |  | |  | `cast(mwsk2 as isjp_mwskz2)` | `CHAR(2)` | Additional Tax Code 2 |
+| `InvcSmmryAddlNetAmount3` |  | |  | `cast(netamnt3 as isjp_netamnt3)` | `CURR(23)` | Additional Net Amount 3 |
+| `InvcSmmryAddlTaxAmount3` |  | |  | `cast(taxamnt3 as isjp_taxamnt3)` | `CURR(23)` | Additional Tax Amount 3 |
+| `InvcSmmryAddlTaxCode3` |  | |  | `cast(mwsk3 as isjp_mwskz3)` | `CHAR(2)` | Additional Tax Code 3 |
 | `_CompanyCode` | | ✓ | | | | |
 | `_FiscalYear` | | ✓ | | | | |
 | `_JournalEntry` | | ✓ | | | | |

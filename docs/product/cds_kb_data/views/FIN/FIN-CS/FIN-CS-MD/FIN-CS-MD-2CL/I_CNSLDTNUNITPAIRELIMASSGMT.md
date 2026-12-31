@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnitHierarchy` | ✓ | |  | `cast ( _Source.hryid as fincs_hryid_consunit )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast ( _Source.hryvalto as fincs_validityenddate preserving type )` |  |  |
-| `ConsolidationUnit` | ✓ | |  | `cast ( _Source.rbunit as fincs_consolidationunit preserving type )` |  |  |
-| `PartnerConsolidationUnit` | ✓ | |  | `cast ( _Source.rbuptr as fincs_partnerconsolidationunit preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast ( _Source.hryvalfrom as fincs_validitystartdate preserving type )` |  |  |
-| `ConsolidationUnitForElim` |  | |  | `cast ( _Source.rbunit_eliminated as fincs_consolidationunitforelim preserving type )` |  |  |
+| `ConsolidationUnitHierarchy` | ✓ | |  | `cast ( _Source.hryid as fincs_hryid_consunit )` | `CHAR(40)` | Consolidation Unit Hierarchy |
+| `ValidityEndDate` | ✓ | |  | `cast ( _Source.hryvalto as fincs_validityenddate preserving type )` | `DATS(8)` | Validity End Date |
+| `ConsolidationUnit` | ✓ | |  | `cast ( _Source.rbunit as fincs_consolidationunit preserving type )` | `CHAR(18)` | Consolidation Unit |
+| `PartnerConsolidationUnit` | ✓ | |  | `cast ( _Source.rbuptr as fincs_partnerconsolidationunit preserving type )` | `CHAR(18)` | Partner Unit |
+| `ValidityStartDate` |  | |  | `cast ( _Source.hryvalfrom as fincs_validitystartdate preserving type )` | `DATS(8)` | Validity Start Date |
+| `ConsolidationUnitForElim` |  | |  | `cast ( _Source.rbunit_eliminated as fincs_consolidationunitforelim preserving type )` | `CHAR(25)` | Consolidation Unit For Elimination |
 
 ## Source Code
 

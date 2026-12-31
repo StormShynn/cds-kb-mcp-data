@@ -39,62 +39,62 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnTaskLogUUID` | ✓ | |  |  |  |  |
-| `CnsldtnTaskLogItemUUID` | ✓ | |  |  |  |  |
-| `CnsldtnTaskLogItemType` |  | |  |  |  |  |
-| `ConsolidationDocumentNumber` |  | |  |  |  |  |
-| `ConsolidationPostingItem` |  | |  |  |  |  |
-| `CurrencyConversionsDiffType` |  | |  |  |  |  |
-| `ConsolidationApportionment` |  | |  |  |  |  |
-| `ConsolidationPostgItemAutoFlag` |  | |  |  |  |  |
-| `ConsolidationMethod` |  | |  |  |  |  |
-| `PartnerConsolidationUnit` |  | |  |  |  |  |
-| `ConsolidationUnit` |  | |  |  |  |  |
-| `SubItemCategory` |  | |  |  |  |  |
-| `SubItem` |  | |  |  |  |  |
-| `CnsldtnFinancialStatementItem` |  | |  |  |  |  |
-| `ConsolidationGroup` |  | |  |  |  |  |
-| `ConsolidationCurrencySetIdn` |  | |  |  |  |  |
-| `CnsldtnPercent` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtTransCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInTransCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryQtyBaseUnit` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryQtyInBsUnt` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtInLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtInGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtTransCrcy` |  | |  |  |  |  |
-| `CnsldtnTriggeringAmtInTC` |  | |  |  |  |  |
-| `CnsldtnTriggeringQtyBaseUnit` |  | |  |  |  |  |
-| `CnsldtnTriggeringQtyInBsUnt` |  | |  |  |  |  |
-| `SequenceNumber` |  | |  |  |  |  |
-| `CnsldtnRclassfctnRecdType` |  | |  |  |  |  |
-| `PartnerCostCenter` |  | |  |  |  |  |
-| `FinancialTransactionType` |  | |  |  |  |  |
-| `SoldMaterial` |  | |  |  |  |  |
-| `CustomerGroup` |  | |  |  |  |  |
-| `CustomerSupplierCountry` |  | |  |  |  |  |
-| `SoldProductGroup` |  | |  |  |  |  |
-| `AssignmentReference` |  | |  |  |  |  |
-| `FinancialServicesBranch` |  | |  |  |  |  |
-| `GHGScope2CalculationMethod` |  | |  |  |  |  |
-| `CashLedgerAccount` |  | |  |  |  |  |
-| `CnsldtnCashLedgerChartOfAccts` |  | |  |  |  |  |
-| `GHGScope2ContractualInstrument` |  | |  |  |  |  |
-| `FinancialDataSource` |  | |  |  |  |  |
-| `Fund` |  | |  |  |  |  |
-| `GHGCategory` |  | |  |  |  |  |
-| `GHGScope` |  | |  |  |  |  |
-| `GrantID` |  | |  |  |  |  |
-| `SustainabilityModeOfTransport` |  | |  |  |  |  |
-| `CnsldtnTskLgNode` |  | |  |  |  |  |
-| `CnsldtnTskLgParNode` |  | |  |  |  |  |
-| `FinancialServicesProductGroup` |  | |  |  |  |  |
+| `CnsldtnTaskLogUUID` | ✓ | |  |  | `CHAR(32)` | Consolidation Log GUID |
+| `CnsldtnTaskLogItemUUID` | ✓ | |  |  | `CHAR(32)` | Consolidation Log Item GUID |
+| `CnsldtnTaskLogItemType` |  | |  |  | `CHAR(2)` | Log Line Item Type |
+| `ConsolidationDocumentNumber` |  | |  |  | `CHAR(10)` | Consolidation Document Number |
+| `ConsolidationPostingItem` |  | |  |  | `CHAR(6)` | Six-Character General Ledger Line Item |
+| `CurrencyConversionsDiffType` |  | |  |  | `NUMC(1)` | Currency Translation Indicator |
+| `ConsolidationApportionment` |  | |  |  | `NUMC(1)` | Apportionment |
+| `ConsolidationPostgItemAutoFlag` |  | |  |  | `CHAR(1)` | Automatic Posting Indicator |
+| `ConsolidationMethod` |  | |  |  | `CHAR(5)` | Method |
+| `PartnerConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `SubItemCategory` |  | |  |  | `CHAR(3)` | Subitem Category |
+| `SubItem` |  | |  |  | `CHAR(10)` | Subitem |
+| `CnsldtnFinancialStatementItem` |  | |  |  | `CHAR(10)` | Consolidation Financial Statement Item |
+| `ConsolidationGroup` |  | |  |  | `CHAR(18)` | Consolidation Group |
+| `ConsolidationCurrencySetIdn` |  | |  |  | `CHAR(34)` | Selection |
+| `CnsldtnPercent` |  | |  |  | `DEC(7)` | Tax Rate in Consolidation |
+| `CnsldtnJrnlEntryAmtLoclCrcy` |  | |  |  | `CUKY(5)` | Local Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInLoclCrcy` |  | |  |  | `CURR(23)` | Journal Entry Amount in LC |
+| `CnsldtnJrnlEntryAmtGrpCrcy` |  | |  |  | `CUKY(5)` | Group Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInGrpCrcy` |  | |  |  | `CURR(23)` | Journal Entry Amount in GC |
+| `CnsldtnJrnlEntryAmtTransCrcy` |  | |  |  | `CUKY(5)` | Transaction Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInTransCrcy` |  | |  |  | `CURR(23)` | Journal Entry Amount in TC |
+| `CnsldtnJrnlEntryQtyBaseUnit` |  | |  |  | `UNIT(3)` | Base Unit of Measure on Journal Entry |
+| `CnsldtnJrnlEntryQtyInBsUnt` |  | |  |  | `QUAN(29)` | Quantity on Journal Entry |
+| `CnsldtnTriggeringAmtLoclCrcy` |  | |  |  | `CUKY(5)` | Local Currency Key on Triggering Item |
+| `CnsldtnTriggeringAmtInLoclCrcy` |  | |  |  | `CURR(23)` | Triggering Amount in LC |
+| `CnsldtnTriggeringAmtGrpCrcy` |  | |  |  | `CUKY(5)` | Group Currency Key on Triggering Item |
+| `CnsldtnTriggeringAmtInGrpCrcy` |  | |  |  | `CURR(23)` | Triggering Amount in GC |
+| `CnsldtnTriggeringAmtTransCrcy` |  | |  |  | `CUKY(5)` | Transaction Currency Key on Triggering Item |
+| `CnsldtnTriggeringAmtInTC` |  | |  |  | `CURR(23)` | Triggering Amount in TC |
+| `CnsldtnTriggeringQtyBaseUnit` |  | |  |  | `UNIT(3)` | Base Unit of Measure on Triggering Item |
+| `CnsldtnTriggeringQtyInBsUnt` |  | |  |  | `QUAN(29)` | Quantity on Triggering Item |
+| `SequenceNumber` |  | |  |  | `NUMC(3)` | Consolidation Sequence Number |
+| `CnsldtnRclassfctnRecdType` |  | |  |  | `CHAR(1)` | Source/Target Indicator |
+| `PartnerCostCenter` |  | |  |  | `CHAR(10)` | Partner Cost Center |
+| `FinancialTransactionType` |  | |  |  | `CHAR(3)` | Financial Transaction Type |
+| `SoldMaterial` |  | |  |  | `CHAR(40)` | Product Sold |
+| `CustomerGroup` |  | |  |  | `CHAR(2)` | Customer Group |
+| `CustomerSupplierCountry` |  | |  |  | `CHAR(3)` | Country/Region |
+| `SoldProductGroup` |  | |  |  | `CHAR(9)` | Product Sold Group |
+| `AssignmentReference` |  | |  |  | `CHAR(18)` | Assignment Number |
+| `FinancialServicesBranch` |  | |  |  | `CHAR(10)` | Branch (Financial Services) |
+| `GHGScope2CalculationMethod` |  | |  |  | `CHAR(2)` | Greenhouse Gas Scope 2 Calculation Method |
+| `CashLedgerAccount` |  | |  |  | `CHAR(10)` | Cash Origin Account |
+| `CnsldtnCashLedgerChartOfAccts` |  | |  |  | `CHAR(4)` | Cash Origin Chart of Accounts |
+| `GHGScope2ContractualInstrument` |  | |  |  | `CHAR(5)` | Greenhouse Gas Scope 2 Contractual Instrument |
+| `FinancialDataSource` |  | |  |  | `CHAR(10)` | Data Source |
+| `Fund` |  | |  |  | `CHAR(10)` | Fund |
+| `GHGCategory` |  | |  |  | `CHAR(10)` | Greenhouse Gas Category |
+| `GHGScope` |  | |  |  | `CHAR(1)` | Greenhouse Gas Scope |
+| `GrantID` |  | |  |  | `CHAR(20)` | Grant |
+| `SustainabilityModeOfTransport` |  | |  |  | `CHAR(3)` | Sustainability Mode of Transport |
+| `CnsldtnTskLgNode` |  | |  |  | `CHAR(32)` | Node |
+| `CnsldtnTskLgParNode` |  | |  |  | `CHAR(32)` | Node |
+| `FinancialServicesProductGroup` |  | |  |  | `CHAR(10)` | Product Group (Financial Services) |
 | `_ConsolidationTaskLog` | | ✓ | | | | |
 | `_CnsldtnCrcyCnvrsnDiffType` | | ✓ | | | | |
 | `_CnsldtnApportionment` | | ✓ | | | | |

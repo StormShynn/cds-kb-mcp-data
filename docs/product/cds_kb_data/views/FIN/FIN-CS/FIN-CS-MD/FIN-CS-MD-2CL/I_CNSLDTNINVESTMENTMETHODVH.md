@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationInvestmentMethod` | ✓ | | `_Source` | `ConsolidationInvestmentMethod` |  |  |
-| `CnsldtnInvestmentMethodText` |  | |  | `cast(_Source._Text[1: Language=$session.system_language].CnsldtnInvestmentMethodText as fincs_description_text_30 preserving type )` |  |  |
+| `ConsolidationInvestmentMethod` | ✓ | | `_Source` | `ConsolidationInvestmentMethod` | `CHAR(5)` | Consolidation Method |
+| `CnsldtnInvestmentMethodText` |  | |  | `cast(_Source._Text[1: Language=$session.system_language].CnsldtnInvestmentMethodText as fincs_description_text_30 preserving type )` | `CHAR(30)` | Description |
 
 ## Source Code
 

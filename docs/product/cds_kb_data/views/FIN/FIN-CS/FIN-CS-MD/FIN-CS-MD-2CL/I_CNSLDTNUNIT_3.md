@@ -39,13 +39,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnit` | ✓ | |  | `cast ( bunit as fincs_consolidationunit preserving type )` |  |  |
-| `Country` |  | |  | `cntry` |  |  |
-| `ConsolidationUnitLink` |  | |  | `link` |  |  |
-| `ConsolidationUnitLinkLabel` |  | |  | `linklabel` |  |  |
-| `ConsolidationDimension` |  | |  | `dimen` |  |  |
-| `Company` |  | |  | `cast(_Company.Company as fincs_company preserving type )` |  |  |
-| `ETag` |  | |  | `etag` |  |  |
+| `ConsolidationUnit` | ✓ | |  | `cast ( bunit as fincs_consolidationunit preserving type )` | `CHAR(18)` | Consolidation Unit |
+| `Country` |  | |  | `cntry` | `CHAR(3)` | Country/Region |
+| `ConsolidationUnitLink` |  | |  | `link` | `CHAR(1333)` | Link URL |
+| `ConsolidationUnitLinkLabel` |  | |  | `linklabel` | `CHAR(255)` | Link Title |
+| `ConsolidationDimension` |  | |  | `dimen` | `CHAR(2)` | Dimension |
+| `Company` |  | |  | `cast(_Company.Company as fincs_company preserving type )` | `CHAR(6)` | Company |
+| `ETag` |  | |  | `etag` | `CHAR(32)` | Consolidation Unit ETag |
 | `_CnsldtnDimension` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 | `_Country` | | ✓ | | | | |

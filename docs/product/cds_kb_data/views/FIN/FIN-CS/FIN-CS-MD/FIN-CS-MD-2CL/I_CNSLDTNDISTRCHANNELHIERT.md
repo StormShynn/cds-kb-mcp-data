@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_HierarchyText` | `Language` |  |  |
-| `CnsldtnDistrChannelHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_distrchannelhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` |  |  |
-| `CnsldtnDistrChannelHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_distrchannelhiertext preserving type )` |  |  |
+| `Language` | ✓ | | `_HierarchyText` | `Language` | `LANG(1)` | Language Key |
+| `CnsldtnDistrChannelHierarchy` | ✓ | |  | `cast(_HierarchyText.UniversalHierarchy as fincs_distrchannelhierarchy preserving type )` | `CHAR(40)` | Distribution Channel Hierarchy |
+| `ValidityEndDate` | ✓ | | `_HierarchyText` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_HierarchyText` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `CnsldtnDistrChannelHierText` |  | |  | `cast(_HierarchyText.UniversalHierarchyText as fincs_distrchannelhiertext preserving type )` | `CHAR(50)` | Distribution Channel Hierarchy Text |
 | `_Hierarchy` | | ✓ | | | | |
 
 ## Associations

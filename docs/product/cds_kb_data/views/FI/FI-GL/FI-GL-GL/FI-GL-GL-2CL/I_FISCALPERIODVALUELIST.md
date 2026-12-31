@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FiscalPeriod` | ✓ | |  |  |  |  |
+| `FiscalPeriod` | ✓ | |  |  | `NUMC(3)` | Fiscal Period |
 
 ## Source Code
 

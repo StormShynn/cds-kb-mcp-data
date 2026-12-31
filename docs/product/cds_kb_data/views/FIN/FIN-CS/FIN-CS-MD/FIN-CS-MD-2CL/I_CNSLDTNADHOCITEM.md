@@ -40,10 +40,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(_AdhocItem.itclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `CnsldtnAdhocItem` | ✓ | | `_AdhocItem` | `adhocitem` |  |  |
-| `CnsldtnAdhocSet` |  | | `_AdhocItem` | `adhocset` |  |  |
-| `FinancialStatementItem` |  | |  | `cast ( '' as fincs_md_finstatementitem )` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(_AdhocItem.itclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnAdhocItem` | ✓ | | `_AdhocItem` | `adhocitem` | `CHAR(30)` | Ad Hoc Item |
+| `CnsldtnAdhocSet` |  | | `_AdhocItem` | `adhocset` | `CHAR(30)` | Ad Hoc Set |
+| `FinancialStatementItem` |  | |  | `cast ( '' as fincs_md_finstatementitem )` | `CHAR(10)` | Consolidation Financial Statement Item |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_CnsldtnAdhocSet` | | ✓ | | | | |
 | `_CnsldtnFinStmntItem` | | ✓ | | | | |

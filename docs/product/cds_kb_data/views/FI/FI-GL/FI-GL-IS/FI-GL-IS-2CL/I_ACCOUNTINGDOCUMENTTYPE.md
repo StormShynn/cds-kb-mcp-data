@@ -53,13 +53,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccountingDocumentType` | ✓ | |  | `cast ( blart as farp_blart preserving type )` |  |  |
-| `AccountingDocumentNumberRange` |  | |  | `numkr` |  |  |
-| `AuthorizationGroup` |  | |  | `brgru` |  |  |
-| `ExchangeRateType` |  | |  | `kurst` |  |  |
-| `AllowedFinancialAccountTypes` |  | |  | `koars` |  |  |
-| `CustomerPostingIsAllowed` |  | |  | `cast( xkoad as fis_xkoad preserving type )` |  |  |
-| `SupplierPostingIsAllowed` |  | |  | `cast( xkoak as fis_xkoak preserving type )` |  |  |
+| `AccountingDocumentType` | ✓ | |  | `cast ( blart as farp_blart preserving type )` | `CHAR(2)` | Journal Entry Type |
+| `AccountingDocumentNumberRange` |  | |  | `numkr` | `CHAR(2)` | Number Range |
+| `AuthorizationGroup` |  | |  | `brgru` | `CHAR(4)` | Authorization Group |
+| `ExchangeRateType` |  | |  | `kurst` | `CHAR(4)` | Exchange Rate Type for Determining the Proposed Rate |
+| `AllowedFinancialAccountTypes` |  | |  | `koars` | `CHAR(5)` | Account Types Allowed |
+| `CustomerPostingIsAllowed` |  | |  | `cast( xkoad as fis_xkoad preserving type )` | `CHAR(1)` | Customer Posting Is Allowed |
+| `SupplierPostingIsAllowed` |  | |  | `cast( xkoak as fis_xkoak preserving type )` | `CHAR(1)` | Supplier Posting Is Allowed |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

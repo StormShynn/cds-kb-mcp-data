@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationUnitPartner` | ✓ | | `_CnsldtnUnitPartner` | `ConsolidationUnitPartner` |  |  |
+| `ConsolidationUnitPartner` | ✓ | | `_CnsldtnUnitPartner` | `ConsolidationUnitPartner` | `CHAR(30)` | Partner Selection Attribute |
 
 ## Source Code
 

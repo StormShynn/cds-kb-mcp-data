@@ -42,10 +42,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `TaxCalculationProcedure` | ✓ | |  | `kalsm` |  |  |
-| `TaxCode` | ✓ | |  | `cast(mwskz as fis_mwskz preserving type)` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `TaxCodeName` |  | |  | `cast(text1 as fis_mwskz_name preserving type)` |  |  |
+| `TaxCalculationProcedure` | ✓ | |  | `kalsm` | `CHAR(6)` | Procedure (Pricing, Output Control, Acct. Det., Costing,...) |
+| `TaxCode` | ✓ | |  | `cast(mwskz as fis_mwskz preserving type)` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `TaxCodeName` |  | |  | `cast(text1 as fis_mwskz_name preserving type)` | `CHAR(50)` | Tax Code Name |
 | `_Language` | | ✓ | | | | |
 | `_TaxCalculationProcedure` | | ✓ | | | | |
 

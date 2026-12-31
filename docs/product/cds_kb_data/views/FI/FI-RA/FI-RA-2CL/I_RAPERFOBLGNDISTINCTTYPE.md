@@ -38,8 +38,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `RAPerfOblgnDistinctType` | ✓ | |  | `cast(dd07l.domvalue_l as farr_distinct)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `RAPerfOblgnDistinctType` | ✓ | |  | `cast(dd07l.domvalue_l as farr_distinct)` | `CHAR(1)` | Performance Obligation Composition |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

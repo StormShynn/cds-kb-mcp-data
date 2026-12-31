@@ -55,7 +55,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessArea` | ✓ | |  |  |  |  |
+| `BusinessArea` | ✓ | |  |  | `CHAR(4)` | Business Area |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code

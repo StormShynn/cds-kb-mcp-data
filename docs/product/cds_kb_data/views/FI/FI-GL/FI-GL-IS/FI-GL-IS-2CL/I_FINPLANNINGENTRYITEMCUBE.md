@@ -41,214 +41,214 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FinancialPlanningDataPacket` | ✓ | |  |  |  |  |
-| `FinancialPlanningEntryItem` | ✓ | |  |  |  |  |
-| `FinancialPlanningReqTransSqnc` | ✓ | |  |  |  |  |
-| `AccountAssignmentType` |  | |  |  |  |  |
-| `BillToParty` |  | |  |  |  |  |
-| `BillToPartyName` |  | |  | `cast( I_FinancialPlanningEntryItem._BillToParty.CustomerName as bill_to_name preserving type)` |  |  |
-| `BillingDocumentType` |  | |  |  |  |  |
-| `BudgetingType` |  | |  |  |  |  |
-| `BudgetPeriod` |  | |  |  |  |  |
-| `BudgetProcess` |  | |  |  |  |  |
-| `BudgetDocWorkFlowStatus` |  | |  |  |  |  |
-| `BusinessArea` |  | |  |  |  |  |
-| `BusinessAreaName` |  | |  | `cast( _BusinessArea._Text[1: Language = $session.system_language].BusinessAreaName as fis_busarea_name preserving type )` |  |  |
-| `BusinessTransactionCategory` |  | |  |  |  |  |
-| `BusinessTransactionType` |  | |  |  |  |  |
-| `ChartOfAccounts` |  | |  |  |  |  |
-| `CompanyCode` |  | |  |  |  |  |
-| `CompanyCodeName` |  | |  | `cast( I_FinancialPlanningEntryItem._CompanyCode.CompanyCodeName as fis_butxt preserving type )` |  |  |
-| `CompanyCodeCurrency` |  | |  |  |  |  |
-| `ControllingArea` |  | |  |  |  |  |
-| `ControllingAreaName` |  | |  | `cast( I_FinancialPlanningEntryItem._ControllingArea.ControllingAreaName as fis_bezei preserving type )` |  |  |
-| `ControllingDebitCreditCode` |  | |  | `cast( I_FinancialPlanningEntryItem.ControllingDebitCreditCode as fis_co_belkz_no_conv preserving type )` |  |  |
-| `CostAnalysisResource` |  | |  |  |  |  |
-| `CostCenter` |  | |  |  |  |  |
-| `CostCenterName` |  | |  | `_CostCenter[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].CostCenterName` |  |  |
-| `CostCtrActivityType` |  | |  |  |  |  |
-| `CostCtrActivityTypeName` |  | |  | `cast( _CostCtrActivityType[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].CostCtrActivityTypeName as fis_lstar_text )` |  |  |
-| `CostSourceUnit` |  | |  |  |  |  |
-| `Customer` |  | |  |  |  |  |
-| `CustomerName` |  | |  |  |  |  |
-| `CustomerGroup` |  | |  |  |  |  |
-| `CustomerGroupName` |  | |  | `cast( _CustomerGroup._Text[1: Language = $session.system_language].CustomerGroupName as fis_customergroup_name )` |  |  |
-| `CustomerSupplierCorporateGroup` |  | |  |  |  |  |
-| `CustomerSupplierCountry` |  | |  |  |  |  |
-| `CustomerSupplierCountryName` |  | |  | `cast( _CustomerSupplierCountry._Text[1: Language = $session.system_language].CountryName as fis_customersupplier_country )` |  |  |
-| `CustomerSupplierIndustry` |  | |  |  |  |  |
-| `CustomerSupplierIndustryName` |  | |  | `cast( _CustomerSupplierIndustryText[1: Language = $session.system_language].CustomerSupplierIndustryName as fis_customersupplier_industry preserving type )` |  |  |
-| `DistributionChannel` |  | |  |  |  |  |
-| `DistributionChannelName` |  | |  | `cast( _DistributionChannel._Text[1: Language = $session.system_language].DistributionChannelName as fis_distributionchannel_name preserving type )` |  |  |
-| `OrganizationDivision` |  | |  |  |  |  |
-| `Division` |  | |  |  |  |  |
-| `DivisionName` |  | |  | `cast( _OrganizationDivision._Text[1: Language = $session.system_language].DivisionName as fis_division_name )` |  |  |
-| `FinancialTransactionType` |  | |  |  |  |  |
-| `FinancialManagementArea` |  | |  |  |  |  |
-| `FiscalPeriod` |  | |  |  |  |  |
-| `FiscalYear` |  | |  |  |  |  |
-| `FiscalYearPeriod` |  | |  |  |  |  |
-| `FiscalYearVariant` |  | |  |  |  |  |
-| `FreeDefinedCurrency1` |  | |  |  |  |  |
-| `FreeDefinedCurrency2` |  | |  |  |  |  |
-| `FreeDefinedCurrency3` |  | |  |  |  |  |
-| `FreeDefinedCurrency4` |  | |  |  |  |  |
-| `FreeDefinedCurrency5` |  | |  |  |  |  |
-| `FreeDefinedCurrency6` |  | |  |  |  |  |
-| `FreeDefinedCurrency7` |  | |  |  |  |  |
-| `FreeDefinedCurrency8` |  | |  |  |  |  |
-| `FunctionalArea` |  | |  |  |  |  |
-| `Fund` |  | |  |  |  |  |
-| `FunctionalAreaName` |  | |  | `cast( _FunctionalArea._Text[1: Language = $session.system_language].FunctionalAreaName as fis_funcarea_name )` |  |  |
-| `GLAccount` |  | |  |  |  |  |
-| `GLAccountName` |  | |  | `cast( _GLAccountInChartOfAccounts._Text[1: Language = $session.system_language].GLAccountName as fis_txt30_skat )` |  |  |
-| `GLAccountLongName` |  | |  | `cast( _GLAccountInChartOfAccounts._Text[1: Language = $session.system_language].GLAccountLongName as fis_txt50_skat )` |  |  |
-| `FunctionalCurrency` |  | |  |  |  |  |
-| `GlobalCurrency` |  | |  |  |  |  |
-| `GrantID` |  | |  |  |  |  |
-| `Ledger` |  | |  |  |  |  |
-| `LedgerName` |  | |  | `_Ledger._Text[1: Language = $session.system_language].LedgerName` |  |  |
-| `LedgerFiscalYear` |  | |  |  |  |  |
-| `Material` |  | |  |  |  |  |
-| `MaterialName` |  | |  | `_Material._Text[1: Language = $session.system_language].MaterialName` |  |  |
-| `MaterialGroup` |  | |  |  |  |  |
-| `MaterialGroupName` |  | |  | `_MaterialGroup._Text[1: Language = $session.system_language].MaterialGroupName` |  |  |
-| `Product` |  | |  |  |  |  |
-| `ProductGroup` |  | |  |  |  |  |
-| `ProductGroupName` |  | |  | `_ProductGroup_2._ProductGroupText[1: Language = $session.system_language].ProductGroupName` |  |  |
-| `ControllingObjectCurrency` |  | |  |  |  |  |
-| `OrderID` |  | |  |  |  |  |
-| `OrderItem` |  | |  |  |  |  |
-| `PartnerAccountAssignmentType` |  | |  |  |  |  |
-| `PartnerBusinessArea` |  | |  |  |  |  |
-| `PartnerBusinessAreaName` |  | |  | `cast( _PartnerBusinessArea._Text[1: Language = $session.system_language].BusinessAreaName as fis_partner_busarea_name preserving type )` |  |  |
-| `PartnerCompany` |  | |  |  |  |  |
-| `PartnerCompanyName` |  | |  | `cast( _PartnerCompany[1: Language = $session.system_language].CompanyName as fis_rcomp_name preserving type )` |  |  |
-| `PartnerCompanyCode` |  | |  |  |  |  |
-| `PartnerCompanyCodeName` |  | |  | `cast( I_FinancialPlanningEntryItem._PartnerCompanyCode.CompanyCodeName as fis_partner_company_code_name preserving type )` |  |  |
-| `PartnerCostCenter` |  | |  |  |  |  |
-| `PartnerCostCenterName` |  | |  | `cast( _PartnerCostCenter[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].CostCenterName as fis_partner_kostl_name preserving type)` |  |  |
-| `PartnerCostCtrActivityType` |  | |  |  |  |  |
-| `PartnerCostCtrActivityTypeName` |  | |  | `cast( _PartnerCostCtrActivityType[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].CostCtrActivityTypeName as fis_partner_activity_type_name )` |  |  |
-| `PartnerFunctionalArea` |  | |  |  |  |  |
-| `PartnerFunctionalAreaName` |  | |  | `cast( _PartnerFunctionalArea._Text[1: Language = $session.system_language].FunctionalAreaName as fis_partner_funcarea_name )` |  |  |
-| `PartnerOrder` |  | |  |  |  |  |
-| `PartnerOrder_2` |  | |  |  |  |  |
-| `PartnerProfitCenter` |  | |  |  |  |  |
-| `PartnerProfitCenterName` |  | |  | `cast( _PartnerProfitCenter[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].ProfitCenterName as fis_partner_prctr_name )` |  |  |
-| `PartnerProject` |  | |  |  |  |  |
-| `PartnerProjectDescription` |  | |  | `cast( I_FinancialPlanningEntryItem._PartnerProjectBasicData.ProjectDescription as fis_partner_project_descript preserving type )` |  |  |
-| `PartnerSegment` |  | |  |  |  |  |
-| `PartnerSegmentName` |  | |  | `cast( _PartnerSegment._Text[1: Language = $session.system_language].SegmentName as fis_partner_segment_name preserving type )` |  |  |
-| `PartnerWBSElement` |  | |  |  |  |  |
-| `PartnerWBSElementDescription` |  | |  | `cast( I_FinancialPlanningEntryItem._PartnerWBSElementBasicData.WBSDescription as fis_partner_wbs_descript preserving type )` |  |  |
-| `PersonnelNumber` |  | |  |  |  |  |
-| `IsStatisticalOrder` |  | |  |  |  |  |
-| `IsStatisticalCostCenter` |  | |  |  |  |  |
-| `IsStatisticalSalesDocument` |  | |  |  |  |  |
-| `WBSIsStatisticalWBSElement` |  | |  |  |  |  |
-| `PlanningCategory` |  | |  |  |  |  |
-| `Plant` |  | |  |  |  |  |
-| `PlantName` |  | |  |  |  |  |
-| `PostingDate` |  | |  |  |  |  |
-| `ServiceDocumentType` |  | |  |  |  |  |
-| `ServiceDocument` |  | |  |  |  |  |
-| `ServiceDocumentItem` |  | |  |  |  |  |
-| `ProfitCenter` |  | |  |  |  |  |
-| `ProfitCenterName` |  | |  | `_ProfitCenter[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].ProfitCenterName` |  |  |
-| `Project` |  | |  |  |  |  |
-| `ProjectInternalID` |  | |  |  |  |  |
-| `ProjectExternalID` |  | |  | `cast( I_FinancialPlanningEntryItem._ProjectBasicData.ProjectExternalID as fis_projectext_no_conv preserving type )` |  |  |
-| `PartnerProjectInternalID` |  | |  |  |  |  |
-| `PartnerProjectExternalID` |  | |  | `ProjectExternalID` |  |  |
-| `ProjectDescription` |  | |  | `cast( I_FinancialPlanningEntryItem._ProjectBasicData.ProjectDescription as fis_project_description preserving type )` |  |  |
-| `ReferenceDocument` |  | |  |  |  |  |
-| `ReferenceDocumentContext` |  | |  |  |  |  |
-| `ReferenceDocumentType` |  | |  |  |  |  |
-| `SalesDistrict` |  | |  |  |  |  |
-| `SalesDistrictName` |  | |  | `_SalesDistrict._Text[1: Language = $session.system_language].SalesDistrictName` |  |  |
-| `SalesOrder` |  | |  |  |  |  |
-| `SalesOrderItem` |  | |  |  |  |  |
-| `SalesDocument` |  | |  |  |  |  |
-| `SalesDocumentItem` |  | |  |  |  |  |
-| `SalesOrganization` |  | |  |  |  |  |
-| `SalesOrganizationName` |  | |  | `cast( _SalesOrganization._Text[1: Language = $session.system_language].SalesOrganizationName as fis_sales_organization_name preserving type )` |  |  |
-| `Segment` |  | |  |  |  |  |
-| `SegmentName` |  | |  | `_Segment._Text[1: Language = $session.system_language].SegmentName` |  |  |
-| `ShipToParty` |  | |  |  |  |  |
-| `ShipToPartyName` |  | |  | `cast( I_FinancialPlanningEntryItem._ShipToParty.CustomerName as ship_to_name preserving type )` |  |  |
-| `SoldMaterial` |  | |  |  |  |  |
-| `SoldMaterialName` |  | |  | `cast( _SoldMaterial._Text[1: Language = $session.system_language].MaterialName as fis_matnr_copa_name preserving type )` |  |  |
-| `SoldProduct` |  | |  |  |  |  |
-| `SoldProductName` |  | |  | `cast( _SoldProduct._Text[1: Language = $session.system_language].ProductName as fis_matnr_copa_name preserving type)` |  |  |
-| `SoldProductGroup` |  | |  |  |  |  |
-| `SoldProductGroupName` |  | |  | `_SoldProductGroup._Text[1: Language = $session.system_language].MaterialGroupName` |  |  |
-| `TransactionCurrency` |  | |  |  |  |  |
-| `WBSElementInternalID` |  | |  |  |  |  |
-| `WBSElement` |  | |  |  |  |  |
-| `WBSElementExternalID` |  | |  | `cast( I_FinancialPlanningEntryItem._WBSElementBasicData.WBSElementExternalID as fis_wbsext_no_conv preserving type )` |  |  |
-| `PartnerWBSElementInternalID` |  | |  |  |  |  |
-| `PartnerWBSElementExternalID` |  | |  | `WBSElementExternalID` |  |  |
-| `WBSElementDescription` |  | |  | `WBSDescription` |  |  |
-| `WorkItem` |  | |  |  |  |  |
-| `WorkPackage` |  | |  |  |  |  |
-| `WorkCenter` |  | |  |  |  |  |
-| `WorkCenterInternalID` |  | |  |  |  |  |
-| `OrderOperation` |  | |  |  |  |  |
-| `BillableControl` |  | |  |  |  |  |
-| `IsLotSizeIndependent` |  | |  |  |  |  |
-| `SubLedgerAcctLineItemType` |  | |  |  |  |  |
-| `AssetDepreciationArea` |  | |  |  |  |  |
-| `MasterFixedAsset` |  | |  |  |  |  |
-| `FixedAsset` |  | |  |  |  |  |
-| `AssetAcctTransClassfctn` |  | |  |  |  |  |
-| `AssetClass` |  | |  |  |  |  |
-| `CalendarYear` |  | |  |  |  |  |
-| `CalendarQuarter` |  | |  |  |  |  |
-| `CalendarYearQuarter` |  | |  | `YearQuarter` |  |  |
-| `CalendarMonth` |  | |  |  |  |  |
-| `CalendarYearMonth` |  | |  | `YearMonth` |  |  |
-| `CalendarWeek` |  | |  |  |  |  |
-| `CalendarYearWeek` |  | |  | `YearWeek` |  |  |
-| `FiscalQuarter` |  | |  |  |  |  |
-| `FiscalWeek` |  | |  |  |  |  |
-| `FiscalYearQuarter` |  | |  |  |  |  |
-| `FiscalYearWeek` |  | |  |  |  |  |
-| `AmountInTransactionCurrency` |  | |  |  |  |  |
-| `AmountInCompanyCodeCurrency` |  | |  |  |  |  |
-| `AmountInGlobalCurrency` |  | |  |  |  |  |
-| `AmountInFunctionalCurrency` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency1` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency2` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency3` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency4` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency5` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency6` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency7` |  | |  |  |  |  |
-| `AmountInFreeDefinedCurrency8` |  | |  |  |  |  |
-| `AmountInObjectCurrency` |  | |  |  |  |  |
-| `FixedAmountInGlobalCrcy` |  | |  |  |  |  |
-| `FixedAmountInCoCodeCrcy` |  | |  |  |  |  |
-| `FixedAmountInTransCrcy` |  | |  |  |  |  |
-| `ValuationQuantity` |  | |  |  |  |  |
-| `ValuationFixedQuantity` |  | |  |  |  |  |
-| `ReferenceQuantityUnit` |  | |  |  |  |  |
-| `ReferenceQuantity` |  | |  |  |  |  |
-| `SponsoredProgram` |  | |  |  |  |  |
-| `SponsoredClass` |  | |  |  |  |  |
-| `GteeMBudgetValidityNumber` |  | |  |  |  |  |
-| `REBusinessEntity` |  | |  |  |  |  |
-| `RealEstateBuilding` |  | |  |  |  |  |
-| `RealEstateProperty` |  | |  |  |  |  |
-| `RERentalObject` |  | |  |  |  |  |
-| `RealEstateContract` |  | |  |  |  |  |
-| `REServiceChargeKey` |  | |  |  |  |  |
-| `RESettlementUnitID` |  | |  |  |  |  |
-| `SettlementReferenceDate` |  | |  |  |  |  |
-| `GLAccountAuthorizationGroup` |  | |  |  |  |  |
-| `CustomerBasicAuthorizationGrp` |  | |  |  |  |  |
-| `OrderType` |  | |  |  |  |  |
-| `SalesOrderType` |  | |  |  |  |  |
+| `FinancialPlanningDataPacket` | ✓ | |  |  | `NUMC(6)` | Financial Planning Data Packet Number |
+| `FinancialPlanningEntryItem` | ✓ | |  |  | `INT4(10)` | Financial Planning Entry Item |
+| `FinancialPlanningReqTransSqnc` | ✓ | |  |  | `NUMC(23)` | Financial Planning Request Transaction Sequence Number |
+| `AccountAssignmentType` |  | |  |  | `CHAR(2)` | Account Assignment Type |
+| `BillToParty` |  | |  |  | `CHAR(10)` | Bill-to Party |
+| `BillToPartyName` |  | |  | `cast( I_FinancialPlanningEntryItem._BillToParty.CustomerName as bill_to_name preserving type)` | `CHAR(80)` | Name of Bill-to Party |
+| `BillingDocumentType` |  | |  |  | `CHAR(4)` | Billing Type |
+| `BudgetingType` |  | |  |  | `CHAR(8)` | Budget Type (Subcategory) |
+| `BudgetPeriod` |  | |  |  | `CHAR(10)` | Budget Period |
+| `BudgetProcess` |  | |  |  | `CHAR(4)` | Budget Process Type |
+| `BudgetDocWorkFlowStatus` |  | |  |  | `CHAR(1)` | Workflow Status for a Budget Document |
+| `BusinessArea` |  | |  |  | `CHAR(4)` | Business Area |
+| `BusinessAreaName` |  | |  | `cast( _BusinessArea._Text[1: Language = $session.system_language].BusinessAreaName as fis_busarea_name preserving type )` | `CHAR(30)` | Business Area Name |
+| `BusinessTransactionCategory` |  | |  |  | `CHAR(4)` | Business Transaction Category |
+| `BusinessTransactionType` |  | |  |  | `CHAR(4)` | Business Transaction Type |
+| `ChartOfAccounts` |  | |  |  | `CHAR(4)` | Chart of Accounts |
+| `CompanyCode` |  | |  |  | `CHAR(4)` | Company Code |
+| `CompanyCodeName` |  | |  | `cast( I_FinancialPlanningEntryItem._CompanyCode.CompanyCodeName as fis_butxt preserving type )` | `CHAR(25)` | Company Code Name |
+| `CompanyCodeCurrency` |  | |  |  | `CUKY(5)` | Company Code Currency |
+| `ControllingArea` |  | |  |  | `CHAR(4)` | Controlling Area |
+| `ControllingAreaName` |  | |  | `cast( I_FinancialPlanningEntryItem._ControllingArea.ControllingAreaName as fis_bezei preserving type )` | `CHAR(25)` | Controlling Area Name |
+| `ControllingDebitCreditCode` |  | |  | `cast( I_FinancialPlanningEntryItem.ControllingDebitCreditCode as fis_co_belkz_no_conv preserving type )` | `CHAR(1)` | Controlling Debit Credit Code |
+| `CostAnalysisResource` |  | |  |  | `CHAR(10)` | Cost Analysis Resource |
+| `CostCenter` |  | |  |  | `CHAR(10)` | Cost Center |
+| `CostCenterName` |  | |  | `_CostCenter[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].CostCenterName` | `CHAR(20)` | Cost Center Name |
+| `CostCtrActivityType` |  | |  |  | `CHAR(6)` | Activity Type |
+| `CostCtrActivityTypeName` |  | |  | `cast( _CostCtrActivityType[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].CostCtrActivityTypeName as fis_lstar_text )` | `CHAR(60)` | Activity Type Name |
+| `CostSourceUnit` |  | |  |  | `UNIT(3)` | Unit of Measure |
+| `Customer` |  | |  |  | `CHAR(10)` | Customer Number |
+| `CustomerName` |  | |  |  | `CHAR(80)` | Name of Customer |
+| `CustomerGroup` |  | |  |  | `CHAR(2)` | Customer Group |
+| `CustomerGroupName` |  | |  | `cast( _CustomerGroup._Text[1: Language = $session.system_language].CustomerGroupName as fis_customergroup_name )` | `CHAR(30)` | Name of Customer Group |
+| `CustomerSupplierCorporateGroup` |  | |  |  | `CHAR(10)` | Customer Supplier Corporate Group |
+| `CustomerSupplierCountry` |  | |  |  | `CHAR(3)` | Country/Region of Customer or Supplier |
+| `CustomerSupplierCountryName` |  | |  | `cast( _CustomerSupplierCountry._Text[1: Language = $session.system_language].CountryName as fis_customersupplier_country )` | `CHAR(15)` | Country/Region Name of Customer/Supplier |
+| `CustomerSupplierIndustry` |  | |  |  | `CHAR(4)` | Customer Supplier Industry |
+| `CustomerSupplierIndustryName` |  | |  | `cast( _CustomerSupplierIndustryText[1: Language = $session.system_language].CustomerSupplierIndustryName as fis_customersupplier_industry preserving type )` | `CHAR(20)` | Customer Supplier Industry Name |
+| `DistributionChannel` |  | |  |  | `CHAR(2)` | Distribution Channel |
+| `DistributionChannelName` |  | |  | `cast( _DistributionChannel._Text[1: Language = $session.system_language].DistributionChannelName as fis_distributionchannel_name preserving type )` | `CHAR(20)` | Distribution Channel Name |
+| `OrganizationDivision` |  | |  |  | `CHAR(2)` | Organization Division |
+| `Division` |  | |  |  | `CHAR(2)` | Division |
+| `DivisionName` |  | |  | `cast( _OrganizationDivision._Text[1: Language = $session.system_language].DivisionName as fis_division_name )` | `CHAR(30)` | Name of Division |
+| `FinancialTransactionType` |  | |  |  | `CHAR(3)` | Transaction Type |
+| `FinancialManagementArea` |  | |  |  | `CHAR(4)` | Financial Management Area |
+| `FiscalPeriod` |  | |  |  | `NUMC(3)` | Fiscal Period |
+| `FiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year |
+| `FiscalYearPeriod` |  | |  |  | `NUMC(7)` | Fiscal Year Period |
+| `FiscalYearVariant` |  | |  |  | `CHAR(2)` | Fiscal Year Variant |
+| `FreeDefinedCurrency1` |  | |  |  | `CUKY(5)` | Freely Defined Currency 1 |
+| `FreeDefinedCurrency2` |  | |  |  | `CUKY(5)` | Freely Defined Currency 2 |
+| `FreeDefinedCurrency3` |  | |  |  | `CUKY(5)` | Freely Defined Currency 3 |
+| `FreeDefinedCurrency4` |  | |  |  | `CUKY(5)` | Freely Defined Currency 4 |
+| `FreeDefinedCurrency5` |  | |  |  | `CUKY(5)` | Freely Defined Currency 5 |
+| `FreeDefinedCurrency6` |  | |  |  | `CUKY(5)` | Freely Defined Currency 6 |
+| `FreeDefinedCurrency7` |  | |  |  | `CUKY(5)` | Freely Defined Currency 7 |
+| `FreeDefinedCurrency8` |  | |  |  | `CUKY(5)` | Freely Defined Currency 8 |
+| `FunctionalArea` |  | |  |  | `CHAR(16)` | Functional Area |
+| `Fund` |  | |  |  | `CHAR(10)` | Fund |
+| `FunctionalAreaName` |  | |  | `cast( _FunctionalArea._Text[1: Language = $session.system_language].FunctionalAreaName as fis_funcarea_name )` | `CHAR(30)` | Functional Area Name |
+| `GLAccount` |  | |  |  | `CHAR(10)` | G/L Account |
+| `GLAccountName` |  | |  | `cast( _GLAccountInChartOfAccounts._Text[1: Language = $session.system_language].GLAccountName as fis_txt30_skat )` | `CHAR(30)` | G/L Account Name |
+| `GLAccountLongName` |  | |  | `cast( _GLAccountInChartOfAccounts._Text[1: Language = $session.system_language].GLAccountLongName as fis_txt50_skat )` | `CHAR(50)` | G/L Account Long Name |
+| `FunctionalCurrency` |  | |  |  | `CUKY(5)` | Functional Currency |
+| `GlobalCurrency` |  | |  |  | `CUKY(5)` | Global Currency |
+| `GrantID` |  | |  |  | `CHAR(20)` | Grant |
+| `Ledger` |  | |  |  | `CHAR(2)` | Ledger |
+| `LedgerName` |  | |  | `_Ledger._Text[1: Language = $session.system_language].LedgerName` | `CHAR(30)` | Ledger Name |
+| `LedgerFiscalYear` |  | |  |  | `NUMC(4)` | Fiscal Year of Ledger |
+| `Material` |  | |  |  | `CHAR(40)` | Material Number |
+| `MaterialName` |  | |  | `_Material._Text[1: Language = $session.system_language].MaterialName` | `CHAR(40)` | Material Description |
+| `MaterialGroup` |  | |  |  | `CHAR(9)` | Product Sold Group |
+| `MaterialGroupName` |  | |  | `_MaterialGroup._Text[1: Language = $session.system_language].MaterialGroupName` | `CHAR(20)` | Product Group Description |
+| `Product` |  | |  |  | `CHAR(40)` | Product |
+| `ProductGroup` |  | |  |  | `CHAR(9)` | Material Group |
+| `ProductGroupName` |  | |  | `_ProductGroup_2._ProductGroupText[1: Language = $session.system_language].ProductGroupName` | `CHAR(20)` | Product Group Description |
+| `ControllingObjectCurrency` |  | |  |  | `CUKY(5)` | CO Object Currency |
+| `OrderID` |  | |  |  | `CHAR(12)` | Order ID |
+| `OrderItem` |  | |  |  | `NUMC(4)` | Number of Order Item |
+| `PartnerAccountAssignmentType` |  | |  |  | `CHAR(2)` | Partner object type |
+| `PartnerBusinessArea` |  | |  |  | `CHAR(4)` | Partner Business Area |
+| `PartnerBusinessAreaName` |  | |  | `cast( _PartnerBusinessArea._Text[1: Language = $session.system_language].BusinessAreaName as fis_partner_busarea_name preserving type )` | `CHAR(30)` | Partner Business Area Name |
+| `PartnerCompany` |  | |  |  | `CHAR(6)` | Company ID of Trading Partner |
+| `PartnerCompanyName` |  | |  | `cast( _PartnerCompany[1: Language = $session.system_language].CompanyName as fis_rcomp_name preserving type )` | `CHAR(30)` | Company Name |
+| `PartnerCompanyCode` |  | |  |  | `CHAR(4)` | Company Code of Partner |
+| `PartnerCompanyCodeName` |  | |  | `cast( I_FinancialPlanningEntryItem._PartnerCompanyCode.CompanyCodeName as fis_partner_company_code_name preserving type )` | `CHAR(25)` | Partner Company Code Name |
+| `PartnerCostCenter` |  | |  |  | `CHAR(10)` | Partner Cost Center |
+| `PartnerCostCenterName` |  | |  | `cast( _PartnerCostCenter[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].CostCenterName as fis_partner_kostl_name preserving type)` | `CHAR(20)` | Partner Cost Center Name |
+| `PartnerCostCtrActivityType` |  | |  |  | `CHAR(6)` | Partner Cost Center Activity Type |
+| `PartnerCostCtrActivityTypeName` |  | |  | `cast( _PartnerCostCtrActivityType[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].CostCtrActivityTypeName as fis_partner_activity_type_name )` | `CHAR(60)` | Partner Activity Type Name |
+| `PartnerFunctionalArea` |  | |  |  | `CHAR(16)` | Partner Functional Area |
+| `PartnerFunctionalAreaName` |  | |  | `cast( _PartnerFunctionalArea._Text[1: Language = $session.system_language].FunctionalAreaName as fis_partner_funcarea_name )` | `CHAR(30)` | Partner Functional Area Name |
+| `PartnerOrder` |  | |  |  | `CHAR(12)` | Partner Order (Deprecated) |
+| `PartnerOrder_2` |  | |  |  | `CHAR(12)` | Partner Order |
+| `PartnerProfitCenter` |  | |  |  | `CHAR(10)` | Partner Profit Center |
+| `PartnerProfitCenterName` |  | |  | `cast( _PartnerProfitCenter[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].ProfitCenterName as fis_partner_prctr_name )` | `CHAR(50)` | Partner Profit Center Name |
+| `PartnerProject` |  | |  |  | `CHAR(24)` | Partner Project |
+| `PartnerProjectDescription` |  | |  | `cast( I_FinancialPlanningEntryItem._PartnerProjectBasicData.ProjectDescription as fis_partner_project_descript preserving type )` | `CHAR(40)` | Partner Project Description (1st text line) |
+| `PartnerSegment` |  | |  |  | `CHAR(10)` | Partner Segment for Segmental Reporting |
+| `PartnerSegmentName` |  | |  | `cast( _PartnerSegment._Text[1: Language = $session.system_language].SegmentName as fis_partner_segment_name preserving type )` | `CHAR(50)` | Partner Segment Name |
+| `PartnerWBSElement` |  | |  |  | `CHAR(24)` | Partner WBS Element |
+| `PartnerWBSElementDescription` |  | |  | `cast( I_FinancialPlanningEntryItem._PartnerWBSElementBasicData.WBSDescription as fis_partner_wbs_descript preserving type )` | `CHAR(40)` | Partner WBS Element Description |
+| `PersonnelNumber` |  | |  |  | `NUMC(8)` | Personnel Number |
+| `IsStatisticalOrder` |  | |  |  | `CHAR(1)` | Indicator: Internal Order is Statistical Account Assignment |
+| `IsStatisticalCostCenter` |  | |  |  | `CHAR(1)` | Indicator: Cost Center is Statistical Account Assignment |
+| `IsStatisticalSalesDocument` |  | |  |  | `CHAR(1)` | Indicator: Sales Order Item is Statisticl Account Assignment |
+| `WBSIsStatisticalWBSElement` |  | |  |  | `CHAR(1)` | Indicator: WBS Element is Statistical Account Assignment |
+| `PlanningCategory` |  | |  |  | `CHAR(10)` | Plan Category |
+| `Plant` |  | |  |  | `CHAR(4)` | Plant |
+| `PlantName` |  | |  |  | `CHAR(30)` | Plant Name |
+| `PostingDate` |  | |  |  | `DATS(8)` | Posting Date |
+| `ServiceDocumentType` |  | |  |  | `CHAR(4)` | Service Document Type |
+| `ServiceDocument` |  | |  |  | `CHAR(10)` | Service Document ID |
+| `ServiceDocumentItem` |  | |  |  | `NUMC(6)` | Service Document Item ID |
+| `ProfitCenter` |  | |  |  | `CHAR(10)` | Profit Center |
+| `ProfitCenterName` |  | |  | `_ProfitCenter[1:ValidityStartDate <= $session.system_date and ValidityEndDate >= $session.system_date]._Text[1: Language = $session.system_language].ProfitCenterName` | `CHAR(20)` | Description of Profit Center |
+| `Project` |  | |  |  | `CHAR(24)` | Project |
+| `ProjectInternalID` |  | |  |  | `NUMC(8)` | Project Internal ID |
+| `ProjectExternalID` |  | |  | `cast( I_FinancialPlanningEntryItem._ProjectBasicData.ProjectExternalID as fis_projectext_no_conv preserving type )` | `CHAR(24)` | Project External ID |
+| `PartnerProjectInternalID` |  | |  |  | `NUMC(8)` | Partner Project Internal ID |
+| `PartnerProjectExternalID` |  | |  | `ProjectExternalID` | `CHAR(24)` | Project Number (External) Edited |
+| `ProjectDescription` |  | |  | `cast( I_FinancialPlanningEntryItem._ProjectBasicData.ProjectDescription as fis_project_description preserving type )` | `CHAR(40)` | Project Description |
+| `ReferenceDocument` |  | |  |  | `CHAR(10)` | Reference Doc. Number |
+| `ReferenceDocumentContext` |  | |  |  | `CHAR(10)` | Reference Document Context |
+| `ReferenceDocumentType` |  | |  |  | `CHAR(5)` | Reference Document Type |
+| `SalesDistrict` |  | |  |  | `CHAR(6)` | Sales District |
+| `SalesDistrictName` |  | |  | `_SalesDistrict._Text[1: Language = $session.system_language].SalesDistrictName` | `CHAR(20)` | Name of the District |
+| `SalesOrder` |  | |  |  | `CHAR(10)` | Sales Order |
+| `SalesOrderItem` |  | |  |  | `NUMC(6)` | Sales Order Item |
+| `SalesDocument` |  | |  |  | `CHAR(10)` | Sales Document |
+| `SalesDocumentItem` |  | |  |  | `NUMC(6)` | Sales Document Item |
+| `SalesOrganization` |  | |  |  | `CHAR(4)` | Sales Organization |
+| `SalesOrganizationName` |  | |  | `cast( _SalesOrganization._Text[1: Language = $session.system_language].SalesOrganizationName as fis_sales_organization_name preserving type )` | `CHAR(20)` | Sales Organization Name |
+| `Segment` |  | |  |  | `CHAR(10)` | Segment for Segmental Reporting |
+| `SegmentName` |  | |  | `_Segment._Text[1: Language = $session.system_language].SegmentName` | `CHAR(50)` | Segment Name |
+| `ShipToParty` |  | |  |  | `CHAR(10)` | Ship-to Party |
+| `ShipToPartyName` |  | |  | `cast( I_FinancialPlanningEntryItem._ShipToParty.CustomerName as ship_to_name preserving type )` | `CHAR(80)` | Name of Ship-to Party |
+| `SoldMaterial` |  | |  |  | `CHAR(40)` | Sold Material |
+| `SoldMaterialName` |  | |  | `cast( _SoldMaterial._Text[1: Language = $session.system_language].MaterialName as fis_matnr_copa_name preserving type )` | `CHAR(40)` | Sold Material Name |
+| `SoldProduct` |  | |  |  | `CHAR(40)` | Product Sold |
+| `SoldProductName` |  | |  | `cast( _SoldProduct._Text[1: Language = $session.system_language].ProductName as fis_matnr_copa_name preserving type)` | `CHAR(40)` | Sold Material Name |
+| `SoldProductGroup` |  | |  |  | `CHAR(9)` | Product Group |
+| `SoldProductGroupName` |  | |  | `_SoldProductGroup._Text[1: Language = $session.system_language].MaterialGroupName` | `CHAR(20)` | Product Group Description |
+| `TransactionCurrency` |  | |  |  | `CUKY(5)` | Transaction Currency |
+| `WBSElementInternalID` |  | |  |  | `NUMC(8)` | WBS Element Internal ID |
+| `WBSElement` |  | |  |  | `CHAR(24)` | Work Breakdown Structure Element (WBS Element) |
+| `WBSElementExternalID` |  | |  | `cast( I_FinancialPlanningEntryItem._WBSElementBasicData.WBSElementExternalID as fis_wbsext_no_conv preserving type )` | `CHAR(24)` | WBS Element External ID |
+| `PartnerWBSElementInternalID` |  | |  |  | `NUMC(8)` | Partner WBS Element Internal ID |
+| `PartnerWBSElementExternalID` |  | |  | `WBSElementExternalID` | `CHAR(24)` | Work Breakdown Structure Element (WBS Element) Edited |
+| `WBSElementDescription` |  | |  | `WBSDescription` | `CHAR(40)` | Work Breakdown Structure Element Name |
+| `WorkItem` |  | |  |  | `CHAR(10)` | Work Item ID |
+| `WorkPackage` |  | |  |  | `CHAR(50)` | Plan Item |
+| `WorkCenter` |  | |  |  | `CHAR(8)` | Work Center |
+| `WorkCenterInternalID` |  | |  |  | `NUMC(8)` | Object ID of the resource |
+| `OrderOperation` |  | |  |  | `CHAR(4)` | Order Operation |
+| `BillableControl` |  | |  |  | `CHAR(2)` | Billable Control |
+| `IsLotSizeIndependent` |  | |  |  | `CHAR(1)` | Is Lot Size Independent |
+| `SubLedgerAcctLineItemType` |  | |  |  | `NUMC(5)` | Subledger-Specific Line Item Type |
+| `AssetDepreciationArea` |  | |  |  | `NUMC(2)` | Depreciation Area Real or Derived |
+| `MasterFixedAsset` |  | |  |  | `CHAR(12)` | Main Asset Number |
+| `FixedAsset` |  | |  |  | `CHAR(4)` | Asset Subnumber |
+| `AssetAcctTransClassfctn` |  | |  |  | `CHAR(2)` | Transaction Type Category |
+| `AssetClass` |  | |  |  | `CHAR(8)` | Asset Class |
+| `CalendarYear` |  | |  |  | `NUMC(4)` | Calendar Year |
+| `CalendarQuarter` |  | |  |  | `NUMC(1)` | Calendar Quarter |
+| `CalendarYearQuarter` |  | |  | `YearQuarter` | `NUMC(5)` | Year Quarter |
+| `CalendarMonth` |  | |  |  | `NUMC(2)` | Calendar Month |
+| `CalendarYearMonth` |  | |  | `YearMonth` | `NUMC(6)` | Year Month |
+| `CalendarWeek` |  | |  |  | `NUMC(2)` | Calendar Week |
+| `CalendarYearWeek` |  | |  | `YearWeek` | `NUMC(6)` | Year Week |
+| `FiscalQuarter` |  | |  |  | `NUMC(1)` | Fiscal Quarter |
+| `FiscalWeek` |  | |  |  | `NUMC(2)` | Fiscal Week |
+| `FiscalYearQuarter` |  | |  |  | `NUMC(5)` | Fiscal Year + Fiscal Quarter |
+| `FiscalYearWeek` |  | |  |  | `NUMC(6)` | Fiscal Year + Fiscal Week |
+| `AmountInTransactionCurrency` |  | |  |  | `CURR(23)` | Amount in Transaction Currency |
+| `AmountInCompanyCodeCurrency` |  | |  |  | `CURR(23)` | Amount in Company Code Currency |
+| `AmountInGlobalCurrency` |  | |  |  | `CURR(23)` | Amount in Global Currency |
+| `AmountInFunctionalCurrency` |  | |  |  | `CURR(23)` | Amount in Functional Currency |
+| `AmountInFreeDefinedCurrency1` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 1 |
+| `AmountInFreeDefinedCurrency2` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 2 |
+| `AmountInFreeDefinedCurrency3` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 3 |
+| `AmountInFreeDefinedCurrency4` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 4 |
+| `AmountInFreeDefinedCurrency5` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 5 |
+| `AmountInFreeDefinedCurrency6` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 6 |
+| `AmountInFreeDefinedCurrency7` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 7 |
+| `AmountInFreeDefinedCurrency8` |  | |  |  | `CURR(23)` | Amount in Freely Defined Currency 8 |
+| `AmountInObjectCurrency` |  | |  |  | `CURR(23)` | Amount in CO Object Currency |
+| `FixedAmountInGlobalCrcy` |  | |  |  | `CURR(23)` | Fixed Amount in Global Currency |
+| `FixedAmountInCoCodeCrcy` |  | |  |  | `CURR(23)` | Fixed Amount in Company Currency |
+| `FixedAmountInTransCrcy` |  | |  |  | `CURR(23)` | Fixed Amount in Transaction Currency |
+| `ValuationQuantity` |  | |  |  | `QUAN(23)` | Valuation Quantity |
+| `ValuationFixedQuantity` |  | |  |  | `QUAN(23)` | Valuation Fixed Quantity |
+| `ReferenceQuantityUnit` |  | |  |  | `UNIT(3)` | Unit of Measure for Reference Quantity |
+| `ReferenceQuantity` |  | |  |  | `QUAN(23)` | Reference quantity |
+| `SponsoredProgram` |  | |  |  | `CHAR(20)` | Sponsored Program |
+| `SponsoredClass` |  | |  |  | `CHAR(20)` | Sponsored Class |
+| `GteeMBudgetValidityNumber` |  | |  |  | `CHAR(3)` | Budget Validity Number |
+| `REBusinessEntity` |  | |  |  | `CHAR(8)` | RE Business Entity |
+| `RealEstateBuilding` |  | |  |  | `CHAR(8)` | Real Estate Building |
+| `RealEstateProperty` |  | |  |  | `CHAR(8)` | Real Estate Property |
+| `RERentalObject` |  | |  |  | `CHAR(8)` | RE Rental Object |
+| `RealEstateContract` |  | |  |  | `CHAR(13)` | Real Estate Contract Number |
+| `REServiceChargeKey` |  | |  |  | `CHAR(4)` | RE Service Charge Key |
+| `RESettlementUnitID` |  | |  |  | `CHAR(5)` | RE Settlement Unit |
+| `SettlementReferenceDate` |  | |  |  | `DATS(8)` | Reference Date for Settlement |
+| `GLAccountAuthorizationGroup` |  | |  |  | `CHAR(4)` | Authorization Group |
+| `CustomerBasicAuthorizationGrp` |  | |  |  | `CHAR(4)` | Authorization Group |
+| `OrderType` |  | |  |  | `CHAR(4)` | Order Type |
+| `SalesOrderType` |  | |  |  | `CHAR(4)` | Sales Document Type |
 | `_ControllingAreaText` | | ✓ | | | | |
 | `_CalendarMonth` | | ✓ | | | | |
 | `_CalendarQuarter` | | ✓ | | | | |

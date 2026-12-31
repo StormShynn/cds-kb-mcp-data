@@ -39,12 +39,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `FunctionalArea` | ✓ | |  | `cast( _Source.FunctionalArea as fincs_functionalarea preserving type )` |  |  |
-| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` |  |  |
-| `AdditionalMasterDataText` |  | |  | `cast( _Source.FunctionalAreaName as fincs_description_text_25 preserving type )` |  |  |
-| `FunctionalAreaName` |  | |  | `cast( _Source.FunctionalAreaName as fincs_functionalareaname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `FunctionalArea` | ✓ | |  | `cast( _Source.FunctionalArea as fincs_functionalarea preserving type )` | `CHAR(16)` | Functional Area |
+| `AdditionalMasterDataSource` |  | |  | `cast( _Source.AdditionalMasterDataSource as fincs_masterdatasource preserving type )` | `CHAR(10)` | Consolidation Additional Master Data Source |
+| `AdditionalMasterDataText` |  | |  | `cast( _Source.FunctionalAreaName as fincs_description_text_25 preserving type )` | `CHAR(25)` | Description |
+| `FunctionalAreaName` |  | |  | `cast( _Source.FunctionalAreaName as fincs_functionalareaname preserving type )` | `CHAR(25)` | Functional Area Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_FunctionalArea` | | ✓ | | | | |
 

@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnVersionType` | ✓ | |  | `cast(left(_Domain.DomainValue, 1) as fincs_cnsldtnversiontype preserving type )` |  |  |
-| `DomainValue` |  | | `_Domain` | `DomainValue` |  |  |
+| `CnsldtnVersionType` | ✓ | |  | `cast(left(_Domain.DomainValue, 1) as fincs_cnsldtnversiontype preserving type )` | `CHAR(1)` | Consolidation Version Type |
+| `DomainValue` |  | | `_Domain` | `DomainValue` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

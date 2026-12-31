@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `country` |  |  |
-| `TaxItemGroupingVersion` | ✓ | |  | `version` |  |  |
-| `CompanyCode` | ✓ | |  | `companycode` |  |  |
-| `BusinessPlace` | ✓ | |  | `businessplace` |  |  |
-| `TaxCode` | ✓ | |  | `taxcode` |  |  |
-| `AlphanumericTaxCode` |  | |  | `atc_code` |  |  |
+| `Country` | ✓ | |  | `country` | `CHAR(3)` | Country/Region Key |
+| `TaxItemGroupingVersion` | ✓ | |  | `version` | `CHAR(4)` | Grouping Version for Advance Return for Tax on Sales/Purch. |
+| `CompanyCode` | ✓ | |  | `companycode` | `CHAR(4)` | Company Code |
+| `BusinessPlace` | ✓ | |  | `businessplace` | `CHAR(4)` | Business Place |
+| `TaxCode` | ✓ | |  | `taxcode` | `CHAR(2)` | Tax on Sales/Purchases Code |
+| `AlphanumericTaxCode` |  | |  | `atc_code` | `CHAR(10)` | ATC for Philippine VAT |
 | `_AlphanumericTxCodeText` | | ✓ | | | | |
 
 ## Associations

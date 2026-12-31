@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationTask` | ✓ | |  | `cast( cacti as fincs_tsk preserving type )` |  |  |
-| `ConsolidationTaskCategory` |  | |  | `cast( cactt as fincs_taskcategory preserving type )` |  |  |
-| `CnsldtnTskDocValdtnIsActive` |  | |  | `docval_active` |  |  |
-| `CnsldtnBalValdtnCrcyCategory` |  | |  | `curr_type` |  |  |
+| `ConsolidationTask` | ✓ | |  | `cast( cacti as fincs_tsk preserving type )` | `CHAR(10)` | Consolidation Task |
+| `ConsolidationTaskCategory` |  | |  | `cast( cactt as fincs_taskcategory preserving type )` | `CHAR(2)` | Consolidation Task Category |
+| `CnsldtnTskDocValdtnIsActive` |  | |  | `docval_active` | `CHAR(1)` | Balance validation is active for manual posting tasks |
+| `CnsldtnBalValdtnCrcyCategory` |  | |  | `curr_type` | `CHAR(2)` | Currency Category |
 | `_CnsldtnTaskCategory` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 | `_CnsldtnTskDocTypeDtaColl` | | ✓ | | | | |

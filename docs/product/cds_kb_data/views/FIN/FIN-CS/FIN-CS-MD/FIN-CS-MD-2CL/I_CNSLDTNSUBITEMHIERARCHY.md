@@ -40,12 +40,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnSubitemCategory` | ✓ | | `_Hierarchy` | `CnsldtnSubitemCategory` |  |  |
-| `ConsolidationSubitemHierarchy` | ✓ | |  | `cast( _Hierarchy.CnsldtnUniversalHierarchy as fincs_subitemhierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_Hierarchy` | `ValidityEndDate` |  |  |
-| `ValidityStartDate` |  | | `_Hierarchy` | `ValidityStartDate` |  |  |
-| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` |  |  |
-| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` |  |  |
+| `CnsldtnSubitemCategory` | ✓ | | `_Hierarchy` | `CnsldtnSubitemCategory` | `CHAR(3)` | Subitem Category |
+| `ConsolidationSubitemHierarchy` | ✓ | |  | `cast( _Hierarchy.CnsldtnUniversalHierarchy as fincs_subitemhierarchy preserving type )` | `CHAR(42)` | Consolidation Subitem Hierarchy |
+| `ValidityEndDate` | ✓ | | `_Hierarchy` | `ValidityEndDate` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | | `_Hierarchy` | `ValidityStartDate` | `DATS(8)` | Validity Start Date |
+| `LastChangedByUser` |  | | `_Hierarchy` | `LastChangedByUser` | `CHAR(12)` | Last Changed By |
+| `LastChangeDateTime` |  | | `_Hierarchy` | `LastChangeDateTime` | `DEC(15)` | Last Updated at (Timestamp) |
 | `_SubitemCategory` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

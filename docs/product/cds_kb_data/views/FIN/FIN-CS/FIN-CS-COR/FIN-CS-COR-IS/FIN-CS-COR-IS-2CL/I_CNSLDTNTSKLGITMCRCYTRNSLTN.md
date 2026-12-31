@@ -39,43 +39,43 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnTaskLogUUID` | ✓ | |  |  |  |  |
-| `CnsldtnTaskLogItemUUID` | ✓ | |  |  |  |  |
-| `CnsldtnTaskLogItemType` |  | |  |  |  |  |
-| `ConsolidationGroup` |  | |  |  |  |  |
-| `ConsolidationUnit` |  | |  |  |  |  |
-| `CnsldtnFinancialStatementItem` |  | |  |  |  |  |
-| `SubItemCategory` |  | |  |  |  |  |
-| `SubItem` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtLoclCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInLoclCrcy` |  | |  | `case when item.CnsldtnTaskLogItemType = 'CU' then cast(item.CnsldtnJrnlEntryAmtInLoclCrcy as fins_vhcur12 preserving type) else cast('0' as fins_vhcur12) end` |  |  |
-| `CnsldtnJrnlEntryAmtGrpCrcy` |  | |  |  |  |  |
-| `CnsldtnJrnlEntryAmtInGrpCrcy` |  | |  |  |  |  |
-| `SequenceNumber` |  | |  |  |  |  |
-| `CnsldtnCrcyTranslationMethod` |  | |  | `ConsolidationMethod` |  |  |
-| `CnsldtnRefExchangeRateType` |  | |  |  |  |  |
-| `CnsldtnRefExchangeRateValue` |  | |  |  |  |  |
-| `CnsldtnExchangeRateType` |  | |  |  |  |  |
-| `CnsldtnExchangeRateValue` |  | |  |  |  |  |
-| `CnsldtnCrcyTranslationKey` |  | |  |  |  |  |
-| `CnsldtnCrcyTrnsltnDiffFSItem` |  | |  |  |  |  |
-| `CnsldtnCrcyTrnsltnDiffSubitem` |  | |  |  |  |  |
-| `CalculatedDiffAmount` |  | |  | `case when item.CnsldtnTaskLogItemType = 'CU' then item.CalculatedDiffAmount else cast('0' as fincs_diffamount) end` |  |  |
-| `CalculatedRefAmount` |  | |  | `case when item.CnsldtnTaskLogItemType = 'CU' then item.CalculatedRefAmount else cast('0' as fincs_refamount) end` |  |  |
-| `ConsolidationSelection` |  | |  |  |  |  |
-| `FinancialServicesBranch` |  | |  |  |  |  |
-| `GHGScope2CalculationMethod` |  | |  |  |  |  |
-| `CashLedgerAccount` |  | |  |  |  |  |
-| `CnsldtnCashLedgerChartOfAccts` |  | |  |  |  |  |
-| `GHGScope2ContractualInstrument` |  | |  |  |  |  |
-| `FinancialDataSource` |  | |  |  |  |  |
-| `FinancialManagementArea` |  | |  |  |  |  |
-| `Fund` |  | |  |  |  |  |
-| `GHGCategory` |  | |  |  |  |  |
-| `GHGScope` |  | |  |  |  |  |
-| `GrantID` |  | |  |  |  |  |
-| `SustainabilityModeOfTransport` |  | |  |  |  |  |
-| `FinancialServicesProductGroup` |  | |  |  |  |  |
+| `CnsldtnTaskLogUUID` | ✓ | |  |  | `CHAR(32)` | Consolidation Log GUID |
+| `CnsldtnTaskLogItemUUID` | ✓ | |  |  | `CHAR(32)` | Consolidation Log Item GUID |
+| `CnsldtnTaskLogItemType` |  | |  |  | `CHAR(2)` | Log Line Item Type |
+| `ConsolidationGroup` |  | |  |  | `CHAR(18)` | Consolidation Group |
+| `ConsolidationUnit` |  | |  |  | `CHAR(18)` | Consolidation Unit |
+| `CnsldtnFinancialStatementItem` |  | |  |  | `CHAR(10)` | Consolidation Financial Statement Item |
+| `SubItemCategory` |  | |  |  | `CHAR(3)` | Subitem Category |
+| `SubItem` |  | |  |  | `CHAR(10)` | Subitem |
+| `CnsldtnJrnlEntryAmtLoclCrcy` |  | |  |  | `CUKY(5)` | Local Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInLoclCrcy` |  | |  | `case when item.CnsldtnTaskLogItemType = 'CU' then cast(item.CnsldtnJrnlEntryAmtInLoclCrcy as fins_vhcur12 preserving type) else cast('0' as fins_vhcur12) end` | `CURR(23)` | Amount in Company Code Currency |
+| `CnsldtnJrnlEntryAmtGrpCrcy` |  | |  |  | `CUKY(5)` | Group Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInGrpCrcy` |  | |  |  | `CURR(23)` | Journal Entry Amount in GC |
+| `SequenceNumber` |  | |  |  | `NUMC(3)` | Consolidation Sequence Number |
+| `CnsldtnCrcyTranslationMethod` |  | |  | `ConsolidationMethod` | `CHAR(5)` | Method |
+| `CnsldtnRefExchangeRateType` |  | |  |  | `CHAR(1)` | Reference Exchange Rate Type |
+| `CnsldtnRefExchangeRateValue` |  | |  |  | `CHAR(12)` | Reference Exchange Rate |
+| `CnsldtnExchangeRateType` |  | |  |  | `CHAR(1)` | Exchange Rate Type |
+| `CnsldtnExchangeRateValue` |  | |  |  | `CHAR(12)` | Exchange Rate |
+| `CnsldtnCrcyTranslationKey` |  | |  |  | `CHAR(1)` | Currency Translation Key |
+| `CnsldtnCrcyTrnsltnDiffFSItem` |  | |  |  | `CHAR(10)` | Consolidation Financial Statement Item |
+| `CnsldtnCrcyTrnsltnDiffSubitem` |  | |  |  | `CHAR(10)` | Subitem |
+| `CalculatedDiffAmount` |  | |  | `case when item.CnsldtnTaskLogItemType = 'CU' then item.CalculatedDiffAmount else cast('0' as fincs_diffamount) end` | `CURR(23)` | Translation Difference |
+| `CalculatedRefAmount` |  | |  | `case when item.CnsldtnTaskLogItemType = 'CU' then item.CalculatedRefAmount else cast('0' as fincs_refamount) end` | `CURR(23)` | Reference Amount |
+| `ConsolidationSelection` |  | |  |  | `CHAR(20)` | Selection ID |
+| `FinancialServicesBranch` |  | |  |  | `CHAR(10)` | Branch (Financial Services) |
+| `GHGScope2CalculationMethod` |  | |  |  | `CHAR(2)` | Greenhouse Gas Scope 2 Calculation Method |
+| `CashLedgerAccount` |  | |  |  | `CHAR(10)` | Cash Origin Account |
+| `CnsldtnCashLedgerChartOfAccts` |  | |  |  | `CHAR(4)` | Cash Origin Chart of Accounts |
+| `GHGScope2ContractualInstrument` |  | |  |  | `CHAR(5)` | Greenhouse Gas Scope 2 Contractual Instrument |
+| `FinancialDataSource` |  | |  |  | `CHAR(10)` | Data Source |
+| `FinancialManagementArea` |  | |  |  | `CHAR(4)` | Financial Management Area |
+| `Fund` |  | |  |  | `CHAR(10)` | Fund |
+| `GHGCategory` |  | |  |  | `CHAR(10)` | Greenhouse Gas Category |
+| `GHGScope` |  | |  |  | `CHAR(1)` | Greenhouse Gas Scope |
+| `GrantID` |  | |  |  | `CHAR(20)` | Grant |
+| `SustainabilityModeOfTransport` |  | |  |  | `CHAR(3)` | Sustainability Mode of Transport |
+| `FinancialServicesProductGroup` |  | |  |  | `CHAR(10)` | Product Group (Financial Services) |
 | `_ConsolidationTaskLog` | | ✓ | | | | |
 | `_CnsldtnGroup` | | ✓ | | | | |
 | `_CnsldtnUnit` | | ✓ | | | | |

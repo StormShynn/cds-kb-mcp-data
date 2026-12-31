@@ -41,9 +41,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `cast(_Text.langu as fincs_language preserving type )` |  |  |
-| `ConsolidationInvestmentMethod` | ✓ | |  | `cast(_Text.cmeth as fincs_investmentmethod preserving type )` |  |  |
-| `CnsldtnInvestmentMethodText` |  | |  | `cast (_Text.txt as fincs_investmentmethodtext preserving type)` |  |  |
+| `Language` | ✓ | |  | `cast(_Text.langu as fincs_language preserving type )` | `LANG(1)` | Language |
+| `ConsolidationInvestmentMethod` | ✓ | |  | `cast(_Text.cmeth as fincs_investmentmethod preserving type )` | `CHAR(5)` | Consolidation Method |
+| `CnsldtnInvestmentMethodText` |  | |  | `cast (_Text.txt as fincs_investmentmethodtext preserving type)` | `CHAR(30)` | Consolidation Method Description |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnInvestmentMethod` | | ✓ | | | | |
 

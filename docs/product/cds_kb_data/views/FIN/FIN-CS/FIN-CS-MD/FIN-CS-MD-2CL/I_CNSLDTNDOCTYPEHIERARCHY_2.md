@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationDocTypeHierarchy` | ✓ | |  | `cast(_Hierarchy.hryid as fincs_doctypehierarchy preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | | `_Hierarchy` | `hryvalto` |  |  |
-| `ValidityStartDate` |  | | `_Hierarchy` | `hryvalfrom` |  |  |
-| `LastChangedByUser` |  | |  | `cast(_Hierarchy.upduser as fincs_lastchangedbyuser preserving type )` |  |  |
-| `LastChangeDateTime` |  | |  | `cast(_Hierarchy.updtime as fincs_lastchangedatetime preserving type )` |  |  |
+| `ConsolidationDocTypeHierarchy` | ✓ | |  | `cast(_Hierarchy.hryid as fincs_doctypehierarchy preserving type )` | `CHAR(42)` | Consolidation Doc Type Hierarchy |
+| `ValidityEndDate` | ✓ | | `_Hierarchy` | `hryvalto` | `DATS(8)` | Valid To Date |
+| `ValidityStartDate` |  | | `_Hierarchy` | `hryvalfrom` | `DATS(8)` | Valid-From Date |
+| `LastChangedByUser` |  | |  | `cast(_Hierarchy.upduser as fincs_lastchangedbyuser preserving type )` | `CHAR(12)` | Last Changed By |
+| `LastChangeDateTime` |  | |  | `cast(_Hierarchy.updtime as fincs_lastchangedatetime preserving type )` | `DEC(15)` | Last Updated at (Timestamp) |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -40,115 +40,115 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnTaskLogUUID` | ✓ | |  | `cnsldtnlognumber` |  |  |
-| `CnsldtnTaskLogItemUUID` | ✓ | |  | `cnsldtnlogitemnumber` |  |  |
-| `CnsldtnTaskLogItemType` |  | |  | `cnsldtnlineitemtype` |  |  |
-| `AssignmentReference` |  | |  | `assignmentreference` |  |  |
-| `PostingFiscalYear` |  | |  | `fiscalyear` |  |  |
-| `ConsolidationDocumentNumber` |  | |  | `cast(cnsldtndocumentnumber as fincs_docnr preserving type)` |  |  |
-| `ConsolidationVersion` |  | |  | `cnsldtnversion` |  |  |
-| `CnsldtnJrnlEntryAmtLoclCrcy` |  | |  | `cast(cnsldtnlocalcurrency as fincs_lcurr_doc preserving type)` |  |  |
-| `CnsldtnJrnlEntryAmtInLoclCrcy` |  | |  | `cast(amountincnsldtnlocalcrcy as fincs_lc_doc preserving type)` |  |  |
-| `CnsldtnJrnlEntryAmtGrpCrcy` |  | |  | `cast(cnsldtngroupcurrency as fincs_gcurr_doc preserving type)` |  |  |
-| `CnsldtnJrnlEntryAmtInGrpCrcy` |  | |  | `cast(amountincnsldtngroupcrcy as fincs_gc_doc preserving type)` |  |  |
-| `CnsldtnJrnlEntryAmtTransCrcy` |  | |  | `cast(transactioncurrency as fincs_tcurr_doc preserving type)` |  |  |
-| `CnsldtnJrnlEntryAmtInTransCrcy` |  | |  | `cast(amountintransactioncurrency as fincs_tc_doc preserving type)` |  |  |
-| `CnsldtnJrnlEntryQtyBaseUnit` |  | |  | `cast(baseunit as fincs_base_unit_doc preserving type)` |  |  |
-| `CnsldtnJrnlEntryQtyInBsUnt` |  | |  | `cast(quantityinbaseunit as fincs_quan_doc preserving type)` |  |  |
-| `CnsldtnTriggeringAmtLoclCrcy` |  | |  | `cast(cnsldtnlocalcurrency as fincs_lcurr_tri preserving type)` |  |  |
-| `CnsldtnTriggeringAmtInLoclCrcy` |  | |  | `cast(amountincnsldtnlocalcrcy as fincs_lc_tri preserving type)` |  |  |
-| `CnsldtnTriggeringAmtGrpCrcy` |  | |  | `cast(cnsldtngroupcurrency as fincs_gcurr_tri preserving type)` |  |  |
-| `CnsldtnTriggeringAmtInGrpCrcy` |  | |  | `cast(amountincnsldtngroupcrcy as fincs_gc_tri preserving type)` |  |  |
-| `CnsldtnTriggeringAmtTransCrcy` |  | |  | `cast(transactioncurrency as fincs_tcurr_tri preserving type)` |  |  |
-| `CnsldtnTriggeringAmtInTC` |  | |  | `cast(amountintransactioncurrency as fincs_tc_tri preserving type)` |  |  |
-| `CnsldtnTriggeringQtyBaseUnit` |  | |  | `cast(baseunit as fincs_base_unit_tri preserving type)` |  |  |
-| `CnsldtnTriggeringQtyInBsUnt` |  | |  | `cast(quantityinbaseunit as fincs_quan_tri preserving type)` |  |  |
-| `ConsolidationUnit` |  | |  | `cast(cnsldtnunit as fincs_consolidationunit preserving type)` |  |  |
-| `ConsolidationChartOfAccounts` |  | |  | `cast(cnsldtnchartofaccounts as fincs_conschartofaccounts preserving type)` |  |  |
-| `CnsldtnFinancialStatementItem` |  | |  | `cast(cnsldtnfinstmntitm as fincs_md_finstatementitem preserving type)` |  |  |
-| `PartnerConsolidationUnit` |  | |  | `cast(cnsldtnpartnerunit as fincs_consolidationunit preserving type)` |  |  |
-| `ConsolidationGroup` |  | |  | `cast(cnsldtngroup as fincs_md_congr preserving type)` |  |  |
-| `CompanyCode` |  | |  | `companycode` |  |  |
-| `SubItemCategory` |  | |  | `cast(cnsldtnfinstmntsubitmcat as fincs_subitemcategory preserving type)` |  |  |
-| `SubItem` |  | |  | `cast(cnsldtnfinstmntsubitm as fincs_subitem preserving type)` |  |  |
-| `PostingLevel` |  | |  | `cast(cnsldtnpostinglevel as fincs_postinglevel preserving type)` |  |  |
-| `ConsolidationApportionment` |  | |  | `cast(cnsldtnapportionment as fincs_apportionment preserving type)` |  |  |
-| `CurrencyConversionsDiffType` |  | |  | `cast(cnsldtncrcycnvrsndifftype as fincs_currencycnvrsnsdifftype preserving type)` |  |  |
-| `ConsolidationDocumentType` |  | |  | `cast(cnsldtndocumenttype as fincs_documenttype preserving type)` |  |  |
-| `InvesteeConsolidationUnit` |  | |  | `cast(cnsldtninvesteeunit as fincs_consolidationunit preserving type)` |  |  |
-| `InvestmentActivityType` |  | |  | `cast(cnsldtninvmtactivitytype as fincs_coiac preserving type)` |  |  |
-| `InvestmentActivity` |  | |  | `cast(cnsldtninvmtactivity as fincs_coinr preserving type)` |  |  |
-| `PostingDate` |  | |  | `postingdate` |  |  |
-| `PartnerCostCenter` |  | |  | `cast(partnercostcenter as fincs_skost preserving type)` |  |  |
-| `FinancialTransactionType` |  | |  | `cast(financialtransactiontype as fincs_financialtransactiontype preserving type)` |  |  |
-| `CustomerGroup` |  | |  | `cast(customergroup as fincs_customergroup preserving type)` |  |  |
-| `CnsldtnTskLgItmRowNmbr` |  | |  | `raw_rowid` |  |  |
-| `FiscalPeriod` |  | |  | `fiscalperiod` |  |  |
-| `FinancialServicesBranch` |  | |  | `cast(branch_id as fincs_financialservicesbranch preserving type)` |  |  |
-| `GHGScope2CalculationMethod` |  | |  | `cast(ghgscp2calcmeth as fincs_ghgscp2calculationmethod preserving type)` |  |  |
-| `CashLedgerAccount` |  | |  | `re_account` |  |  |
-| `CnsldtnCashLedgerChartOfAccts` |  | |  | `cast(re_ktopl as fincs_re_ktopl preserving type)` |  |  |
-| `GHGScope2ContractualInstrument` |  | |  | `cast(ghgscp2contrinstr as fincs_ghgscp2cntrctlinstrument preserving type)` |  |  |
-| `CustomerSupplierCountry` |  | |  | `customersuppliercountry` |  |  |
-| `FinancialDataSource` |  | |  | `cast(datasource_id as fincs_financialdatasource preserving type)` |  |  |
-| `CnsldtnLogHeaderDateTime` |  | |  | `logdate` |  |  |
-| `Fund` |  | |  | `rfund` |  |  |
-| `GHGCategory` |  | |  | `cast(ghgcategory as fincs_ghgcategory preserving type)` |  |  |
-| `GHGScope` |  | |  | `cast(ghgscope as fincs_ghgscope preserving type)` |  |  |
-| `GrantID` |  | |  | `rgrant_nbr` |  |  |
-| `SustainabilityModeOfTransport` |  | |  | `cast(susmodeoftransport as fincs_sustmodeoftransport preserving type)` |  |  |
-| `FinancialServicesProductGroup` |  | |  | `fs_product_group` |  |  |
-| `SoldProduct` |  | |  | `soldproduct` |  |  |
-| `SoldProductGroup` |  | |  | `soldproductgroup` |  |  |
-| `WBSElementExternalID` |  | |  | `cast(wbselement as ps_posid_edit preserving type)` |  |  |
-| `ConsolidationLedger` |  | |  | `cnsldtnledger` |  |  |
-| `CnsldtnGroupJrnlEntry` |  | |  | `cast(entryid as fincs_group_jrnl_entry)` |  |  |
-| `ConsolidationPostingItem` |  | |  | `cnsldtnpostingitem` |  |  |
-| `BillingDocumentType` |  | |  | `cast(billingdocumenttype as fincs_billingdocumenttype preserving type)` |  |  |
-| `BillToParty` |  | |  | `billtoparty` |  |  |
-| `BusinessArea` |  | |  | `cast(businessarea as fincs_businessarea preserving type)` |  |  |
-| `ChartOfAccounts` |  | |  | `chartofaccounts` |  |  |
-| `Customer` |  | |  | `cast(customer as fincs_customer preserving type)` |  |  |
-| `Material` |  | |  | `cast(material as fincs_material preserving type )` |  |  |
-| `Plant` |  | |  | `cast(plant as fincs_plant preserving type )` |  |  |
-| `Segment` |  | |  | `cast(segment as fincs_segment preserving type)` |  |  |
-| `CnsldtnTaskLogItemLatestRecord` |  | |  | `latest_indi` |  |  |
-| `CnsldtnTskLgNode` |  | |  | `node` |  |  |
-| `CnsldtnTskLgParNode` |  | |  | `parentnode` |  |  |
-| `ConsolidationAcquisitionPeriod` |  | |  | `cnsldtnacquisitionperiod` |  |  |
-| `ConsolidationAcquisitionYear` |  | |  | `cnsldtnacquisitionyear` |  |  |
-| `ConsolidationDimension` |  | |  | `cnsldtndimension` |  |  |
-| `ControllingArea` |  | |  | `cast(controllingarea as fincs_controllingarea preserving type)` |  |  |
-| `CostCenter` |  | |  | `cast(costcenter as fincs_costcenter preserving type)` |  |  |
-| `CustomerSupplierCorporateGroup` |  | |  | `customersuppliercorporategroup` |  |  |
-| `CustomerSupplierIndustry` |  | |  | `customersupplierindustry` |  |  |
-| `DistributionChannel` |  | |  | `cast(distributionchannel as fincs_distributionchannel preserving type)` |  |  |
-| `FinancialManagementArea` |  | |  | `cast(fikrs as fincs_financialmanagementarea preserving type)` |  |  |
-| `FunctionalArea` |  | |  | `cast(functionalarea as fincs_functionalarea preserving type)` |  |  |
-| `GLAccount` |  | |  | `glaccount` |  |  |
-| `MaterialGroup` |  | |  | `cast(materialgroup as fincs_materialgroup preserving type)` |  |  |
-| `OrderID` |  | |  | `cast(orderid as fincs_order preserving type)` |  |  |
-| `Division` |  | |  | `cast(organizationdivision as fincs_division preserving type)` |  |  |
-| `PartnerBusinessArea` |  | |  | `cast(partnerbusinessarea as fincs_businessarea preserving type)` |  |  |
-| `PartnerCompany` |  | |  | `cast(partnercompany as fis_rassc preserving type)` |  |  |
-| `PartnerFunctionalArea` |  | |  | `cast(partnerfunctionalarea as fis_sfkber preserving type)` |  |  |
-| `PartnerProfitCenter` |  | |  | `cast(partnerprofitcenter as fincs_partnerprofitcenter preserving type )` |  |  |
-| `PartnerSegment` |  | |  | `cast(partnersegment as fincs_psegment preserving type)` |  |  |
-| `PartnerWBSElementExternalID` |  | |  | `cast(partnerwbselement as fis_par_psp_pnr_ext preserving type)` |  |  |
-| `ProfitCenter` |  | |  | `cast(profitcenter as fincs_profitcenter preserving type )` |  |  |
-| `SalesDistrict` |  | |  | `cast(salesdistrict as fincs_salesdistrict preserving type)` |  |  |
-| `SalesOrganization` |  | |  | `cast(salesorganization as fincs_salesorganization preserving type)` |  |  |
-| `ShipToParty` |  | |  | `shiptoparty` |  |  |
-| `Supplier` |  | |  | `cast(supplier as fincs_supplier preserving type)` |  |  |
-| `GHGDataQualityCharacteristic` |  | |  | `cast(ghgdtaqltycharc as fincs_ghgdtaqltycharc preserving type)` |  |  |
-| `GHGEnergyClassification` |  | |  | `cast(ghgenergyclass as fincs_ghgenergyclassification preserving type)` |  |  |
-| `GHGEnergyMix` |  | |  | `cast(ghgenergymix as fincs_ghgenergymix preserving type)` |  |  |
-| `GHGEnergySourcingType` |  | |  | `cast(ghgengysrcgtype as fincs_ghgenergysourcingtype preserving type)` |  |  |
-| `WBSElementInternalID` |  | |  | `cast(wbselementinternalid as ps_s4_pspnr preserving type)` |  |  |
-| `ProjectExternalID` |  | |  | `cast(project as ps_pspid_edit preserving type)` |  |  |
-| `CnsldtnAdhocItem` |  | |  | `adhocitem` |  |  |
-| `CnsldtnAdhocSet` |  | |  | `adhocset` |  |  |
-| `CnsldtnAdhocSetItem` |  | |  | `adhocsetitem` |  |  |
+| `CnsldtnTaskLogUUID` | ✓ | |  | `cnsldtnlognumber` | `CHAR(32)` | Consolidation Log GUID |
+| `CnsldtnTaskLogItemUUID` | ✓ | |  | `cnsldtnlogitemnumber` | `CHAR(32)` | Consolidation Log Item GUID |
+| `CnsldtnTaskLogItemType` |  | |  | `cnsldtnlineitemtype` | `CHAR(2)` | Log Line Item Type |
+| `AssignmentReference` |  | |  | `assignmentreference` | `CHAR(18)` | Assignment Number |
+| `PostingFiscalYear` |  | |  | `fiscalyear` | `NUMC(4)` | Fiscal Year |
+| `ConsolidationDocumentNumber` |  | |  | `cast(cnsldtndocumentnumber as fincs_docnr preserving type)` | `CHAR(10)` | Consolidation Document Number |
+| `ConsolidationVersion` |  | |  | `cnsldtnversion` | `CHAR(3)` | Version |
+| `CnsldtnJrnlEntryAmtLoclCrcy` |  | |  | `cast(cnsldtnlocalcurrency as fincs_lcurr_doc preserving type)` | `CUKY(5)` | Local Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInLoclCrcy` |  | |  | `cast(amountincnsldtnlocalcrcy as fincs_lc_doc preserving type)` | `CURR(23)` | Journal Entry Amount in LC |
+| `CnsldtnJrnlEntryAmtGrpCrcy` |  | |  | `cast(cnsldtngroupcurrency as fincs_gcurr_doc preserving type)` | `CUKY(5)` | Group Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInGrpCrcy` |  | |  | `cast(amountincnsldtngroupcrcy as fincs_gc_doc preserving type)` | `CURR(23)` | Journal Entry Amount in GC |
+| `CnsldtnJrnlEntryAmtTransCrcy` |  | |  | `cast(transactioncurrency as fincs_tcurr_doc preserving type)` | `CUKY(5)` | Transaction Currency Key on Journal Entry |
+| `CnsldtnJrnlEntryAmtInTransCrcy` |  | |  | `cast(amountintransactioncurrency as fincs_tc_doc preserving type)` | `CURR(23)` | Journal Entry Amount in TC |
+| `CnsldtnJrnlEntryQtyBaseUnit` |  | |  | `cast(baseunit as fincs_base_unit_doc preserving type)` | `UNIT(3)` | Base Unit of Measure on Journal Entry |
+| `CnsldtnJrnlEntryQtyInBsUnt` |  | |  | `cast(quantityinbaseunit as fincs_quan_doc preserving type)` | `QUAN(29)` | Quantity on Journal Entry |
+| `CnsldtnTriggeringAmtLoclCrcy` |  | |  | `cast(cnsldtnlocalcurrency as fincs_lcurr_tri preserving type)` | `CUKY(5)` | Local Currency Key on Triggering Item |
+| `CnsldtnTriggeringAmtInLoclCrcy` |  | |  | `cast(amountincnsldtnlocalcrcy as fincs_lc_tri preserving type)` | `CURR(23)` | Triggering Amount in LC |
+| `CnsldtnTriggeringAmtGrpCrcy` |  | |  | `cast(cnsldtngroupcurrency as fincs_gcurr_tri preserving type)` | `CUKY(5)` | Group Currency Key on Triggering Item |
+| `CnsldtnTriggeringAmtInGrpCrcy` |  | |  | `cast(amountincnsldtngroupcrcy as fincs_gc_tri preserving type)` | `CURR(23)` | Triggering Amount in GC |
+| `CnsldtnTriggeringAmtTransCrcy` |  | |  | `cast(transactioncurrency as fincs_tcurr_tri preserving type)` | `CUKY(5)` | Transaction Currency Key on Triggering Item |
+| `CnsldtnTriggeringAmtInTC` |  | |  | `cast(amountintransactioncurrency as fincs_tc_tri preserving type)` | `CURR(23)` | Triggering Amount in TC |
+| `CnsldtnTriggeringQtyBaseUnit` |  | |  | `cast(baseunit as fincs_base_unit_tri preserving type)` | `UNIT(3)` | Base Unit of Measure on Triggering Item |
+| `CnsldtnTriggeringQtyInBsUnt` |  | |  | `cast(quantityinbaseunit as fincs_quan_tri preserving type)` | `QUAN(29)` | Quantity on Triggering Item |
+| `ConsolidationUnit` |  | |  | `cast(cnsldtnunit as fincs_consolidationunit preserving type)` | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationChartOfAccounts` |  | |  | `cast(cnsldtnchartofaccounts as fincs_conschartofaccounts preserving type)` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFinancialStatementItem` |  | |  | `cast(cnsldtnfinstmntitm as fincs_md_finstatementitem preserving type)` | `CHAR(10)` | Consolidation Financial Statement Item |
+| `PartnerConsolidationUnit` |  | |  | `cast(cnsldtnpartnerunit as fincs_consolidationunit preserving type)` | `CHAR(18)` | Consolidation Unit |
+| `ConsolidationGroup` |  | |  | `cast(cnsldtngroup as fincs_md_congr preserving type)` | `CHAR(18)` | Consolidation Group |
+| `CompanyCode` |  | |  | `companycode` | `CHAR(4)` | Original company code |
+| `SubItemCategory` |  | |  | `cast(cnsldtnfinstmntsubitmcat as fincs_subitemcategory preserving type)` | `CHAR(3)` | Subitem Category |
+| `SubItem` |  | |  | `cast(cnsldtnfinstmntsubitm as fincs_subitem preserving type)` | `CHAR(10)` | Subitem |
+| `PostingLevel` |  | |  | `cast(cnsldtnpostinglevel as fincs_postinglevel preserving type)` | `CHAR(2)` | Posting Level |
+| `ConsolidationApportionment` |  | |  | `cast(cnsldtnapportionment as fincs_apportionment preserving type)` | `NUMC(1)` | Apportionment |
+| `CurrencyConversionsDiffType` |  | |  | `cast(cnsldtncrcycnvrsndifftype as fincs_currencycnvrsnsdifftype preserving type)` | `NUMC(1)` | Currency Translation Indicator |
+| `ConsolidationDocumentType` |  | |  | `cast(cnsldtndocumenttype as fincs_documenttype preserving type)` | `CHAR(2)` | Document Type |
+| `InvesteeConsolidationUnit` |  | |  | `cast(cnsldtninvesteeunit as fincs_consolidationunit preserving type)` | `CHAR(18)` | Consolidation Unit |
+| `InvestmentActivityType` |  | |  | `cast(cnsldtninvmtactivitytype as fincs_coiac preserving type)` | `CHAR(2)` | Consolidation of Investments Activity |
+| `InvestmentActivity` |  | |  | `cast(cnsldtninvmtactivity as fincs_coinr preserving type)` | `CHAR(10)` | Consolidation of Investments Activity Number |
+| `PostingDate` |  | |  | `postingdate` | `DATS(8)` | Posting Date in the Document |
+| `PartnerCostCenter` |  | |  | `cast(partnercostcenter as fincs_skost preserving type)` | `CHAR(10)` | Partner Cost Center |
+| `FinancialTransactionType` |  | |  | `cast(financialtransactiontype as fincs_financialtransactiontype preserving type)` | `CHAR(3)` | Financial Transaction Type |
+| `CustomerGroup` |  | |  | `cast(customergroup as fincs_customergroup preserving type)` | `CHAR(2)` | Customer Group |
+| `CnsldtnTskLgItmRowNmbr` |  | |  | `raw_rowid` | `NUMC(6)` | Row Number |
+| `FiscalPeriod` |  | |  | `fiscalperiod` | `NUMC(3)` | Posting Period |
+| `FinancialServicesBranch` |  | |  | `cast(branch_id as fincs_financialservicesbranch preserving type)` | `CHAR(10)` | Financial Services Branch |
+| `GHGScope2CalculationMethod` |  | |  | `cast(ghgscp2calcmeth as fincs_ghgscp2calculationmethod preserving type)` | `CHAR(2)` | Greenhouse Gas Scope 2 Calculation Method |
+| `CashLedgerAccount` |  | |  | `re_account` | `CHAR(10)` | Cash Origin Account |
+| `CnsldtnCashLedgerChartOfAccts` |  | |  | `cast(re_ktopl as fincs_re_ktopl preserving type)` | `CHAR(4)` | Cash Origin Chart of Accounts |
+| `GHGScope2ContractualInstrument` |  | |  | `cast(ghgscp2contrinstr as fincs_ghgscp2cntrctlinstrument preserving type)` | `CHAR(5)` | Greenhouse Gas Scope 2 Contractual Instrument |
+| `CustomerSupplierCountry` |  | |  | `customersuppliercountry` | `CHAR(3)` | Country/Region Key |
+| `FinancialDataSource` |  | |  | `cast(datasource_id as fincs_financialdatasource preserving type)` | `CHAR(10)` | Financial Data Source |
+| `CnsldtnLogHeaderDateTime` |  | |  | `logdate` | `DEC(21)` | Date |
+| `Fund` |  | |  | `rfund` | `CHAR(10)` | Fund |
+| `GHGCategory` |  | |  | `cast(ghgcategory as fincs_ghgcategory preserving type)` | `CHAR(10)` | Greenhouse Gas Category |
+| `GHGScope` |  | |  | `cast(ghgscope as fincs_ghgscope preserving type)` | `CHAR(1)` | Greenhouse Gas Scope |
+| `GrantID` |  | |  | `rgrant_nbr` | `CHAR(20)` | Grant |
+| `SustainabilityModeOfTransport` |  | |  | `cast(susmodeoftransport as fincs_sustmodeoftransport preserving type)` | `CHAR(3)` | Sustainability Mode of Transport |
+| `FinancialServicesProductGroup` |  | |  | `fs_product_group` | `CHAR(10)` | Product Group (Financial Services) |
+| `SoldProduct` |  | |  | `soldproduct` | `CHAR(40)` | Product Sold |
+| `SoldProductGroup` |  | |  | `soldproductgroup` | `CHAR(9)` | Product Sold Group |
+| `WBSElementExternalID` |  | |  | `cast(wbselement as ps_posid_edit preserving type)` | `CHAR(24)` | Work Breakdown Structure Element (WBS Element) Edited |
+| `ConsolidationLedger` |  | |  | `cnsldtnledger` | `CHAR(2)` | Ledger |
+| `CnsldtnGroupJrnlEntry` |  | |  | `cast(entryid as fincs_group_jrnl_entry)` | `CHAR(10)` | Group Journal Entry |
+| `ConsolidationPostingItem` |  | |  | `cnsldtnpostingitem` | `CHAR(6)` | Six-Character General Ledger Line Item |
+| `BillingDocumentType` |  | |  | `cast(billingdocumenttype as fincs_billingdocumenttype preserving type)` | `CHAR(4)` | Billing Document Type |
+| `BillToParty` |  | |  | `billtoparty` | `CHAR(10)` | Bill-to Party |
+| `BusinessArea` |  | |  | `cast(businessarea as fincs_businessarea preserving type)` | `CHAR(4)` | Business Area |
+| `ChartOfAccounts` |  | |  | `chartofaccounts` | `CHAR(4)` | Chart of Accounts |
+| `Customer` |  | |  | `cast(customer as fincs_customer preserving type)` | `CHAR(10)` | Customer |
+| `Material` |  | |  | `cast(material as fincs_material preserving type )` | `CHAR(40)` | Material |
+| `Plant` |  | |  | `cast(plant as fincs_plant preserving type )` | `CHAR(4)` | Plant |
+| `Segment` |  | |  | `cast(segment as fincs_segment preserving type)` | `CHAR(10)` | Segment |
+| `CnsldtnTaskLogItemLatestRecord` |  | |  | `latest_indi` | `CHAR(1)` | Latest Record Indicator |
+| `CnsldtnTskLgNode` |  | |  | `node` | `CHAR(32)` | Node |
+| `CnsldtnTskLgParNode` |  | |  | `parentnode` | `CHAR(32)` | Node |
+| `ConsolidationAcquisitionPeriod` |  | |  | `cnsldtnacquisitionperiod` | `NUMC(3)` | Period of Acquisition |
+| `ConsolidationAcquisitionYear` |  | |  | `cnsldtnacquisitionyear` | `NUMC(4)` | Year of Acquisition |
+| `ConsolidationDimension` |  | |  | `cnsldtndimension` | `CHAR(2)` | Dimension |
+| `ControllingArea` |  | |  | `cast(controllingarea as fincs_controllingarea preserving type)` | `CHAR(4)` | Controlling Area |
+| `CostCenter` |  | |  | `cast(costcenter as fincs_costcenter preserving type)` | `CHAR(10)` | Cost Center |
+| `CustomerSupplierCorporateGroup` |  | |  | `customersuppliercorporategroup` | `CHAR(10)` | Group Key |
+| `CustomerSupplierIndustry` |  | |  | `customersupplierindustry` | `CHAR(4)` | Industry Key |
+| `DistributionChannel` |  | |  | `cast(distributionchannel as fincs_distributionchannel preserving type)` | `CHAR(2)` | Distribution Channel |
+| `FinancialManagementArea` |  | |  | `cast(fikrs as fincs_financialmanagementarea preserving type)` | `CHAR(4)` | Financial Management Area |
+| `FunctionalArea` |  | |  | `cast(functionalarea as fincs_functionalarea preserving type)` | `CHAR(16)` | Functional Area |
+| `GLAccount` |  | |  | `glaccount` | `CHAR(10)` | Account Number |
+| `MaterialGroup` |  | |  | `cast(materialgroup as fincs_materialgroup preserving type)` | `CHAR(9)` | Material Group |
+| `OrderID` |  | |  | `cast(orderid as fincs_order preserving type)` | `CHAR(12)` | Order |
+| `Division` |  | |  | `cast(organizationdivision as fincs_division preserving type)` | `CHAR(2)` | Division |
+| `PartnerBusinessArea` |  | |  | `cast(partnerbusinessarea as fincs_businessarea preserving type)` | `CHAR(4)` | Business Area |
+| `PartnerCompany` |  | |  | `cast(partnercompany as fis_rassc preserving type)` | `CHAR(6)` | Company ID of Trading Partner |
+| `PartnerFunctionalArea` |  | |  | `cast(partnerfunctionalarea as fis_sfkber preserving type)` | `CHAR(16)` | Partner Functional Area |
+| `PartnerProfitCenter` |  | |  | `cast(partnerprofitcenter as fincs_partnerprofitcenter preserving type )` | `CHAR(10)` | Partner Profit Center |
+| `PartnerSegment` |  | |  | `cast(partnersegment as fincs_psegment preserving type)` | `CHAR(10)` | Partner Segment |
+| `PartnerWBSElementExternalID` |  | |  | `cast(partnerwbselement as fis_par_psp_pnr_ext preserving type)` | `CHAR(24)` | Partner Work Breakdown Structure Element (external ID) |
+| `ProfitCenter` |  | |  | `cast(profitcenter as fincs_profitcenter preserving type )` | `CHAR(10)` | Profit Center |
+| `SalesDistrict` |  | |  | `cast(salesdistrict as fincs_salesdistrict preserving type)` | `CHAR(6)` | Sales District |
+| `SalesOrganization` |  | |  | `cast(salesorganization as fincs_salesorganization preserving type)` | `CHAR(4)` | Sales Organization |
+| `ShipToParty` |  | |  | `shiptoparty` | `CHAR(10)` | Ship-to Party |
+| `Supplier` |  | |  | `cast(supplier as fincs_supplier preserving type)` | `CHAR(10)` | Supplier |
+| `GHGDataQualityCharacteristic` |  | |  | `cast(ghgdtaqltycharc as fincs_ghgdtaqltycharc preserving type)` | `CHAR(4)` | Greenhouse Gas Data Quality Characteristic |
+| `GHGEnergyClassification` |  | |  | `cast(ghgenergyclass as fincs_ghgenergyclassification preserving type)` | `CHAR(4)` | Greenhouse Gas Energy Classification |
+| `GHGEnergyMix` |  | |  | `cast(ghgenergymix as fincs_ghgenergymix preserving type)` | `CHAR(9)` | Greenhouse Gas Energy Mix |
+| `GHGEnergySourcingType` |  | |  | `cast(ghgengysrcgtype as fincs_ghgenergysourcingtype preserving type)` | `CHAR(10)` | Greenhouse Gas Energy Sourcing Type |
+| `WBSElementInternalID` |  | |  | `cast(wbselementinternalid as ps_s4_pspnr preserving type)` | `NUMC(8)` | WBS Element |
+| `ProjectExternalID` |  | |  | `cast(project as ps_pspid_edit preserving type)` | `CHAR(24)` | Project Number (External) Edited |
+| `CnsldtnAdhocItem` |  | |  | `adhocitem` | `CHAR(30)` | Ad Hoc Item |
+| `CnsldtnAdhocSet` |  | |  | `adhocset` | `CHAR(30)` | Ad Hoc Set |
+| `CnsldtnAdhocSetItem` |  | |  | `adhocsetitem` | `NUMC(8)` | Ad Hoc Set Item |
 | `_CnsldtnVersion` | | ✓ | | | | |
 | `_CnsldtnJrnlEntryAmtLoclCrcy` | | ✓ | | | | |
 | `_CnsldtnJrnlEntryAmtGrpCrcy` | | ✓ | | | | |

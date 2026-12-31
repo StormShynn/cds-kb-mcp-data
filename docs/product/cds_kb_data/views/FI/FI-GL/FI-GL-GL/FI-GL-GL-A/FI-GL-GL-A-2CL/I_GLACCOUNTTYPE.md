@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `GLAccountType` | ✓ | |  | `cast(domvalue_l as glaccount_type)` |  |  |
-| `DomainValue` |  | |  | `domvalue_l` |  |  |
+| `GLAccountType` | ✓ | |  | `cast(domvalue_l as glaccount_type)` | `CHAR(1)` | Type of a General Ledger Account |
+| `DomainValue` |  | |  | `domvalue_l` | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 | `_GLAccountTypeText` | | ✓ | | | | |
 
 ## Associations

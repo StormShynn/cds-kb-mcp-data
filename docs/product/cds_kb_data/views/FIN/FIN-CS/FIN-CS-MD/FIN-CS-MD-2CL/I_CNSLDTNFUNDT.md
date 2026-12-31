@@ -39,11 +39,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_Source` | `Language` |  |  |
-| `FinancialManagementArea` | ✓ | |  | `cast( _Source.FinancialManagementArea as fincs_financialmanagementarea preserving type )` |  |  |
-| `Fund` | ✓ | |  | `cast( _Source.Fund as fincs_fund preserving type )` |  |  |
-| `FundName` |  | |  | `cast( _Source.FundName as fincs_fundname preserving type )` |  |  |
-| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` |  |  |
+| `Language` | ✓ | | `_Source` | `Language` | `LANG(1)` | Language Key |
+| `FinancialManagementArea` | ✓ | |  | `cast( _Source.FinancialManagementArea as fincs_financialmanagementarea preserving type )` | `CHAR(4)` | Financial Management Area |
+| `Fund` | ✓ | |  | `cast( _Source.Fund as fincs_fund preserving type )` | `CHAR(10)` | Fund |
+| `FundName` |  | |  | `cast( _Source.FundName as fincs_fundname preserving type )` | `CHAR(20)` | Fund Description |
+| `CnsldtnIsAdditionalMasterData` |  | | `_Source` | `CnsldtnIsAdditionalMasterData` | `CHAR(1)` | Is Additional Master Data |
 | `_Language` | | ✓ | | | | |
 | `_FinancialManagementArea` | | ✓ | | | | |
 | `_Fund` | | ✓ | | | | |

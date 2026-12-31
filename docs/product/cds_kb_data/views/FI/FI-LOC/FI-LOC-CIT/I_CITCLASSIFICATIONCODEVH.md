@@ -41,12 +41,12 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CorporateIncomeTaxHierarchy` | ✓ | |  |  |  |  |
-| `HierarchyNode` | ✓ | |  |  |  |  |
-| `CITClassificationCode` | ✓ | |  |  |  |  |
-| `ParentNode` |  | |  |  |  |  |
-| `NodeType` |  | |  |  |  |  |
-| `CITClassificationCodeDesc` |  | |  |  |  |  |
+| `CorporateIncomeTaxHierarchy` | ✓ | |  |  | `CHAR(42)` | Hierarchy ID |
+| `HierarchyNode` | ✓ | |  |  | `CHAR(50)` | Hierarchy node |
+| `CITClassificationCode` | ✓ | |  |  | `CHAR(40)` | Node value |
+| `ParentNode` |  | |  |  | `CHAR(50)` | Hierarchy parent node |
+| `NodeType` |  | |  |  | `CHAR(1)` | Hierarchy node type |
+| `CITClassificationCodeDesc` |  | |  |  | `CHAR(50)` | Hierarchy node description |
 
 ## Source Code
 

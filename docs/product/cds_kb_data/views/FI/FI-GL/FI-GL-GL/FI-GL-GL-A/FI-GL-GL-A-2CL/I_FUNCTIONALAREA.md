@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FunctionalArea` | ✓ | |  | `fkber` |  |  |
-| `CreationDate` |  | |  | `created_on` |  |  |
-| `LastChangeDate` |  | |  | `modified_on` |  |  |
+| `FunctionalArea` | ✓ | |  | `fkber` | `CHAR(16)` | Functional Area |
+| `CreationDate` |  | |  | `created_on` | `DATS(8)` | FIFM: Entry Date |
+| `LastChangeDate` |  | |  | `modified_on` | `DATS(8)` | FIFM: Changed On |
 | `_Text` | | ✓ | | | | |
 | `_FunctionalAreaHierarchyNode` | | ✓ | | | | |
 

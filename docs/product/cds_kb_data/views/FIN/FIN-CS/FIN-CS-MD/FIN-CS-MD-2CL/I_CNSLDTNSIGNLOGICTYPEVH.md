@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationSignLogicType` | ✓ | |  |  |  |  |
-| `DomainValue` |  | |  |  |  |  |
+| `ConsolidationSignLogicType` | ✓ | |  |  | `CHAR(1)` | Sign Convention |
+| `DomainValue` |  | |  |  | `CHAR(10)` | Values for Domains: Single Value/Lower Limit |
 
 ## Source Code
 

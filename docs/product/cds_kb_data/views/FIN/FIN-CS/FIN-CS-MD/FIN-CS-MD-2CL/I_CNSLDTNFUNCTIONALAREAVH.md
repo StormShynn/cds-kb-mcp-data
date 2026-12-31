@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `FunctionalArea` | ✓ | |  |  |  |  |
+| `FunctionalArea` | ✓ | |  |  | `CHAR(16)` | Functional Area |
 
 ## Source Code
 

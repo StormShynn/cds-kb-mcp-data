@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `country` |  |  |
-| `AlphanumericTaxCode` | ✓ | |  | `fiph_atc` |  |  |
+| `Country` | ✓ | |  | `country` | `CHAR(3)` | Country/Region Key |
+| `AlphanumericTaxCode` | ✓ | |  | `fiph_atc` | `CHAR(10)` | ATC for Philippine VAT |
 | `_Country` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 

@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_UnitAttributeValueT` | `Language` |  |  |
-| `ConsolidationUnitValidation` | ✓ | |  | `cast( _UnitAttributeValueT.CnsldtnUnitAttributeValue as fincs_unitvalidation preserving type )` |  |  |
-| `CnsldtnUnitValidationText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValText` |  |  |
-| `CnsldtnUnitValidationLongText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValLongText` |  |  |
+| `Language` | ✓ | | `_UnitAttributeValueT` | `Language` | `LANG(1)` | Language Key |
+| `ConsolidationUnitValidation` | ✓ | |  | `cast( _UnitAttributeValueT.CnsldtnUnitAttributeValue as fincs_unitvalidation preserving type )` | `CHAR(30)` | Validation Selection Attribute |
+| `CnsldtnUnitValidationText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValText` | `CHAR(30)` | Description |
+| `CnsldtnUnitValidationLongText` |  | | `_UnitAttributeValueT` | `CnsldtnUnitAttribValLongText` | `CHAR(60)` | Long Description |
 | `_CnsldtnUnitValidation` | | ✓ | | | | |
 
 ## Associations

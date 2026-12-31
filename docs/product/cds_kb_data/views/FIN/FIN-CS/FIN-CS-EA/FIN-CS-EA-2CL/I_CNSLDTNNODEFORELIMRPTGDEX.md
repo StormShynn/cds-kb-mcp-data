@@ -40,16 +40,16 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `HierarchyType` | ✓ | |  | `cast(_node.hrytyp as fincs_hierarchytype preserving type )` |  |  |
-| `UniversalHierarchy` | ✓ | | `_node` | `hryid` |  |  |
-| `HierarchyNodeClass` | ✓ | |  | `cast(_node.nodecls as fincs_hierarchynodeclass preserving type )` |  |  |
-| `HierarchyNode` | ✓ | |  | `cast(_node.hrynode as fincs_hierarchynode preserving type )` |  |  |
-| `ParentNode` | ✓ | |  | `cast(_node.parnode as fincs_parentnode preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast(_node.hryvalto as fincs_validityenddate preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast(_node.hryvalfrom as fincs_validitystartdate preserving type )` |  |  |
-| `HierarchyNodeVal` |  | |  | `cast(_node.nodevalue as fincs_hierarchynodevalue preserving type )` |  |  |
-| `HierarchyNodeLevel` |  | |  | `cast(_node.hrylevel as fincs_hierarchynodelevel preserving type )` |  |  |
-| `NodeType` |  | |  | `cast(_node.nodetype as fincs_nodetype preserving type )` |  |  |
+| `HierarchyType` | ✓ | |  | `cast(_node.hrytyp as fincs_hierarchytype preserving type )` | `CHAR(4)` | Consolidation Hierarchy Type |
+| `UniversalHierarchy` | ✓ | | `_node` | `hryid` | `CHAR(40)` | Hierarchy ID |
+| `HierarchyNodeClass` | ✓ | |  | `cast(_node.nodecls as fincs_hierarchynodeclass preserving type )` | `CHAR(12)` | Consolidation Universal Hier Node Class |
+| `HierarchyNode` | ✓ | |  | `cast(_node.hrynode as fincs_hierarchynode preserving type )` | `CHAR(50)` | Consolidation Hierarchy Node |
+| `ParentNode` | ✓ | |  | `cast(_node.parnode as fincs_parentnode preserving type )` | `CHAR(50)` | Consolidation Hierarchy Parent Node |
+| `ValidityEndDate` | ✓ | |  | `cast(_node.hryvalto as fincs_validityenddate preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `cast(_node.hryvalfrom as fincs_validitystartdate preserving type )` | `DATS(8)` | Validity Start Date |
+| `HierarchyNodeVal` |  | |  | `cast(_node.nodevalue as fincs_hierarchynodevalue preserving type )` | `CHAR(40)` | Universal Hierarchy Node Type |
+| `HierarchyNodeLevel` |  | |  | `cast(_node.hrylevel as fincs_hierarchynodelevel preserving type )` | `NUMC(6)` | Consolidation Hierarchy Level |
+| `NodeType` |  | |  | `cast(_node.nodetype as fincs_nodetype preserving type )` | `CHAR(1)` | Consolidation Hierarchy Node Type |
 
 ## Source Code
 

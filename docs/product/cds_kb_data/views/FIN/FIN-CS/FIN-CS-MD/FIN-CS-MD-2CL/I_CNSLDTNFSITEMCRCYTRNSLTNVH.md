@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CnsldtnFSItemCrcyTranslation` | ✓ | | `_CnsldtnFSItemCrcyTrnsltn` | `CnsldtnFSItemCrcyTranslation` |  |  |
+| `CnsldtnFSItemCrcyTranslation` | ✓ | | `_CnsldtnFSItemCrcyTrnsltn` | `CnsldtnFSItemCrcyTranslation` | `CHAR(30)` | Currency Translation Selection Attribute |
 
 ## Source Code
 

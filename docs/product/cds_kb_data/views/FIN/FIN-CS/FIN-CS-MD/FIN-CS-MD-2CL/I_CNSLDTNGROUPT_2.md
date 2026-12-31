@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_tf181` | `langu` |  |  |
-| `ConsolidationGroup` | ✓ | |  | `cast( _tf181.congr as fincs_md_congr preserving type )` |  |  |
-| `ConsolidationGroupText` |  | |  | `cast ( _tf181.txtsh as fincs_congr_short_text preserving type )` |  |  |
-| `ConsolidationGroupMediumText` |  | |  | `cast ( _tf181.txtmi as fincs_congr_medium_text preserving type )` |  |  |
+| `Language` | ✓ | | `_tf181` | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationGroup` | ✓ | |  | `cast( _tf181.congr as fincs_md_congr preserving type )` | `CHAR(18)` | Consolidation Group |
+| `ConsolidationGroupText` |  | |  | `cast ( _tf181.txtsh as fincs_congr_short_text preserving type )` | `CHAR(15)` | Consolidation Group Description |
+| `ConsolidationGroupMediumText` |  | |  | `cast ( _tf181.txtmi as fincs_congr_medium_text preserving type )` | `CHAR(30)` | Consolidation Group Medium Description |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

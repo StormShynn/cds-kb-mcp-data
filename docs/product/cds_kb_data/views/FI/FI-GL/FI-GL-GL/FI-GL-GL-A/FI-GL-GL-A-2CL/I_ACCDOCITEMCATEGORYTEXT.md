@@ -57,9 +57,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `AccountingDocumentItemCategory` | ✓ | |  | `cast(t8g02t.linetype as fis_accdoc_itemcat preserving type )` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `AccountingDocItemCategoryName` |  | |  | `text` |  |  |
+| `AccountingDocumentItemCategory` | ✓ | |  | `cast(t8g02t.linetype as fis_accdoc_itemcat preserving type )` | `CHAR(5)` | Item Category of the Accounting Document |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `AccountingDocItemCategoryName` |  | |  | `text` | `CHAR(60)` | Description of Item Category |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

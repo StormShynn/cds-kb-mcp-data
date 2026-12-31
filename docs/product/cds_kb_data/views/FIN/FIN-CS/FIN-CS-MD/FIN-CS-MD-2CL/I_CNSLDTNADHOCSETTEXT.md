@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | | `_AdhocSetT` | `langu` |  |  |
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(_AdhocSetT.itclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `CnsldtnAdhocSet` | ✓ | | `_AdhocSetT` | `adhocset` |  |  |
-| `CnsldtnAdhocSetText` |  | | `_AdhocSetT` | `adhocsettext` |  |  |
-| `CnsldtnAdhocSetLongText` |  | | `_AdhocSetT` | `adhocsetlongtext` |  |  |
+| `Language` | ✓ | | `_AdhocSetT` | `langu` | `LANG(1)` | Language Key |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast(_AdhocSetT.itclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnAdhocSet` | ✓ | | `_AdhocSetT` | `adhocset` | `CHAR(30)` | Ad Hoc Set |
+| `CnsldtnAdhocSetText` |  | | `_AdhocSetT` | `adhocsettext` | `CHAR(60)` | Ad Hoc Set Description |
+| `CnsldtnAdhocSetLongText` |  | | `_AdhocSetT` | `adhocsetlongtext` | `CHAR(250)` | Ad Hoc Set Long Description |
 | `_Language` | | ✓ | | | | |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_CnsldtnAdhocSet` | | ✓ | | | | |

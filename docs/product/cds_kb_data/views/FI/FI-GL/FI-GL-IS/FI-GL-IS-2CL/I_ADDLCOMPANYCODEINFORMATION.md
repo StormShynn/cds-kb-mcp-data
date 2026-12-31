@@ -54,9 +54,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `CompanyCodeParameterType` | ✓ | |  | `party` |  |  |
-| `CompanyCodeParameterValue` |  | |  | `paval` |  |  |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `CompanyCodeParameterType` | ✓ | |  | `party` | `CHAR(6)` | Parameter type |
+| `CompanyCodeParameterValue` |  | |  | `paval` | `CHAR(48)` | Parameter value |
 | `_CompanyCode` | | ✓ | | | | |
 
 ## Associations

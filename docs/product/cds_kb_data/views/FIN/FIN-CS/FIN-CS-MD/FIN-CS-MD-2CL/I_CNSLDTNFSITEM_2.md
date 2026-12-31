@@ -40,19 +40,19 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( itclg as fincs_conschartofaccounts preserving type )` |  |  |
-| `CnsldtnFinancialStatementItem` | ✓ | |  | `cast ( item as fincs_consolidationfsitem preserving type )` |  |  |
-| `ConsolidationFSItemType` |  | |  | `cast ( itclass as fincs_fsitemtype preserving type )` |  |  |
-| `ConsolidationBreakdownCategory` |  | |  | `cast( itbrkdwn as fincs_consbreakdowncategory preserving type )` |  |  |
-| `CnsldtnFSItemIsForCnsldtnOnly` |  | |  | `cast( itcitem as fincs_fsitemisforcnsldtnonly preserving type )` |  |  |
-| `CnsldtnFSItemPostingIsBlocked` |  | |  | `cast( itblkd as fincs_fsitempostingisblocked preserving type )` |  |  |
-| `CnsldtnFSItemIsNetBalCarryFwd` |  | |  | `cast (itnbcf as fincs_fsitemisnetbalcarryfwd preserving type )` |  |  |
-| `CnsldtnFSItemLink` |  | |  | `cast( link as fincs_md_link preserving type )` |  |  |
-| `CnsldtnFSItemLinkLabel` |  | |  | `cast( linklabel as fincs_md_link_label preserving type )` |  |  |
-| `ETag` |  | |  | `etag` |  |  |
-| `CreationDateTime` |  | |  | `created_at` |  |  |
-| `CnsldtnSignLogicIsFSItemSpcfc` |  | |  | `cast( case _GlobalSetting.CnsldtnCustomSignLogicIsActive when 'X' then is_sign_item_specific else ' ' end as fincs_signlogicisfsitemspcfc preserving type )` |  |  |
-| `ConsolidationSignLogicType` |  | |  | `cast( case when _GlobalSetting.CnsldtnCustomSignLogicIsActive = 'X' and is_sign_item_specific = 'X' then sign else _CnsldtnFSItemTypeSignLogic.ConsolidationSignLogicType end as fincs_signlogictype preserving type )` |  |  |
+| `ConsolidationChartOfAccounts` | ✓ | |  | `cast( itclg as fincs_conschartofaccounts preserving type )` | `CHAR(2)` | Consolidation Chart of Accounts |
+| `CnsldtnFinancialStatementItem` | ✓ | |  | `cast ( item as fincs_consolidationfsitem preserving type )` | `CHAR(10)` | Consolidation FS Item |
+| `ConsolidationFSItemType` |  | |  | `cast ( itclass as fincs_fsitemtype preserving type )` | `CHAR(10)` | Consolidation Financial Statement Item Type |
+| `ConsolidationBreakdownCategory` |  | |  | `cast( itbrkdwn as fincs_consbreakdowncategory preserving type )` | `CHAR(4)` | FS Item Breakdown Category in Consolidation |
+| `CnsldtnFSItemIsForCnsldtnOnly` |  | |  | `cast( itcitem as fincs_fsitemisforcnsldtnonly preserving type )` | `CHAR(1)` | Is Consolidation Financial Statement Item |
+| `CnsldtnFSItemPostingIsBlocked` |  | |  | `cast( itblkd as fincs_fsitempostingisblocked preserving type )` | `CHAR(1)` | FS Item is Blocked for Posting |
+| `CnsldtnFSItemIsNetBalCarryFwd` |  | |  | `cast (itnbcf as fincs_fsitemisnetbalcarryfwd preserving type )` | `CHAR(1)` | Carry Forward Balances for Statistical FS Items |
+| `CnsldtnFSItemLink` |  | |  | `cast( link as fincs_md_link preserving type )` | `CHAR(1333)` | Link URL |
+| `CnsldtnFSItemLinkLabel` |  | |  | `cast( linklabel as fincs_md_link_label preserving type )` | `CHAR(255)` | Link Title |
+| `ETag` |  | |  | `etag` | `CHAR(32)` | Financial Statement Item ETag |
+| `CreationDateTime` |  | |  | `created_at` | `DEC(15)` | Creation Date Time |
+| `CnsldtnSignLogicIsFSItemSpcfc` |  | |  | `cast( case _GlobalSetting.CnsldtnCustomSignLogicIsActive when 'X' then is_sign_item_specific else ' ' end as fincs_signlogicisfsitemspcfc preserving type )` | `CHAR(1)` | Use FS Item Specific Sign Convention |
+| `ConsolidationSignLogicType` |  | |  | `cast( case when _GlobalSetting.CnsldtnCustomSignLogicIsActive = 'X' and is_sign_item_specific = 'X' then sign else _CnsldtnFSItemTypeSignLogic.ConsolidationSignLogicType end as fincs_signlogictype preserving type )` | `CHAR(1)` | Sign Convention |
 | `_CnsldtnChartOfAccounts` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |
 | `_HierarchyNode` | | ✓ | | | | |

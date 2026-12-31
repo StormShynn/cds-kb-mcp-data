@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ControllingArea` | ✓ | |  | `cast( cskr.kokrs as fis_kokrs preserving type )` |  |  |
-| `CostAnalysisResource` | ✓ | |  | `cast( cskr.resrc as fis_co_resource preserving type )` |  |  |
-| `ValidityEndDate` | ✓ | |  | `cast( cskr.datbi as fis_datbi preserving type )` |  |  |
-| `ValidityStartDate` |  | |  | `cast( cskr.datab as fis_datab preserving type )` |  |  |
+| `ControllingArea` | ✓ | |  | `cast( cskr.kokrs as fis_kokrs preserving type )` | `CHAR(4)` | Controlling Area |
+| `CostAnalysisResource` | ✓ | |  | `cast( cskr.resrc as fis_co_resource preserving type )` | `CHAR(10)` | Cost Analysis Resource |
+| `ValidityEndDate` | ✓ | |  | `cast( cskr.datbi as fis_datbi preserving type )` | `DATS(8)` | Validity End Date |
+| `ValidityStartDate` |  | |  | `cast( cskr.datab as fis_datab preserving type )` | `DATS(8)` | Validity Start Date |
 | `_ControllingAreaText` | | ✓ | | | | |
 | `_ControllingArea` | | ✓ | | | | |
 | `_Text` | | ✓ | | | | |

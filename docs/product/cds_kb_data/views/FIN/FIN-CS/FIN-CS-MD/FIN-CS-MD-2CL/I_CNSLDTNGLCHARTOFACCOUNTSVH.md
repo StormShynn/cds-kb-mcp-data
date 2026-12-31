@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `ChartOfAccounts` | ✓ | |  | `cast(ChartOfAccounts as fincs_chartofaccounts preserving type )` |  |  |
+| `ChartOfAccounts` | ✓ | |  | `cast(ChartOfAccounts as fincs_chartofaccounts preserving type )` | `CHAR(4)` | G/L Chart of Accounts |
 
 ## Source Code
 

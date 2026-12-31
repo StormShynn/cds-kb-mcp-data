@@ -39,10 +39,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Country` | ✓ | |  | `land1` |  |  |
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `AccountingDocumentType` | ✓ | |  | `blart` |  |  |
-| `CL_ReportingDocumentType` |  | |  | `vtyp` |  |  |
+| `Country` | ✓ | |  | `land1` | `CHAR(3)` | Country/Region Key |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `AccountingDocumentType` | ✓ | |  | `blart` | `CHAR(2)` | Document Type |
+| `CL_ReportingDocumentType` |  | |  | `vtyp` | `CHAR(1)` | Voucher Type |
 
 ## Source Code
 
