@@ -239237,7 +239237,7 @@ async function main() {
     app.get("/health", healthHandler(() => ({ viewCount: meta3.viewCount, commit: meta3.commit })));
     app.get("/metrics", metricsHandler);
     if (oauthEnabled()) {
-      app.get("/.well-known/oauth-protected-resource", (req, res) => {
+      app.get("/.well-known/oauth-protected-resource", limiter, (req, res) => {
         const metaDoc = buildOAuthMetadata(req);
         res.json({
           resource: `${metaDoc.issuer}/mcp`,
@@ -239246,7 +239246,7 @@ async function main() {
           resource_name: "cds-kb-mcp SAP CDS knowledge base"
         });
       });
-      app.get("/.well-known/oauth-authorization-server", (req, res) => {
+      app.get("/.well-known/oauth-authorization-server", limiter, (req, res) => {
         res.json(buildOAuthMetadata(req));
       });
       app.get("/oauth/authorize", limiter, authorizeHandler);
