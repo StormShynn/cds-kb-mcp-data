@@ -28,7 +28,7 @@
     "refresh-vsp-cookie": "node scripts/refresh-vsp-cookie.mjs"
   },
   "dependencies": {
-    "minisearch": "^7.2.0"
+    "minisearch": "^7.3.0"
   },
   "engines": {
     "node": ">=24"
