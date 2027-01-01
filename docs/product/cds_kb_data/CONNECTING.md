@@ -165,9 +165,9 @@ fits your stack (Elasticsearch, a simple in-memory keyword map, etc.).
 - **Cache, and use conditional requests.** Send `If-None-Match: <etag>` from
   a previous response; a `304 Not Found` costs nothing on both sides
   compared to a full re-download.
-- **Poll `version.json`, not the big files.** New views land roughly daily
-  (`daily-fetch.yml`) plus a slower Hub-confirmed trickle
-  (`hub-metadata-fetch.yml`) — polling every few minutes is harmless (it's
+- **Poll `version.json`, not the big files.** New views arrive as a slow
+  Hub-confirmed trickle (`hub-metadata-fetch.yml`) plus occasional manual
+  GitHub searches (`daily-fetch.yml`) — polling every few minutes is harmless (it's
   tiny), but there's no reason to re-fetch `search_index.json` or re-walk
   every view file that often. Only do the expensive refresh when `commit`
   actually changed.

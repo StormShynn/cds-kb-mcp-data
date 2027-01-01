@@ -29,7 +29,7 @@ is manual upkeep unless noted. Grouped by what they do:
 
 - **Discover new views** (each opens/updates its own PR for human review —
   never pushes straight to main): [`daily-fetch.yml`](.github/workflows/daily-fetch.yml)
-  (GitHub code search), [`hub-metadata-fetch.yml`](.github/workflows/hub-metadata-fetch.yml)
+  (GitHub code search, manual trigger only), [`hub-metadata-fetch.yml`](.github/workflows/hub-metadata-fetch.yml)
   (SAP Business Accelerator Hub catalog), [`enrich-ddl-fields.yml`](.github/workflows/enrich-ddl-fields.yml)
   (backfill field types from the Hub), [`enrich-descriptions.yml`](.github/workflows/enrich-descriptions.yml)
   (optional LLM descriptions — opt-in via API key secrets).
