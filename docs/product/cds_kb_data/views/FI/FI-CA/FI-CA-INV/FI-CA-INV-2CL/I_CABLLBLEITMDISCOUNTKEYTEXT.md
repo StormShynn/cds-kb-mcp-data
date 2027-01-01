@@ -1,6 +1,19 @@
 ---
 name: I_CABLLBLEITMDISCOUNTKEYTEXT
 description: "Cabllbleitmdiscountkeytext"
+semantic_vi: "Cung cấp văn bản địa phương hóa cho khóa giảm giá mặt hàng có thể hủy, được sử dụng trong xử lý hoá đơn khách hàng, cho phép người dùng xem mô tả của khóa giảm giá theo ngôn ngữ đã chọn."
+keywords:
+  - "cancellable item discount key"
+  - "discount key text"
+  - "invoice processing"
+  - "đơn hoá đơn"
+  - "điều kiện giảm giá"
+  - "các ngôn ngữ"
+  - "text view"
+  - "fi-ca"
+  - "fi-ca-inv"
+  - "lịch sử giảm giá"
+semantic_en: "Provides the localized text for a cancellable item discount key used in customer invoice processing, allowing users to view the description of a discount key in the selected language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

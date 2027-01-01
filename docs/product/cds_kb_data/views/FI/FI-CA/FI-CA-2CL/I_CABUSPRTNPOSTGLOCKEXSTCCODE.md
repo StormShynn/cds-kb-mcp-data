@@ -1,6 +1,19 @@
 ---
 name: I_CABUSPRTNPOSTGLOCKEXSTCCODE
 description: "Cabusprtnpostglockexstccode"
+semantic_vi: "Cung cấp mã xác định ngoại lệ khóa nhóm đăng ký đối tác trong thành phần FI‑CA 2CL, được sử dụng khi xác định xem nhóm đăng ký của đối tác có bị khóa cho một loại giao dịch cụ thể hay không."
+keywords:
+  - "fi-ca"
+  - "partner posting group"
+  - "lock exception"
+  - "transaction type"
+  - "fi-ca-2cl"
+  - "exstc code"
+  - "đối tác"
+  - "đăng ký"
+  - "khóa"
+  - "ngoại lệ"
+semantic_en: "Exposes the code that identifies a partner posting group lock exception in the FI‑CA 2CL component, used when determining whether a partner’s posting group is locked for a specific transaction type."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

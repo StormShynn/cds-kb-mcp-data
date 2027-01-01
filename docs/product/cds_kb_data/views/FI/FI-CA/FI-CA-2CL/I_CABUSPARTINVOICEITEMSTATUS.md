@@ -1,6 +1,18 @@
 ---
 name: I_CABUSPARTINVOICEITEMSTATUS
 description: "CABusiness PartnerINVOICEITEMSTATUS"
+semantic_vi: "Cung cấp trạng thái của từng mục hoá đơn cho đối tác kinh doanh trong thành phần FI‑CA 2CL, dùng để theo dõi và báo cáo quá trình xử lý hoá đơn ở cấp độ mục."
+keywords:
+  - "invoice item"
+  - "status"
+  - "business partner"
+  - "fi-ca"
+  - "2cl"
+  - "invoice processing"
+  - "trạng thái hoá đơn"
+  - "đối tác kinh doanh"
+  - "fi-ca 2cl"
+semantic_en: "Provides the status of individual invoice items for a business partner in the FI‑CA 2CL component, used to monitor and report on invoice processing at the item level."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

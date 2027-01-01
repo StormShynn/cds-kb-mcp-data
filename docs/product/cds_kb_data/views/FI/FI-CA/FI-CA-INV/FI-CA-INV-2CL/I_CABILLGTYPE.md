@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGTYPE
 description: "Cabillgtype"
+semantic_vi: "Cung cấp các mã loại hóa đơn được sử dụng trong thanh toán khách hàng cho kế toán hợp đồng, cho phép các ứng dụng truy xuất loại hóa đơn đã phát hành."
+keywords:
+  - "billing type"
+  - "invoice type"
+  - "contract accounting"
+  - "fi-ca"
+  - "định dạng hóa đơn"
+  - "hóa đơn khách hàng"
+  - "loại hóa đơn"
+  - "sap fi-ca"
+  - "invoice"
+  - "billing"
+  - "contract"
+semantic_en: "Provides the billing type codes used in customer billing for contract accounting, enabling applications to retrieve the type of invoice issued."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

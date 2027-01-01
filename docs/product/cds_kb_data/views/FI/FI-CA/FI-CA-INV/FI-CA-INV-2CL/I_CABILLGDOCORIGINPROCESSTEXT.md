@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGDOCORIGINPROCESSTEXT
 description: "Cabillgdocoriginprocesstext"
+semantic_vi: "Cung cấp văn bản địa phương cho quy trình xuất phát tài liệu thanh toán trong FI‑CA, được sử dụng khi hiển thị hoặc chỉnh sửa mô tả quy trình trong giao diện người dùng hoặc báo cáo."
+keywords:
+  - "fi-ca"
+  - "billing document"
+  - "origin process"
+  - "text view"
+  - "đơn thanh toán"
+  - "quy trình xuất phát"
+  - "địa phương"
+  - "reporting"
+semantic_en: "Provides the localized text for a billing document origin process in FI‑CA, used when displaying or editing the process description in user interfaces or reports."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

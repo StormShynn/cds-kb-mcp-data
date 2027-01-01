@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGREQSTATUS
 description: "Cabillgreqstatus"
+semantic_vi: "Cung cấp trạng thái hiện tại của các yêu cầu lập hóa đơn trong hệ thống Customer Account Billing, cho phép người dùng theo dõi xem yêu cầu có đang chờ xử lý, đã được phê duyệt hay đã hoàn thành."
+keywords:
+  - "billing request"
+  - "status"
+  - "customer account billing"
+  - "đơn lập hóa đơn"
+  - "trạng thái"
+  - "phê duyệt"
+  - "hoàn thành"
+  - "fi-ca"
+  - "invoice"
+  - "đơn hàng"
+  - "phát hành hóa đơn"
+semantic_en: "Provides the current status of billing requests in the Customer Account Billing system, allowing users to track whether a request is pending, approved, or completed."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

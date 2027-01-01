@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGPLNITMPRCDATETYPETEXT
 description: "Cabillgplnitmprcdatetypetext"
+semantic_vi: "Cung cấp mô tả văn bản cho kiểu ngày giá của mục kế hoạch lập hóa đơn trong lĩnh vực lập hóa đơn FI‑CA, được sử dụng khi hiển thị hoặc in chi tiết kế hoạch lập hóa đơn trong khu vực tài khoản khách hàng."
+keywords:
+  - "billing plan"
+  - "price date type"
+  - "text view"
+  - "fi-ca"
+  - "invoice"
+  - "kế hoạch lập hóa đơn"
+  - "ngày giá"
+  - "mô tả văn bản"
+  - "customer account"
+  - "định dạng văn bản"
+semantic_en: "Provides the text description for a billing plan item price date type in the FI‑CA invoicing domain, used when displaying or printing billing plan details in the customer account area."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

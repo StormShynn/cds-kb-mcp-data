@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGDOCUMENTITEMTYPETEXT
 description: "Cabillgdocumentitemtypetext"
+semantic_vi: "Cung cấp văn bản địa phương hóa cho loại mục của tài liệu thanh toán trong thành phần lập hóa đơn FI‑CA, được sử dụng khi hiển thị hoặc báo cáo mô tả loại mục trong giao diện người dùng."
+keywords:
+  - "fi-ca"
+  - "billing document"
+  - "item type"
+  - "text view"
+  - "localized text"
+  - "invoicing"
+  - "đơn thanh toán"
+  - "loại mục"
+  - "điều kiện"
+  - "định dạng"
+  - "reporting"
+semantic_en: "Provides the localized text for the item type of a billing document in the FI‑CA invoicing component, used when displaying or reporting the item type description in user interfaces."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

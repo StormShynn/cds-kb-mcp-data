@@ -1,6 +1,19 @@
 ---
 name: I_CAAUTHORIZATIONTYPE
 description: "Caauthorizationtype"
+semantic_vi: "Cung cấp danh sách các loại quyền hạn thẻ tín dụng được sử dụng trong FI‑CA để xử lý giao dịch thẻ và xác định quy tắc phê duyệt."
+keywords:
+  - "credit card"
+  - "authorization type"
+  - "fi-ca"
+  - "card transaction"
+  - "phê duyệt thẻ"
+  - "loại quyền hạn"
+  - "finance"
+  - "đơn vị tài chính"
+  - "caauthorizationtype"
+  - "fi-ca-2cl"
+semantic_en: "Provides the list of credit card authorization types used in FI‑CA for processing card transactions and determining authorization rules."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

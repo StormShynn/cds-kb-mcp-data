@@ -1,6 +1,20 @@
 ---
 name: I_CABUSPARTINVOICESTATUSTEXT
 description: "CABusiness PartnerINVOICESTATUSTEXT"
+semantic_vi: "Cung cấp văn bản địa phương hóa cho trạng thái hóa đơn đối tác kinh doanh được sử dụng trong quy trình lập hóa đơn FI‑CA, cho phép ứng dụng hiển thị mô tả trạng thái theo ngôn ngữ của người dùng."
+keywords:
+  - "business partner"
+  - "invoice status"
+  - "text view"
+  - "fi-ca"
+  - "localized text"
+  - "đối tác kinh doanh"
+  - "trạng thái hóa đơn"
+  - "địa phương hóa"
+  - "billing"
+  - "finance"
+  - "lịch sử"
+semantic_en: "Provides the localized text for a business partner invoice status used in FI‑CA billing processes, allowing applications to display the status description in the user’s language."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

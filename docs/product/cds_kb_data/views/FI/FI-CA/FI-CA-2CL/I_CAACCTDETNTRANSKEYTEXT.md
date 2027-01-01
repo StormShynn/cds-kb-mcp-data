@@ -1,6 +1,17 @@
 ---
 name: I_CAACCTDETNTRANSKEYTEXT
 description: "Caacctdetntranskeytext"
+semantic_vi: "Cung cấp mô tả địa phương hóa cho khóa giao dịch chi tiết tài khoản khách hàng trong FI‑CA, cho phép các ứng dụng hiển thị văn bản của khóa theo ngôn ngữ của người dùng."
+keywords:
+  - "fi-ca"
+  - "customer account"
+  - "transaction key"
+  - "localized text"
+  - "text view"
+  - "điều khoản giao dịch"
+  - "chi tiết tài khoản"
+  - "địa phương hóa"
+semantic_en: "Provides the localized description for a customer account detail transaction key in FI‑CA, allowing applications to display the key’s text in the user’s language."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

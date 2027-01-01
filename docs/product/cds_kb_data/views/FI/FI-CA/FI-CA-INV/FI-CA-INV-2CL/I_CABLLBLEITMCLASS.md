@@ -1,6 +1,20 @@
 ---
 name: I_CABLLBLEITMCLASS
 description: "Cabllbleitmclass"
+semantic_vi: "Cung cấp phân loại các mặt hàng có thể cáp được dùng trong kế toán tài chính cho việc lập hoá đơn và báo cáo."
+keywords:
+  - "cableable item class"
+  - "cableable item"
+  - "financial accounting"
+  - "invoicing"
+  - "reporting"
+  - "fi-ca"
+  - "fi-ca-inv"
+  - "đối tượng cáp"
+  - "hóa đơn"
+  - "báo cáo"
+  - "kế toán"
+semantic_en: "Provides the classification of cableable items used in financial accounting for invoicing and reporting."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

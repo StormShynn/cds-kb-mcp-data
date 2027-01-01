@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGPLNITMAMTDETNTYPE
 description: "Cabillgplnitmamtdetntype"
+semantic_vi: "Cung cấp loại xác định số tiền cho các mục kế hoạch lập hóa đơn trong quy trình lập hóa đơn FI‑CA, được sử dụng để phân loại cách tính số tiền cho mỗi mục trong kế hoạch lập hóa đơn."
+keywords:
+  - "billing plan"
+  - "amount determination"
+  - "fi-ca"
+  - "invoice"
+  - "các mục lập hóa đơn"
+  - "tính số tiền"
+  - "fi-ca invoicing"
+  - "các loại xác định số tiền"
+semantic_en: "Provides the type of amount determination for billing plan items in the FI‑CA invoicing process, used to classify how amounts are calculated for each item in a billing plan."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

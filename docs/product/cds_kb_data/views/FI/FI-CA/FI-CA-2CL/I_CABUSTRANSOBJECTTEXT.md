@@ -1,6 +1,17 @@
 ---
 name: I_CABUSTRANSOBJECTTEXT
 description: "Cabustransobjecttext"
+semantic_vi: "Cung cấp tên địa phương của đối tượng giao dịch lập hóa đơn tài khoản khách hàng, được sử dụng khi hiển thị chi tiết giao dịch trong giao diện FI‑CA."
+keywords:
+  - "fi-ca"
+  - "customer account billing"
+  - "transaction object"
+  - "localized name"
+  - "text view"
+  - "đối tượng giao dịch"
+  - "tài khoản khách hàng"
+  - "lập hóa đơn"
+semantic_en: "Provides the localized name of a customer account billing transaction object, used when displaying transaction details in FI‑CA interfaces."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

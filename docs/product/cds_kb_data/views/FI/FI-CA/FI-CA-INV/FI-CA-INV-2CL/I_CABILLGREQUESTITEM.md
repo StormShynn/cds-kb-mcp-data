@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGREQUESTITEM
 description: "Cabillgrequestitem"
+semantic_vi: "Dữ liệu cấp mặt hàng cho yêu cầu lập hóa đơn khách hàng trong FI‑CA, bao gồm mã tài liệu và mặt hàng, số tiền, tiền tệ, cờ bao gồm thuế và chi tiết giao dịch nguồn, được sử dụng khi xử lý hoặc báo cáo từng mặt hàng hóa đơn."
+keywords:
+  - "fi-ca"
+  - "billing request"
+  - "item level"
+  - "customer billing"
+  - "đơn lập hóa đơn"
+  - "mặt hàng"
+  - "tài liệu"
+  - "số tiền"
+  - "tỷ giá"
+  - "thuế"
+semantic_en: "Item-level data for a customer billing request in FI‑CA, including document and item identifiers, amounts, currency, tax inclusion flag, and source transaction details, used when processing or reporting on individual billing items."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

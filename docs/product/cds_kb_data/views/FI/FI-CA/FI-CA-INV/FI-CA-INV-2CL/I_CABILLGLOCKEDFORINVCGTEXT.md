@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGLOCKEDFORINVCGTEXT
 description: "Cabillglockedforinvcgtext"
+semantic_vi: "Cung cấp văn bản giải thích lý do tại sao một tài liệu thanh toán khách hàng bị khóa cho việc lập hoá đơn, bao gồm lý do khóa và mô tả theo ngôn ngữ, được sử dụng trong quy trình lập hoá đơn FI‑CA để hiển thị thông điệp thân thiện với người dùng."
+keywords:
+  - "billing lock"
+  - "invoicing"
+  - "customer billing"
+  - "text view"
+  - "fi-ca"
+  - "đơn thanh toán"
+  - "khóa hoá đơn"
+  - "lý do khóa"
+  - "ngôn ngữ"
+  - "hoá đơn"
+  - "fi-ca-inv"
+semantic_en: "Provides the text that explains why a customer billing document is locked for invoicing, including the lock reason and language-specific description, used by FI‑CA invoicing processes to display user‑friendly messages."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

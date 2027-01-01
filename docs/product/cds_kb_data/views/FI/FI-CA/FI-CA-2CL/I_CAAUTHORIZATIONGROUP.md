@@ -1,6 +1,19 @@
 ---
 name: I_CAAUTHORIZATIONGROUP
 description: "Caauthorizationgroup"
+semantic_vi: "Cung cấp bản đồ giữa đối tượng nhóm quyền CA và nhóm quyền tương ứng, được sử dụng để xác định người dùng hoặc vai trò nào có quyền truy cập vào các chức năng quản lý tín dụng cụ thể."
+keywords:
+  - "ca authorization group"
+  - "authorization group"
+  - "credit administration"
+  - "quyền truy cập"
+  - "đối tượng ca"
+  - "nhóm quyền"
+  - "fi-ca"
+  - "sap cds"
+  - "fi"
+  - "finance"
+semantic_en: "Provides the mapping between a CA authorization group object and its corresponding authorization group, used to determine which users or roles have access to specific credit administration functions."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

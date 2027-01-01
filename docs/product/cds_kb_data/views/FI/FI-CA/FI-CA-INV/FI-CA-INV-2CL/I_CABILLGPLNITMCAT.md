@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGPLNITMCAT
 description: "Cabillgplnitmcat"
+semantic_vi: "Cung cấp các danh mục mục kế hoạch thanh toán được sử dụng trong lập hóa đơn kế toán hợp đồng, cho phép người dùng lọc hoặc nhóm hóa đơn theo loại mục."
+keywords:
+  - "billing plan"
+  - "item category"
+  - "contract accounting"
+  - "invoice"
+  - "fi-ca"
+  - "định danh mục"
+  - "hóa đơn"
+  - "kế hoạch thanh toán"
+semantic_en: "Provides the categories of billing plan items used in contract accounting invoicing, enabling users to filter or group invoices by item type."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

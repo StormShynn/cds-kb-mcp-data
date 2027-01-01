@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGREQREASON
 description: "Cabillgreqreason"
+semantic_vi: "Cung cấp danh sách lý do yêu cầu lập hóa đơn và loại của chúng trong FI‑CA, được sử dụng khi tạo hoặc xác thực yêu cầu lập hóa đơn."
+keywords:
+  - "billing request"
+  - "customer billing"
+  - "fi-ca"
+  - "các lý do lập hóa đơn"
+  - "định danh"
+  - "loại yêu cầu"
+  - "invoice reason"
+  - "các loại"
+  - "sap fi-ca"
+  - "fi-ca-inv"
+semantic_en: "Provides the list of billing request reasons and their types for customer billing in FI‑CA, used when creating or validating billing requests."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

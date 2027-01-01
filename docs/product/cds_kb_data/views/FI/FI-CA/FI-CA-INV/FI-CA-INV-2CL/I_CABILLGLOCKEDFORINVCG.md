@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGLOCKEDFORINVCG
 description: "Cabillglockedforinvcg"
+semantic_vi: "Hiển thị các tài liệu lập hóa đơn đã bị khóa cho việc lập hóa đơn, dùng để xác định những hóa đơn không thể xử lý tiếp."
+keywords:
+  - "billing"
+  - "invoice"
+  - "locked"
+  - "invoicing"
+  - "cobilling"
+  - "đơn lập hóa đơn"
+  - "đã khóa"
+  - "hóa đơn"
+  - "sap fi-ca"
+  - "fi-ca-inv"
+semantic_en: "Shows billing documents that are locked for invoicing, used to determine which invoices cannot be processed further."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

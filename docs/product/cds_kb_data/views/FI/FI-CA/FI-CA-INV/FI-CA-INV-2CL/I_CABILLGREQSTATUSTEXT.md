@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGREQSTATUSTEXT
 description: "Cabillgreqstatustext"
+semantic_vi: "Cung cấp mô tả văn bản cho trạng thái yêu cầu lập hóa đơn trong quy trình lập hóa đơn FI‑CA, có sẵn bằng nhiều ngôn ngữ và được sử dụng khi hiển thị hoặc báo cáo thông tin trạng thái cho người dùng."
+keywords:
+  - "billing request"
+  - "status text"
+  - "fi-ca"
+  - "invoice status"
+  - "trạng thái yêu cầu lập hóa đơn"
+  - "mô tả văn bản"
+  - "fi-ca invoicing"
+  - "định nghĩa trạng thái"
+  - "text view"
+  - "interface view"
+  - "finance"
+semantic_en: "Provides the textual description for a billing request status in the FI‑CA invoicing process, available in multiple languages and used when displaying or reporting status information to users."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGPLNCREATIONMODE
 description: "Cabillgplncreationmode"
+semantic_vi: "Cung cấp chế độ được sử dụng để tạo kế hoạch thanh toán trong quy trình lập hóa đơn FI‑CA, cho phép người dùng xác định liệu kế hoạch có được tạo tự động hay thủ công."
+keywords:
+  - "billing plan"
+  - "mode"
+  - "fi-ca"
+  - "invoicing"
+  - "tạo kế hoạch thanh toán"
+  - "chế độ"
+  - "tự động"
+  - "thủ công"
+  - "fi-ca invoicing"
+  - "plan creation"
+semantic_en: "Provides the mode used to create a billing plan in the FI‑CA invoicing process, enabling users to determine whether a plan is generated automatically or manually."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

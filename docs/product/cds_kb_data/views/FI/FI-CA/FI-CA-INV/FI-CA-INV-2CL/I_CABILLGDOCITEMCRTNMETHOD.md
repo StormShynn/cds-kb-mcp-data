@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGDOCITEMCRTNMETHOD
 description: "Cabillgdocitemcrtnmethod"
+semantic_vi: "Hiển thị phương thức tạo một mục trong tài liệu thanh toán cho kế toán hợp đồng, hữu ích khi phân tích cách các mục thanh toán được tạo ra."
+keywords:
+  - "billing document"
+  - "item creation"
+  - "contract accounting"
+  - "fi-ca"
+  - "fi-ca-inv"
+  - "phương thức tạo"
+  - "tài liệu thanh toán"
+  - "hợp đồng kế toán"
+semantic_en: "Shows the method used to create an item in a billing document for contract accounting, useful when analyzing how billing items were generated."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

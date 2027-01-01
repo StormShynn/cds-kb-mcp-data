@@ -1,6 +1,17 @@
 ---
 name: I_CABUSINESSLOCKREASONTEXT
 description: "Cabusinesslockreasontext"
+semantic_vi: "Cung cấp tên bản dịch của lý do khóa doanh nghiệp cho một quy trình kinh doanh cụ thể trong thành phần FI‑CA 2CL, được sử dụng khi hiển thị hoặc chọn lý do khóa trong giao diện người dùng hoặc báo cáo."
+keywords:
+  - "fi-ca"
+  - "business lock reason"
+  - "text view"
+  - "định danh"
+  - "lý do khóa"
+  - "ngôn ngữ"
+  - "tên lý do"
+  - "công cụ báo cáo"
+semantic_en: "Provides the localized name of a business lock reason for a specific business process in the FI‑CA 2CL component, used when displaying or selecting lock reasons in user interfaces or reports."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

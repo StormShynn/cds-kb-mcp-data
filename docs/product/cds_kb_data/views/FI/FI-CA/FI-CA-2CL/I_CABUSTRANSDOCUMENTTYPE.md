@@ -1,6 +1,17 @@
 ---
 name: I_CABUSTRANSDOCUMENTTYPE
 description: "Cabustransdocumenttype"
+semantic_vi: "Cung cấp danh sách các loại tài liệu cabustrans được sử dụng trong thành phần FI‑CA 2CL, cho phép người dùng tham chiếu các loại giao dịch hợp lệ khi tạo hoặc xử lý tài liệu cabustrans."
+keywords:
+  - "cabustrans"
+  - "document type"
+  - "fi-ca"
+  - "2cl"
+  - "transaction type"
+  - "loại tài liệu"
+  - "định danh"
+  - "giá trị hợp lệ"
+semantic_en: "Provides the list of cabustrans document types used in the FI‑CA 2CL component, enabling users to reference valid transaction types when creating or processing cabustrans documents."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

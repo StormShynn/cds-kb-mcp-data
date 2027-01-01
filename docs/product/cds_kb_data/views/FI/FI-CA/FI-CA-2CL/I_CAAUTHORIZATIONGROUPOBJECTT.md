@@ -1,6 +1,17 @@
 ---
 name: I_CAAUTHORIZATIONGROUPOBJECTT
 description: "Caauthorizationgroupobjectt"
+semantic_vi: "Cung cấp văn bản địa phương hóa cho đối tượng nhóm quyền truy cập tài khoản khách hàng, được sử dụng trong FI‑CA để hiển thị tên có thể đọc được cho các nhóm quyền trong giao diện người dùng và báo cáo."
+keywords:
+  - "authorization group"
+  - "customer account"
+  - "fi-ca"
+  - "localized text"
+  - "đối tượng nhóm quyền"
+  - "tài khoản khách hàng"
+  - "địa phương hóa"
+  - "bảng văn bản"
+semantic_en: "Provides the localized text for a customer account authorization group object, used in FI‑CA to display readable names for authorization groups in user interfaces and reports."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

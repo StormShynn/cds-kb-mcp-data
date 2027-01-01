@@ -1,6 +1,19 @@
 ---
 name: I_CACASHSECURITYDEPOSITSTSTEXT
 description: "Cacashsecuritydepositststext"
+semantic_vi: "Cung cấp mô tả văn bản địa phương hóa cho trạng thái tiền đặt cọc bảo mật tiền mặt trong hệ thống FI‑CA, được sử dụng khi hiển thị hoặc in thông tin trạng thái cho người dùng cuối."
+keywords:
+  - "fi-ca"
+  - "cash security deposit"
+  - "status text"
+  - "text view"
+  - "các trạng thái"
+  - "đặt cọc tiền mặt"
+  - "fi"
+  - "text"
+  - "các văn bản"
+  - "địa phương hóa"
+semantic_en: "Provides the localized text description for a cash security deposit status in the FI‑CA system, used when displaying or printing status information to end users."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

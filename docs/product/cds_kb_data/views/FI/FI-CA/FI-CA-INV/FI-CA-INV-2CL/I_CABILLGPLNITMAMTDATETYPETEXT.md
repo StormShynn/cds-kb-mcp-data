@@ -1,6 +1,18 @@
 ---
 name: I_CABILLGPLNITMAMTDATETYPETEXT
 description: "Cabillgplnitmamtdatetypetext"
+semantic_vi: "Cung cấp văn bản địa phương hóa cho kiểu ngày tiền của mục kế hoạch lập hóa đơn trong FI‑CA, cho phép người dùng hiển thị mô tả của kiểu ngày theo ngôn ngữ đã chọn."
+keywords:
+  - "billing plan"
+  - "item amount date type"
+  - "text view"
+  - "fi-ca"
+  - "định dạng ngày"
+  - "định danh ngôn ngữ"
+  - "invoice"
+  - "định nghĩa văn bản"
+  - "lịch sử hóa đơn"
+semantic_en: "Provides the localized text for a billing plan item amount date type used in FI‑CA invoicing, enabling users to display the description of the date type in the selected language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

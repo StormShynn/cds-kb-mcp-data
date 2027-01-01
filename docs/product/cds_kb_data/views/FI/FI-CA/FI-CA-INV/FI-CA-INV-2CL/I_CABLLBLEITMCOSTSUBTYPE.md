@@ -1,6 +1,21 @@
 ---
 name: I_CABLLBLEITMCOSTSUBTYPE
 description: "Cabllbleitmcostsubtype"
+semantic_vi: "Cung cấp loại phụ chi phí cho các mặt hàng cáp được sử dụng trong quy trình lập hoá đơn FI‑CA, cho phép người dùng lọc và báo cáo theo các danh mục chi phí cụ thể cho các thành phần cáp."
+keywords:
+  - "cable item"
+  - "cost subtype"
+  - "fi-ca"
+  - "invoicing"
+  - "cable component"
+  - "loại phụ chi phí"
+  - "cáp"
+  - "hoá đơn"
+  - "fi-ca invoicing"
+  - "cable cost"
+  - "cable component cost"
+  - "cable item cost"
+semantic_en: "Provides the cost subtype for cable items used in the FI‑CA invoicing process, allowing users to filter and report on specific cost categories for cable components."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

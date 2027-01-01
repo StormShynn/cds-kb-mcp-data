@@ -1,6 +1,21 @@
 ---
 name: I_CABLLBLEITMCLASSTEXT
 description: "Cabllbleitmclasstext"
+semantic_vi: "Cung cấp mô tả địa phương hóa cho lớp mục vật liệu có thể cáp trong hóa đơn kế toán hợp đồng, cho phép người dùng xem tên lớp mục vật liệu theo ngôn ngữ ưu tiên."
+keywords:
+  - "cableable item class"
+  - "text view"
+  - "invoice"
+  - "contract accounting"
+  - "định danh mục"
+  - "định danh vật liệu"
+  - "định danh hợp đồng"
+  - "định danh hóa đơn"
+  - "fi-ca"
+  - "fi-ca-inv"
+  - "text"
+  - "ngôn ngữ"
+semantic_en: "Provides the localized description for a cableable item class used in contract accounting invoices, enabling users to view the item class name in their preferred language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

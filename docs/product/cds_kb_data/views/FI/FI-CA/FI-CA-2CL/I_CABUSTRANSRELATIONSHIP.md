@@ -1,6 +1,17 @@
 ---
 name: I_CABUSTRANSRELATIONSHIP
 description: "Cabustransrelationship"
+semantic_vi: "Cung cấp mối quan hệ giữa giao dịch kinh doanh tài khoản khách hàng và bản ghi mối quan hệ tương ứng, dùng để liên kết dữ liệu giao dịch với ngữ cảnh mối quan hệ khách hàng đúng trong FI‑CA."
+keywords:
+  - "customer account"
+  - "business transaction"
+  - "relationship record"
+  - "fi-ca"
+  - "cabu stransrelationship"
+  - "mối quan hệ khách hàng"
+  - "giao dịch tài chính"
+  - "fi-ca-2cl"
+semantic_en: "Exposes the relationship between a customer account business transaction and its associated relationship record, used to link transaction data to the correct customer relationship context in FI‑CA."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

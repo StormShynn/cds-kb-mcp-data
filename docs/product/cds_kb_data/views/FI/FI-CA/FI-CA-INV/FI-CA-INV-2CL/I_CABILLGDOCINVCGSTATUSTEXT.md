@@ -1,6 +1,18 @@
 ---
 name: I_CABILLGDOCINVCGSTATUSTEXT
 description: "Cabillgdocinvcgstatustext"
+semantic_vi: "Cung cấp mô tả văn bản của trạng thái của tài liệu thanh toán trong quá trình tạo hoá đơn trong FI‑CA, cho phép người dùng hiển thị hoặc báo cáo trạng thái trong giao diện người dùng."
+keywords:
+  - "billing document"
+  - "invoice generation"
+  - "status text"
+  - "fi-ca"
+  - "fi-ca-inv"
+  - "hoá đơn"
+  - "trạng thái"
+  - "tài liệu thanh toán"
+  - "sap"
+semantic_en: "Provides the textual description of the status of a billing document during invoice generation in FI‑CA, allowing users to display or report the status in the user interface."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

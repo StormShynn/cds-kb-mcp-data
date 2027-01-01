@@ -1,6 +1,19 @@
 ---
 name: I_CAADJUSTMENTREQUESTREASON
 description: "Caadjustmentrequestreason"
+semantic_vi: "Cung cấp lý do yêu cầu điều chỉnh trong tài khoản hợp đồng phải thu và phải trả, được sử dụng khi truy vấn hoặc báo cáo về lý do yêu cầu điều chỉnh."
+keywords:
+  - "caadjustmentrequestreason"
+  - "adjustment request"
+  - "contract accounts receivable"
+  - "contract accounts payable"
+  - "lý do điều chỉnh"
+  - "điều chỉnh tài khoản"
+  - "sap cds view"
+  - "fi-ca"
+  - "finance"
+  - "interface view"
+semantic_en: "Exposes the reasons for adjustment requests in contract accounts receivable and payable, used when querying or reporting on why adjustments were requested."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGPLNTYPE
 description: "Cabillgplntype"
+semantic_vi: "Cung cấp các loại kế hoạch lập hóa đơn và danh mục của chúng cho thành phần lập hóa đơn FI‑CA, cho biết liệu loại kế hoạch có thể được chỉnh sửa hay không. Nó được sử dụng khi cấu hình hoặc xác thực các kế hoạch lập hóa đơn trong kế toán khách hàng."
+keywords:
+  - "billing plan"
+  - "kế hoạch lập hóa đơn"
+  - "fi-ca"
+  - "invoicing"
+  - "cấu hình"
+  - "validating"
+  - "customer accounting"
+  - "loại kế hoạch"
+  - "điều chỉnh"
+  - "editable"
+  - "category"
+semantic_en: "Provides billing plan types and their categories for the FI‑CA invoicing component, indicating whether a plan type can be edited. It is used when configuring or validating billing plans in customer accounting."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

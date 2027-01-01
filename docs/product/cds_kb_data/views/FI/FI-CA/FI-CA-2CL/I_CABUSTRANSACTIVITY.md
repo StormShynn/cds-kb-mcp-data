@@ -1,6 +1,21 @@
 ---
 name: I_CABUSTRANSACTIVITY
 description: "Cabustransactivity"
+semantic_vi: "Cung cấp thông tin hoạt động của giao dịch tài khoản hợp đồng, bao gồm ghi sổ, thanh toán, và thay đổi trạng thái, để theo dõi và báo cáo."
+keywords:
+  - "contract account"
+  - "business transaction"
+  - "fi-ca"
+  - "posting"
+  - "clearing"
+  - "status change"
+  - "monitoring"
+  - "reporting"
+  - "giao dịch tài khoản hợp đồng"
+  - "đăng ký giao dịch"
+  - "thanh toán"
+  - "trạng thái"
+semantic_en: "Exposes the activity of contract account business transactions, such as posting, clearing, and status changes, for monitoring and reporting purposes."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

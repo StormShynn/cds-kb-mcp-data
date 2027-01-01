@@ -1,6 +1,18 @@
 ---
 name: I_CABILLGTYPETEXT
 description: "Cabillgtypetext"
+semantic_vi: "Cung cấp mô tả địa phương cho mã loại lập hóa đơn hợp đồng trong FI‑CA, cho phép các ứng dụng hiển thị tên loại lập hóa đơn thân thiện với người dùng theo ngôn ngữ đã chọn."
+keywords:
+  - "contract billing"
+  - "billing type"
+  - "fi-ca"
+  - "invoicing"
+  - "text view"
+  - "localized text"
+  - "định dạng hóa đơn"
+  - "lập hóa đơn hợp đồng"
+  - "fi-ca invoicing"
+semantic_en: "Provides the localized description for contract billing type codes used in FI‑CA invoicing, enabling applications to display user‑friendly billing type names in the selected language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

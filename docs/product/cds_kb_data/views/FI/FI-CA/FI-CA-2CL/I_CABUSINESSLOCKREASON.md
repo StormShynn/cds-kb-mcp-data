@@ -1,6 +1,18 @@
 ---
 name: I_CABUSINESSLOCKREASON
 description: "Cabusinesslockreason"
+semantic_vi: "Cung cấp lý do tại sao một quy trình kinh doanh tài khoản khách hàng bị khóa, bao gồm loại quy trình, mã lý do khóa và nhóm quyền áp dụng. Sử dụng để xác định lý do giao dịch CA không thể thực hiện và kiểm tra điều kiện khóa."
+keywords:
+  - "fi-ca"
+  - "cabanguslockreason"
+  - "cabangusprocess"
+  - "caauthorizationgroup"
+  - "khóa tài khoản khách hàng"
+  - "lý do khóa"
+  - "quy trình kinh doanh"
+  - "audit"
+  - "điều kiện khóa"
+semantic_en: "Exposes the reasons why a customer account business process is locked, including the process type, lock reason code, and the authorization group that applies. Use it to determine why a CA transaction cannot proceed and to audit lock conditions."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

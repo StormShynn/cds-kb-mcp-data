@@ -1,6 +1,20 @@
 ---
 name: I_CABUSPRTNADDLLOCKEXSTCCODET
 description: "Cabusprtnaddllockexstccodet"
+semantic_vi: "Cung cấp mô tả văn bản của các mã ngoại lệ khóa bổ sung cho đối tác kinh doanh khách hàng trong FI‑CA, được dịch sang ngôn ngữ được chọn. Nó được sử dụng khi hiển thị hoặc xử lý các mã ngoại lệ khóa trong các kịch bản lập hóa đơn hoặc hợp đồng khách hàng."
+keywords:
+  - "fi-ca"
+  - "customer"
+  - "business partner"
+  - "lock exception"
+  - "additional lock"
+  - "code text"
+  - "đối tác kinh doanh"
+  - "mã ngoại lệ"
+  - "định nghĩa"
+  - "định danh"
+  - "định dạng"
+semantic_en: "Provides the text description of additional lock exception codes for customer business partners in FI‑CA, translated into the selected language. It is used when displaying or processing lock exception codes in customer billing or contract scenarios."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,19 @@
 ---
 name: I_CAACCTASSGMTDISTRCODETEXT
 description: "Caacctassgmtdistrcodetext"
+semantic_vi: "Cung cấp mô tả địa phương hóa cho các mã phân phối phân bổ tài khoản trong kế toán hợp đồng, cho phép người dùng hiển thị văn bản có thể đọc được cho mỗi mã trong ngôn ngữ phù hợp."
+keywords:
+  - "account assignment"
+  - "distribution code"
+  - "text view"
+  - "contract accounting"
+  - "fi-ca"
+  - "mã phân phối"
+  - "mô tả"
+  - "địa phương hóa"
+  - "ngôn ngữ"
+  - "kế toán hợp đồng"
+semantic_en: "Provides the localized description for account assignment distribution codes used in contract accounting, enabling users to display human‑readable text for each code in the appropriate language."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,19 @@
 ---
 name: I_CAACCTDETNTRANSKEY
 description: "Caacctdetntranskey"
+semantic_vi: "Cung cấp khóa duy nhất liên kết chi tiết tài khoản khách hàng với giao dịch tương ứng trong hệ thống FI-CA, được sử dụng khi truy xuất hoặc cập nhật hồ sơ giao dịch chi tiết tài khoản."
+keywords:
+  - "customer account"
+  - "transaction key"
+  - "fi-ca"
+  - "account detail"
+  - "giao dịch"
+  - "tài khoản khách hàng"
+  - "chi tiết tài khoản"
+  - "key"
+  - "fi"
+  - "finance"
+semantic_en: "Provides the unique key linking a customer account detail to its corresponding transaction in the FI-CA system, used when retrieving or updating detailed account transaction records."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

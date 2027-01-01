@@ -1,6 +1,21 @@
 ---
 name: I_CABILLGDOCUMENTTP
 description: "Cabillgdocumenttp"
+semantic_vi: "Cung cấp các thuộc tính chính của tài liệu lập hóa đơn tài khoản hợp đồng, bao gồm số tài liệu, đối tác, tài khoản, loại, kỳ, lý do hủy, cờ mô phỏng, ID ngoại vi và hệ thống logic, cho mục đích báo cáo hoặc tích hợp."
+keywords:
+  - "contract account"
+  - "billing document"
+  - "fi-ca"
+  - "invoice"
+  - "document type"
+  - "period"
+  - "reversal reason"
+  - "simulation flag"
+  - "external id"
+  - "logical system"
+  - "partner"
+  - "account"
+semantic_en: "Provides key attributes of contract account billing documents, including document number, partner, account, type, period, reversal reason, simulation flag, external ID, and logical system, for reporting or integration purposes."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

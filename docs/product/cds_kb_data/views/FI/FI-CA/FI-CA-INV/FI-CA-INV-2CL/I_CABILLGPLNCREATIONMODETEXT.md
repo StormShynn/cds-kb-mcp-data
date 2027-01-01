@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGPLNCREATIONMODETEXT
 description: "Cabillgplncreationmodetext"
+semantic_vi: "Cung cấp văn bản mô tả cho chế độ tạo kế hoạch thanh toán trong một ngôn ngữ cụ thể, được sử dụng khi hiển thị hoặc in chi tiết kế hoạch thanh toán trong FI‑CA."
+keywords:
+  - "billing plan"
+  - "creation mode"
+  - "text view"
+  - "fi-ca"
+  - "định nghĩa kế hoạch thanh toán"
+  - "chế độ tạo"
+  - "đoạn văn"
+  - "fi-ca-invoice"
+semantic_en: "Provides the descriptive text for a billing plan creation mode in a specific language, used when displaying or printing billing plan details in FI‑CA."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

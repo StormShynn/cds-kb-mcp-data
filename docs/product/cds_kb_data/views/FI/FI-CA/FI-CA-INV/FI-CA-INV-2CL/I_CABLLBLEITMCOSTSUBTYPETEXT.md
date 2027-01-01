@@ -1,6 +1,18 @@
 ---
 name: I_CABLLBLEITMCOSTSUBTYPETEXT
 description: "Cabllbleitmcostsubtypetext"
+semantic_vi: "Cung cấp mô tả văn bản cho loại chi phí và phụ loại cụ thể của một mục cabllble trong hệ thống lập hóa đơn FI-CA, được sử dụng khi hiển thị hoặc in chi tiết chi phí trong giao diện người dùng."
+keywords:
+  - "fi-ca"
+  - "invoicing"
+  - "cost type"
+  - "cost subtype"
+  - "text view"
+  - "cable item"
+  - "chi phí"
+  - "hóa đơn"
+  - "định dạng văn bản"
+semantic_en: "Provides the text description for a specific cost type and subtype of a cabllble item in the FI-CA invoicing system, used when displaying or printing cost details in the user interface."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

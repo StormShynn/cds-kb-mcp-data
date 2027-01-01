@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGREQTYPETEXT
 description: "Cabillgreqtypetext"
+semantic_vi: "Cung cấp mô tả địa phương hóa cho loại yêu cầu lập hóa đơn trong mô-đun Hóa đơn Tài khoản Khách hàng, cho phép người dùng hiển thị tên loại theo ngôn ngữ đã chọn."
+keywords:
+  - "billing request type"
+  - "text view"
+  - "fi-ca"
+  - "customer billing"
+  - "loại yêu cầu lập hóa đơn"
+  - "địa phương hóa"
+  - "tài khoản khách hàng"
+  - "hóa đơn"
+  - "text"
+  - "fi-ca-inv"
+  - "lịch sử hóa đơn"
+semantic_en: "Provides the localized description for a billing request type used in the Customer Account Billing module, enabling users to display the type name in the selected language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

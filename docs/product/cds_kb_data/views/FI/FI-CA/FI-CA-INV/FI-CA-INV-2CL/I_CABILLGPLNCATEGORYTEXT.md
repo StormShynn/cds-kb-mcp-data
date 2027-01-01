@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGPLNCATEGORYTEXT
 description: "Cabillgplncategorytext"
+semantic_vi: "Cung cấp mô tả địa phương của danh mục kế hoạch thanh toán được sử dụng trong hóa đơn kế toán hợp đồng, cho phép người dùng hiển thị tên danh mục theo ngôn ngữ đã chọn."
+keywords:
+  - "billing plan category"
+  - "định danh kế hoạch thanh toán"
+  - "text view"
+  - "đoạn văn bản"
+  - "fi-ca"
+  - "hóa đơn hợp đồng"
+  - "định danh ngôn ngữ"
+  - "định danh văn bản"
+semantic_en: "Provides the localized description of a billing plan category used in contract accounting invoices, allowing users to display the category name in the selected language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

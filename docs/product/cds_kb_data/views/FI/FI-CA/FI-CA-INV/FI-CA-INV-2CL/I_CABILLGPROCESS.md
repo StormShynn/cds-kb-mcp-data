@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGPROCESS
 description: "Cabillgprocess"
+semantic_vi: "Cung cấp thông tin quan trọng về quy trình lập hóa đơn khách hàng trong hệ thống lập hóa đơn FI-CA, bao gồm mã quy trình và trạng thái, để sử dụng trong báo cáo và tích hợp."
+keywords:
+  - "customer billing"
+  - "fi-ca"
+  - "invoicing"
+  - "process id"
+  - "status"
+  - "reporting"
+  - "integration"
+  - "hoá đơn khách hàng"
+  - "quy trình lập hóa đơn"
+  - "fi-ca invoicing"
+semantic_en: "Provides key information about customer billing processes in the FI-CA invoicing system, including process identifiers and status, for use in reporting and integration scenarios."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released
