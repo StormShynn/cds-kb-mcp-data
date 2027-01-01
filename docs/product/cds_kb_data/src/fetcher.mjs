@@ -128,7 +128,7 @@ async function fetchFromGitHub(viewName, options = {}) {
   const bestFile = exactMatch || ddlFiles[0];
 
   // Download the raw file content
-  const rawUrl = bestFile.download_url || `${GITHUB_RAW_BASE}/${bestFile.repository.full_name}/${bestFile.repository.default_branch || 'main'}/${bestFile.path}`;
+  const rawUrl = bestFile.download_url || `${GITHUB_RAW_BASE}/${bestFile.repository.full_name}/${bestFile.repository.default_branch || 'HEAD'}/${bestFile.path}`;
 
   const rawResp = await fetchWithTimeout(rawUrl, { headers });
   if (!rawResp.ok) {
@@ -142,7 +142,7 @@ async function fetchFromGitHub(viewName, options = {}) {
   try {
     const xmlPath = bestFile.path.replace(/\.(asddls|ddls)$/i, '.ddls.xml');
     if (xmlPath !== bestFile.path) {
-      const xmlUrl = `${GITHUB_RAW_BASE}/${bestFile.repository.full_name}/${bestFile.repository.default_branch || 'main'}/${xmlPath}`;
+      const xmlUrl = `${GITHUB_RAW_BASE}/${bestFile.repository.full_name}/${bestFile.repository.default_branch || 'HEAD'}/${xmlPath}`;
       const xmlResp = await fetchWithTimeout(xmlUrl, { headers });
       if (xmlResp.ok) {
         metadata = { xml: await xmlResp.text() };
@@ -173,7 +173,7 @@ async function fetchFromGitHub(viewName, options = {}) {
 export async function fetchRawGitHubFile(repository, filePath, options = {}) {
   const token = options.githubToken || process.env.GITHUB_TOKEN || '';
   const headers = githubHeaders(token);
-  const branch = options.defaultBranch || 'main';
+  const branch = options.defaultBranch || 'HEAD';
   const rawUrl = `${GITHUB_RAW_BASE}/${repository}/${branch}/${filePath}`;
 
   const resp = await fetchWithTimeout(rawUrl, { headers });
@@ -530,7 +530,8 @@ async function listFromGitHub(options = {}) {
       repository: item.repository.full_name,
       filePath: item.path,
       fileUrl: item.html_url,
-      defaultBranch: item.repository.default_branch || 'main',
+      // Code search omits default_branch; HEAD resolves to it on raw.githubusercontent.com
+      defaultBranch: item.repository.default_branch || 'HEAD',
       score: item.score || 0,
     };
   }).filter(v => !/^[ZY]/.test(v.name)); // Z/Y = customer namespace, never SAP-released
