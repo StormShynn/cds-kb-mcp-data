@@ -513,8 +513,8 @@ export async function fetchViewList(options = {}) {
 /**
  * Search GitHub for .asddls files to discover available CDS views.
  *
- * SAP puts @VDM.lifecycle.contract.type on views it releases as an API, and
- * custom code rarely copies it. A bare `extension:asddls` has ~18,000 hits,
+ * @VDM.lifecycle.contract.type filters out most custom code, but it also marks
+ * SAP-internal views, so a hit is not proof that a view is released. A bare `extension:asddls` has ~18,000 hits,
  * mostly Z/Y, of which the Search API only ever returns the first 1,000.
  */
 async function listFromGitHub(options = {}) {
@@ -526,7 +526,8 @@ async function listFromGitHub(options = {}) {
   let totalCount = 0;
   for (let page = 1; page <= 10; page++) { // 10 x 100 = the Search API's 1,000-result cap
     const url = `${GITHUB_API_BASE}/search/code?q=${encodeURIComponent(query)}&per_page=100&page=${page}`;
-    const resp = await fetchGitHubSearch(url, headers);
+    // Actions runners are often throttled before the first page; waits are capped at 65s each
+    const resp = await fetchGitHubSearch(url, headers, { retries: 6 });
     if (!resp.ok) throw new Error(`GitHub search failed (${resp.status})`);
     const data = await resp.json();
     totalCount = data.total_count || 0;

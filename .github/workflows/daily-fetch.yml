@@ -78,7 +78,6 @@ jobs:
         run: npm ci --ignore-scripts
 
       - name: Run daily fetch
-        id: fetch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -94,11 +93,9 @@ jobs:
 
           echo "🚀 Running: node batch_add.mjs ${ARGS[*]}"
 
-          if node batch_add.mjs "${ARGS[@]}" 2>&1 | tee fetch_output.txt; then
-            echo "status=success" >> $GITHUB_OUTPUT
-          else
-            echo "status=failure" >> $GITHUB_OUTPUT
-          fi
+          # Without pipefail, tee's exit code hides a failed fetch
+          set -o pipefail
+          node batch_add.mjs "${ARGS[@]}" 2>&1 | tee fetch_output.txt
 
       - name: Show changelog summary
         if: always()
@@ -118,7 +115,7 @@ jobs:
           node scripts/generate-dashboard.mjs
 
       - name: Commit and open PR for review
-        if: github.event.inputs.dry_run != 'true' && steps.fetch.outputs.status == 'success'
+        if: github.event.inputs.dry_run != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
