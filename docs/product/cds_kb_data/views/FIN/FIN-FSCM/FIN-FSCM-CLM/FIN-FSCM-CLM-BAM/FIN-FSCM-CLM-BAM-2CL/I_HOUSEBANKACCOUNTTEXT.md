@@ -43,11 +43,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `spras` |  |  |
-| `CompanyCode` | ✓ | |  | `bukrs` |  |  |
-| `HouseBank` | ✓ | |  | `hbkid` |  |  |
-| `HouseBankAccount` | ✓ | |  | `hktid` |  |  |
-| `HouseBankAccountDescription` |  | |  | `text1` |  |  |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `CompanyCode` | ✓ | |  | `bukrs` | `CHAR(4)` | Company Code |
+| `HouseBank` | ✓ | |  | `hbkid` | `CHAR(5)` | House Bank ID |
+| `HouseBankAccount` | ✓ | |  | `hktid` | `CHAR(5)` | House Bank Account |
+| `HouseBankAccountDescription` |  | |  | `text1` | `CHAR(60)` | Account Description |
 | `_Language` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 | `_HouseBank` | | ✓ | | | | |

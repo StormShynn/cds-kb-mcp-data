@@ -41,11 +41,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CompanyCode` | ✓ | |  |  |  |  |
-| `HouseBank` | ✓ | |  |  |  |  |
-| `BankCountry` |  | |  |  |  |  |
-| `BankInternalID` |  | |  |  |  |  |
-| `BankName` |  | | `_Bank` | `BankName` |  |  |
+| `CompanyCode` | ✓ | |  |  | `CHAR(4)` | Company Code |
+| `HouseBank` | ✓ | |  |  | `CHAR(5)` | Short Key for a House Bank |
+| `BankCountry` |  | |  |  | `CHAR(3)` | Bank Country/Region Key |
+| `BankInternalID` |  | |  |  | `CHAR(15)` | Bank Keys |
+| `BankName` |  | | `_Bank` | `BankName` | `CHAR(60)` | Name of Financial Institution |
 | `_Bank` | | ✓ | | | | |
 | `_CompanyCode` | | ✓ | | | | |
 

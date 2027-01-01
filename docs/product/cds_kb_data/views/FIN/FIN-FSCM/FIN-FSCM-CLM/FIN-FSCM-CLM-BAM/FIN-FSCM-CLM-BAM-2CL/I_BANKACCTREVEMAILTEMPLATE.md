@@ -54,21 +54,21 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BankAccountInternalID` | ✓ | |  |  |  |  |
-| `BankAccountRevision` | ✓ | |  |  |  |  |
-| `BankCountry` |  | |  |  |  |  |
-| `Bank` |  | |  |  |  |  |
-| `BankAccountNumber` |  | |  |  |  |  |
-| `BankAccountCurrency` |  | |  |  |  |  |
-| `CompanyCode` |  | |  |  |  |  |
-| `ProfitCenter` |  | |  |  |  |  |
-| `BusinessArea` |  | |  |  |  |  |
-| `Segment` |  | |  |  |  |  |
-| `BankAccountType` |  | |  |  |  |  |
-| `LastChangeDate` |  | |  | `case when LastChangeDate is not null and BankAccountRevision <> '0000' then LastChangeDate else CreationDate end` |  |  |
-| `LastChangedByUser` |  | |  | `case when LastChangedByUser is not null and BankAccountRevision <> '0001' and BankAccountRevision <> '0000' then LastChangedByUser else CreatedByUser end` |  |  |
-| `BankAccountRevActivatedByUser` |  | |  |  |  |  |
-| `BankAccountURL` |  | |  | `cast( ' ' as fclm_bam_acc_url)` |  |  |
+| `BankAccountInternalID` | ✓ | |  |  | `NUMC(10)` | Bank Account Technical ID |
+| `BankAccountRevision` | ✓ | |  |  | `NUMC(4)` | Revision Number |
+| `BankCountry` |  | |  |  | `CHAR(3)` | Bank Country/Region Key |
+| `Bank` |  | |  |  | `CHAR(15)` | Bank Key |
+| `BankAccountNumber` |  | |  |  | `CHAR(40)` | Bank Account Number |
+| `BankAccountCurrency` |  | |  |  | `CUKY(5)` | Currency Key |
+| `CompanyCode` |  | |  |  | `CHAR(4)` | Company Code |
+| `ProfitCenter` |  | |  |  | `CHAR(10)` | Profit Center |
+| `BusinessArea` |  | |  |  | `CHAR(4)` | Business Area |
+| `Segment` |  | |  |  | `CHAR(10)` | Segment for Segmental Reporting |
+| `BankAccountType` |  | |  |  | `CHAR(10)` | Bank Account Type ID |
+| `LastChangeDate` |  | |  | `case when LastChangeDate is not null and BankAccountRevision <> '0000' then LastChangeDate else CreationDate end` | `DATS(8)` | Bank Account Created On |
+| `LastChangedByUser` |  | |  | `case when LastChangedByUser is not null and BankAccountRevision <> '0001' and BankAccountRevision <> '0000' then LastChangedByUser else CreatedByUser end` | `CHAR(12)` | Created By |
+| `BankAccountRevActivatedByUser` |  | |  |  | `CHAR(12)` | Bank Account: Activated By |
+| `BankAccountURL` |  | |  | `cast( ' ' as fclm_bam_acc_url)` | `CHAR(1333)` | Bank Account URL |
 
 ## Source Code
 

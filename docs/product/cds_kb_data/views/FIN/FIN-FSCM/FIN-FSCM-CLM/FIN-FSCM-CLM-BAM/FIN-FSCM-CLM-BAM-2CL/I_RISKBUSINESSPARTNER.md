@@ -42,11 +42,11 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BankCountry` | ✓ | |  | `banks` |  |  |
-| `BankInternalID` | ✓ | |  | `bankl` |  |  |
-| `BusinessPartnerNumber` | ✓ | |  | `partner` |  |  |
-| `ValidTo` | ✓ | |  | `valid_to` |  |  |
-| `ValidFrom` |  | |  | `valid_from` |  |  |
+| `BankCountry` | ✓ | |  | `banks` | `CHAR(3)` | Bank Country/Region Key |
+| `BankInternalID` | ✓ | |  | `bankl` | `CHAR(15)` | Bank Keys |
+| `BusinessPartnerNumber` | ✓ | |  | `partner` | `CHAR(10)` | Business Partner Number |
+| `ValidTo` | ✓ | |  | `valid_to` | `DATS(8)` | Valid To |
+| `ValidFrom` |  | |  | `valid_from` | `DATS(8)` | Valid From |
 | `_BusinessPartner` | | ✓ | | | | |
 
 ## Associations

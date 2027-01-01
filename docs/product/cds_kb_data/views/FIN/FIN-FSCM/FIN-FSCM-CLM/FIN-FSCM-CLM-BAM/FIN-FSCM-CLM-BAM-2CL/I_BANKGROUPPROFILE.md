@@ -54,10 +54,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BankGroup` | ✓ | |  | `BusinessPartnerNumber` |  |  |
-| `BankGroupName` |  | |  | `BusinessPartnerName` |  |  |
-| `NumberOfBankAccounts` |  | | `_BankAccountCount` | `BankAccountQuantity` |  |  |
-| `NumberOfCompanyCodes` |  | | `_HouseBankCompany` | `NumberOfCompanyCodes` |  |  |
+| `BankGroup` | ✓ | |  | `BusinessPartnerNumber` | `CHAR(10)` | Business Partner Number |
+| `BankGroupName` |  | |  | `BusinessPartnerName` | `CHAR(40)` | Name 1 of organization |
+| `NumberOfBankAccounts` |  | | `_BankAccountCount` | `BankAccountQuantity` | `INT4(10)` |  |
+| `NumberOfCompanyCodes` |  | | `_HouseBankCompany` | `NumberOfCompanyCodes` | `INT4(10)` |  |
 
 ## Associations
 

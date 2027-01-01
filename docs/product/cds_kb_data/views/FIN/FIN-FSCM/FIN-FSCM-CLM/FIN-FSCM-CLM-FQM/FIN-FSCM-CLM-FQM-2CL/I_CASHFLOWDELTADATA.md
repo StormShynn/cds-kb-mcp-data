@@ -39,15 +39,15 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CashFlowID` | ✓ | |  | `flow_id` |  |  |
-| `ValidFrom` | ✓ | |  | `valid_from` |  |  |
-| `CompanyCode` |  | |  | `company_code` |  |  |
-| `OriginSystem` |  | |  | `origin_system` |  |  |
-| `OriginApplication` |  | |  | `origin_application` |  |  |
-| `OriginDocument` |  | |  | `origin_document_id` |  |  |
-| `OriginTransaction` |  | |  | `origin_transaction_id` |  |  |
-| `OriginTransactionQualifier` |  | |  | `origin_trans_qualifier` |  |  |
-| `CashFlow` |  | |  | `origin_flow_id` |  |  |
+| `CashFlowID` | ✓ | |  | `flow_id` | `NUMC(16)` | Flow ID |
+| `ValidFrom` | ✓ | |  | `valid_from` | `DEC(21)` | FQM Flow Valid From |
+| `CompanyCode` |  | |  | `company_code` | `CHAR(4)` | Company Code |
+| `OriginSystem` |  | |  | `origin_system` | `CHAR(10)` | Logical System |
+| `OriginApplication` |  | |  | `origin_application` | `CHAR(5)` | Source Application |
+| `OriginDocument` |  | |  | `origin_document_id` | `CHAR(32)` | Source Document ID |
+| `OriginTransaction` |  | |  | `origin_transaction_id` | `CHAR(32)` | Source Transaction ID |
+| `OriginTransactionQualifier` |  | |  | `origin_trans_qualifier` | `CHAR(3)` | Source Transaction Qualifier |
+| `CashFlow` |  | |  | `origin_flow_id` | `CHAR(32)` | Line Item in Source Document |
 
 ## Source Code
 

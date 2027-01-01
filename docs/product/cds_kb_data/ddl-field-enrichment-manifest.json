@@ -20678,5 +20678,240 @@
     "attemptedAt": "2026-12-30T15:49:21.647Z",
     "found": true,
     "matched": 2
+  },
+  "I_BANKACCOUNTINTERNALTYPETXT": {
+    "attemptedAt": "2026-12-31T16:00:52.263Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BANKACCOUNTREVIEWER": {
+    "attemptedAt": "2026-12-31T16:00:52.804Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_BANKACCOUNTSTATUSTEXT": {
+    "attemptedAt": "2026-12-31T16:00:53.449Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BANKACCOUNTSTATUS_2": {
+    "attemptedAt": "2026-12-31T16:00:54.003Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BANKACCOUNTTEXT": {
+    "attemptedAt": "2026-12-31T16:00:54.559Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BANKACCOUNTTYPETEXT": {
+    "attemptedAt": "2026-12-31T16:00:55.162Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BANKACCTCHANGEREQUEST": {
+    "attemptedAt": "2026-12-31T16:00:55.675Z",
+    "found": true,
+    "matched": 17
+  },
+  "I_BANKACCTCHARACTERISTICTEXT": {
+    "attemptedAt": "2026-12-31T16:00:56.207Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BANKACCTCONTRTYPETEXT": {
+    "attemptedAt": "2026-12-31T16:00:56.808Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_BANKACCTREVEMAILTEMPLATE": {
+    "attemptedAt": "2026-12-31T16:00:57.327Z",
+    "found": true,
+    "matched": 15
+  },
+  "I_BANKGROUP": {
+    "attemptedAt": "2026-12-31T16:00:57.848Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BANKGROUPBANKFEECUBE": {
+    "attemptedAt": "2026-12-31T16:00:58.392Z",
+    "found": true,
+    "matched": 25
+  },
+  "I_BANKGROUPPROFILE": {
+    "attemptedAt": "2026-12-31T16:00:58.882Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_BANKPOWEROFATTORNEY": {
+    "attemptedAt": "2026-12-31T16:00:59.505Z",
+    "found": true,
+    "matched": 18
+  },
+  "I_BANKPOWEROFATTORNEYTP_2": {
+    "attemptedAt": "2026-12-31T16:00:59.808Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_BANKPOWEROFATTORNEYTP_2\" (404)"
+  },
+  "I_BANKPROFILE": {
+    "attemptedAt": "2026-12-31T16:01:00.590Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_BANKRATINGANALYSISCUBE": {
+    "attemptedAt": "2026-12-31T16:01:01.198Z",
+    "found": true,
+    "matched": 12
+  },
+  "I_BKACCOUNTREVIEWAREAWORKFLOW": {
+    "attemptedAt": "2026-12-31T16:01:01.858Z",
+    "found": true,
+    "matched": 2
+  },
+  "I_BKCASHBALANCEFORPERIODCUBE": {
+    "attemptedAt": "2026-12-31T16:01:02.447Z",
+    "found": true,
+    "matched": 23
+  },
+  "I_BKCSHBALBYCSHBALDTECUBE": {
+    "attemptedAt": "2026-12-31T16:01:03.011Z",
+    "found": true,
+    "matched": 24
+  },
+  "I_BKPOAACTIVITYASSIGNMENTTP_2": {
+    "attemptedAt": "2026-12-31T16:01:03.360Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_BKPOAACTIVITYASSIGNMENTTP_2\" (404)"
+  },
+  "I_BKPOAAUTHZDRPRSTVTP_2": {
+    "attemptedAt": "2026-12-31T16:01:03.883Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_BKPOAAUTHZDRPRSTVTP_2\" (404)"
+  },
+  "I_BKPOABANKACCOUNTTP_2": {
+    "attemptedAt": "2026-12-31T16:01:04.356Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_BKPOABANKACCOUNTTP_2\" (404)"
+  },
+  "I_BKPOABKACCOUNTSELECTIONTP_2": {
+    "attemptedAt": "2026-12-31T16:01:04.893Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_BKPOABKACCOUNTSELECTIONTP_2\" (404)"
+  },
+  "I_BKPOACOMPANYCODETP_2": {
+    "attemptedAt": "2026-12-31T16:01:05.387Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_BKPOACOMPANYCODETP_2\" (404)"
+  },
+  "I_BKPOAPREDECESSORTP_2": {
+    "attemptedAt": "2026-12-31T16:01:05.874Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_BKPOAPREDECESSORTP_2\" (404)"
+  },
+  "I_DEFAULTBUSINESSPARTNER": {
+    "attemptedAt": "2026-12-31T16:01:06.687Z",
+    "found": true,
+    "matched": 11
+  },
+  "I_HOUSEBANK": {
+    "attemptedAt": "2026-12-31T16:01:07.275Z",
+    "found": true,
+    "matched": 33
+  },
+  "I_HOUSEBANKACCOUNTANALYSISCUBE": {
+    "attemptedAt": "2026-12-31T16:01:07.892Z",
+    "found": true,
+    "matched": 10
+  },
+  "I_HOUSEBANKACCOUNTLINKAGE": {
+    "attemptedAt": "2026-12-31T16:01:08.487Z",
+    "found": true,
+    "matched": 20
+  },
+  "I_HOUSEBANKACCOUNTSTDVH": {
+    "attemptedAt": "2026-12-31T16:01:08.983Z",
+    "found": true,
+    "matched": 3
+  },
+  "I_HOUSEBANKACCOUNTTEXT": {
+    "attemptedAt": "2026-12-31T16:01:09.554Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_HOUSEBANKBASIC": {
+    "attemptedAt": "2026-12-31T16:01:10.101Z",
+    "found": true,
+    "matched": 5
+  },
+  "I_HOUSEBANKSTDVH": {
+    "attemptedAt": "2026-12-31T16:01:10.606Z",
+    "found": true,
+    "matched": 4
+  },
+  "I_PAYMENTAPPROVALRULEITEMTP": {
+    "attemptedAt": "2026-12-31T16:01:10.851Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_PAYMENTAPPROVALRULEITEMTP\" (404)"
+  },
+  "I_PAYMENTAPPROVALRULELIMITTP": {
+    "attemptedAt": "2026-12-31T16:01:11.343Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_PAYMENTAPPROVALRULELIMITTP\" (404)"
+  },
+  "I_PAYMENTAPPROVALRULETP": {
+    "attemptedAt": "2026-12-31T16:01:11.808Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_PAYMENTAPPROVALRULETP\" (404)"
+  },
+  "I_PAYMENTBYBANKCUBE": {
+    "attemptedAt": "2026-12-31T16:01:12.569Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_PAYMENTBYBANKKPI": {
+    "attemptedAt": "2026-12-31T16:01:13.068Z",
+    "found": true,
+    "matched": 7
+  },
+  "I_PAYTAPPRVLRULEAPPRVRGROUPTP": {
+    "attemptedAt": "2026-12-31T16:01:13.319Z",
+    "found": false,
+    "reason": "Hub catalog fetch failed for \"I_PAYTAPPRVLRULEAPPRVRGROUPTP\" (404)"
+  },
+  "I_REQUESTWITHBANKACCOUNT": {
+    "attemptedAt": "2026-12-31T16:01:14.122Z",
+    "found": true,
+    "matched": 15
+  },
+  "I_RISKBUSINESSPARTNER": {
+    "attemptedAt": "2026-12-31T16:01:14.686Z",
+    "found": true,
+    "matched": 5
+  },
+  "C_CASHFLOWQUERY": {
+    "attemptedAt": "2026-12-31T16:01:15.191Z",
+    "found": true,
+    "matched": 55
+  },
+  "I_CASHFLOWCUBE": {
+    "attemptedAt": "2026-12-31T16:01:15.751Z",
+    "found": true,
+    "matched": 59
+  },
+  "I_CASHFLOWDELTADATA": {
+    "attemptedAt": "2026-12-31T16:01:16.333Z",
+    "found": true,
+    "matched": 9
+  },
+  "I_CASHLIQUIDITYACTUALFLOW": {
+    "attemptedAt": "2026-12-31T16:01:16.870Z",
+    "found": true,
+    "matched": 15
+  },
+  "I_CASHLIQUIDITYFORECASTFLOW": {
+    "attemptedAt": "2026-12-31T16:01:17.339Z",
+    "found": true,
+    "matched": 12
   }
 }
