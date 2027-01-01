@@ -12,6 +12,7 @@ atc_state: released
 clean_core_level: A
 system_type: public_cloud
 source_available: true
+source_url: https://github.com/abapedia/steampunk-2305-api/blob/2d5698c17e6e2e0fcf5c50a8c8f8808d70a3d40d/src/i_regionvh.ddls.asddls
 tags:
   - BC
   - BC-SRV
@@ -46,6 +47,8 @@ tags:
 | `_Country` | | ✓ | | | | |
 
 ## Source Code
+
+*Possible source (unverified — content differs; may be a newer/older revision or a same-named view in a different repo): [https://github.com/abapedia/steampunk-2305-api/blob/2d5698c17e6e2e0fcf5c50a8c8f8808d70a3d40d/src/i_regionvh.ddls.asddls](https://github.com/abapedia/steampunk-2305-api/blob/2d5698c17e6e2e0fcf5c50a8c8f8808d70a3d40d/src/i_regionvh.ddls.asddls)*
 
 ```abap
 @AccessControl.authorizationCheck: #NOT_REQUIRED
