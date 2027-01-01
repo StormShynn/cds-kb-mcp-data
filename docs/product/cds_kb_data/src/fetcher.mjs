@@ -512,30 +512,47 @@ export async function fetchViewList(options = {}) {
 
 /**
  * Search GitHub for .asddls files to discover available CDS views.
+ *
+ * SAP puts @VDM.lifecycle.contract.type on views it releases as an API, and
+ * custom code rarely copies it. A bare `extension:asddls` has ~18,000 hits,
+ * mostly Z/Y, of which the Search API only ever returns the first 1,000.
  */
 async function listFromGitHub(options = {}) {
-  const query = options.searchQuery || 'extension:asddls';
+  const query = options.searchQuery || 'extension:asddls "VDM.lifecycle.contract.type"';
   const token = options.githubToken || process.env.GITHUB_TOKEN || '';
   const headers = githubHeaders(token);
 
-  const url = `${GITHUB_API_BASE}/search/code?q=${encodeURIComponent(query)}&per_page=${options.limit || 30}`;
-  const resp = await fetchGitHubSearch(url, headers);
-  if (!resp.ok) throw new Error(`GitHub search failed (${resp.status})`);
+  const items = [];
+  let totalCount = 0;
+  for (let page = 1; page <= 10; page++) { // 10 x 100 = the Search API's 1,000-result cap
+    const url = `${GITHUB_API_BASE}/search/code?q=${encodeURIComponent(query)}&per_page=100&page=${page}`;
+    const resp = await fetchGitHubSearch(url, headers);
+    if (!resp.ok) throw new Error(`GitHub search failed (${resp.status})`);
+    const data = await resp.json();
+    totalCount = data.total_count || 0;
+    items.push(...(data.items || []));
+    if (!data.items?.length || items.length >= totalCount) break;
+  }
 
-  const data = await resp.json();
-  const views = (data.items || []).map(item => {
+  const found = items.map(item => {
     const name = viewNameFromFile(item.name);
     return {
       name,
       repository: item.repository.full_name,
       filePath: item.path,
       fileUrl: item.html_url,
-      defaultBranch: item.repository.default_branch || 'main',
+      // Code search omits default_branch; HEAD resolves to it on raw.githubusercontent.com
+      defaultBranch: item.repository.default_branch || 'HEAD',
       score: item.score || 0,
     };
-  }).filter(v => !/^[ZY]/.test(v.name)); // Z/Y = customer namespace, never SAP-released
+  });
+  const released = found.filter(v => !/^[ZY]/.test(v.name)); // Z/Y = customer namespace, never SAP-released
+  // The same view often sits in several repos; keep the best-ranked copy.
+  const seen = new Set();
+  const views = released.filter(v => !seen.has(v.name) && seen.add(v.name));
+  console.log(`   Read ${found.length} of ${totalCount} search hits: ${found.length - released.length} Z/Y skipped, ${views.length} distinct views`);
 
-  return { views, totalCount: data.total_count || 0 };
+  return { views, totalCount };
 }
 
 // ── Main fetch entry point ──────────────────────────────────────────────────

@@ -197,7 +197,6 @@ async function loadViewEntries(opts) {
       username: opts.sapUsername,
       password: opts.sapPassword,
       apiKey: opts.sapApiKey,
-      limit: 30,
     });
 
     if (!result.views || result.views.length === 0) {

@@ -99,7 +99,7 @@ something currently required. Same header convention as
 
 | Workflow | Schedule | What it does |
 |---|---|---|
-| `daily-fetch.yml` | manual | Searches GitHub for new CDS views (skips Z/Y custom names), opens a PR (`release_state: unverified`, needs review) |
+| `daily-fetch.yml` | daily 06:00 UTC | Searches GitHub for new CDS views that carry SAP's API contract annotation (skips Z/Y custom names), opens a PR (`release_state: unverified`, needs review) |
 | `hub-metadata-fetch.yml` | daily 07:00 UTC | Fills in Hub-confirmed-released views missing locally, opens/updates one rolling PR |
 | `check-coverage.yml` | every 6h + on push to `views/**` | Regenerates `coverage.json`/`coverage-report.html`, pushes directly |
 | `update-dashboard.yml` | on push to `changelog.json`/`views/**` | Regenerates `dashboard.html`, pushes directly |
@@ -172,7 +172,7 @@ Three real sources, in the order a view is likely to hit them:
 2. **Explicit `--app-component <code>` flag** — `add_view.mjs` / `batch_add.mjs`.
 3. **3rd column of a `--list` file** (`ViewName | ddlPath | app_component | description`).
 
-The manually triggered GitHub-search discovery pipeline (`daily-fetch.yml` →
+The daily GitHub-search discovery pipeline (`daily-fetch.yml` →
 `batch_add.mjs --source github`) supplies **none** of these — `listFromGitHub()`
 and `fetchFromGitHub()` in `src/fetcher.mjs` never return an app component,
 and the workflow never passes `--app-component`. A view that only ever went

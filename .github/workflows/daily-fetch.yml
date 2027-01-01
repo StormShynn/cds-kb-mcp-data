@@ -1,5 +1,5 @@
 # .github/workflows/daily-fetch.yml
-# GitHub Actions: manually triggered fetch of new CDS views from GitHub.
+# GitHub Actions: scheduled daily fetch of new CDS views from GitHub.
 #
 # This workflow runs batch_add.mjs to discover new CDS views
 # from public GitHub repos and add them to this data repo.
@@ -26,9 +26,9 @@
 name: Daily CDS View Fetch
 
 on:
-  # No schedule: the search only sees the first 30 hits, which are almost all
-  # Z/Y custom views that fetcher.mjs now skips. To run daily again, add:
-  #   schedule: [{ cron: '0 6 * * *' }]
+  schedule:
+    # Run daily at 6:00 AM UTC
+    - cron: '0 6 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
