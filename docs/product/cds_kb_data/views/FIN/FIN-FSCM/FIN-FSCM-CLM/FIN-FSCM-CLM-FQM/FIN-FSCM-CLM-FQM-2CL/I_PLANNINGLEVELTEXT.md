@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PlanningLevel` | ✓ | |  | `ebene` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `PlanningLevelDescription` |  | |  | `cast( ltext as fclm_pl_desc preserving type )` |  |  |
-| `PlanningLevelName` |  | |  | `cast( ktext as fclm_pl_name preserving type )` |  |  |
+| `PlanningLevel` | ✓ | |  | `ebene` | `CHAR(2)` | Planning Level |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `PlanningLevelDescription` |  | |  | `cast( ltext as fclm_pl_desc preserving type )` | `CHAR(30)` | Planning Level Description |
+| `PlanningLevelName` |  | |  | `cast( ktext as fclm_pl_name preserving type )` | `CHAR(10)` | Planning Level Name |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

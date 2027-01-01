@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `lang` |  |  |
-| `CollectionProfile` | ✓ | |  | `coll_profile` |  |  |
-| `CollectionsProfileName` |  | |  | `coll_profile_txt` |  |  |
+| `Language` | ✓ | |  | `lang` | `LANG(1)` | Language Key |
+| `CollectionProfile` | ✓ | |  | `coll_profile` | `CHAR(10)` | Collection Profile |
+| `CollectionsProfileName` |  | |  | `coll_profile_txt` | `CHAR(60)` | Name of Collection Profile |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

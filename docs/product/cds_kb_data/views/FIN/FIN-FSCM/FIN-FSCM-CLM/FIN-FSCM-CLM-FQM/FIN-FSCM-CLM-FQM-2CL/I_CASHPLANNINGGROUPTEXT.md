@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CashPlanningGroup` | ✓ | |  | `grupp` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `CashPlanningGroupName` |  | |  | `cast( textk as fclm_grupp_txtk )` |  |  |
-| `CashPlanningGroupDescription` |  | |  | `cast( textl as fclm_grupp_txtl )` |  |  |
+| `CashPlanningGroup` | ✓ | |  | `grupp` | `CHAR(10)` | Planning Group |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `CashPlanningGroupName` |  | |  | `cast( textk as fclm_grupp_txtk )` | `CHAR(10)` | Planning Group Short Text |
+| `CashPlanningGroupDescription` |  | |  | `cast( textl as fclm_grupp_txtl )` | `CHAR(30)` | Planning Group Long Text |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

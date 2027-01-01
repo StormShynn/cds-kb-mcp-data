@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CollectionProfile` | ✓ | |  | `coll_profile` |  |  |
+| `CollectionProfile` | ✓ | |  | `coll_profile` | `CHAR(10)` | Collection Profile |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

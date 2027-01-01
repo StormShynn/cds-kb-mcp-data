@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CashPlanningGroup` | ✓ | |  | `grupp` |  |  |
-| `PlanningLevel` |  | |  | `ebene` |  |  |
+| `CashPlanningGroup` | ✓ | |  | `grupp` | `CHAR(10)` | Planning Group |
+| `PlanningLevel` |  | |  | `ebene` | `CHAR(2)` | Planning Level |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

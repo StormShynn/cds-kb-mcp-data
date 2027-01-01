@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CollectionGroup` | ✓ | |  | `cast(coll_group as udm_coll_group preserving type)` |  |  |
-| `CollectionStrategy` |  | |  | `coll_strategy` |  |  |
+| `CollectionGroup` | ✓ | |  | `cast(coll_group as udm_coll_group preserving type)` | `CHAR(10)` | Collection Group |
+| `CollectionStrategy` |  | |  | `coll_strategy` | `CHAR(10)` | Collection Strategy |
 | `_Text` | | ✓ | | | | |
 | `_CollectionsStrategy` | | ✓ | | | | |
 
