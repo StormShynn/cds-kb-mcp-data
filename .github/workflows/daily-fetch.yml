@@ -1,7 +1,7 @@
 # .github/workflows/daily-fetch.yml
-# GitHub Actions: scheduled daily fetch of new CDS views from GitHub.
+# GitHub Actions: manually triggered fetch of new CDS views from GitHub.
 #
-# This workflow runs batch_add.mjs on a schedule to discover new CDS views
+# This workflow runs batch_add.mjs to discover new CDS views
 # from public GitHub repos and add them to this data repo.
 #
 # Migrated from cds-kb-mcp-kit — this repo now owns its own data +
@@ -21,15 +21,14 @@
 #      it does NOT push straight to main. A filename match on public GitHub
 #      is not proof a view is a genuine SAP-released CDS view, so new entries
 #      are tagged `release_state: unverified` and need human review/merge.
-#   4. Check the "Actions" tab for daily run logs.
+#   4. Check the "Actions" tab for run logs.
 
 name: Daily CDS View Fetch
 
 on:
-  schedule:
-    # Run daily at 6:00 AM UTC
-    - cron: '0 6 * * *'
-  # Allow manual trigger from Actions tab
+  # No schedule: the search only sees the first 30 hits, which are almost all
+  # Z/Y custom views that fetcher.mjs now skips. To run daily again, add:
+  #   schedule: [{ cron: '0 6 * * *' }]
   workflow_dispatch:
     inputs:
       dry_run:

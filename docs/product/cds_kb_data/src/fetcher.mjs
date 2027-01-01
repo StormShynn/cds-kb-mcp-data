@@ -13,6 +13,11 @@ const GITHUB_RAW_BASE = 'https://raw.githubusercontent.com';
 
 // ── Shared helpers ──────────────────────────────────────────────────────────
 
+/** abapGit names files `x.ddls.asddls`, so both suffixes have to go. */
+function viewNameFromFile(fileName) {
+  return fileName.replace(/(\.ddls)?\.(asddls|ddls|abap)$/i, '').toUpperCase();
+}
+
 /** Create a fetch with timeout using AbortController */
 async function fetchWithTimeout(url, options = {}, timeout = 30000) {
   const controller = new AbortController();
@@ -118,8 +123,7 @@ async function fetchFromGitHub(viewName, options = {}) {
 
   // Pick the best match (exact name match preferred)
   const exactMatch = ddlFiles.find(f => {
-    const baseName = f.name.replace(/\.(asddls|ddls|abap)$/i, '');
-    return baseName.toUpperCase() === viewName.toUpperCase();
+    return viewNameFromFile(f.name) === viewName.toUpperCase();
   });
   const bestFile = exactMatch || ddlFiles[0];
 
@@ -520,7 +524,7 @@ async function listFromGitHub(options = {}) {
 
   const data = await resp.json();
   const views = (data.items || []).map(item => {
-    const name = item.name.replace(/\.(asddls|ddls|abap)$/i, '').toUpperCase();
+    const name = viewNameFromFile(item.name);
     return {
       name,
       repository: item.repository.full_name,
@@ -529,7 +533,7 @@ async function listFromGitHub(options = {}) {
       defaultBranch: item.repository.default_branch || 'main',
       score: item.score || 0,
     };
-  });
+  }).filter(v => !/^[ZY]/.test(v.name)); // Z/Y = customer namespace, never SAP-released
 
   return { views, totalCount: data.total_count || 0 };
 }
