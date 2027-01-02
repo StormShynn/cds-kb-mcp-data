@@ -40,7 +40,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CreditAccountBlockReason` | ✓ | |  | `block_reason` |  |  |
+| `CreditAccountBlockReason` | ✓ | |  | `block_reason` | `CHAR(2)` | Reason for Block in Credit Management |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

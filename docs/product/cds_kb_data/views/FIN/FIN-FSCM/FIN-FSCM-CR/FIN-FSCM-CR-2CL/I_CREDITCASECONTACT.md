@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `UserID` | ✓ | |  | `ContactCardID` |  |  |
-| `FullName` |  | |  |  |  |  |
+| `UserID` | ✓ | |  | `ContactCardID` | `CHAR(12)` | User Name in User Master Record |
+| `FullName` |  | |  |  | `CHAR(80)` | Full Name of Person |
 
 ## Source Code
 

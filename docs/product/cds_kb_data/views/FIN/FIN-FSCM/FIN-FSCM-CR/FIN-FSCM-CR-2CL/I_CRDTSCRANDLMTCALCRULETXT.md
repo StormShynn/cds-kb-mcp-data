@@ -39,9 +39,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CreditScoreAndLimitCalcRule` | ✓ | |  | `limit_rule` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `CrdtScoreAndLimitCalcRuleName` |  | |  | `text50` |  |  |
+| `CreditScoreAndLimitCalcRule` | ✓ | |  | `limit_rule` | `CHAR(10)` | Rule for Calculating Score and Credit Limit |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `CrdtScoreAndLimitCalcRuleName` |  | |  | `text50` | `CHAR(50)` | Text Field |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

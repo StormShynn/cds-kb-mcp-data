@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CreditAccountBlockReason` | ✓ | |  | `block_reason` |  |  |
-| `Language` | ✓ | |  | `langu` |  |  |
-| `CrdtAcctBlockReasonDescription` |  | |  | `block_reason_txt` |  |  |
+| `CreditAccountBlockReason` | ✓ | |  | `block_reason` | `CHAR(2)` | Reason for Block in Credit Management |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `CrdtAcctBlockReasonDescription` |  | |  | `block_reason_txt` | `CHAR(40)` | SAP Credit Management: Description for Blocks |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

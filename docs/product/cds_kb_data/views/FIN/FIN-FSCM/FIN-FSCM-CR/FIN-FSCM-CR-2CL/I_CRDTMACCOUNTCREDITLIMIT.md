@@ -40,14 +40,14 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessPartner` | ✓ | |  |  |  |  |
-| `CreditSegment` | ✓ | |  |  |  |  |
-| `CreditSegmentCurrency` |  | |  |  |  |  |
-| `EffectiveTotalCreditLimitAmt` |  | |  | `cast( ( CustomerCreditLimitAmount + SgmSecuredCreditLimitAmount + SgmInsuredCreditLimitAmount + SgmTempIncreasedCreditLmtAmt + ProfSecLimitAmount + ProfInsLimitAmount + ProfTmpIncrLimitAmount ) as ukm_effectivetotalcrdlimitamt )` |  |  |
-| `CustomerCreditLimitAmount` |  | |  |  |  |  |
-| `SecuredCreditLimitAmount` |  | |  | `cast( ( SgmSecuredCreditLimitAmount + ProfSecLimitAmount ) as ukm_securedcreditlimitamt )` |  |  |
-| `InsuredCreditLimitAmount` |  | |  | `cast( ( SgmInsuredCreditLimitAmount + ProfInsLimitAmount ) as ukm_insuredcreditlimitamt )` |  |  |
-| `TemporaryIncreasedCreditLmtAmt` |  | |  | `cast( ( SgmTempIncreasedCreditLmtAmt + ProfTmpIncrLimitAmount ) as ukm_tmpincreasedcrdlimitamt )` |  |  |
+| `BusinessPartner` | ✓ | |  |  | `CHAR(10)` | Business Partner Number |
+| `CreditSegment` | ✓ | |  |  | `CHAR(10)` | Credit Segment |
+| `CreditSegmentCurrency` |  | |  |  | `CUKY(5)` | Credit Segment Currency |
+| `EffectiveTotalCreditLimitAmt` |  | |  | `cast( ( CustomerCreditLimitAmount + SgmSecuredCreditLimitAmount + SgmInsuredCreditLimitAmount + SgmTempIncreasedCreditLmtAmt + ProfSecLimitAmount + ProfInsLimitAmount + ProfTmpIncrLimitAmount ) as ukm_effectivetotalcrdlimitamt )` | `CURR(15)` | Effective Credit Limit Amount |
+| `CustomerCreditLimitAmount` |  | |  |  | `CURR(15)` |  |
+| `SecuredCreditLimitAmount` |  | |  | `cast( ( SgmSecuredCreditLimitAmount + ProfSecLimitAmount ) as ukm_securedcreditlimitamt )` | `CURR(15)` | Secured Credit Amount |
+| `InsuredCreditLimitAmount` |  | |  | `cast( ( SgmInsuredCreditLimitAmount + ProfInsLimitAmount ) as ukm_insuredcreditlimitamt )` | `CURR(15)` | Insured Credit Amount |
+| `TemporaryIncreasedCreditLmtAmt` |  | |  | `cast( ( SgmTempIncreasedCreditLmtAmt + ProfTmpIncrLimitAmount ) as ukm_tmpincreasedcrdlimitamt )` | `CURR(15)` | Temporarily Increased Credit Amount |
 | `_BusinessPartner` | | ✓ | | | | |
 | `_CreditManagementSegment` | | ✓ | | | | |
 

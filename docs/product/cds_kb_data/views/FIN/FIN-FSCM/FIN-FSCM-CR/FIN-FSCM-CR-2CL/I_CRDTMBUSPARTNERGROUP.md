@@ -41,7 +41,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CrdtMgmtBusinessPartnerGroup` | ✓ | |  | `cred_group` |  |  |
+| `CrdtMgmtBusinessPartnerGroup` | ✓ | |  | `cred_group` | `NUMC(4)` | Customer Credit Group |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

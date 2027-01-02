@@ -41,34 +41,34 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessPartner` | ✓ | |  |  |  |  |
-| `CreditSegment` | ✓ | |  | `cast( CreditSegment as farp_credit_segment preserving type )` |  |  |
-| `CreditRiskClass` |  | |  | `cast( _Partner.CreditRiskClass as farp_risk_class preserving type )` |  |  |
-| `Country` |  | |  | `cast( _BusinessPartner._CurrentDefaultAddress._StandardAddress.Country as farp_country preserving type)` |  |  |
-| `Region` |  | | `_BusinessPartner._CurrentDefaultAddress._StandardAddress` | `Region` |  |  |
-| `DisplayCurrency` |  | |  |  |  |  |
-| `CustomerCreditExposureAmount` |  | |  | `cast( CustomerCreditExposureAmount as farp_credit_exposure preserving type )` |  |  |
-| `CustomerCreditLimitAmount` |  | |  | `cast( CustomerCreditLimitAmount as farp_creditlimit_amt preserving type )` |  |  |
-| `CreditLimitCalculatedAmount` |  | |  | `cast( CreditLimitCalculatedAmount as farp_credlimit_calculated_amt preserving type )` |  |  |
-| `CreditLimitRequestedAmount` |  | |  | `cast( CreditLimitRequestedAmount as farp_credlimit_requested_amt preserving type )` |  |  |
-| `NumberOfBusinessPartners` |  | |  | `cast( NumberOfBusinessPartners as farp_number_of_bp )` |  |  |
-| `CrdtLimitIsEqualCrdtLimitCalcd` |  | |  | `cast( CrdtLimitIsEqualCrdtLimitCalcd as farp_crdtlmtisequalcrdtlmtcalc preserving type )` |  |  |
-| `CrdtLimitIsEqualCrdtLimitReqd` |  | |  | `cast( CrdtLimitIsEqualCrdtLimitReqd as farp_crdtlmt_eq_rdtlmtreqd )` |  |  |
-| `CreditAccountIsBlocked` |  | |  | `cast( CreditAccountIsBlocked as farp_crdtacct_is_blocked preserving type )` |  |  |
-| `CreditLimitValidityEndDate` |  | |  | `cast( CreditLimitValidityEndDate as farp_crdtlmt_validity_enddate preserving type )` |  |  |
-| `CreditLimitLastChangeDate` |  | |  | `cast( CreditLimitLastChangeDate as farp_crdt_lmt_last_change_date preserving type )` |  |  |
-| `CreditAccountGroup` |  | |  | `cast( _Partner.CreditAccountGroup as ukm_cred_group )` |  |  |
-| `CrdtMgmtBusinessPartnerGroup` |  | |  | `cast(_Partner.CrdtMgmtBusinessPartnerGroup as ukm_cred_group preserving type)` |  |  |
-| `CreditAccountResubmissionDate` |  | |  | `cast( CreditAccountResubmissionDate as ukm_follow_up_dt preserving type )` |  |  |
-| `BusinessPartnerIsCritical` |  | |  | `cast( BusinessPartnerIsCritical as farp_critical_account preserving type )` |  |  |
-| `CreditLimitIsZero` |  | |  | `cast( CreditLimitIsZero as farp_crdtlmt_is_zero preserving type )` |  |  |
-| `CreditAccountBlockReason` |  | |  | `cast( CreditAccountBlockReason as farp_crdtacct_block_reason preserving type )` |  |  |
-| `CrdtLmtIsReqdFrmAutomCalc` |  | |  | `cast( CrdtLmtIsReqdFrmAutomCalc as farp_crdtlmt_reqdfrm_automcalc preserving type )` |  |  |
-| `CreditLimitReqdValidityEndDate` |  | |  | `cast( CreditLimitReqdValidityEndDate as farp_crdtlmt_reqd_enddate preserving type )` |  |  |
-| `CreditLimitRequestDate` |  | |  | `cast( CreditLimitRequestDate as farp_crdtlmt_reqd_date preserving type )` |  |  |
-| `CrdtLimitValidityRemainingDays` |  | |  | `cast( CrdtLimitValidityRemainingDays as farp_crdtlmt_remaining_days preserving type )` |  |  |
-| `CreditLimitLastChangeDays` |  | |  | `cast( CreditLimitLastChangeDays as farp_crdtlmt_last_change_days preserving type )` |  |  |
-| `ExchangeRateType` |  | |  | `:P_ExchangeRateType` |  |  |
+| `BusinessPartner` | ✓ | |  |  | `CHAR(10)` | Business Partner Number |
+| `CreditSegment` | ✓ | |  | `cast( CreditSegment as farp_credit_segment preserving type )` | `CHAR(10)` | Credit Segment |
+| `CreditRiskClass` |  | |  | `cast( _Partner.CreditRiskClass as farp_risk_class preserving type )` | `CHAR(3)` | Risk Class |
+| `Country` |  | |  | `cast( _BusinessPartner._CurrentDefaultAddress._StandardAddress.Country as farp_country preserving type)` | `CHAR(3)` | Country/Region |
+| `Region` |  | | `_BusinessPartner._CurrentDefaultAddress._StandardAddress` | `Region` | `CHAR(3)` | Region (State, Province, County) |
+| `DisplayCurrency` |  | |  |  | `CUKY(5)` |  |
+| `CustomerCreditExposureAmount` |  | |  | `cast( CustomerCreditExposureAmount as farp_credit_exposure preserving type )` | `CURR(23)` | Credit Exposure Amount |
+| `CustomerCreditLimitAmount` |  | |  | `cast( CustomerCreditLimitAmount as farp_creditlimit_amt preserving type )` | `CURR(23)` | Customer's Credit Limit |
+| `CreditLimitCalculatedAmount` |  | |  | `cast( CreditLimitCalculatedAmount as farp_credlimit_calculated_amt preserving type )` | `CURR(23)` | Calculated Credit Limit |
+| `CreditLimitRequestedAmount` |  | |  | `cast( CreditLimitRequestedAmount as farp_credlimit_requested_amt preserving type )` | `CURR(23)` | Requested Credit Limit |
+| `NumberOfBusinessPartners` |  | |  | `cast( NumberOfBusinessPartners as farp_number_of_bp )` | `INT4(10)` | Number of Business Partners |
+| `CrdtLimitIsEqualCrdtLimitCalcd` |  | |  | `cast( CrdtLimitIsEqualCrdtLimitCalcd as farp_crdtlmtisequalcrdtlmtcalc preserving type )` | `CHAR(1)` | Current Limit Vs. Calculated Limit |
+| `CrdtLimitIsEqualCrdtLimitReqd` |  | |  | `cast( CrdtLimitIsEqualCrdtLimitReqd as farp_crdtlmt_eq_rdtlmtreqd )` | `CHAR(1)` | Current Limit Vs. Requested Limit |
+| `CreditAccountIsBlocked` |  | |  | `cast( CreditAccountIsBlocked as farp_crdtacct_is_blocked preserving type )` | `CHAR(1)` | Blocked Credit Account |
+| `CreditLimitValidityEndDate` |  | |  | `cast( CreditLimitValidityEndDate as farp_crdtlmt_validity_enddate preserving type )` | `DATS(8)` | Credit Limit Validity End Date |
+| `CreditLimitLastChangeDate` |  | |  | `cast( CreditLimitLastChangeDate as farp_crdt_lmt_last_change_date preserving type )` | `DATS(8)` | Last Change Date for Credit Limit |
+| `CreditAccountGroup` |  | |  | `cast( _Partner.CreditAccountGroup as ukm_cred_group )` | `NUMC(4)` | Customer Credit Group |
+| `CrdtMgmtBusinessPartnerGroup` |  | |  | `cast(_Partner.CrdtMgmtBusinessPartnerGroup as ukm_cred_group preserving type)` | `NUMC(4)` | Customer Credit Group |
+| `CreditAccountResubmissionDate` |  | |  | `cast( CreditAccountResubmissionDate as ukm_follow_up_dt preserving type )` | `DATS(8)` | Resubmission Date |
+| `BusinessPartnerIsCritical` |  | |  | `cast( BusinessPartnerIsCritical as farp_critical_account preserving type )` | `CHAR(1)` | Special Attention Required |
+| `CreditLimitIsZero` |  | |  | `cast( CreditLimitIsZero as farp_crdtlmt_is_zero preserving type )` | `CHAR(1)` | Credit Limit is Zero |
+| `CreditAccountBlockReason` |  | |  | `cast( CreditAccountBlockReason as farp_crdtacct_block_reason preserving type )` | `CHAR(2)` | Credit Account Blocking Reason |
+| `CrdtLmtIsReqdFrmAutomCalc` |  | |  | `cast( CrdtLmtIsReqdFrmAutomCalc as farp_crdtlmt_reqdfrm_automcalc preserving type )` | `CHAR(1)` | Credit Limit Request from Automatic Calculation |
+| `CreditLimitReqdValidityEndDate` |  | |  | `cast( CreditLimitReqdValidityEndDate as farp_crdtlmt_reqd_enddate preserving type )` | `DATS(8)` | Credit Limit Requested Validity End Date |
+| `CreditLimitRequestDate` |  | |  | `cast( CreditLimitRequestDate as farp_crdtlmt_reqd_date preserving type )` | `DATS(8)` | Credit Limit Requested Date |
+| `CrdtLimitValidityRemainingDays` |  | |  | `cast( CrdtLimitValidityRemainingDays as farp_crdtlmt_remaining_days preserving type )` | `INT4(10)` | Limit Remaining Days |
+| `CreditLimitLastChangeDays` |  | |  | `cast( CreditLimitLastChangeDays as farp_crdtlmt_last_change_days preserving type )` | `INT4(10)` | Days Since Last Change Made to Credit Limit |
+| `ExchangeRateType` |  | |  | `:P_ExchangeRateType` | `CHAR(4)` |  |
 | `_BusinessPartner` | | ✓ | | | | |
 | `_Partner` | | ✓ | | | | |
 | `_DisplayCurrency` | | ✓ | | | | |

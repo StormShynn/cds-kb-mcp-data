@@ -42,7 +42,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CreditControlArea` | ✓ | |  |  |  |  |
+| `CreditControlArea` | ✓ | |  |  | `CHAR(4)` | Credit Control Area |
 | `_Text` | | ✓ | | | | |
 
 ## Source Code
