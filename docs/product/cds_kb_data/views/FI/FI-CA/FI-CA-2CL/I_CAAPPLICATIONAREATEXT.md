@@ -1,6 +1,19 @@
 ---
 name: I_CAAPPLICATIONAREATEXT
 description: "Caapplicationareatext"
+semantic_vi: "Cung cấp văn bản địa phương hóa cho vùng ứng dụng FI‑CA, bao gồm khóa vùng ứng dụng, ngôn ngữ và văn bản tương ứng được sử dụng trong giao diện người dùng và báo cáo."
+keywords:
+  - "fi-ca"
+  - "application area"
+  - "localized text"
+  - "text view"
+  - "language"
+  - "user interface"
+  - "report"
+  - "địa phương hóa"
+  - "vùng ứng dụng"
+  - "điều khoản"
+semantic_en: "Provides the localized text for a FI‑CA application area, exposing the application area key, language, and the corresponding text used in user interfaces and reports."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

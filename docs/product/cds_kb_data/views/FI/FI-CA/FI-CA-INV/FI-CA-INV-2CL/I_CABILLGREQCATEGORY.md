@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGREQCATEGORY
 description: "Cabillgreqcategory"
+semantic_vi: "Cung cấp các danh mục được sử dụng cho yêu cầu lập hóa đơn trong thành phần lập hóa đơn FI‑CA, cho phép các ứng dụng truy xuất hoặc lọc các loại yêu cầu lập hóa đơn theo danh mục."
+keywords:
+  - "billing request"
+  - "category"
+  - "fi-ca"
+  - "invoicing"
+  - "các danh mục"
+  - "yêu cầu lập hóa đơn"
+  - "fi-ca invoicing"
+  - "các loại hóa đơn"
+semantic_en: "Exposes the categories used for billing requests in the FI‑CA invoicing component, allowing applications to retrieve or filter billing request types by category."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGDOCORIGINPROCESS
 description: "Cabillgdocoriginprocess"
+semantic_vi: "Cung cấp quy trình nguồn gốc của một tài liệu lập hoá đơn trong hệ thống lập hoá đơn FI‑CA, cho phép người dùng truy vết cách tài liệu hoá đơn được tạo và xử lý."
+keywords:
+  - "billing document"
+  - "origin process"
+  - "fi-ca"
+  - "invoicing"
+  - "lập hoá đơn"
+  - "nguồn gốc"
+  - "process"
+  - "process origin"
+  - "đơn hoá đơn"
+  - "tracing"
+semantic_en: "Provides the origin process of a billing document in the FI‑CA invoicing system, allowing users to trace how a billing document was created and processed."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,18 @@
 ---
 name: I_CABILLGPLNITMEXCPTNREASON
 description: "Cabillgplnitmexcptnreason"
+semantic_vi: "Lý do ngoại lệ cho các mục kế hoạch lập hóa đơn trong quy trình lập hóa đơn FI‑CA, được sử dụng để xác định và phân tích lý do tại sao một mục kế hoạch lập hóa đơn bị đánh dấu là ngoại lệ."
+keywords:
+  - "billing plan"
+  - "exception reason"
+  - "fi-ca"
+  - "invoicing"
+  - "công nợ"
+  - "đơn hàng"
+  - "lập hóa đơn"
+  - "điều kiện ngoại lệ"
+  - "lịch sử ngoại lệ"
+semantic_en: "Exception reasons for billing plan items in the FI‑CA invoicing process, used to identify and analyze why a billing plan item was marked as exceptional."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,18 @@
 ---
 name: I_CABILLGPLNCATEGORY
 description: "Cabillgplncategory"
+semantic_vi: "Cung cấp danh mục kế hoạch thanh toán khách hàng và chỉ ra xem danh mục có thể chỉnh sửa hay không, được sử dụng trong lập hoá đơn FI‑CA để xác định các kế hoạch thanh toán có thể được người dùng thay đổi."
+keywords:
+  - "customer billing plan"
+  - "kế hoạch thanh toán khách hàng"
+  - "fi-ca"
+  - "invoicing"
+  - "editable flag"
+  - "các danh mục"
+  - "billing category"
+  - "điều chỉnh"
+  - "hoá đơn"
+semantic_en: "Exposes customer billing plan categories and indicates whether a category is editable, used in FI‑CA invoicing to determine which billing plans can be modified by users."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

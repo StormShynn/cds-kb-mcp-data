@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGPLNSTATUS
 description: "Cabillgplnstatus"
+semantic_vi: "Cung cấp trạng thái hiện tại của kế hoạch thanh toán khách hàng trong hệ thống lập hóa đơn FI-CA, cho phép người dùng xác định xem kế hoạch có đang hoạt động, đang chờ xử lý hay đã đóng lại."
+keywords:
+  - "billing plan"
+  - "status"
+  - "customer billing"
+  - "fi-ca"
+  - "invoice"
+  - "plan status"
+  - "trạng thái kế hoạch"
+  - "hóa đơn khách hàng"
+semantic_en: "Provides the current status of a customer billing plan in the FI-CA invoicing system, enabling users to determine whether a plan is active, pending, or closed."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGPLNITMTYPETEXT
 description: "Cabillgplnitmtypetext"
+semantic_vi: "Cung cấp mô tả văn bản địa phương hóa cho loại mục kế hoạch thanh toán được sử dụng trong lập hoá đơn FI‑CA. Nó được truy vấn khi hiển thị hoặc in tên loại mục trong giao diện người dùng hoặc báo cáo."
+keywords:
+  - "billing plan"
+  - "item type"
+  - "text view"
+  - "fi-ca"
+  - "invoice"
+  - "localized text"
+  - "các mục kế hoạch thanh toán"
+  - "định danh"
+  - "hoá đơn"
+  - "định dạng văn bản"
+semantic_en: "Provides the localized text description for a billing plan item type used in FI‑CA invoicing. It is queried when displaying or printing item type names in the user interface or reports."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

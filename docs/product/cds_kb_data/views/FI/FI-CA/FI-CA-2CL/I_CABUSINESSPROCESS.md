@@ -1,6 +1,17 @@
 ---
 name: I_CABUSINESSPROCESS
 description: "Cabusinessprocess"
+semantic_vi: "Cung cấp các mã định danh quy trình kinh doanh trong lĩnh vực kế toán hợp đồng và vùng ứng dụng tương ứng cho mục đích báo cáo và tích hợp."
+keywords:
+  - "contract accounting"
+  - "business process"
+  - "application area"
+  - "fi-ca"
+  - "fi"
+  - "kế toán hợp đồng"
+  - "quy trình kinh doanh"
+  - "lĩnh vực tài chính"
+semantic_en: "Provides contract accounting business process identifiers and their application areas for reporting and integration purposes."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

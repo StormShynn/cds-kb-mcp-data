@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGCYCLETEXT
 description: "Cabillgcycletext"
+semantic_vi: "Cung cấp mô tả địa phương của chu kỳ thanh toán được sử dụng trong lập hoá đơn FI‑CA, được khóa theo ID chu kỳ và ngôn ngữ."
+keywords:
+  - "billing cycle"
+  - "fi-ca"
+  - "invoicing"
+  - "localized text"
+  - "chu kỳ thanh toán"
+  - "hoá đơn"
+  - "fi-ca-inv"
+  - "text view"
+  - "lịch sử thanh toán"
+  - "địa phương"
+semantic_en: "Provides the localized description of a billing cycle used in FI‑CA invoicing, keyed by cycle ID and language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

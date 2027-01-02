@@ -1,6 +1,19 @@
 ---
 name: I_CABUSTRANSRELATIONSHIPTEXT
 description: "Cabustransrelationshiptext"
+semantic_vi: "Cung cấp văn bản địa phương hóa cho mối quan hệ giao dịch doanh nghiệp khách hàng được sử dụng trong lập hóa đơn và báo cáo FI‑CA."
+keywords:
+  - "fi-ca"
+  - "customer"
+  - "business transaction"
+  - "relationship"
+  - "text"
+  - "localized"
+  - "billing"
+  - "reporting"
+  - "hoá đơn"
+  - "báo cáo"
+semantic_en: "Provides the localized text for a customer business transaction relationship used in FI‑CA billing and reporting."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

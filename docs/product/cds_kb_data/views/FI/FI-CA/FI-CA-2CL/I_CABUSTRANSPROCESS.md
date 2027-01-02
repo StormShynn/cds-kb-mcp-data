@@ -1,6 +1,17 @@
 ---
 name: I_CABUSTRANSPROCESS
 description: "Cabustransprocess"
+semantic_vi: "Cung cấp chi tiết quy trình giao dịch tài khoản hợp đồng cho việc báo cáo và phân tích giao dịch tài chính trong FI‑CA."
+keywords:
+  - "contract accounts receivable"
+  - "contract accounts payable"
+  - "fi-ca"
+  - "transaction process"
+  - "financial reporting"
+  - "giao dịch tài chính"
+  - "quy trình giao dịch"
+  - "các giao dịch hợp đồng"
+semantic_en: "Provides details of the contract accounts transaction process for reporting and analysis of financial transactions in FI‑CA."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

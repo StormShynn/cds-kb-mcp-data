@@ -1,6 +1,19 @@
 ---
 name: I_CAADJUSTMENTREQUESTREASONT
 description: "Caadjustmentrequestreasont"
+semantic_vi: "Cung cấp danh sách lý do yêu cầu điều chỉnh cho tài khoản hợp đồng, bao gồm mã lý do và tên địa phương, được sử dụng khi tạo hoặc chỉnh sửa yêu cầu điều chỉnh trong FI‑CA."
+keywords:
+  - "adjustment request"
+  - "reason code"
+  - "contract accounts"
+  - "fi-ca"
+  - "localized name"
+  - "caadjustmentrequestreason"
+  - "điều chỉnh"
+  - "lý do"
+  - "tài khoản hợp đồng"
+  - "sap fi-ca"
+semantic_en: "Provides a list of adjustment request reasons for contract accounts, including reason code and localized name, used when creating or editing adjustment requests in FI‑CA."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

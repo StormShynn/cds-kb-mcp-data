@@ -1,6 +1,17 @@
 ---
 name: I_CABLLBLEITMCOSTTYPE
 description: "Cabllbleitmcosttype"
+semantic_vi: "Cung cấp loại chi phí phân loại cho các mục dòng cáp trong quy trình lập hoá đơn FI-CA, được sử dụng để xác định cách ghi nhận và báo cáo chi phí cáp."
+keywords:
+  - "cable cost type"
+  - "line item cost"
+  - "fi-ca invoicing"
+  - "cable"
+  - "chi phí cáp"
+  - "định loại chi phí"
+  - "lập hoá đơn"
+  - "fi-ca"
+semantic_en: "Provides the cost type classification for cable line items in the FI-CA invoicing process, used to determine how cable costs are recorded and reported."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

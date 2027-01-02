@@ -1,6 +1,19 @@
 ---
 name: I_CABLLBLEITMSRCETRANSTYPE
 description: "Cabllbleitmsrcetranstype"
+semantic_vi: "Cung cấp loại giao dịch và đối tượng ngữ nghĩa cho các mục sợi cáp trong thành phần lập hóa đơn FI‑CA, dùng để ánh xạ dữ liệu giao dịch nguồn vào quy trình lập hóa đơn."
+keywords:
+  - "cableable item"
+  - "transaction type"
+  - "semantic object"
+  - "fi-ca"
+  - "invoicing"
+  - "source transaction"
+  - "cable"
+  - "đối tượng ngữ nghĩa"
+  - "lập hóa đơn"
+  - "fi-ca invoicing"
+semantic_en: "Provides the transaction type and semantic object for cableable items in the FI‑CA invoicing component, used to map source transaction data to the invoicing process."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

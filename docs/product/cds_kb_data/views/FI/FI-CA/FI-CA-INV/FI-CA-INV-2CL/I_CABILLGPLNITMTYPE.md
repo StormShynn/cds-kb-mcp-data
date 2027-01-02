@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGPLNITMTYPE
 description: "Cabillgplnitmtype"
+semantic_vi: "Cung cấp các loại và danh mục của mục kế hoạch lập hóa đơn được sử dụng trong lập hóa đơn kế toán hợp đồng, cho phép người dùng lọc và tham chiếu các định nghĩa mục kế hoạch lập hóa đơn khi tạo hóa đơn."
+keywords:
+  - "billing plan"
+  - "item type"
+  - "item category"
+  - "contract accounting"
+  - "invoicing"
+  - "fi-ca"
+  - "fi-ca-inv"
+  - "các mục lập hóa đơn"
+  - "hóa đơn hợp đồng"
+  - "kế hoạch lập hóa đơn"
+semantic_en: "Provides the types and categories of billing plan items used in contract accounting invoicing, enabling users to filter and reference billing plan item definitions when generating invoices."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

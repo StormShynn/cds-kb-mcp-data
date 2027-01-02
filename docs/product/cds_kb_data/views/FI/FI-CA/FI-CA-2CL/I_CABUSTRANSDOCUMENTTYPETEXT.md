@@ -1,6 +1,17 @@
 ---
 name: I_CABUSTRANSDOCUMENTTYPETEXT
 description: "Cabustransdocumenttypetext"
+semantic_vi: "Cung cấp văn bản mô tả địa phương cho các loại tài liệu giao dịch doanh nghiệp tài khoản khách hàng trong FI‑CA, cho phép các ứng dụng hiển thị tên loại tài liệu phù hợp với ngôn ngữ của người dùng."
+keywords:
+  - "fi-ca"
+  - "cabuustransdocumenttype"
+  - "text view"
+  - "loại tài liệu"
+  - "địa phương hóa"
+  - "định danh tài liệu"
+  - "định danh giao dịch"
+  - "định danh khách hàng"
+semantic_en: "Provides the localized description text for customer account business transaction document types used in FI‑CA, enabling applications to display the appropriate document type name in the user’s language."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

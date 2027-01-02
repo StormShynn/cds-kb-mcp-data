@@ -1,6 +1,21 @@
 ---
 name: I_CABILLGPLN
 description: "Cabillgpln"
+semantic_vi: "Cung cấp thông tin chi tiết về kế hoạch thanh toán khách hàng, bao gồm số kế hoạch, loại, trạng thái, ngày hiệu lực, ngày hết hạn, ngày yêu cầu, mô tả và tham chiếu bên ngoài. Dùng để truy xuất hoặc giám sát thông tin kế hoạch thanh toán trong quy trình lập hoá đơn."
+keywords:
+  - "billing plan"
+  - "customer billing"
+  - "plan number"
+  - "plan status"
+  - "plan validity"
+  - "invoice"
+  - "hoá đơn"
+  - "kế hoạch thanh toán"
+  - "số kế hoạch"
+  - "trạng thái kế hoạch"
+  - "ngày hiệu lực"
+  - "ngày hết hạn"
+semantic_en: "Provides details of customer billing plans, including plan number, category, type, status, validity dates, request dates, description, and external reference. Use it to retrieve or monitor billing plan information for invoicing processes."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,18 @@
 ---
 name: I_CABILLGREQREASONTEXT
 description: "Cabillgreqreasontext"
+semantic_vi: "Cung cấp văn bản địa phương hóa cho lý do yêu cầu lập hóa đơn được sử dụng trong lập hóa đơn tài khoản khách hàng. Nó được truy vấn khi hiển thị hoặc in mô tả lý do trong tài liệu lập hóa đơn FI‑CA."
+keywords:
+  - "billing request reason"
+  - "text view"
+  - "fi-ca"
+  - "các lý do lập hóa đơn"
+  - "định nghĩa văn bản"
+  - "các lý do hóa đơn"
+  - "lịch sử hóa đơn"
+  - "các văn bản địa phương"
+  - "các lý do khách hàng"
+semantic_en: "Provides the localized text for a billing request reason used in customer account billing. It is queried when displaying or printing the reason description in FI‑CA billing documents."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

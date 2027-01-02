@@ -1,6 +1,18 @@
 ---
 name: I_CABUSPRTNPOSTGLOCKEXSTCCODET
 description: "Cabusprtnpostglockexstccodet"
+semantic_vi: "Cung cấp mã mở rộng khóa nhóm đăng ký đối tác được sử dụng trong FI‑CA để cấu hình nhóm đăng ký đối tác và kiểm soát hành vi đăng ký trong thành phần 2CL."
+keywords:
+  - "fi-ca"
+  - "partner posting group"
+  - "lock extension code"
+  - "2cl component"
+  - "financial accounting"
+  - "đối tác đăng ký"
+  - "mã mở rộng khóa"
+  - "cấu hình"
+  - "hành vi đăng ký"
+semantic_en: "Provides partner posting group lock extension codes used in FI‑CA for configuring partner posting groups and controlling posting behavior in the 2CL component."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

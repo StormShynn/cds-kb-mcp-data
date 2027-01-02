@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGPLNSTATUSTEXT
 description: "Cabillgplnstatustext"
+semantic_vi: "Cung cấp mô tả văn bản địa phương hóa cho trạng thái kế hoạch thanh toán trong hệ thống lập hóa đơn FI‑CA, được sử dụng khi hiển thị hoặc báo cáo thông tin trạng thái cho người dùng."
+keywords:
+  - "billing plan"
+  - "status text"
+  - "fi-ca"
+  - "invoicing"
+  - "kế hoạch thanh toán"
+  - "trạng thái"
+  - "text"
+  - "địa phương hóa"
+  - "reporting"
+  - "display"
+semantic_en: "Provides the localized text description for a billing plan status in the FI‑CA invoicing system, used when displaying or reporting status information to users."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

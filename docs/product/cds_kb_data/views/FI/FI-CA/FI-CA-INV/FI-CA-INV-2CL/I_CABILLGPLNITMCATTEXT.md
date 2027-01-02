@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGPLNITMCATTEXT
 description: "Cabillgplnitmcattext"
+semantic_vi: "Cung cấp mô tả địa phương hóa cho danh mục mục kế hoạch thanh toán được sử dụng trong lập hoá đơn FI‑CA. Nó được truy vấn khi hiển thị hoặc in tên danh mục mục theo các ngôn ngữ khác nhau."
+keywords:
+  - "billing plan"
+  - "item category"
+  - "text view"
+  - "fi-ca"
+  - "invoicing"
+  - "định danh"
+  - "mô tả"
+  - "ngôn ngữ"
+semantic_en: "Provides the localized description for a billing plan item category used in FI‑CA invoicing. It is queried when displaying or printing item category names in different languages."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

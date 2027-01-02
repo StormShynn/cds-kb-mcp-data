@@ -1,6 +1,19 @@
 ---
 name: I_CABUSPRTNADDLLOCKEXSTCCODE
 description: "Cabusprtnaddllockexstccode"
+semantic_vi: "Cung cấp mã khóa bổ sung cho đối tác kinh doanh khách hàng trong thành phần FI‑CA 2CL, dùng để xác định và quản lý các điều kiện khóa đặc biệt trên tài khoản đối tác."
+keywords:
+  - "fi-ca"
+  - "customer"
+  - "business partner"
+  - "lock code"
+  - "đối tác kinh doanh"
+  - "mã khóa"
+  - "account lock"
+  - "2cl"
+  - "financial accounting"
+  - "định danh"
+semantic_en: "Exposes additional lock codes for customer business partners in the FI‑CA 2CL component, used to identify and manage special lock conditions on partner accounts."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

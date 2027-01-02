@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGPLNITMAMTDATETYPE
 description: "Cabillgplnitmamtdatetype"
+semantic_vi: "Cung cấp số tiền mục kế hoạch lập hóa đơn được phân loại theo loại ngày, giúp các bộ phận tài chính phân tích lịch trình công nhận doanh thu và dự báo dòng tiền cho tài khoản khách hàng."
+keywords:
+  - "billing plan"
+  - "amount"
+  - "date type"
+  - "revenue recognition"
+  - "cash flow forecast"
+  - "tài chính"
+  - "hóa đơn"
+  - "kế hoạch lập hóa đơn"
+  - "doanh thu"
+  - "dòng tiền"
+semantic_en: "Provides billing plan item amounts categorized by date type, enabling finance teams to analyze revenue recognition schedules and forecast cash flows for customer accounts."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

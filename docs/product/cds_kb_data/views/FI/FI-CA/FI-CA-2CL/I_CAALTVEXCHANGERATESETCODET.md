@@ -1,6 +1,19 @@
 ---
 name: I_CAALTVEXCHANGERATESETCODET
 description: "CAALTVExchange RateSETCODET"
+semantic_vi: "Cung cấp mô tả địa phương cho mã bộ sưu tập tỷ giá trong FI‑CA, cho phép các ứng dụng hiển thị văn bản mã theo ngôn ngữ của người dùng."
+keywords:
+  - "exchange rate set code"
+  - "mã bộ sưu tập tỷ giá"
+  - "localized description"
+  - "địa phương hóa"
+  - "fi-ca"
+  - "tỷ giá"
+  - "mã tỷ giá"
+  - "định nghĩa mã"
+  - "text description"
+  - "mô tả văn bản"
+semantic_en: "Provides the localized description for exchange‑rate set codes used in FI‑CA, enabling applications to display the code text in the user’s language."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

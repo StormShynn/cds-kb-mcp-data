@@ -1,6 +1,17 @@
 ---
 name: I_CABUSTRANSACTIVITYTEXT
 description: "Cabustransactivitytext"
+semantic_vi: "Cung cấp tên địa phương của một hoạt động khách hàng trong hệ thống lập hóa đơn FI‑CA, được sử dụng khi hiển thị hoặc in mô tả hoạt động trong báo cáo và giao diện."
+keywords:
+  - "fi-ca"
+  - "billing"
+  - "customer activity"
+  - "localized text"
+  - "các hoạt động khách hàng"
+  - "địa phương hóa"
+  - "định danh hoạt động"
+  - "công cụ báo cáo"
+semantic_en: "Provides the localized name of a customer activity in the FI‑CA billing system, used when displaying or printing activity descriptions in reports and interfaces."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

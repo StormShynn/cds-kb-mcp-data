@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGDOCITEM
 description: "Cabillgdocitem"
+semantic_vi: "Cung cấp chi tiết cấp mặt hàng của tài liệu thanh toán khách hàng trong thành phần lập hoá đơn FI‑CA, dùng cho báo cáo, đối chiếu và tích hợp với các hệ thống downstream."
+keywords:
+  - "fi-ca"
+  - "billing document"
+  - "item level"
+  - "invoicing"
+  - "reconciliation"
+  - "reporting"
+  - "hoá đơn"
+  - "tài liệu thanh toán"
+  - "đối chiếu"
+  - "đơn vị tính"
+semantic_en: "Provides item-level details of customer billing documents in the FI‑CA invoicing component, used for reporting, reconciliation, and integration with downstream systems."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGREQCATEGORYTEXT
 description: "Cabillgreqcategorytext"
+semantic_vi: "Cung cấp mô tả địa phương hóa cho danh mục yêu cầu lập hóa đơn trong FI‑CA, cho phép các ứng dụng hiển thị tên danh mục theo ngôn ngữ của người dùng."
+keywords:
+  - "billing request category"
+  - "định danh yêu cầu lập hóa đơn"
+  - "fi-ca"
+  - "text view"
+  - "định danh"
+  - "ngôn ngữ"
+  - "lịch sử"
+  - "định danh văn bản"
+semantic_en: "Provides the localized description for a billing request category in FI‑CA, allowing applications to display the category name in the user’s language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

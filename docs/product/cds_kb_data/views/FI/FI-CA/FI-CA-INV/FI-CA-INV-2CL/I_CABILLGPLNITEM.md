@@ -1,6 +1,21 @@
 ---
 name: I_CABILLGPLNITEM
 description: "Cabillgplnitem"
+semantic_vi: "Cung cấp chi tiết các mục của kế hoạch thanh toán khách hàng, bao gồm số kế hoạch, số mục, danh mục, loại, mô tả, tham chiếu ngoại vi, số tiền, tiền tệ, cờ bao gồm thuế và số lượng. Dùng để truy xuất hoặc hiển thị các mục kế hoạch thanh toán cho lập hóa đơn hoặc báo cáo."
+keywords:
+  - "billing plan"
+  - "item level"
+  - "invoice"
+  - "customer billing"
+  - "plan number"
+  - "item number"
+  - "amount"
+  - "currency"
+  - "tax"
+  - "quantity"
+  - "fi-ca"
+  - "fi-ca-inv"
+semantic_en: "Exposes item details of a customer billing plan, including plan number, item number, category, type, description, external reference, amount, currency, tax inclusion flag, and quantity. Use it to retrieve or display individual billing plan items for invoicing or reporting."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

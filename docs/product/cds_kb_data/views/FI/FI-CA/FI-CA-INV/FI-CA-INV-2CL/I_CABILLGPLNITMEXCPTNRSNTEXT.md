@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGPLNITMEXCPTNRSNTEXT
 description: "Cabillgplnitmexcptnrsntext"
+semantic_vi: "Cung cấp văn bản địa phương hóa cho lý do ngoại lệ mục kế hoạch thanh toán trong lập hóa đơn FI‑CA, cho phép người dùng hiển thị mô tả lý do theo ngôn ngữ đã chọn."
+keywords:
+  - "billing plan"
+  - "exception reason"
+  - "text view"
+  - "fi-ca"
+  - "invoice"
+  - "điều kiện ngoại lệ"
+  - "định nghĩa văn bản"
+  - "lịch sử hóa đơn"
+semantic_en: "Provides the localized text for a billing plan item exception reason used in FI‑CA invoicing, allowing users to display the reason description in the selected language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

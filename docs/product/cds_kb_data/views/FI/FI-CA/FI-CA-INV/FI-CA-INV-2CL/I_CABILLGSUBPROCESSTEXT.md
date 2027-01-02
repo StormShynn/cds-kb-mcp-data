@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGSUBPROCESSTEXT
 description: "Cabillgsubprocesstext"
+semantic_vi: "Cung cấp văn bản mô tả địa phương cho một quy trình phụ thanh toán trong thành phần lập hóa đơn FI‑CA, được sử dụng khi hiển thị hoặc in thông tin quy trình phụ cho người dùng cuối."
+keywords:
+  - "fi-ca"
+  - "invoicing"
+  - "billing subprocess"
+  - "text view"
+  - "localized text"
+  - "định nghĩa quy trình phụ"
+  - "hóa đơn"
+  - "fi-ca invoicing"
+  - "text"
+  - "subprocess"
+  - "địa phương"
+semantic_en: "Provides the localized description text for a billing sub‑process in the FI‑CA invoicing component, used when displaying or printing sub‑process information to end users."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

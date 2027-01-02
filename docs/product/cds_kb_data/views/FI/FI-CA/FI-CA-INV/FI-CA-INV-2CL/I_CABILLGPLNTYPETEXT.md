@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGPLNTYPETEXT
 description: "Cabillgplntypetext"
+semantic_vi: "Cung cấp mô tả văn bản địa phương hóa cho loại kế hoạch lập hóa đơn trong kế toán hợp đồng, cho phép người dùng hiển thị tên kế hoạch lập hóa đơn theo ngôn ngữ phù hợp."
+keywords:
+  - "billing plan type"
+  - "kế hoạch lập hóa đơn"
+  - "text view"
+  - "điều khoản hóa đơn"
+  - "contract accounting"
+  - "fi-ca"
+  - "invoice"
+  - "định dạng văn bản"
+  - "ngôn ngữ"
+  - "fi-ca-inv-2cl"
+semantic_en: "Provides the localized text description for a billing plan type used in contract accounting invoicing, allowing users to display the plan type name in the appropriate language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

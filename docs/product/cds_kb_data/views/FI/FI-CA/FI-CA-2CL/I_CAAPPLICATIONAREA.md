@@ -1,6 +1,19 @@
 ---
 name: I_CAAPPLICATIONAREA
 description: "Caapplicationarea"
+semantic_vi: "Cung cấp danh sách các vùng ứng dụng được sử dụng trong thành phần FI‑CA 2CL, chỉ ra những vùng đang hoạt động cho việc xử lý tài khoản khách hàng và kịch bản lập hóa đơn."
+keywords:
+  - "fi-ca"
+  - "application area"
+  - "billing"
+  - "customer accounts"
+  - "đơn vị ứng dụng"
+  - "hoạt động"
+  - "kịch bản lập hóa đơn"
+  - "2cl"
+  - "sap fi"
+  - "financial accounting"
+semantic_en: "Provides the list of application areas used in the FI‑CA 2CL component, indicating which areas are active for processing customer accounts and billing scenarios."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

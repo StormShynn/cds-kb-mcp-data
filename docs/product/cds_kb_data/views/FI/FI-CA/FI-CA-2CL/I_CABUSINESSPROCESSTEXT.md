@@ -1,6 +1,20 @@
 ---
 name: I_CABUSINESSPROCESSTEXT
 description: "Cabusinessprocesstext"
+semantic_vi: "Cung cấp tên địa phương của quy trình kinh doanh tài khoản khách hàng trong FI-CA, được sử dụng khi hiển thị hoặc báo cáo tiêu đề quy trình trong giao diện người dùng."
+keywords:
+  - "fi-ca"
+  - "customer account"
+  - "business process"
+  - "localized text"
+  - "tên quy trình"
+  - "địa phương"
+  - "reporting"
+  - "display"
+  - "process title"
+  - "các quy trình"
+  - "tài khoản khách hàng"
+semantic_en: "Provides the localized name of a customer account business process for FI-CA, used when displaying or reporting process titles in the user interface."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

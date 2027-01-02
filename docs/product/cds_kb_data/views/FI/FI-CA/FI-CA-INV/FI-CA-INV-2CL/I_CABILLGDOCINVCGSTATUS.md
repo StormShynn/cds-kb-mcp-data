@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGDOCINVCGSTATUS
 description: "Cabillgdocinvcgstatus"
+semantic_vi: "Hiển thị trạng thái lập hóa đơn hiện tại của tài liệu thanh toán khách hàng, cho phép người dùng truy vấn xem tài liệu thanh toán có đang chờ, đã lập hóa đơn hoặc đã hoàn thành."
+keywords:
+  - "billing document"
+  - "invoicing status"
+  - "customer billing"
+  - "đơn thanh toán"
+  - "trạng thái lập hóa đơn"
+  - "fi-ca"
+  - "fi-ca-inv"
+  - "invoice"
+  - "lập hóa đơn"
+  - "đơn khách hàng"
+semantic_en: "Shows the current invoicing status of a customer billing document, allowing users to query whether a billing document is pending, invoiced, or completed."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

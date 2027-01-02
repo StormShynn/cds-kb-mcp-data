@@ -1,6 +1,19 @@
 ---
 name: I_CAAUTHORIZATIONTYPETEXT
 description: "Caauthorizationtypetext"
+semantic_vi: "Cung cấp văn bản mô tả cho loại quyền hạn tài khoản khách hàng trong hệ thống FI-CA, được sử dụng khi hiển thị hoặc in chi tiết loại quyền hạn trong bảng kê hoặc báo cáo khách hàng."
+keywords:
+  - "customer account authorization"
+  - "caauthorizationtype"
+  - "text view"
+  - "fi-ca"
+  - "customer statement"
+  - "đơn vị tài khoản khách hàng"
+  - "loại quyền hạn"
+  - "các văn bản"
+  - "fi"
+  - "finance"
+semantic_en: "Provides the descriptive text for a customer account authorization type in the FI-CA system, used when displaying or printing authorization type details in customer statements or reports."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

@@ -1,6 +1,19 @@
 ---
 name: I_CABLLBLEITMCOSTTYPETEXT
 description: "Cabllbleitmcosttypetext"
+semantic_vi: "Cung cấp mô tả địa phương hóa cho loại chi phí mục dòng dây cáp được sử dụng trong lập hóa đơn FI‑CA, cho phép người dùng xem văn bản loại chi phí theo ngôn ngữ đã chọn."
+keywords:
+  - "cable line item"
+  - "cost type"
+  - "text view"
+  - "fi-ca"
+  - "invoicing"
+  - "localized description"
+  - "điện cáp"
+  - "loại chi phí"
+  - "hóa đơn"
+  - "fi-ca invoicing"
+semantic_en: "Provides the localized description for a cable line item cost type used in FI‑CA invoicing, allowing users to view the cost type text in the selected language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

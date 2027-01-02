@@ -1,6 +1,21 @@
 ---
 name: I_CABILLGPLNTP_2
 description: "Cabillgplntp 2"
+semantic_vi: "Cung cấp chi tiết kế hoạch lập hóa đơn cho tài chính và kế toán, bao gồm trạng thái, ngày, và tham chiếu bên ngoài, được sử dụng khi xử lý hoặc báo cáo về kế hoạch lập hóa đơn trong FI-CA."
+keywords:
+  - "billing plan"
+  - "kế hoạch lập hóa đơn"
+  - "fi-ca"
+  - "hoá đơn"
+  - "status"
+  - "trạng thái"
+  - "start date"
+  - "ngày bắt đầu"
+  - "end date"
+  - "ngày kết thúc"
+  - "external reference"
+  - "tham chiếu bên ngoài"
+semantic_en: "Provides billing plan details for finance and accounting, including status, dates, and external references, used when processing or reporting on billing plans in FI-CA."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

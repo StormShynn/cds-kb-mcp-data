@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGREQUEST
 description: "Cabillgrequest"
+semantic_vi: "Cung cấp dữ liệu yêu cầu lập hóa đơn tài khoản hợp đồng cho quy trình lập hóa đơn, bao gồm mã tài liệu, loại, lý do, trạng thái và thông tin đối tác kinh doanh cùng khu vực ứng dụng."
+keywords:
+  - "contract account"
+  - "billing request"
+  - "invoicing"
+  - "fi-ca"
+  - "fi-ca-inv"
+  - "đơn yêu cầu lập hóa đơn"
+  - "tài khoản hợp đồng"
+  - "hóa đơn"
+  - "business partner"
+  - "application area"
+semantic_en: "Provides contract account billing request data for invoicing processes, including document identifiers, categories, types, reasons, status, and related business partner and application area information."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

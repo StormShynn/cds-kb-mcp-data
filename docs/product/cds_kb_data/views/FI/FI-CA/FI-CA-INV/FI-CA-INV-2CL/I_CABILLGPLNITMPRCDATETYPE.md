@@ -1,6 +1,18 @@
 ---
 name: I_CABILLGPLNITMPRCDATETYPE
 description: "Cabillgplnitmprcdatetype"
+semantic_vi: "Cung cấp loại ngày giá cho mục kế hoạch lập hóa đơn, được sử dụng khi xác định ngày hiệu lực cho các tính toán lập hóa đơn."
+keywords:
+  - "billing plan"
+  - "price date type"
+  - "các mục lập hóa đơn"
+  - "định giá"
+  - "effective date"
+  - "lập hóa đơn"
+  - "fi-ca"
+  - "invoice"
+  - "công nợ"
+semantic_en: "Provides the price date type for a billing plan item, used when determining the effective date for billing calculations."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

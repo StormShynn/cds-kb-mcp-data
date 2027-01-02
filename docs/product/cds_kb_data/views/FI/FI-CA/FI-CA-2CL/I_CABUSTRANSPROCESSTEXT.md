@@ -1,6 +1,18 @@
 ---
 name: I_CABUSTRANSPROCESSTEXT
 description: "Cabustransprocesstext"
+semantic_vi: "Cung cấp tên và mô tả địa phương của một CABusinessTransactionProcess trong FI‑CA, được sử dụng khi hiển thị thông tin quy trình cho người dùng."
+keywords:
+  - "cabuustransprocesstext"
+  - "cabuustransprocess"
+  - "fi-ca"
+  - "text view"
+  - "định danh quy trình"
+  - "địa phương hóa"
+  - "process name"
+  - "process description"
+  - "các giao dịch tài chính"
+semantic_en: "Provides the localized name and description of a CABusinessTransactionProcess in FI‑CA, used when displaying process information to users."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

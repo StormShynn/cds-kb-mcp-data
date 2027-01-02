@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGDOCUMENTITEMTYPE
 description: "Cabillgdocumentitemtype"
+semantic_vi: "Cung cấp loại mặt hàng trong tài liệu thanh toán khách hàng, được sử dụng để phân loại và xử lý dữ liệu thanh toán ở cấp mặt hàng trong FI-CA."
+keywords:
+  - "billing document"
+  - "item type"
+  - "customer billing"
+  - "fi-ca"
+  - "invoice"
+  - "hoá đơn"
+  - "loại mặt hàng"
+  - "tài liệu thanh toán"
+  - "fi-ca-inv"
+  - "đơn hàng"
+  - "hoá đơn khách hàng"
+semantic_en: "Provides the type of an item within a customer billing document, used to classify and process item-level billing data in FI-CA."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

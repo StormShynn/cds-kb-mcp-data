@@ -1,6 +1,17 @@
 ---
 name: I_CABILLGDOCITEMCRTNMETHODTEXT
 description: "Cabillgdocitemcrtnmethodtext"
+semantic_vi: "Cung cấp văn bản địa phương hóa cho phương thức tạo mục tài liệu lập hóa đơn trong FI‑CA, được sử dụng khi hiển thị mô tả phương thức trong giao diện người dùng hoặc báo cáo."
+keywords:
+  - "fi-ca"
+  - "billing document"
+  - "item creation method"
+  - "text view"
+  - "localized text"
+  - "định nghĩa phương thức"
+  - "lập hóa đơn"
+  - "đơn vị tài chính"
+semantic_en: "Provides the localized text for the billing document item creation method in FI‑CA invoicing, used when displaying the method description in user interfaces or reports."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

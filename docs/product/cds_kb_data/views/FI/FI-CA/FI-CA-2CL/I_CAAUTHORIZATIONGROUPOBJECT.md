@@ -1,6 +1,17 @@
 ---
 name: I_CAAUTHORIZATIONGROUPOBJECT
 description: "Caauthorizationgroupobject"
+semantic_vi: "Hiển thị bản đồ giữa nhóm quyền truy cập khách hàng và các đối tượng mà nhóm đó kiểm soát trong hệ thống FI‑CA, được sử dụng để xác định các đối tượng mà nhóm có thể truy cập."
+keywords:
+  - "authorization group"
+  - "customer group"
+  - "fi-ca"
+  - "object mapping"
+  - "access control"
+  - "nhóm quyền truy cập"
+  - "đối tượng"
+  - "phân quyền"
+semantic_en: "Shows the mapping between customer authorization groups and the objects they control in the FI‑CA system, used to determine which objects a group can access."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

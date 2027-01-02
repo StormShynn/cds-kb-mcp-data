@@ -1,6 +1,20 @@
 ---
 name: I_CACASHSECURITYDEPOSITSTATUS
 description: "Cacashsecuritydepositstatus"
+semantic_vi: "Hiển thị trạng thái hiện tại của tiền bảo lãnh tiền mặt cho khách hàng, bao gồm liệu tiền bảo lãnh có đang hoạt động, đang chờ xử lý hoặc đã được giải ngân, cùng với các chi tiết tài khoản liên quan trong FI‑CA 2‑CL."
+keywords:
+  - "cash security deposit"
+  - "deposit status"
+  - "fi-ca"
+  - "2-cl"
+  - "customer account"
+  - "active"
+  - "pending"
+  - "released"
+  - "bảo lãnh tiền mặt"
+  - "trạng thái"
+  - "tài khoản khách hàng"
+semantic_en: "Shows the current status of a cash security deposit for a customer, including whether the deposit is active, pending, or released, and the related account details used in FI‑CA 2‑CL."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

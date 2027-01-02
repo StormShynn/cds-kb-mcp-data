@@ -1,6 +1,21 @@
 ---
 name: I_CABILLGDOCHEADER
 description: "Cabillgdocheader"
+semantic_vi: "Cabillgdocheader cung cấp thông tin tiêu đề cho tài liệu lập hoá đơn khách hàng trong hệ thống lập hoá đơn FI‑CA, bao gồm mã tài liệu, đối tác kinh doanh, tài khoản hợp đồng, loại hoá đơn, khoảng thời gian, lý do hủy, cờ mô phỏng, tham chiếu ngoại vi và hệ thống logic. Nó được sử dụng để truy xuất hoặc lọc tài liệu hoá đơn cho báo cáo, đối chiếu hoặc tích hợp."
+keywords:
+  - "fi-ca"
+  - "hoá đơn khách hàng"
+  - "các tài liệu lập hoá đơn"
+  - "đối tác kinh doanh"
+  - "tài khoản hợp đồng"
+  - "loại hoá đơn"
+  - "khoảng thời gian hoá đơn"
+  - "lý do hủy hoá đơn"
+  - "cờ mô phỏng"
+  - "tham chiếu ngoại vi"
+  - "hệ thống logic"
+  - "reporting"
+semantic_en: "Cabillgdocheader provides header information for customer billing documents in the FI‑CA invoicing system, including document identifiers, business partner, contract account, billing type, period, reversal reason, simulation flag, external reference, and logical system. It is used to retrieve or filter billing documents for reporting, reconciliation, or integration purposes."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

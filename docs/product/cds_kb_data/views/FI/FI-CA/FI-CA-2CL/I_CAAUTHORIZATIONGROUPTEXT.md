@@ -1,6 +1,18 @@
 ---
 name: I_CAAUTHORIZATIONGROUPTEXT
 description: "Caauthorizationgrouptext"
+semantic_vi: "Cung cấp văn bản mô tả cho nhóm quyền truy cập khách hàng trong hệ thống lập hóa đơn FI‑CA, được sử dụng khi hiển thị hoặc in tên nhóm trong báo cáo và giao diện người dùng."
+keywords:
+  - "customer authorization group"
+  - "caauthorizationgrouptext"
+  - "fi-ca"
+  - "billing"
+  - "text view"
+  - "đoạn văn mô tả"
+  - "nhóm quyền truy cập"
+  - "hóa đơn"
+  - "fi-ca-2cl"
+semantic_en: "Provides the descriptive text for a customer authorization group in the FI‑CA billing system, used when displaying or printing group names in reports and user interfaces."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

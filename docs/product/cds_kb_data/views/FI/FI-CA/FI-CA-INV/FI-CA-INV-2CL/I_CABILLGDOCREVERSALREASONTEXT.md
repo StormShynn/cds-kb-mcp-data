@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGDOCREVERSALREASONTEXT
 description: "Cabillgdocreversalreasontext"
+semantic_vi: "Cung cấp mô tả văn bản cho lý do hủy phiếu thanh toán trong hệ thống lập hóa đơn FI‑CA, được sử dụng khi hiển thị hoặc in lý do hủy phiếu thanh toán trong ngôn ngữ cụ thể."
+keywords:
+  - "billing document"
+  - "reversal reason"
+  - "text view"
+  - "fi-ca"
+  - "invoice"
+  - "hủy phiếu thanh toán"
+  - "lý do hủy"
+  - "fi-ca-inv"
+  - "text"
+  - "language"
+  - "cabillgdocreversalreasontext"
+semantic_en: "Provides the text description for a billing document reversal reason in the FI‑CA invoicing system, used when displaying or printing the reason for reversing a billing document in a specific language."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

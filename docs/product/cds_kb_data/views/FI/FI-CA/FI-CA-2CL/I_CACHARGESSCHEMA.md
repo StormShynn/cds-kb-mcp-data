@@ -1,6 +1,19 @@
 ---
 name: I_CACHARGESSCHEMA
 description: "Cachargesschema"
+semantic_vi: "Cung cấp định nghĩa các sơ đồ phí được sử dụng trong kế toán hợp đồng, cho phép hệ thống xác định các khoản phí áp dụng cho hợp đồng và cách tính chúng."
+keywords:
+  - "charge schema"
+  - "contract accounting"
+  - "fi-ca"
+  - "billing"
+  - "định nghĩa phí"
+  - "hợp đồng"
+  - "kế toán"
+  - "sơ đồ phí"
+  - "fi"
+  - "finance"
+semantic_en: "Provides the definition of charge schemas used in contract accounting, enabling the system to identify which charges apply to a contract and how they are calculated."
 app_component: FI-CA-2CL
 software_component: SAPSCORE
 release_state: released

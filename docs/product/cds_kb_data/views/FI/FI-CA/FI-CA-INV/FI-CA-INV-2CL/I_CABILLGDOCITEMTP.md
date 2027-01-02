@@ -1,6 +1,20 @@
 ---
 name: I_CABILLGDOCITEMTP
 description: "Cabillgdocitemtp"
+semantic_vi: "Chi tiết cấp mặt hàng của tài liệu lập hoá đơn khách hàng trong FI‑CA, bao gồm hợp đồng, giao dịch, tính liên quan đến ghi sổ và in ấn, dùng cho xử lý hoá đơn và báo cáo."
+keywords:
+  - "fi-ca"
+  - "billing document"
+  - "invoice item"
+  - "contract"
+  - "company code"
+  - "posting relevance"
+  - "printing relevance"
+  - "transaction"
+  - "đơn hoá đơn"
+  - "hợp đồng"
+  - "công ty"
+semantic_en: "Item-level details of customer billing documents for FI‑CA invoicing, including contract, transaction, posting and printing relevance, used for invoice processing and reporting."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released

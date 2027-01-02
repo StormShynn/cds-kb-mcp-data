@@ -1,6 +1,19 @@
 ---
 name: I_CABILLGREQTYPE
 description: "Cabillgreqtype"
+semantic_vi: "Cung cấp danh sách các loại yêu cầu lập hóa đơn được sử dụng trong kế toán hợp đồng, cho phép các ứng dụng truy xuất và xác thực các loại yêu cầu lập hóa đơn có thể được tạo hoặc xử lý."
+keywords:
+  - "billing request type"
+  - "contract accounting"
+  - "fi-ca"
+  - "invoice"
+  - "hóa đơn"
+  - "lập hóa đơn"
+  - "kế toán hợp đồng"
+  - "fi-ca-inv"
+  - "interface view"
+  - "component fi-ca-inv-2cl"
+semantic_en: "Provides the list of billing request types used in contract accounting invoicing, enabling applications to retrieve and validate the types of billing requests that can be created or processed."
 app_component: FI-CA-INV-2CL
 software_component: SAPSCORE
 release_state: released
