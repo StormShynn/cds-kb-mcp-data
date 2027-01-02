@@ -73,3 +73,25 @@ jobs:
 
       - name: Smoke-test MCP against sibling cds_kb_data
         run: npm test
+
+  docker-test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: docs/product/cds_kb_mcp
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Build image
+        run: docker build -t cds-kb-mcp .
+
+      - name: Start with the documented 2 GB limit and call it
+        run: |
+          docker run -d --name mcp --memory 2g --memory-swap 2g -p 8080:8080 -e PORT=8080 cds-kb-mcp
+          trap 'docker stats --no-stream mcp; docker logs --tail 20 mcp' EXIT
+          curl -sSf --retry 30 --retry-delay 3 --retry-all-errors http://localhost:8080/health
+          call() { curl -sSf http://localhost:8080/mcp -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d "$1"; }
+          call '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"ci","version":"1"}}}' | grep '"serverInfo"' | cut -c1-200
+          call '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"search_cds","arguments":{"query":"sales order item","search_mode":"hybrid"}}}' | grep 'SALESORDERITEM' | cut -c1-200
