@@ -39,7 +39,7 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CrdtAcctInformationCategory` | ✓ | |  | `infocategory` |  |  |
+| `CrdtAcctInformationCategory` | ✓ | |  | `infocategory` | `NUMC(2)` | Category of Additional Information in SAP Credit Management |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

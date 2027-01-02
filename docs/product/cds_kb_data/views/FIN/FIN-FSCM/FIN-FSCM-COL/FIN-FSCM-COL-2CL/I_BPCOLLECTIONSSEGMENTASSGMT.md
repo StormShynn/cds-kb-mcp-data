@@ -54,13 +54,13 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessPartner` | ✓ | |  | `partner` |  |  |
-| `CollectionSegment` | ✓ | |  | `coll_segment` |  |  |
-| `BPCollSgmtAssignmentValidTo` | ✓ | |  | `valid_until` |  |  |
-| `BPCollSgmtAssignmentValidFrom` |  | |  | `valid_from` |  |  |
-| `CollectionGroup` |  | |  | `coll_group` |  |  |
-| `CollectionSpecialist` |  | |  | `coll_specialist` |  |  |
-| `CollectionBPMainContactPerson` |  | |  | `last_contact` |  |  |
+| `BusinessPartner` | ✓ | |  | `partner` | `CHAR(10)` | Business Partner Number |
+| `CollectionSegment` | ✓ | |  | `coll_segment` | `CHAR(10)` | Collection Segment |
+| `BPCollSgmtAssignmentValidTo` | ✓ | |  | `valid_until` | `DATS(8)` | Closed On |
+| `BPCollSgmtAssignmentValidFrom` |  | |  | `valid_from` | `DATS(8)` | Created On |
+| `CollectionGroup` |  | |  | `coll_group` | `CHAR(10)` | Collection Group |
+| `CollectionSpecialist` |  | |  | `coll_specialist` | `CHAR(12)` | Collection Specialist |
+| `CollectionBPMainContactPerson` |  | |  | `last_contact` | `CHAR(10)` | Main Contact Person |
 | `_BusinessPartner` | | ✓ | | | | |
 | `_CollectionSegment` | | ✓ | | | | |
 | `_CollectionGroup` | | ✓ | | | | |

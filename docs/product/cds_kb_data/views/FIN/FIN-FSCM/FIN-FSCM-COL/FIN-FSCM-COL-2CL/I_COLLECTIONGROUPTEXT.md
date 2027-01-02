@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CollectionGroup` | ✓ | |  | `cast(coll_group as udm_coll_group preserving type)` |  |  |
-| `Language` | ✓ | |  | `lang` |  |  |
-| `CollectionGroupName` |  | |  | `coll_group_text` |  |  |
+| `CollectionGroup` | ✓ | |  | `cast(coll_group as udm_coll_group preserving type)` | `CHAR(10)` | Collection Group |
+| `Language` | ✓ | |  | `lang` | `LANG(1)` | Language Key |
+| `CollectionGroupName` |  | |  | `coll_group_text` | `CHAR(60)` | Name of Collection Group |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

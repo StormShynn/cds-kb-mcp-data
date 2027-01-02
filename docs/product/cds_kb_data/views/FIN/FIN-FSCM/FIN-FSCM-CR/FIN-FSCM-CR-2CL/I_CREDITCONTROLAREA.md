@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CreditControlArea` | ✓ | |  | `cast(kkber as farp_kkber preserving type)` |  |  |
-| `CreditControlAreaCurrency` |  | |  | `cast( waers as kkbwr preserving type)` |  |  |
+| `CreditControlArea` | ✓ | |  | `cast(kkber as farp_kkber preserving type)` | `CHAR(4)` | Credit Control Area |
+| `CreditControlAreaCurrency` |  | |  | `cast( waers as kkbwr preserving type)` | `CUKY(5)` | Currency of Credit Control Area |
 | `_Text` | | ✓ | | | | |
 | `_CreditControlArea2Segment` | | ✓ | | | | |
 

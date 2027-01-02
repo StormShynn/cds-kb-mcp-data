@@ -40,19 +40,19 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `BusinessPartner` | ✓ | |  | `partner` |  |  |
-| `CreditSegment` | ✓ | |  | `cast(criter as ukm_credit_sgmnt preserving type)` |  |  |
-| `CrdtAcctInformationCategory` | ✓ | |  | `addtype` |  |  |
-| `CrdtAcctInformationType` | ✓ | |  | `data_type` |  |  |
-| `CrdtAcctAddInfoUTCDateTime` | ✓ | |  | `timestamp` |  |  |
-| `AdditionalCreditDocSequence` | ✓ | |  | `counter` |  |  |
-| `ExceptionIsCreditCheckRelevant` |  | |  | `cast(xfeld as ukm_check_relevant preserving type )` |  |  |
-| `AddlCreditDocAmtInTransacCrcy` |  | |  | `amnt` |  |  |
-| `TransactionCurrency` |  | |  | `curr` |  |  |
-| `ValidityStartDate` |  | |  | `cast(datefr as ukm_validity_start_date preserving type )` |  |  |
-| `ValidityEndDate` |  | |  | `cast(dateto as ukm_validity_end_date preserving type)` |  |  |
-| `CreditAccountResubmissionDate` |  | |  | `cast(addate as ukm_resubmission_date preserving type)` |  |  |
-| `AdditionalCreditDocComment` |  | |  | `cast(text as ukm_comment preserving type)` |  |  |
+| `BusinessPartner` | ✓ | |  | `partner` | `CHAR(10)` | Business Partner Number |
+| `CreditSegment` | ✓ | |  | `cast(criter as ukm_credit_sgmnt preserving type)` | `CHAR(10)` | Credit Segment |
+| `CrdtAcctInformationCategory` | ✓ | |  | `addtype` | `NUMC(2)` | Information Category |
+| `CrdtAcctInformationType` | ✓ | |  | `data_type` | `NUMC(2)` | Information Type |
+| `CrdtAcctAddInfoUTCDateTime` | ✓ | |  | `timestamp` | `DEC(15)` | UTC Time Stamp in Short Form (YYYYMMDDhhmmss) |
+| `AdditionalCreditDocSequence` | ✓ | |  | `counter` | `NUMC(4)` | Counter |
+| `ExceptionIsCreditCheckRelevant` |  | |  | `cast(xfeld as ukm_check_relevant preserving type )` | `CHAR(1)` | Relevance for Credit Check |
+| `AddlCreditDocAmtInTransacCrcy` |  | |  | `amnt` | `CURR(15)` | Amount |
+| `TransactionCurrency` |  | |  | `curr` | `CUKY(5)` | Currency |
+| `ValidityStartDate` |  | |  | `cast(datefr as ukm_validity_start_date preserving type )` | `DATS(8)` | Start Date of Validity |
+| `ValidityEndDate` |  | |  | `cast(dateto as ukm_validity_end_date preserving type)` | `DATS(8)` | End Date of Validity |
+| `CreditAccountResubmissionDate` |  | |  | `cast(addate as ukm_resubmission_date preserving type)` | `DATS(8)` | Resubmission Date |
+| `AdditionalCreditDocComment` |  | |  | `cast(text as ukm_comment preserving type)` | `CHAR(60)` | Additional Information |
 | `_BusinessPartner` | | ✓ | | | | |
 | `_CreditManagementSegment` | | ✓ | | | | |
 | `_CrdtAcctInfoCategory` | | ✓ | | | | |

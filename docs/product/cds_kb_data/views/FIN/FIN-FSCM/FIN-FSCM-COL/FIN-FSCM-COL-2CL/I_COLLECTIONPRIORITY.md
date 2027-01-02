@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CollectionPriority` | ✓ | |  | `cast(priority as udm_coll_priority preserving type)` |  |  |
-| `ValuationThresholdPercent` |  | |  | `percentage_from` |  |  |
+| `CollectionPriority` | ✓ | |  | `cast(priority as udm_coll_priority preserving type)` | `NUMC(1)` | Priority of Worklist Item |
+| `ValuationThresholdPercent` |  | |  | `percentage_from` | `NUMC(4)` | Percentage Valuation |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

@@ -40,8 +40,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CollectionSegment` | ✓ | |  | `cast(coll_segment as farp_collection_segment preserving type)` |  |  |
-| `IsReleased` |  | |  | `xreleased` |  |  |
+| `CollectionSegment` | ✓ | |  | `cast(coll_segment as farp_collection_segment preserving type)` | `CHAR(10)` | Collection Segment |
+| `IsReleased` |  | |  | `xreleased` | `CHAR(1)` | Collection Segment Was Released |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

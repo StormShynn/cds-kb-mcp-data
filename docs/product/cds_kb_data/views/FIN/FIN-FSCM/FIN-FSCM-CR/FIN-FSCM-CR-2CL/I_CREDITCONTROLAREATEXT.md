@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CreditControlArea` | ✓ | |  | `cast(kkber as farp_kkber preserving type)` |  |  |
-| `Language` | ✓ | |  | `spras` |  |  |
-| `CreditControlAreaName` |  | |  | `kkbtx` |  |  |
+| `CreditControlArea` | ✓ | |  | `cast(kkber as farp_kkber preserving type)` | `CHAR(4)` | Credit Control Area |
+| `Language` | ✓ | |  | `spras` | `LANG(1)` | Language Key |
+| `CreditControlAreaName` |  | |  | `kkbtx` | `CHAR(35)` | Description of the credit control area |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

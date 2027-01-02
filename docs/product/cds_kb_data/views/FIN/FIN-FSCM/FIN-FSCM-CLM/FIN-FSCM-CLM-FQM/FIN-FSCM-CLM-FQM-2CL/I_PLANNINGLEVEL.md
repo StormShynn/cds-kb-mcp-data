@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `PlanningLevel` | ✓ | |  | `ebene` |  |  |
-| `PlanningLevelSourceSymbol` |  | |  | `orign` |  |  |
+| `PlanningLevel` | ✓ | |  | `ebene` | `CHAR(2)` | Planning Level |
+| `PlanningLevelSourceSymbol` |  | |  | `orign` | `CHAR(3)` | Source Symbol |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

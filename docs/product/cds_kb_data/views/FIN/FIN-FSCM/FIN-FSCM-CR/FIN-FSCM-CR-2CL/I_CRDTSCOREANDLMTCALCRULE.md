@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CreditScoreAndLimitCalcRule` | ✓ | |  | `limit_rule` |  |  |
-| `CrdtScoreAndLmtCalcRuleIsDflt` |  | |  | `default_rule` |  |  |
+| `CreditScoreAndLimitCalcRule` | ✓ | |  | `limit_rule` | `CHAR(10)` | Rule for Calculating Score and Credit Limit |
+| `CrdtScoreAndLmtCalcRuleIsDflt` |  | |  | `default_rule` | `CHAR(1)` | Default for New Business Partner Created |
 | `_Text` | | ✓ | | | | |
 
 ## Associations

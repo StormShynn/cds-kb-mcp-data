@@ -42,9 +42,9 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CollectionPriority` | ✓ | |  | `cast(priority as udm_coll_priority preserving type)` |  |  |
-| `Language` | ✓ | |  | `lang` |  |  |
-| `CollectionPriorityName` |  | |  | `priority_text` |  |  |
+| `CollectionPriority` | ✓ | |  | `cast(priority as udm_coll_priority preserving type)` | `NUMC(1)` | Priority of Worklist Item |
+| `Language` | ✓ | |  | `lang` | `LANG(1)` | Language Key |
+| `CollectionPriorityName` |  | |  | `priority_text` | `CHAR(15)` | Name of Priority of Worklist Items |
 | `_Language` | | ✓ | | | | |
 
 ## Associations

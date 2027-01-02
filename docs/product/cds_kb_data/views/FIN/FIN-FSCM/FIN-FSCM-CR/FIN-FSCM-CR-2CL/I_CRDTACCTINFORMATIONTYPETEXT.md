@@ -41,10 +41,10 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `Language` | ✓ | |  | `langu` |  |  |
-| `CrdtAcctInformationCategory` | ✓ | |  | `infocategory` |  |  |
-| `CrdtAcctInformationType` | ✓ | |  | `infotype` |  |  |
-| `CrdtAcctInformationTypeName` |  | |  | `infotype_txt` |  |  |
+| `Language` | ✓ | |  | `langu` | `LANG(1)` | Language Key |
+| `CrdtAcctInformationCategory` | ✓ | |  | `infocategory` | `NUMC(2)` | Category of Additional Information in SAP Credit Management |
+| `CrdtAcctInformationType` | ✓ | |  | `infotype` | `NUMC(2)` | Type of Additional Information for Business Partner |
+| `CrdtAcctInformationTypeName` |  | |  | `infotype_txt` | `CHAR(40)` | Name of Info Type |
 | `_Language` | | ✓ | | | | |
 | `_CrdtAcctInfoCategory` | | ✓ | | | | |
 | `_CrdtAcctInformationType` | | ✓ | | | | |

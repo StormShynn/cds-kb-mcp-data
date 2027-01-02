@@ -39,8 +39,8 @@ tags:
 
 | Field | Key | Association | Via | Source | Type | Description |
 |---|---|---|---|---|---|---|
-| `CrdtAcctInformationCategory` | ✓ | |  | `infocategory` |  |  |
-| `CrdtAcctInformationType` | ✓ | |  | `infotype` |  |  |
+| `CrdtAcctInformationCategory` | ✓ | |  | `infocategory` | `NUMC(2)` | Category of Additional Information in SAP Credit Management |
+| `CrdtAcctInformationType` | ✓ | |  | `infotype` | `NUMC(2)` | Type of Additional Information for Business Partner |
 | `_Text` | | ✓ | | | | |
 | `_CrdtAcctInfoCategory` | | ✓ | | | | |
 
