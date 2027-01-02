@@ -17,7 +17,7 @@ Repo này **đã có sẵn `manifest.yml` cấu hình sẵn** cho BTP Cloud Foun
 | **BTP Trial** | 0đ, không cần thẻ | ~90 ngày | Đơn giản nhất để thử; hết hạn thì tạo lại |
 | **BTP Free Tier** (Pay-As-You-Go / CPEA) | 0đ nếu dùng đúng free tier services | Vĩnh viễn | Cần doanh nghiệp/PAYG; chỉ tính phí khi vượt quota |
 
-> Railway từng miễn phí nhưng giờ tính phí — **BTP Trial là lựa chọn thay thế 0đ phổ biến**. Free tier Cloud Foundry cấp quota tổng (VD 4 GB trial); app 512M (như manifest này) nằm thoải mái trong đó. (256M **không đủ** — app OOM-crash lúc load index MiniSearch cho ~10.6k views, đã kiểm chứng thật trên BTP trial.)
+> Railway từng miễn phí nhưng giờ tính phí — **BTP Trial là lựa chọn thay thế 0đ phổ biến**. Free tier Cloud Foundry cấp quota tổng (VD 4 GB trial); `manifest.yml` đặt app 4G, tức dùng hết quota trial. (256M và 512M **không đủ** — app OOM-crash, đã kiểm chứng thật trên BTP trial; xem ghi chú trong `manifest.yml`.)
 
 ### A.1 Cài đặt cf CLI + đăng nhập
 
@@ -133,6 +133,8 @@ curl -s -X POST "<APP_URL>/oauth/token" \
 
 ### A.8 Runbook: Tái tạo toàn bộ sau khi BTP Trial hết hạn (~90 ngày)
 
+> **Cập nhật 2027-01-02:** SAP thông báo tạm ngừng môi trường trial, dự kiến mở lại trong năm 2027 và không khôi phục trial cũ ([thông báo](https://community.sap.com/t5/technology-blog-posts-by-sap/update-on-sap-trial-environments/ba-p/14539603)). Kiểm tra lại trước khi làm theo mục này; nếu trial chưa mở, dùng mục A.9.
+
 **Cập nhật 2026-08-13:** README.md giờ trỏ tới `https://mcp.tringhia.io.vn` — một Cloudflare Worker reverse proxy đứng trước route BTP thật (xem [`domain-proxy/README.md`](./domain-proxy/README.md)), không phải trỏ thẳng route `cfapps.*.hana.ondemand.com` nữa. Domain này **không đổi** qua mỗi lần trial reset — chỉ có biến `BACKEND_URL` của Worker cần cập nhật (bước 6 dưới đây đã sửa lại cho đúng). README.md/client config từ giờ không cần đụng tới nữa khi trial hết hạn.
 
 Trạng thái tại thời điểm viết (2026-08-12) — **các giá trị org/space/route dưới đây sẽ đổi mỗi khi tạo trial mới**, ghi lại chỉ để biết hình dạng cấu hình cần tái lập:
@@ -144,20 +146,40 @@ Trạng thái tại thời điểm viết (2026-08-12) — **các giá trị org
 | App / route | `cds-kb-mcp` → `https://cds-kb-mcp.cfapps.us10-001.hana.ondemand.com` |
 | Data source | `CDS_KB_REMOTE` trỏ `cds-kb-mcp-data-kit` (public, đã set sẵn trong `manifest.yml`, không cần sửa) |
 | Auth | **Không (public)** — server này chia sẻ cho cộng đồng dùng tự do, cố tình không đặt `API_KEY`/`CDS_KB_OAUTH_SECRET`. (Từng bật OAuth 2.1 để test — mục A.7 vẫn còn cách bật lại nếu sau này cần giới hạn truy cập.) |
-| Memory | `512M` (đã set sẵn trong `manifest.yml`) |
+| Memory / disk | `4G` / `2G` (đã set sẵn trong `manifest.yml`) |
 | Start command | `node dist/cds-kb-mcp.cjs` (đã set sẵn trong `manifest.yml`) |
 
 Khi trial hết hạn, toàn bộ org/space/app trên bị xoá. Các bước tái tạo, theo đúng thứ tự:
 
 1. **Tạo BTP trial mới.** [Unverified] mình không chắc URL đăng ký hiện tại (SAP hay đổi domain) — tìm "SAP BTP free trial account" trên Google thay vì dùng URL cũ, vì URL có thể đã đổi.
 2. **Đăng nhập cf CLI với org/space mới** — chạy `cf login -a https://api.cf.<region-moi>.hana.ondemand.com` rồi chọn org/space qua menu tương tác (không dùng `-o`/`-s` cứng vì tên org mới sẽ khác `0f096230trial`).
-3. **Không cần sửa gì trong repo** — `manifest.yml` hiện tại (đã commit) đã đúng: data source public, memory 512M, start command chạy bundle. Chỉ cần đảm bảo `dist/cds-kb-mcp.cjs` mới nhất: `cd docs/product/cds_kb_mcp && npm ci && npm run build`.
-4. **`cf push`** — app sẽ nhận route mới dạng `cds-kb-mcp.cfapps.<region-moi>.hana.ondemand.com` (region/subdomain đổi theo subaccount mới; nếu hostname `cds-kb-mcp` bị trùng trên domain đó, CF sẽ báo lỗi route — đổi `name:` trong `manifest.yml` nếu vậy).
-5. **Verify:** `curl https://<route-moi>/health` phải trả `{"status":"ok","views":...}`, và `POST /mcp` (đúng header `Accept: application/json, text/event-stream`) phải trả `200` **không cần token** — mặc định server này để **public, không auth**, vì mục đích là chia sẻ cho cộng đồng dùng tự do (đây là quyết định có chủ đích, không phải quên bật auth).
+3. **Không cần sửa gì trong repo** — `manifest.yml` hiện tại (đã commit) đã đúng: data source public, memory 4G, disk 2G, start command chạy bundle. Chỉ cần đảm bảo `dist/cds-kb-mcp.cjs` mới nhất: `cd docs/product/cds_kb_mcp && npm ci && npm run build`.
+4. **Tạo service log rồi `cf push`** — `manifest.yml` bind service `cds-kb-mcp-logs`, nên org mới phải chạy `cf create-service application-logs lite cds-kb-mcp-logs` trước, nếu không `cf push` sẽ lỗi. App sẽ nhận route mới dạng `cds-kb-mcp.cfapps.<region-moi>.hana.ondemand.com` (region/subdomain đổi theo subaccount mới; nếu hostname `cds-kb-mcp` bị trùng trên domain đó, CF sẽ báo lỗi route — đổi `name:` trong `manifest.yml` nếu vậy).
+5. **Verify:** `curl https://<route-moi>/health` phải trả `{"status":"ok","server":"cds-kb-mcp",...,"views":...}`, và `POST /mcp` (đúng header `Accept: application/json, text/event-stream`) phải trả `200` **không cần token** — mặc định server này để **public, không auth**, vì mục đích là chia sẻ cho cộng đồng dùng tự do (đây là quyết định có chủ đích, không phải quên bật auth).
 6. **Cập nhật `BACKEND_URL`** trên Cloudflare Worker (xem [`domain-proxy/README.md`](./domain-proxy/README.md)) thành route mới ở bước 4 — Dashboard → Worker `mcp-proxy` (hoặc tên bạn đặt) → Settings → Variables and Secrets → sửa giá trị `BACKEND_URL`. Domain `mcp.tringhia.io.vn` trong README.md và mọi client config **không cần đổi gì** — đây chính là lý do có lớp proxy này.
 7. **Dọn việc cũ:** nếu còn GitHub PAT nào set thừa cho `CDS_KB_DATA_TOKEN` (không cần nữa vì data source public), `cf unset-env cds-kb-mcp CDS_KB_DATA_TOKEN`.
 
 > Nếu sau này đổi ý muốn giới hạn truy cập (VD server bị lạm dụng), xem lại mục A.7 để bật `API_KEY` hoặc OAuth 2.1 — cả hai đã có sẵn trong code, chỉ cần `cf set-env` + `cf restage`, không cần sửa code.
+
+### A.9 Chạy bằng container (Cloud Run, Railway, …)
+
+`Dockerfile` trong thư mục này chạy `dist/cds-kb-mcp.cjs` đã commit, nên chỉ cần thư mục `docs/product/cds_kb_mcp`. Cấp **2 GB RAM**: đo ngày 2027-01-01 thấy khoảng 640 MB khi rảnh và 880 MB lúc cao nhất, chưa kể 138 MB cache dữ liệu (Cloud Run tính file ghi ra vào RAM).
+
+**Cloud Run** — cần project đã bật thanh toán; nên đặt cảnh báo ngân sách trước. Chạy trong Cloud Shell:
+
+```bash
+gcloud config set project <PROJECT_ID>
+gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com
+git clone --depth 1 https://github.com/StormShynn/cds-kb-mcp-data.git
+cd cds-kb-mcp-data/docs/product/cds_kb_mcp
+gcloud run deploy cds-kb-mcp --source . --region us-central1 \
+  --memory 2Gi --cpu 1 --min 0 --max 1 --allow-unauthenticated \
+  --set-env-vars "CDS_KB_PUBLIC_URL=https://mcp.tringhia.io.vn,CDS_KB_USAGE_ENDPOINT=https://cds-kb-usage-collector.chinghia190399.workers.dev/ping"
+```
+
+**Railway** — tạo service từ repo này, đặt Root Directory là `docs/product/cds_kb_mcp`, thêm hai biến môi trường ở trên.
+
+Sau đó kiểm tra URL mới như bước 5 và đổi `BACKEND_URL` như bước 6 của A.8. Dữ liệu tự cập nhật từ GitHub; chỉ cần deploy lại khi code server đổi.
 
 ---
 
